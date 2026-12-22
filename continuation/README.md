@@ -6,6 +6,21 @@ Start with [the problem](../README.md), [open cases](../OPEN.md) and [source ind
 
 The target is an algorithm for the existence of a rational zero of **one arbitrary polynomial of total degree at most three over the rationals**, in any finite number of variables. The general problem remains open here. The papers and these notes are provisional. In particular a packet construction must put all its conclusions on the same twist. Local solvability, finite descent data or failure to find a point cannot by themselves give the decision.
 
+## 22 December 2026 · The two-dimensional radical in §102
+
+**The first pairing tests can pass while both requested additive classes fail.** The [rank-one example](../notes/alderliefste-mixed-example.md) realizes the ambiguity in the earlier [C14](C14/scalar-audit.md) and [C15](C15/scalar-audit.md) audits. At $D=1783\cdot31^2$ both first Selmer groups have dimension two and both forms vanish. Torsion and one rational point exhaust the multiplicative side. A certified rank of one leaves zero rational additive dimensions. This verifies a failure in the scalar inference at [lines 1053–1059](../paper/aone.tex#L1053-L1059). The example makes no claim about insolubility of a cubic surface.
+
+[The comparison with Alderliefste](../notes/alderliefste-first-pairings.md) gives two further pairs of twists and a conditional way to force one prescribed line. [The ordered-case investigation](../notes/alderliefste-ordered-a.md) gives conditional reductions for the alternative with a single residual direction. They still require compatible first spaces and local lifts on one twist. For the original mixed configuration one additional nonzero additive Kummer class would suffice under the stated finiteness assumptions. We do not have a general way to supply it.
+
+Run the [mixed rank certificate](../notes/alderliefste-mixed-check.py), [comparison examples](../notes/alderliefste-rank-check.py) and [18 local checks](../notes/alderliefste-local-check.py) from the repository root. The [six-file manifest](review/alderliefste.sha256) supplements the original snapshot manifest.
+
+```sh
+python -I -B notes/alderliefste-mixed-check.py
+python -I -B notes/alderliefste-rank-check.py
+python -I -B notes/alderliefste-local-check.py
+sha256sum -c continuation/review/alderliefste.sha256
+```
+
 ## Restart notes, 22 December 2026, 16:35 UTC
 
 These last leads were interrupted before verification. Treat them as questions. No general decision procedure is claimed.
