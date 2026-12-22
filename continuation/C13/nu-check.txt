@@ -1,0 +1,2 @@
+297 547 86713
+Counter({'compact r=0': 15552, 'excluded triple': 1152, 'compact all cubes': 552, 'compact r=4': 536, 'compact r=1': 256, 'excluded derivative': 236, 'compact r=3': 144, 'triple α=0 H=0': 40, 'triple α=r H=r': 17, 'h=e H=0 p=*': 8, 'triple α=u H=u': 8, 'h=e H=0 p=0': 8, 'h=f H=p=0': 8, 'h=e H=u p=*': 6, 'h=e H=u p=0': 4})

@@ -1,0 +1,338 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\FF}{\mathbf F}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\Tate}{\mathcal S}
+\newcommand{\Tr}{\operatorname{Tr}}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\Large\bfseries A gap in three-primary Selmer corank growth\\[4pt]
+over a full Weyl extension\par}
+\medskip
+Working note \enspace $\cdot$ \enspace 22 December 2026
+\end{center}
+\begin{abstract}
+We combine fifteen dihedral parity calculations with a
+semidihedral one in \(W(E_6)\). Subject to local conditions,
+odd multiplicity of the reflection representation forces
+three-primary Selmer corank gain at least 94 over the
+quadratic subfield. For the Jacobian of a smooth plane section
+of a cubic surface with this line group, either the degree-27
+line field gives at least two new dimensions or the full
+splitting field gives at least 94. The alternatives
+are unconditional under the local conditions.
+\end{abstract}
+
+\section{The bounds}
+
+Let \(E\) be an elliptic curve over a number field \(k\)
+and \(L/k\) a Galois extension with group \(W=W(E_6)\).
+Write \(V\) for the rational reflection representation,
+\(\varepsilon\) for its determinant, \(W^+=\ker\varepsilon\),
+\(k_+=L^{W^+}\). Let \(D\) be a degree-27 line field,
+the fixed field of a line stabilizer, and \(D^+=Dk_+\).
+For intermediate fields \(M\) write
+\[
+   \Tate(M)=(E(M)\otimes\QQ_3)
+           \oplus(T_3\Sha(E/M)\otimes_{\ZZ_3}\QQ_3),
+  \qquad s(M)=\dim\Tate(M).
+\]
+Thus \(s(M)\) is the three-primary Selmer corank, and
+\(\Tate(M)=\Tate(L)^{\Gal(L/M)}\) by rationalized
+restriction and corestriction.
+Put
+\[
+   d=s(D)-s(k),\qquad d^+=s(D^+)-s(k_+),\qquad
+              R=s(L)-s(k_+).
+\]
+We assume throughout that
+\begin{equation}\label{eq:local}
+  3\nmid |I_v(L/k)| \quad
+ \text{at all places over three and all places of bad reduction of }E ,
+\end{equation}
+where \(I_v\) is an inertia group. In particular this holds if
+all these local line fields split over extensions of degree at
+most two.
+
+\begin{theorem}\label{thm:odd}
+If the multiplicity of \(V\) in \(\Tate(L)\) is odd, then
+\(R\ge94\). If also \(s(k_+)\) is even, or if the
+multiplicity of \(V\otimes\varepsilon\) is odd, then
+\(R\ge100\).
+\end{theorem}
+
+\begin{theorem}\label{thm:line}
+Suppose \(E(L)\otimes\QQ\) contains \(m\) copies of \(V\),
+where \(m\) is positive and odd. Then \(d^+\ge d\ge m\) and
+\[
+                 d\ge m+1\qquad\text{or}\qquad R\ge6m+88.
+\]
+When \(d=m\) and \(s(k_+)\) is even, the latter bound improves
+to \(6m+96\). The same improvement holds when \(d=m\)
+and \(V\otimes\varepsilon\) has odd multiplicity in \(\Tate(L)\).
+
+If \(d^+=m\), the following stronger bounds apply:
+\[
+\begin{array}{ll}
+ R\ge6m+88 &\text{always},\\
+ R\ge6m+135 &\text{if } s(k_+)\text{ is even},\\
+ R\ge6m+165 &\text{if both }s(k_+)\text{ and }s(k)\text{ are even}.
+\end{array}
+\]
+\end{theorem}
+
+If \(\Sha(E/L)[3^\infty]\) is finite these corank conclusions
+become rank conclusions, by restriction to \(L\).
+No finiteness is assumed in either theorem.
+
+\begin{corollary}
+For the Jacobian of any smooth hyperplane section of a full
+Weyl cubic surface satisfying \eqref{eq:local}, one has
+\[
+                  d\ge2 \quad\text{or}\quad R\ge94 .
+\]
+If \(d^+=1\), one has \(R\ge94\), improved to 141 for
+even \(s(k_+)\), and to 171 when both base coranks are even.
+
+For every elliptic curve over every number field, there exist
+infinitely many mutually linearly disjoint full Weyl extensions,
+avoiding any prescribed finite extension, with
+\[
+                   d\ge4 \quad\text{or}\quad R\ge106 .
+\]
+These extensions can simultaneously have
+\(\rk E(D)-\rk E(k)\ge3\) and \(\rk E(L)-\rk E(k_+)\ge18\).
+\end{corollary}
+
+\begin{proof}
+Restriction of the geometric root lattice to a smooth section
+gives the required copy with \(m=1\), as proved in the
+companion note \emph{A three-field parity formula for cubic
+surfaces with either large line group}. For the second
+assertion apply the three-section theorem of \emph{Reflection
+multiplicity and simultaneous plane sections with prescribed
+local splitting}. Prescribe the set of bad places and the
+places over three. Its construction gives \(m=3\) and
+\eqref{eq:local} simultaneously.
+\end{proof}
+
+\section{Fifteen dihedral quotients}
+
+Use the standard blowup basis \(h,e_1,\ldots,e_6\)
+for the cubic-surface lattice. Denote the adjacent
+transpositions on \(e_i\) by \(s_1,\ldots,s_5\), and
+the reflections in \(h-e_1-e_2-e_3,h-e_4-e_5-e_6\)
+by \(s_6,s_7\). In words below each digit stands for the
+corresponding reflection and the rightmost acts first. Put
+\[
+\begin{array}{lll}
+ x=(12),&y=(1245),& z=(124567),\\
+ p=s_4,\quad q=s_6,&r=(121321432632143263),&
+   c=(676),\\
+ \tau=(345234123),&t=(436234312),& b=(146),\\
+ u=(21436321435463),&v=(2324632).
+\end{array}
+\]
+In particular \(x,y,z\) have order three, \(r\) is an
+involution interchanging \(p,q\) by conjugation, and
+\(t\) has order eight. The element \(u\) has order nine.
+
+For each of the following rows let \(Y\) range over
+the subgroups in the third column.
+\[
+\begin{array}{cc|l}
+ g& b_0&Y\\\hline
+ x&s_1&1,\ \langle p\rangle,\ \langle r\rangle,\
+   \langle p,q\rangle,\ \langle pq,r\rangle,\
+   \langle pr\rangle,\ \langle p,r\rangle\\
+ y&s_1s_4&1,\ \langle\tau\rangle,\ \langle c\rangle,\
+   \langle\tau c\rangle,\ \langle\tau,c\rangle\\
+ z&b&1,\ \langle t^2,tb\rangle\\
+ u&v&\langle u^3\rangle
+\end{array}
+\]
+Every \(Y\) centralizes \(g\), is normalized by
+\(b_0\), and \(\langle g,b_0,Y\rangle/Y\simeq S_3\),
+as checked by the explicit permutations below. In the last
+row we take the degree-six quotient of the group of order
+eighteen, so \(u\) acts with order dividing three on \(Y\)-invariants.
+
+\begin{lemma}\label{lem:15}
+For all fifteen choices,
+\[
+                     \Tr(g\mid\Tate(L)^Y)\equiv0\pmod2 .
+\]
+\end{lemma}
+\begin{proof}
+Set \(F=L^{\langle g,b_0,Y\rangle}\),
+\(K=L^{\langle g,Y\rangle}\), and \(M=L^Y\).
+The extension \(M/F\) is dihedral of order six.
+The trace in the lemma equals \(s(K)-(s(M)-s(K))/2\),
+since conjugation by \(b_0\) interchanges the two nontrivial
+eigenvalues of \(g\). By B.~Mazur and K.~Rubin,
+\href{https://arxiv.org/pdf/math/0512085}{\emph{Finding large
+Selmer rank via an arithmetic theory of local constants}},
+Theorem~6.4 and Proposition~5.2, this is congruent to
+\[
+           \sum_w \dim_{\FF_3} E(K_w)/N E(M\otimes_K K_w)
+                                                  \pmod2 .
+\]
+Here the nontrivial isotypic part of the rational Selmer
+representation has half its rational dimension over the
+quadratic local coefficient field.
+Places of \(K\) interchanged by the involution over \(F\)
+have equal summands and contribute zero together. A fixed
+place which does not split in \(M\) has inertia divisible by
+three in \(M/F\), since the residue quotient of the full
+decomposition group \(S_3\) is cyclic. Thus the underlying
+place of \(k\) has good reduction and is away from three by
+\eqref{eq:local}. Its contribution is even by Theorem~5.6
+and Lemmas~6.5--6.6 of the same paper. Split places give
+zero. This proves the lemma.
+\end{proof}
+
+
+\section{The additional parity}
+
+For a representation \(M\) of \(W\) put \(a=t^4\) and
+\[
+     \gamma(M)=\tfrac14\dim
+       \bigl(\ker(1+z+z^2)\cap M^{a=-1}\bigr).
+\]
+For \(M=\Tate(L)\) we have
+\begin{equation}\label{eq:semi}
+                           \gamma(M)\equiv0\pmod2 .
+\end{equation}
+Here we apply the parity formula in the companion note
+\emph{Simultaneous Selmer corank growth in a tower of real
+cube roots}. The group \(R_0=\langle z,t,b\rangle\) has
+order 48, with
+\[
+       btb=t^3,\qquad tzt^{-1}=bzb=z^{-1}.
+\]
+Apply that formula over \(L^{R_0}\) with cubic subgroup
+\(J=\langle z\rangle\), intermediate field \(K=L^J\) and
+\(P=\langle t,b\rangle\). It states that \(\gamma(M)\)
+is an integer with parity equal to the dimension of the
+simultaneous \(a=-1,b=1\) part of
+\[
+                     \bigoplus_w E(K_w)/NE(L\otimes_K K_w).
+\]
+
+For completeness the orbit test proving vanishing in the
+present situation is short. In each \(P\)-orbit of places
+the dimension on \(a=-1\) is twice the dimension on
+\(a=-1,b=1\), because \(t^2\) interchanges the two signs
+of \(b\) there. For stabilizer \(P_w\) missing \(a\), the
+order is at most two, as seen by listing \(t^j,t^j b\).
+The orbit has size divisible by eight and \(a\) exchanges
+places, giving negative dimension divisible by four.
+When \(a\in P_w\) this dimension is the local negative
+dimension times \([P:P_w]\). If \(|P_w|=8\), the stabilizer
+contains an element squaring to \(a\), forcing the local
+negative dimension even over \(\FF_3\).
+
+Only \(P_w=P\) remains. A nonsplit place then has full
+decomposition group \(R_0\) over \(L^{R_0}\). Inertia
+contains both \(J\) and \(a\) by the commutator relations.
+By \eqref{eq:local} this is a place of good reduction away
+from three. The norm quotient is a quotient of \(E(K_w)/3\),
+on which \(a\) acts trivially by good reduction and its
+membership in inertia. Indeed the formal group is uniquely
+three-divisible and reduction identifies the latter group
+with the corresponding quotient on the residue field.
+This proves \eqref{eq:semi}.
+
+\section{The finite computation}
+
+\begin{proof}[Proofs of Theorems~\ref{thm:odd} and~\ref{thm:line}]
+Write the multiplicities of the 25 absolutely irreducible
+characters \(\chi\) of \(W\) in \(\Tate(L)\) modulo two as
+\(n_\chi\in\{0,1\}\). Put
+\(w_\chi=\chi(1)-\dim\chi^{W^+}\), with invariant dimensions
+referring to any realization of the character. Thus
+\(w_\chi=\chi(1)\) except for the trivial character and
+\(\varepsilon\), both of weight zero.
+By Lemma~\ref{lem:15} and \eqref{eq:semi} the vector \(n\)
+satisfies sixteen homogeneous equations modulo two.
+The entries of the columns are given by
+\[
+\begin{aligned}
+       T_{g,Y}(\chi)&=|Y|^{-1}\sum_{v\in Y}\chi(gv),\\
+       \gamma(\chi)&=
+            \bigl(\chi(1)-\chi(a)-\chi(z)+\chi(az)\bigr)/12 .
+\end{aligned}
+\]
+The first is trace on the invariant space, and the second
+follows from the commuting projections and conjugacy to the
+inverse by \(b\).
+
+The companion files \texttt{projected\_checks.py} and
+\texttt{weyl\_parity.py} check integrality and compute
+the following minima of \(\sum w_\chi n_\chi\).
+In every row require \(n_V=1\).
+The condition \emph{only \(V\)} refers to odd multiplicities
+among those characters for which the specified field gain
+is positive on that character. Write \(V'=V\otimes\varepsilon\).
+\[
+\begin{array}{lr}
+ \text{further constraints}&\text{minimum}\\\hline
+ \text{none}&94\\
+ n_{V'}=1\ \text{or}\ n_1=n_\varepsilon&100\\
+ \text{only }V\text{ for }d,\quad
+             n_{V'}=1\ \text{or}\ n_1=n_\varepsilon&102\\
+ \text{only }V\text{ for }d^+&94\\
+ \text{only }V\text{ for }d^+,\quad n_1=n_\varepsilon&141\\
+ \text{only }V\text{ for }d^+,\quad n_1=n_\varepsilon=0&171
+\end{array}
+\]
+In the third row the line-field condition applies to both
+options. Here is an explicit description of the enumeration.
+The character computation in the three-field note
+uses the 27 classes in blowup coordinates and successive
+orthogonalization of virtual characters obtained by tensor
+products and exterior powers. It supplies the full table
+with integer entries. For each of the fifteen groups check
+that \(Y\) is centralized by \(g\), normalized by \(b_0\),
+and that the generated group has order \(6|Y|\).
+Compute the sixteen rows as displayed above, and compute
+each field gain by subtracting invariant dimensions obtained
+by averaging on the two relevant groups. The sixteen binary
+rows have rank thirteen. Triangular elimination with the last
+nonzero column as pivot leaves twelve free bits. Enumerate
+the \(4096\) assignments to those bits, solving each pivot
+in increasing order and checking all original equations.
+For each constraint in the table retain the smallest weight
+and one attaining assignment. These are minima among parity
+vectors, with no assertion of arithmetic realization.
+
+Actual multiplicities dominate their binary residues termwise.
+This proves Theorem~\ref{thm:odd}. For Theorem~\ref{thm:line}
+the line stabilizer fixes one dimension of \(V\), and its
+intersection with \(W^+\) also fixes just one.
+Thus \(d^+\ge d\ge m\), by restriction of invariants
+and the absence of any contribution of the two one-dimensional
+characters to either gain.
+If \(d=m\) the actual multiplicity of \(V\) must be exactly
+\(m\), and all other characters contributing to \(d\) have
+multiplicity zero. Likewise for \(d^+=m\).
+The parity of \(s(k_+)\) is \(n_1+n_\varepsilon\),
+that of \(s(k)\) is \(n_1\). Add \(6(m-1)\) to the
+appropriate row minimum to account for the additional
+even number of known copies of \(V\). This gives all
+the claimed bounds.
+\end{proof}
+\end{document}

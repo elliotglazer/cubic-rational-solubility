@@ -1,0 +1,749 @@
+\section{Constructing the three axes on the actual pencil}
+\label{wild:actualaxes}
+
+We prove the marking used in Section~\ref{wild:lattice}, leaving the
+calculation of \(L\) and identification of the surface model to
+Section~\ref{wild:models}.  The construction of the third axis below
+uses a map from a curve of lines.  In particular no density of
+specializations with extra endomorphisms is required.
+
+We use the Fano Albanese theorem, the all-surfaces line identification
+recalled at the end, and two standard Fano facts.  For a smooth cubic
+threefold the cotangent map of its Fano surface \(\mathcal S\) is the
+universal family of lines in the given projective space.  Under this
+identification projectivized differentials of automorphisms are their
+projective actions on the threefold.  Also the Pl\"ucker class is the
+canonical class \(K_{\mathcal S}\), and numerically
+\(2K_{\mathcal S}=3j^*\Theta\) for the Albanese embedding \(j\).
+See Roulleau, \emph{Elliptic curve configurations on Fano surfaces},
+Theorem 7 and Proposition 12, and \emph{Fano surfaces with 12 or 30
+elliptic curves}, Theorem 11 and the canonical incidence formula.
+The geometric arguments may be made after an embedding in \(\mathbf C\).
+All the morphisms used below are algebraic.
+
+\begin{proposition}\label{wild:axesprop}
+For \eqref{wild:hesse} with \(a\in\Q^\times,\ v_3(a)=2\) the line
+group, signs, axes and two integral neighbors are as in
+Section~\ref{wild:lattice}, with \(L\) for now unspecified.
+The same positive calculation holds on the generic pencil
+\(a=3\ell m\), \(\ell=\zeta-\zeta^2\), with the rational
+coefficient \(D_0=2m(m^2-1)\) in place of \(D\).
+On the latter pencil the first neighbor has scalar negative sign.
+The axes specialize to the indicated rational-branch fibers over
+the positive field, up to deck units.
+\end{proposition}
+
+\subsection{The grid and its remaining eighteen lines}
+\label{wild:grid}
+
+Put \(M_1=(a^2-9)/2\), \(z_0=V-U\) and
+\(t_0=((a^2-9)V-(a^2+3)U)/12\).  In this section write \(z,t\)
+for these binary variables when there is no conflict with lattice
+vectors.  Then
+\[
+ U=(M_1 z-6t)/6,\quad V=((M_1+6)z-6t)/6,\qquad
+ h_0=M_1/(M_1+18).
+\]
+Over the positive field untwist by \(\pi^3=D\), putting
+\(x=\pi x_0,\ y=\pi^2y_0\).  On the auxiliary \(m\)-pencil use
+\(\pi^3=D_0\), since \(D=(3\ell)^3D_0\).
+The surface and the cyclic threefold in these coordinates are
+obtained from
+\[
+ \begin{split}
+ x^3+y^3+3txy+G(z,t)&=Z^3,\qquad H=G+t^3,\\
+ G=U^3-h_0 V^3&=
+ -\frac{(M_1^2+2M_1)z^3+(M_1^2-6M_1)z^2t-12M_1zt^2+36t^3}
+        {2(M_1+18)}
+ \end{split}
+\]
+by setting \(Z=0\) for the surface.  A further scalar twist in \(Z\)
+is harmless and will be restored at the end.  Here
+\(M_1(M_1+2)(M_1+18)a\ne0\).  In particular \(a^2=5\)
+is impossible for rational \(a\).  The two binary cubics are
+separable and disjoint, since the discriminant of \(H\) is
+\(M_1^4a^2/(4(M_1+18)^2)\) and their only possible common root
+would have \(t=0\).
+
+Write \(H(z,1)=A_3z^3+A_2z^2+A_1z+A_0\), with discriminant
+\(\Delta\), and put \(H_*=H(z,1)+\Delta/(27A_3^2)\).
+The roots of \(H\) and \(H_*\) generate the same cubic extension
+over the positive field, with radical
+\[
+                     v_m=(m+1)/(m-1),\qquad m=a/(3\ell).
+\]
+Here are explicit checks of this assertion.  With
+\(q_0=2A_2^3-9A_3A_2A_1+27A_3^2 A_0\), the two values of a Cardano
+radicand \((q_0+\sqrt{-27A_3^2\Delta})/2\), using the corresponding
+constant coefficient and discriminant for \(H_*\), are
+\[
+ \frac{27(3m+1)^3(3m^2+1)^3}{64(m-1)^2(m+1)},\qquad
+ -\frac{27(3m+1)^3(3m^2+1)^3}{64(m-1)(m+1)^2}.
+\]
+Substitution gives these expressions and
+\(\operatorname{disc}(H_*)/\Delta=16/(27m^2+5)^2\).
+Both radicands are nonzero here and their classes are inverse
+generators of the indicated radical line.  For rational
+\(a=9u_0\), \(u_0\) a three-adic unit, \(m=-\ell u_0\).
+The ratio \(v_m\) up to sign differs from one at the first
+unit grade in \(\Q_3(\zeta)\), hence is a noncube, whereas
+\(v_3(D)=5\).  The two radicals are independent also generically,
+by their orders at \(m=0,1\).  Over the rational \(a\)-line the
+cubic permutation on the two sets of roots is additive since their
+discriminants are squares.  Over the \(m\)-line it is odd since
+their squareclass is \(-3\).
+
+Let \(r_j,u_k\), \(j,k\in\F_3\), be the respective roots of \(H,H_*\),
+indexed so the same generator translates each index by one.
+Put \(X_i=\zeta^i x+\zeta^{-i}y-t\).  The grid of nine lines is
+\[
+                G_{ij}\colon X_i=0,\qquad z=r_jt .
+\]
+For each permutation \(\rho\) of \(\F_3\) and each \(u_k\)
+the three equations
+\begin{equation}\label{wild:otherlines}
+ X_i=\frac{3(r_{\rho(i)}-u_k)}
+                {\prod_{j\ne\rho(i)}(r_{\rho(i)}-r_j)}
+                  (z-r_{\rho(i)}t),\qquad i\in\F_3
+\end{equation}
+give a line.  Indeed the three multipliers have sum zero,
+their weighted sum against \(r_{\rho(i)}\) is three, and their
+product is \(27A_3^3H(u_k,1)/\Delta=-A_3\).  Use
+\(\sum X_i=-3t\) and \(\prod X_i=-H\) on the surface.
+The lines are distinct as one reads the permutation from the
+zeros of the three forms and the remaining root from any multiplier.
+This accounts for all the lines.
+
+We record the incidence marking in some detail.  An off-grid line
+meets \(G_{ij}\) exactly for \(j=\rho(i)\).  Within one permutation,
+different \(k\)'s give skew lines.  For the same slope and different
+intercepts the lines with equal \(k\) are skew.  Indeed one is
+the image of the other by a nonidentity power of
+\(\alpha(x,y)=(\zeta x,\zeta^{-1}y)\).  They are graphs over
+\((z,t)\), so an intersection requires \(x=y=0\).
+With \(P_3(z)=H(z,1)/A_3\), this would give the identically
+zero linear polynomial in \(r\)
+\[
+                    3(r-u_k)(z-rt)+tP_3'(r).
+\]
+It vanishes at all three roots of \(P_3\), and evaluation at \(u_k\)
+forces \(t=0\) since \(H_*'(u_k)\ne0\).  This is impossible.
+For opposite slopes the permutations agree at a single position,
+and the lines meet exactly when the two \(k\)'s are equal.
+For equal \(k\) the other two equations are exchanged, so a single
+linear condition suffices.  For distinct \(k,k'\) the common
+position forces \(z=r_jt\) there, and either of the other
+equations requires \(u_k+u_{k'}=\sum_{l\ne j}r_l\).
+The third root of \(H_*\) would then equal \(r_j\).
+Since every line meets ten others, the remaining same-slope
+pairs with different indices and intercepts meet.
+
+For the root lattice use an auxiliary Eisenstein generator
+\(\zeta_d\), independent of the deck action, and set
+\(\lambda_d=\zeta_d-\zeta_d^2\).  Use coordinate vectors
+\(E_1^0,E_2^0,E_3^0\) in this paragraph.  The primitive lattice
+with negative intersection form and its dual are
+\[
+ R_0=\Z[\zeta_d]^3+\Z(1,1,1)/\lambda_d,\qquad
+ R_0^\vee=\{x\in\lambda_d^{-1}\Z[\zeta_d]^3:
+                                    \textstyle\sum x_i\in\Z[\zeta_d]\},
+\]
+with the trace of the standard Hermitian form.
+Write
+\[
+ L_{ab}(j,k)=(\zeta_d^j E_a^0-\zeta_d^k E_b^0)/\lambda_d,
+                       \qquad (a,b)=(1,2),(2,3),(3,1).
+\]
+Let \(\epsilon=\pm1\) be the first elliptic scalar orientation in
+Section~\ref{wild:lattice}.  Mark \(G_{ij}\) by
+\(L_{12}(j+\epsilon i,j-\epsilon i)\).
+Mark \eqref{wild:otherlines} for \(\rho(i)=\epsilon i+b_0\)
+by \(L_{23}(b_0,k)\), and for \(\rho(i)=-\epsilon i+a_0\)
+by \(L_{31}(k,a_0)\).  The incidence just proved gives pairings
+\(1/3-\ell_1\cdot\ell_2\) for these labels, including the diagonal.
+Their differences generate \(R_0\).  Varying a single exponent gives
+the three integral Eisenstein directions, and the difference of
+\(L_{12}(0,0)\) and \(L_{23}(0,0)\) gives the extra generator
+modulo those directions.  This proves the lattice description
+by the intersection matrix of the lines, and direct pairing gives
+the displayed dual.
+
+Positive Galois now acts by the coordinate rotations
+\[
+       r_x=\operatorname{diag}(\zeta_d^{x_i}),\qquad
+       x=(\theta+d,\theta-d,\theta),\qquad
+       d=\epsilon\kappa(D),
+\]
+where \(\theta\) is the common root translation.
+This follows by acting on the equations of the lines, for which
+the first index increases by \(\kappa(D)\).  On the rational branch
+a negative involution fixing \(\pi\) negates \(i\) and fixes \(j,k\).
+Its action on \(R_0\) is minus the interchange of the first
+two coordinates.  On the auxiliary \(m\)-line use an involution
+fixing the root of \(D_0\) and choose origins of \(j,k\) fixed by it.
+It negates all three labels and acts by minus conjugation of the
+auxiliary Eisenstein coordinates.
+
+These calculations apply even if \eqref{wild:hesse} was initially
+given only up to projective equivalence over the positive field.
+Indeed every positive-field automorphism of the displayed cubic
+commutes on the lines with the entire rotation group just computed.
+In the rational primitive lattice the three character pairs
+\(\pm(\theta+d),\pm(\theta-d),\pm\theta\) are nonzero and distinct
+up to sign.  Hence their centralizer preserves the three coordinate
+planes separately, and on each acts by an Eisenstein unit, since it
+preserves the intersection of the plane with \(R_0\).  Preservation
+of \(R_0\) forces the three unit signs to coincide.  The common
+negative sign is impossible, since it changes the projections of
+the lines to their negatives modulo the rotations.  The action
+on lines is faithful, for instance by blowing down six skew lines.
+Thus the automorphism group over the positive field has odd order.
+A descent cocycle \(a_c\) satisfies \(c(a_c)=a_c^{-1}\), and choosing
+a square root in the odd cyclic group generated by \(a_c\) makes
+it a coboundary.  The equivalence therefore descends.  A scalar on
+the defining equation can be absorbed in the common twist.
+
+\subsection{The pair and the first neighbor}
+
+On the untwisted threefold the three cones at the vertices
+\((\zeta^i,-\zeta^{-i},0,0,0)\) have common plane curve \(Z^3=H\).
+They give embeddings \(j_i\) of its Jacobian \(E_H\) into the
+Albanese, with the parametrizations identified by the rotation
+\(\alpha\).  Indeed the cone lines are parametrized by the plane
+cubic in the Pl\"ucker space and its canonical degree on
+\(\mathcal S\) is three.  Hence its degree for \(\Theta\) is two.
+The Albanese embedding restricts to a translate of a homomorphism,
+so each \(j_i\) has norm two.  Their tangent directions are the
+vertices by the tangent bundle theorem.  The differential of
+\(\alpha\) is its displayed linear action without a further
+projective scalar.  To see this, write \(\alpha\) as a product
+of two conjugate involutions, the interchange of \(x,y\) and
+its rotation conjugate.  Their scalar multipliers are the same
+sign and cancel.  The tangent directions therefore give
+\(j_0+j_1+j_2=0\), using the cyclic ordering of these identifications.
+The pairwise Hermitian products are \(-1\).  In fact the common
+cyclic product has real part \(-1\) by the sum relation, and
+absolute value strictly less than two by independence.  The only
+such Eisenstein integer is \(-1\).
+The two vectors
+\[
+                   j_0-\zeta j_1,\qquad j_0-\zeta^2 j_1
+\]
+are orthogonal, of norm three, with integral divided difference.
+They are the two rotation eigenaxes and their tangent directions
+are the \(x,y\) axes.  Their projective lines are individually
+stable also on the negative coset, which reverses both \(\alpha\)
+and its eigenvalues.
+
+For the residual marking take \(R_0/3R_0^\vee\), identified via
+line differences with the first kernel.  Use the basis
+\[
+ h=(1,1,1)/\lambda_d-z,\qquad z=\lambda_d E_1^0,\qquad
+ y=(-1,1,0),\quad b=(1,1,1),\quad b^*=(1,1,-1)
+\]
+on reduction.  The three \(\lambda_d E_i^0\) agree on reduction.
+The polarized residual form is the negative of the trace form
+on these labels.  Indeed under the all-surfaces identification
+the two forms agree up to scalar, by the full line monodromy
+on the universal family.  More explicitly a commuting endomorphism
+preserves every simple-root line by the reflections, and has equal
+eigenvalues along adjacent roots.  These roots span the quotient.
+The scalar can be read on a cone.  Increasing \(j\) by one in
+\(G_{ij}\) gives the difference \(y-\epsilon i z\),
+of trace norm one modulo three, while its actual norm is two
+by \(j_i\).  The branch differences on the common plane cubic
+give the same nonzero first-kernel generator on successive
+increments, since the three ramification points are a torsor
+for its deck kernel.  Here the cone indexed by \(G_{ij}\) has
+vertex \((\zeta^{-i},-\zeta^i,0,0,0)\), so the two cyclic
+orders above may be reversed.  In particular the pair spans a
+saturated rank-two lattice at three, with reduction
+\(\langle y,z\rangle\), and both norm-three axes reduce up
+to sign to \(z\).  The nonzero residual pairings are exactly
+the ones of Section~\ref{wild:lattice}.
+
+For clarity, on the integral-coordinate subspace of the root
+model \(r_x v=v-(x\cdot v)z\), and
+\(r_x h=h-x-(x\cdot x)z\).  Indeed
+\((\zeta_d^j-1)E_i^0/\lambda_d\) reduces to
+\(-jE_i^0-j^2z\).  Consequently the action has the two
+nilpotents of Section~\ref{wild:lattice}, and the displacement
+of \(G_{00}\) is
+\[
+            (-x_1,x_2,0)+(x_2^2-x_1^2)z
+                   =d(b+b^*)+\theta y-d\theta z .
+\]
+The negative involution on the rational branch fixes \(y\)
+and negates \(h,z,b,b^*\), while the one on the \(m\)-line
+fixes \(h,z\) and negates \(y,b,b^*\).
+
+Over the positive field the cone elliptic parameter is
+\(\tau_H=\sqrt{\Delta}\) modulo cubes in the model \(Y(Y+\tau_H)=X^3\).
+Indeed a binary coordinate change taking \(H\) to the unit
+model has determinant \(u_0\) with \(u_0^6\Delta=1\).
+The differential \((t\,dz-z\,dt)/Z^2\) transforms by \(u_0\),
+the same multiplier as for parameter \(u_0^{-3}\).
+The differential detects the descent character of the Jacobian,
+since the origin-preserving automorphisms act faithfully on it.
+The two axes on the untwisted threefold have this common source.
+Twisting by the coordinate change \((x,y)=(\pi x_0,\pi^2y_0)\)
+changes the two parameters by inverse nontrivial cubic characters,
+giving \(\tau_H/D,\tau_H D\) in some order by the eigenvalues
+of \(\alpha\).  Write them in this order as \(w_1,w_2\).
+A useful identity is
+\begin{equation}\label{wild:axistwist}
+       \frac{\tau_H}{1/h_0}
+                =\frac{M_1^3 a}{2(M_1+18)^2}
+                =D\left(\frac{M_1}{2(M_1+18)}\right)^3
+\end{equation}
+up to sign, which is a cube.  In particular the relative positive
+digit of \(w_2\) to \(w_1\) is \(-d\).
+The common scalar of \(w_1\) is denoted \(\tau\) from now on.
+
+Use \(T_J=\chi T_3J\) with the form of Section~\ref{wild:lattice}.
+Choose generators of the two axes reducing to \(z\).
+Their divided difference reduces to \(y\) modulo \(z\).
+In fact it lies in \(\langle y,z\rangle\), and the relative digit
+just computed gives displacement \(-dz\), fixing the coefficient.
+Take lifts compatible with the involution.  Such an involution
+exists in the compact image by the pro-three kernel after the
+finite line quotient.  On a stable line choose the desired sign
+on its generator by a norm-one unit congruent to one modulo
+\(\lambda\).  Indeed the factor after removing the residual sign
+has norm one and its square root in the principal units gives
+the adjustment by semilinearity.  On other summands use the
+sign idempotents.  These choices of local generators do not
+change the geometric projective axes.
+
+Let \(T_0\subset T_J\) be the inverse image of \(z^\perp\), and set
+\[
+ T'=T_0+\mathcal O e_1,\qquad e_i=w_i/\lambda .
+\]
+It is stable and self-dual by the unit norm of \(e_1\), integrality
+against \(T_0\), and the two index-three changes.  It contains
+\(e_2\) by the divided difference.  This is an actual principally
+polarized neighbor.  Keep the other Tate lattices unchanged and
+use the quotient by \(\lambda^{-1}T'/T_J\) in the three-torsion,
+with the sign twist for the map \(\lambda\).  The subgroup is
+maximal isotropic by self-duality and
+\(\lambda^\dagger\lambda=3\).  The principal polarization descends
+from three times the given polarization.  Each image of the
+norm-three elliptic under this quotient is divisible as a map
+by \(\lambda^2\) on the source since \(w_i/\lambda\in T'\).
+The lattice divisibility means exactly that the map kills the
+finite kernel.  The resulting elliptic has norm \(3\cdot3/9=1\),
+so the two orthogonal embeddings split a polarized product
+\(J'=E_1\times E_2\times C\).
+
+On \(T'/\lambda T'\) put \(Q=\lambda h\) using a lift to \(T_J\),
+and \(e=Q-e_1-e_2\).  Then \(Q\cdot e_i=1\) and \(Q^2=0\),
+so \(e\) is perpendicular to the two elliptics, of norm one.
+The common middle \(z^\perp/z=Q^\perp/Q\) has basis \(y,b,b^*\),
+with \(y=e-e_2\) modulo \(Q\).  For \(b,b^*\) take the unique
+representatives perpendicular to \(e_1,e_2\), possible since
+both pair trivially with \(e_2-e_1\).  They are perpendicular
+to \(e\) as well.  The positive action on the entire first
+neighbor reduction is trivial by this description.  The signs on
+\(e_1,e_2,e\) are opposite to that on \(z\), and those on \(b,b^*\)
+are negative.  This yields scalar negative sign on the auxiliary
+pencil.
+
+Write \(D^\circ\) for the first additive matrix digit on \(T'\)
+after subtracting the scalar \(\tau I\).  It is self-adjoint,
+by unitarity and triviality of the positive multiplier modulo
+\(\lambda^2\).  We have \(D^\circ e_1=0\),
+\(D^\circ e_2=-d e_2\), and
+\begin{equation}\label{wild:degeometry}
+                    D^\circ e=d e-\theta b .
+\end{equation}
+Indeed the middle of \(D^\circ Q\) is the rotation displacement
+\(dy-\theta b\) of \(h\), using \(Q=\lambda h\).
+Any multiple of \(Q\) is fixed by pairing with \(e_1\), giving
+\(D^\circ Q=d(e-e_2)-\theta b\) exactly.
+At this stage \(b\) is only a residual vector.
+
+\subsection{A fiber and its restriction kernel}
+\label{wild:fibersection}
+
+Return temporarily to the untwisted threefold.  Of the two
+norm-three axes let \(w_y\) denote the one with tangent direction
+\(y\) in the projective coordinates of the threefold.  Its adjoint
+projection has differential proportional to the \(y\) coordinate,
+since the rotation separates the two eigenaxes and their complement.
+Let \(f_y\colon\mathcal S\to E_H\) be the induced map, up to a
+translation.  On the smooth complete intersection
+\[
+      \Gamma\colon u^3=-G(z,t),\qquad c_0^3=-H(z,t)
+\]
+take the following family of lines, in coordinates \(x,y,z,t,Z\):
+\begin{equation}\label{wild:gammaparam}
+             \langle(0,u,z,t,0),(u,-t,0,0,c_0)\rangle .
+\end{equation}
+The branch sets of \(G,H\) are simple and disjoint, so the degree-nine
+cover of the binary line is smooth and connected.  Its genus is ten
+by adjunction.  Substitution verifies the line equations.
+The Pl\"ucker coordinates are quadrics without common zero and
+the map is generically injective, since one recovers the point
+with \(x=0\) and then the line direction.  Its image therefore
+has canonical degree eighteen.
+
+We verify that this image is a fiber of \(f_y\), including the
+tangent identification needed later.  For a line with underlying
+two-space \(L_0\) in the ambient vector space \(V_5\), let
+\(N_0\colon V_5/L_0\to\operatorname{Sym}^2 L_0^*\)
+be the normal quadratic map of the cubic.  On a tangent
+displacement \(b_0\colon L_0\to V_5/L_0\), the form
+\(N_0(b_0(v))(w,w)\) vanishes for \(v=w\), so is
+\((v\wedge w)l(w)\) after a choice of volume.  When \(N_0\)
+is invertible the tangent point on the line is the zero of \(l\).
+Here is a verification of the scalar identification in this rule.
+The syzygy bundle is
+\(L_0^*\otimes\det L_0^*=L_0\otimes(\det L_0^*)^2\),
+and \(\det N_0\) has bundle \((\det L_0^*)^2\) up to a constant.
+Thus the adjugate gives a global map from the tautological bundle
+to the tangent bundle, the inverse of the rule up to a scalar
+at invertible \(N_0\).  Composing with the tangent bundle theorem
+gives an endomorphism of the tautological bundle.  By dualizing
+and using its full space \(V_5^*\) of dual sections this is induced
+by a linear endomorphism preserving every line of the threefold.
+It preserves the general point, since distinct such lines meet
+there.  It is therefore scalar.  The following calculation gives
+nonvanishing.
+
+In the chart \(t=1\) let the point on the line be
+\[
+ w=A(0,u,z,1,0)+B_0(u,-1,0,0,c_0).
+\]
+The derivatives in \(z,Z,y\) span the binary quadrics generically
+by the coefficients of \(A^2,B_0^2,AB_0\).
+Vary \(z\) along \(\Gamma\) and take \(v\) the first basis vector.
+The normal quadratic of its derivative, up to a constant, is
+\[
+ u'\big((uA-B_0)^2+uAB_0\big)+(G_z/3)A^2
+                         =u'B_0(B_0-uA).
+\]
+The tangent point thus has coordinates
+\begin{equation}\label{wild:gammatangent}
+                            (u^2,0,z,1,uc_0).
+\end{equation}
+This proves constancy of \(f_y\).  Its fiber has canonical degree
+eighteen.  Indeed on the Albanese, in a unitary basis aligning
+\(w_y\) with the first axis, the class pulled back from the
+elliptic point is three times the first unit area form.
+Intersecting with \(\Theta^4/3!\) gives twelve and multiplying
+by \(3/2\) gives eighteen.  Since the canonical divisor is ample,
+\eqref{wild:gammaparam} is the entire fiber with multiplicity one.
+Its arithmetic genus is ten, so its normalization is an isomorphism.
+In particular this fiber is smooth and connected, and the fibration
+has connected fibers by Stein factorization.
+
+Let \(i_*\colon J_\Gamma\to J\) be the induced map from the
+Jacobian of \(\Gamma\), and write \(i^*=i_*^\dagger\).
+By the same intersection calculation, now with two one-forms,
+\begin{equation}\label{wild:fibertrace}
+                  i_*i^*=3I-w_yw_y^\dagger .
+\end{equation}
+Indeed integrating their product against the fiber class and
+\(\Theta^3/3!\) gives zero in the \(w_y\) direction and three
+times the polarization pairing on its perpendicular.
+The equality of the induced maps on rational cohomology suffices
+for the equality of homomorphisms.
+
+We need the integral assertion that
+\begin{equation}\label{wild:fiberkernel}
+          J/w_y(E_H)\longrightarrow J_\Gamma
+           \quad\text{induced by }i^*
+           \quad\text{has kernel of order prime to three}.
+\end{equation}
+First, the fiber class is nonzero modulo three.
+The map \(w_y\) is an embedding since its polarization degree
+is three and it is primitive at three, as proved by the pair
+calculation.  More explicitly any nontrivial kernel would have
+order three and be the deck-stable order-three subgroup, contrary
+to its nonzero first reduction.  The adjoint therefore has connected
+kernel and is surjective on integral first homology.
+The class of a fiber on \(J\) is consequently primitive.
+Restriction of degree-two cohomology from \(J\) to \(\mathcal S\)
+is injective modulo three.  Indeed the pairing
+\[
+                (a,b)\longmapsto
+              \int_J a\,b\,\Theta^3/3!
+\]
+has determinant prime to three.  On the five symplectic coordinate
+area forms its matrix has zero diagonal and ones off the diagonal,
+of determinant four.  The remaining coordinate wedges pair in
+unimodular blocks.  The minimal class formula proves the injection.
+
+In particular the multiplicities of the components of any fiber
+cannot all be divisible by three.  To check the kernel of pullback
+on three-torsion, take a character in \(H^1(\mathcal S,\F_3)\)
+trivial on the smooth fiber.  On the complement of the singular
+fibers the smooth fibration sequence makes it a character of
+the punctured base.  A small meridian of a component of multiplicity
+\(m_0\) maps to \(m_0\) times the meridian on the base and has
+zero reading since the original character extends over the component.
+Some \(m_0\) is prime to three at each omitted fiber, so the base
+character extends to the entire elliptic curve.  The complement
+surjects on the fundamental group of \(\mathcal S\), proving
+the original character is pulled back from that curve.
+By the Kummer sequence over \(\mathbf C\) this applies to
+\(\operatorname{Pic}^0(\mathcal S)[3]\).  It says exactly that
+the three-torsion killed by \(i^*\) comes from \(w_y(E_H)\).
+Any three-torsion in the kernel on the quotient lifts to
+three-torsion on \(J\), since multiplication by three is
+surjective on \(w_y(E_H)\).  This proves
+\eqref{wild:fiberkernel} together with \eqref{wild:fibertrace}.
+
+\subsection{The third elliptic axis}
+\label{wild:thirdaxis}
+
+The rotation acts on \(\Gamma\) by
+\((u,c_0)\mapsto(\zeta^{-1}u,\zeta c_0)\).
+It acts freely since the two branch sets are disjoint.  Its quotient is
+\[
+       \nu\colon\Gamma\longrightarrow\mathcal B,\qquad
+       \mathcal B\colon r^3=GH,\qquad r=uc_0
+\]
+in the affine chart.  Use the normalization at infinity.
+Put \(T_b=1/h_0\) and, in this chart, set
+\[
+ \begin{split}
+ P_2&=-M_1z(z+1)/h_0,\qquad Q_2=(M_1-6)z(z+1)-6,\\
+ R_3&=-P_2-6H/h_0 .
+ \end{split}
+\]
+Direct expansion gives
+\begin{equation}\label{wild:ellipticidentity}
+                  GP_2^3+T_b H Q_2^3=R_3^3.
+\end{equation}
+Consequently we have a map \(\varphi_0\) from \(\mathcal B\)
+to \(E_b\colon Y(Y+T_b)=X^3\) given by
+\[
+             Y=\frac{GP_2^3}{HQ_2^3},\qquad
+             X=\frac{rP_2R_3}{HQ_2^2}.
+\]
+The numerator and denominator of \(Y\) as degree-nine binary
+forms have no common zero.  Indeed \(H(0,1)=h_0\) and
+\(H(-1,1)=-h_0\), and \(P_2,Q_2\) are relatively prime.
+If \(G=Q_2=0\) at a finite point, then \(M_1\ne6\),
+\(H=1,\ z(z+1)=6/(M_1-6)\).  Thus
+\(R_3=36(M_1+18)/(M_1(M_1-6))\ne0\), contradicting
+\eqref{wild:ellipticidentity}.  At infinity \(G,H\) are
+nonzero.  Comparing the two degree-three maps to the projective
+line proves \(\deg\varphi_0=9\).
+
+Write \(\varphi=\varphi_0\nu\), of degree twenty-seven.
+Its pullback from \(E_b\) to \(J_\Gamma\) is divisible by
+\(\lambda\) exactly once.  To see this put
+\(T_b^0=(0,0)-O\) on \(E_b\).  The function \(Y\) has divisor
+\(3T_b^0\).  The class \(\varphi_0^*T_b^0\) is nonzero since
+\(G/H\) is not a cube on \(\mathcal B\), even geometrically.
+Indeed the classes \(G/H\) and \(GH\) on the rational line
+are independent by their orders at the two branch sets.
+On \(\Gamma\) one has \(G/H=(u/c_0)^3\), so
+\(\varphi^*T_b^0=0\).  The kernel of \(\nu^*\) has order three.
+For example, a divisor made principal upstairs is given by a
+function transforming by a character of the cyclic covering
+group.  This embeds the kernel into the three characters,
+and the preceding nonzero class is in the kernel.
+If \(\varphi^*\) killed all of \(E_b[3]\), the restriction of
+\(\varphi_0^*\) to \(E_b[3]\) would have a nontrivial kernel.
+It is a deck-stable subgroup, since the maps are deck equivariant
+on Jacobians, so it would contain \(E_b[\lambda]\).  This contradicts
+\(\varphi_0^*T_b^0\ne0\).  Factoring through the first isogeny
+therefore gives an actual homomorphism
+\[
+               j_b=\varphi^*/\lambda\colon E_b\to J_\Gamma
+\]
+of norm nine, nonzero on the first kernel.  Here and until descent
+one may work over the positive field.  It is invariant under
+\(\alpha\) and transforms by the deck action of the majority elliptics.
+
+The image of \(j_b\) lies in \(i^*(J)\).  This is a substantive
+restriction since the quotient curve \(\mathcal B\) has genus four.
+By \eqref{wild:gammatangent}, the pullbacks to \(\Gamma\) of the
+\(z,t,Z\) differentials on \(J\) are \(z,1,r\) times the same
+differential.  That differential is proportional to \(dz/r^2\).
+In fact \(r\) has poles of order two at each of the nine points
+above infinity.  Holomorphicity forces the common differential
+to vanish to order at least two at all nine points.  This accounts
+for its full canonical degree, and \(dz/r^2\) has exactly this divisor.
+On the other hand
+\begin{equation}\label{wild:ellipticdifferential}
+ \varphi_0^*(dY/X^2)
+   =\frac{G'P_2Q_2+3GH(P_2'Q_2-P_2Q_2')}{R_3^2}\frac{dz}{r^2}
+   =h_0(M_1z-9)\frac{dz}{r^2}.
+\end{equation}
+The first equality uses \(H=G+1\) and the second follows by expansion.
+It also suffices that the coefficient be linear.  This follows
+from holomorphicity, \(\deg R_3=3\) and the numerator degree at most
+seven since \(P_2,Q_2\) are linear functions of \(z(z+1)\).
+The elliptic pullback on holomorphic forms is therefore in the
+image of the pullback from \(J\).  Equivalently the differential
+of the map \(\varphi_*\) kills \(\ker di_*\), hence \(\varphi_*\)
+kills the connected kernel of \(i_*\).  Dualizing gives the asserted
+containment also for \(j_b\).
+
+On the rational polarized space set
+\[
+                              B=\frac{i_*j_b}{3}.
+\]
+The invariant complement to the two rotation eigenaxes is the
+rational space of \(C\).  Thus \(B\) has image there, and
+\eqref{wild:fibertrace} on this subspace gives
+\[
+                   i^*B=j_b,\qquad B^\dagger B=3.
+\]
+We prove integrality before using \(B\) as an axis on \(J\).
+The lattice on the rational invariant subspace of \(J/w_y(E_H)\)
+is exactly the \(C\) lattice in the first neighbor.  Indeed a
+representative in \(T_J\) of such a class is \(v+x e_y\),
+where \(v\) is in the rational \(C\) space and \(e_y=w_y/\lambda\).
+Pairing with the other \(w_i\) gives zero, so this representative
+lies in \(T_0\) and \(v\) belongs to the \(C\) lattice in \(T'\).
+Conversely for any such integral \(v\) choose \(x\in\mathcal O\)
+to make \(v+x e_y\) perpendicular to \(Q\) on reduction.  This
+is possible since \(e_y\cdot Q=1\), and the inverse image of
+\(Q^\perp\) in \(T'\) is \(T_0\).  The assertion follows.
+
+By \eqref{wild:fiberkernel} the induced map of this quotient
+to \(J_\Gamma\) has saturated image at three.  Thus \(B\) is
+integral on \(C\) in the first neighbor, and primitive there
+since \(j_b\) is nonzero on the first kernel.  On positive Galois
+its elliptic character equals that of \(w_1\).  Indeed
+\eqref{wild:axistwist} gives this over the untwisted calculation
+after the two indicated coordinate twists of the pair, whereas
+the \(B\) map itself is invariant under \(\alpha\) and receives
+no coordinate twist.  More explicitly \(\varphi\) factors through
+\(\nu\), and the line parametrization is equivariant for the rotation.
+All the maps defining the projective axis are defined on the
+untwisted pencil with the indicated deck signs.  Division by
+\(\lambda\) affects only the negative sign, and the projective
+axis is stable over both ground fields.
+
+Now \(D^\circ\bar B=0\) in the first neighbor.  Pairing this
+with \(e\) and using \eqref{wild:degeometry} gives
+\[
+            d\,(\bar B\cdot e)-\theta\,(\bar B\cdot b)=0 .
+\]
+By independence of the two characters and the nondegenerate
+residual form on \(C\), \(\bar B\) is a nonzero multiple of \(b\).
+In particular it is perpendicular to \(Q\).  It follows that \(B\)
+lies in the original \(T_0\), so the map \(i_*j_b\) is divisible
+by three as a homomorphism into the original \(J\).  Indeed its
+lattice image is contained in \(3T_J\), equivalently it kills
+the entire source three-torsion.  This proves existence of the
+third actual norm-three axis on \(J\), including its integrality
+and its precise middle reduction.
+
+\subsection{Exact representatives and the second neighbor}
+\label{wild:actualdigit}
+
+Normalize the sign of \(B\) to give \(b\) on the middle.
+In \(T_J/\lambda T_J\) its reduction can at first be \(b+A z\).
+On the rational branch replace \(b,h\) by \(b+A z,h+A b^*\).
+This preserves all pairings and both nilpotents in the new basis.
+The mark gains a discrepancy \(-A d z\), removed by the coboundary
+of a multiple of \(y\).  In particular the normalized representative
+is exactly \eqref{wild:eta}.  On the auxiliary pencil the two
+signs of \(b,z\) differ, so \(A=0\) for a sign-compatible lift.
+The change in \(h\) does not affect \(Q\) on reduction.
+
+We give details ensuring the exact lattice convention.  Lift the
+middle \(b^*\) in the \(C\) lattice in \(T'\), with its negative
+sign and \(H(B,b^*)=1\).  This is possible by taking the sign
+projection and dividing by the resulting unit pairing, which is
+rational over \(\Z_3\) since the two signs agree.  The plane on
+\(B,b^*\) is unimodular.  Take its orthogonal complement generator
+lifting \(e\) with the required sign.  We may scale it by a rational
+three-adic unit congruent to one modulo three so that
+\[
+                    H(e,e)=-2 .
+\]
+Indeed its norm is congruent to one modulo three, and the required
+square root exists in \(1+3\Z_3\).  This normalization gives the
+isotropic lift \(Q=e_1+e_2+e\).  It belongs to \(\lambda T_J\).
+To see this, its difference from \(\lambda\) times a
+sign-compatible lift of \(h\) belongs to \(\lambda T'\).
+But \(\lambda T'/\lambda T_0\) has the sign of \(z\), opposite
+to that of \(Q\), so the difference lies in \(\lambda T_0\).
+Now take
+\[
+       h=Q/\lambda,\qquad y=e-e_2,\qquad z=w_1,\qquad b=B
+\]
+as the new lattice lifts along with \(b^*\).
+Here \(y\) is integral since \(e-e_2=Q+e_2-e_1-3e_2\).
+The reductions form a basis, by the common middle and the two
+extreme coordinates.  They have exactly the claimed pairings.
+For example \(H(h,h)=0\) and \(H(h,y)=-3/\lambda\) reduces
+to zero.  The only possible changes in the lifted \(y,b^*\)
+after passing back to the old middle representatives are
+multiples of \(z\).  Since \(y,z\) have opposite signs on both
+branches, \(y\) is unchanged.  A change to \(b^*\) costs a
+coboundary proportional to \(dz\), provided by \(y\) on
+reduction.  The action on \(h\) has the same middle as
+before, and its \(z\) entry is determined by isotropy and
+\(h\cdot z=-1\).  Thus the displayed basis gives both the
+stated nilpotents and the representative \eqref{wild:eta}.
+
+On \(C\) the first digit after subtracting the scalar is now
+determined by \(D^\circ b=0\), \eqref{wild:degeometry} and
+self-adjointness.  It is
+\[
+            \begin{pmatrix}
+                 0&L&-\theta\\ 0&0&0\\ 0&-\theta&d
+            \end{pmatrix}
+                       \quad\text{on }(b,b^*,e)
+\]
+for an odd character \(L\).  Indeed the two entries involving
+\(b,b^*\) have equal residual signs and \(\lambda\) changes sign.
+The first neighbor has the signs stated in the proposition.
+On the rational branch \(w_1\) and \(B\) have the same elliptic
+character also with their signs.  The corresponding elliptics
+are isomorphic over the base.  Their relative form is a
+\(\mu_6\) cocycle, and the action on the first two layers is
+faithful since \(\mu_6\to(\mathcal O/\lambda^2)^\times\)
+is an isomorphism.  Equivalently use the equality of the
+positive parameters and the identification of the residual sign.
+
+Make the same self-dual change on \(C\) along \(B\), namely
+adjoin \(\beta_1=B/\lambda\) to the inverse image of
+\(b^\perp\).  As before the actual principal neighbor splits
+the corresponding unit elliptic.  The perpendicular surface has
+orthogonal generators \(t=\lambda b^*+\beta_1,e\).  Indeed the
+true norm of \(B\) is three and \(H(B,b^*)=1\), so that
+\(H(t,\beta_1)=0\) and the residual norms of \(t,e\) are
+\(-1,1\).  The signs of the second neighbor are all additive
+on the rational branch.  The coefficient of \(b^*\) in
+the image of \(e\) is minus three times the coefficient of
+\(B\), by exact orthogonality to the stable axis \(B\).
+Thus there is no first digit from \(e\) into \(t\), and likewise
+none in the other direction by symmetry.  The first digits on
+\(t,e\) are \(\tau,\tau+d\) by the same basis change.  The
+comparison of the next digit on \(t\) is the one at the end
+of Section~\ref{wild:lattice}.
+
+The resulting product \(Y\) also admits the direct maps
+\(f,g\) of Section~\ref{wild:lattice}.  Indeed in the indicated
+bases \(\lambda T_J\subset\Lambda_Y\) and
+\(\lambda\Lambda_Y\subset T_J\).  Away from three the lattices
+are unchanged.  Divisibility of the compositions of the two
+neighbor maps by one \(\lambda\) follows on the three-adic
+lattices, hence on the finite kernel and on the actual maps.
+The adjoint sign follows from \(\bar\lambda=-\lambda\).
+All constructions are compatible with the scalar deck twist.
+
+Finally these are the same projective axes in the family and on
+the specified fibers.  The cones, \eqref{wild:gammaparam} and
+\eqref{wild:ellipticidentity} are defined on the smooth parameter
+locus with the nonvanishings checked above.  The elliptic map
+extends over this locus since its displayed numerator and
+denominator have no common zero, using the smooth projective
+model at a pole.  More precisely the induced map to the
+\(Y\)-line is everywhere defined, and its lift to the finite
+normal elliptic cover extends by normality of the source.
+The divisions of homomorphisms factor through the indicated
+finite flat kernels, as can be checked on the generic fiber
+by separatedness and then on the whole open.  Choices of generators
+for the local Tate lattices do not affect the projective axes.
+This proves Proposition~\ref{wild:axesprop}.

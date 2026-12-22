@@ -1,0 +1,3 @@
+Finite nonzero resultant witnesses and normalization tests 37
+x,s-degrees H,Q 12 73 21 53
+Exact remainder 0 nonzero terms

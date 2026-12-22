@@ -1,0 +1,8 @@
+Y²/(s³√229) 562321605453011/80003376 support checked
+s,1+s³ mod 37 29 7
+p,r,Y,s,x,y,d 193 6 70 113 50 21 64
+traces -18 576 2625
+Frobenius polynomial, descending (1, 18, -126, -5087, -24318, 670482, 7189057)
+irreducible mod 17
+irreducible mod 53
+no eigenvalue ratios of torsion, certified mod 53

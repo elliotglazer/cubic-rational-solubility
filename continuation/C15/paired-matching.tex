@@ -1,0 +1,980 @@
+\documentclass[11pt]{article}
+\usepackage[margin=29mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\F}{\mathbf F_3}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\inv}{\operatorname{inv}}
+\newcommand{\Span}[1]{\langle #1\rangle}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\cU}{\mathcal U}
+\newcommand{\cK}{\mathcal K}
+\newcommand{\cJ}{\mathcal J}
+\newcommand{\CT}{\mathcal C}
+\newcommand{\pr}{\operatorname{pr}}
+\newcommand{\Wz}{W^0}
+\newcommand{\ov}[1]{\overline{#1}}
+\allowdisplaybreaks
+\title{Matching a marked class with one exceptional tame place\\
+\large A conditional continuation of the one-character comparison}
+\author{Research note C15}
+\date{22 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+In the signed one-character problem one wants two scalar points and a
+point on a threefold on a common cubic twist. We use a paired family to
+order the odd first character and a second additive character. Parity
+then supplies the additive character occurring in the mark. Its
+unordered second letter can be adjusted at one exceptional place.
+At the other places the error is invisible to a suitable set of
+middle tests. The remaining tests can be paid independently, even
+when their number is unbounded. In one of the two rank cases an extra
+pair of auxiliary places makes both required alternating blocks
+nonsingular. We specify the local inputs, the global realization
+hypotheses, ordinary Schinzel for a single polynomial and the
+three-primary finiteness assumptions. The conclusion is conditional.
+\end{abstract}
+
+\section{The question and the finite obstruction}
+
+We use the graph and first isogenies of \cite[\S\S102--103]{base}.
+Our objective is membership of the marked class in the first Kummer
+image. A class is called \emph{genuine} if it lies in the Kummer
+image of actual points. The use of the paired family
+\cite{paired} is motivated by the following elementary distinction.
+
+Let \(D_A,D_B\) be the finite three-primary obstruction groups in the
+two grades of an isogeny problem. Assume perfect alternating pairings
+and skew-adjoint maps \(\lambda_A,\lambda_B\) with both composites
+equal to multiplication by \(-3\). Use cyclic indices and put
+\[
+ K_i=\ker\lambda_i,\qquad R_i=K_i\cap\lambda_{i+1}D_{i+1}.
+\]
+The first Selmer group surjects onto \(K_i\). Its primary form is the
+pullback of the pairing on \(K_i\), with radical the preimage of
+\(R_i\) by skew-adjointness. A length-two Selmer lift therefore puts a
+first class in this radical. We use the standard cochain realization
+of the primary form from \cite[\texttt{primary.tex}]{base}.
+
+\begin{lemma}\label{parity}
+If \(R_A=0\) then \(\dim K_B\) and \(\dim R_B\) are even. The same is true
+with the indices exchanged. If both radicals vanish, then
+\(D_A=K_A\) and \(D_B=K_B\).
+\end{lemma}
+\begin{proof}
+The image of \(\lambda_B\) on \(D_B[3]\) is exactly \(R_A\). Thus
+\[
+                \dim D_B[3]=\dim K_B+\dim R_A .
+\]
+The left side is even by the elementary divisors of a finite group
+with perfect alternating form. The rank of the form on \(K_B\) is
+also even. When both radicals vanish, \(D_i[3]=K_i\) on either
+grade. A nonzero image of \(\lambda_B\) would contain an element of
+order three, hence of \(R_A\), a contradiction. The other image
+vanishes as well.
+\end{proof}
+
+In particular \(K_B=0\) permits a two-dimensional \(R_A\). For example
+take \(D_A=(\Z/9)^2\), \(D_B=(\Z/3)^2\), with the determinant pairings
+divided by \(9,3\) respectively. Take reduction modulo three and the
+map \(v\mapsto-3v\) in the opposite direction. All the adjoint and
+composite identities hold, while \(R_A=3D_A\) and \(K_B=0\).
+This is a counterexample to the finite-group inference implicit
+in \cite[\texttt{aone.tex}, lines 1053--1059]{base}. It gives no
+arithmetic example. In our application we first obtain a genuine
+nonzero element in the additive scalar first space, lowering the bound
+on its finite kernel to one.
+
+\section{Setup and statement}\label{setup}
+
+Let \(k\) be a number field with \(k(\zeta)/k\) quadratic for a primitive
+cube root of unity \(\zeta\), and write \(\chi\) for this sign. We use
+additive and odd for the coefficients \(\F\) and \(\mu_3\) respectively,
+and \(\lambda^2=-3\) for the signed isogeny parameter. All scalar
+arithmetic uses the conventions of \cite{base}. At split places the
+two signs are identified. Calculations over the sign extension at
+nonsplit places are followed by normalized transfer, which is valid
+since two is invertible. All character spaces below are over \(\F\).
+
+\subsection{The graph}
+
+We assume the signed graph of \cite[\texttt{aone.tex}]{base} with
+one-dimensional middle axis \(e\), plane \(F=\Span{f,g}\), diagonal
+metric \(G\) reducing to the identity, and independent additive line
+characters \(\alpha,\beta\). The line group is the order-nine rotation
+group independent of the sign. In the lattice coordinates
+\[
+                (d,m,p)\longmapsto
+                 \big((\lambda m,p),\,p+\lambda^2G^{-1}d\big)
+\]
+the two projections are to the threefold and the two scalar copies.
+The first graph action and a representative of the mark are
+\begin{equation}\label{action}
+\begin{split}
+ (d,m,p)&\longmapsto
+ (d+\alpha f m+\mathsf Dp,\,m-\alpha f^tp,\,p),\\
+ \mathsf D&=\begin{pmatrix}\alpha^2&-\beta\\ \beta&0\end{pmatrix},
+ \qquad
+ \eta=((\alpha\beta,\alpha)^t,\beta,-g\alpha).
+\end{split}
+\end{equation}
+Products in \(\eta\) and \(\mathsf D\) are pointwise. The first scalar
+digit is the odd character \(\tau\). Write \(\sigma=\tau+\rho\) for
+the middle digit, and \(b\) for the normalized second digit from \(g\)
+to \(e\). The characters \(\rho,b\) are odd and independent of the scalar
+twist. In the normalized first digit on \(e,f,g\), the only nonzero
+entries allowed are \(\rho\) on \(e\) and \(-\alpha\) in the two entries
+linking \(e\) and \(f\). We assume the full digit identities of
+\cite[\texttt{middleprobe.tex}, \texttt{aone.tex}]{base}. In
+particular the normalized second plane digit on \(g\) is \(f\beta\).
+
+Let \(y\) be an odd scalar first class, initially specified by its local
+values. The desired scalar and threefold cochains through length three
+are
+\begin{equation}\label{comparison}
+\begin{split}
+ S&=-g\alpha+\lambda(fy-gY)+\lambda^2(fZ-gW_\alpha),\\
+ P_3&=(\lambda\beta+\lambda^2m,\ S-\lambda^2G^{-1}\eta_d).
+\end{split}
+\end{equation}
+Here \(\alpha+\lambda Y+\lambda^2W_\alpha\) and \(y+\lambda Z\)
+are scalar Kummers. We permit additional common last plane shifts.
+At the final scalar \(\tau'\) the equations needed are
+\begin{equation}\label{diff}
+\begin{split}
+ dY&=-\tau'\cup\alpha,\qquad dZ=-\tau'\cup y,\\
+ dm&=C_0-\tau'\cup\beta,\qquad
+ C_0=-\rho\cup\beta+b\cup\alpha+\alpha\cup y .
+\end{split}
+\end{equation}
+The remaining plane equation follows directly from the graph. We assume
+the integral graph and the Kummer recombination of
+\cite[\texttt{scalarassembly.tex}]{base}.
+
+\subsection{Recorded first spaces}
+
+Fix a finite set \(S_0\) including the bad places, the places at three
+and the archimedean places. We include the places needed for injectivity
+of localization on the two relaxed groups and in degree two, as in
+\cite[\texttt{grassmann.tex}]{base}. Write
+\[
+ U=\bigoplus_{v\in S_0}H^1(k_v,\F),\qquad
+ U^*=\bigoplus_{v\in S_0}H^1(k_v,\mu_3).
+\]
+Use the sum of the local Tate pairings. The scalar first conditions are
+\(D\subset U\) and \(D^\perp\subset U^*\). The threefold condition in
+grade \(B\) is \(L\subset U^*\oplus(F\otimes U)\), with opposite
+\(L^\perp\subset U\oplus(F\otimes U^*)\). Write \(FV\) for \(F\otimes V\).
+The relaxed additive and odd images are \(H,H^\perp\). Outside the
+recorded set the imposed lines are direct sums of the corresponding
+scalar conditions. Thus the four first Selmer groups are
+\begin{align}
+ A_E&=H\cap D,& B_E&=H^\perp\cap D^\perp,\notag\\
+ B_P&=L\cap(H^\perp\oplus FH),&
+ A_P&=L^\perp\cap(H\oplus FH^\perp).\label{first}
+\end{align}
+The letter \(E\) in a subscript refers to the elliptic factor. In the
+local linear algebra we denote the pure middle by \(E_0\). Define
+\[
+\begin{split}
+ E_0&=\{a:(a,0)\in L\},\qquad \Pi=\pr_F L,\qquad
+ C:\Pi\longrightarrow U^*/E_0,\quad C(p)=[a]\ \ ((a,p)\in L),\\
+ G_0&=\{a:(a,p)\in L\text{ for some }p\in FD\},\quad
+ \cU=H\cap E_0^\perp,\quad W=U/D,\qquad w=\dim W.
+\end{split}
+\]
+We call \(C(p)\) the middle cost. An arbitrary choice of its representative
+gives the same pairing with any element of \(\cU\).
+
+Assume both first indices \(\dim A_E-\dim B_E\) and
+\(\dim B_P-\dim A_P\) are zero. We require \(\rho\ne0\) and use a frame
+with \(b=0\) or with \(b,\rho\) independent. Section~\ref{shear}
+explains the possible change of frame. Initially \(\alpha,\beta\in D\)
+and \(\tau,y\in D^\perp\). The local conditions contain the torsion
+rows and first mark
+\[
+ t_e=(\sigma,-f\alpha),\quad G_\alpha=(0,g\alpha)\quad\text{in }L,
+ \qquad t_f=(-\alpha,f\tau),\quad t_g=(0,g\tau)
+                                      \quad\text{in }L^\perp .
+\]
+Assume \(FD\subset\Pi\), \(L\cap FU\subset FD\), and that \(\alpha,\beta\)
+kill \(G_0\). In particular \(C(f\alpha)=-[\sigma]\).
+
+
+\subsection{Local inputs}\label{local}
+
+Assume actual local comparisons \eqref{comparison} with assigned letters
+\(Y_v,W_v,Z_v,m_v\). Their scalar and threefold coordinates are the
+Kummers of local points, with the same coefficient and compatible
+frames. The following describes the first spaces and the extra
+two-letter information used below.
+
+\begin{enumerate}
+\item At one split tame place \(v_*\) assume
+\(\alpha=\rho=\tau=0\) and \(\beta\ne0\) unramified. The scalar
+conditions are unramified. For an isotropic vector
+\(z=(z_e,z_f,z_g)\) with all entries nonzero, \(L\) consists of the
+unramified vectors orthogonal to \(z\) and the ramified line in
+direction \(z\). Use the marked comparison with
+\[
+                 y=-(z_e/z_f)\beta,\qquad Y_v=W_v=0 .
+\]
+These inputs occur in the calculation of \cite[\S1]{exceptional}.
+There is one extra plane input \(x_*\) modulo \(FD\), in direction
+\((z_f,z_g)\) on inertia. We have \(E_{0,v_*}=0\) and both
+\(C(f\beta),C(g\beta)\) are nonzero unramified classes there.
+
+\item The ordinary extra inputs are on the \(f\)-axis. First consider
+a split tame coupled place. On an inertia generator write
+\[
+  \alpha(I)=A\ne0,\quad \tau(I)=t=\pm A,\quad
+  \beta=r\alpha,\quad b(I)=B,\quad \rho=0,\quad
+  y=s\tau,\quad s=r-B/t .
+\]
+Use Frobenius killing \(\alpha,\beta,\tau,b\). Assume the first
+space of \cite[\S4]{graph}, with scalar conditions the ramified
+line. Here \(E_{0,v}=0\), \(G_{0,v}=\Span{\tau}\), and the middle
+on the ramified \(f\)-line is \(-A/t\) times the \(f\)-coordinate.
+The extra unramified \(f\) input has middle coefficient \(t/A\)
+by orthogonality. In particular \(C(f\beta)=-r\tau\),
+\(C(g\beta)=0\). Its \(f\tau,fy\) readings and its middle reading
+against \(\beta\) are in the ratios \(1,s,r\), using the convention
+that the middle reading against \(\alpha\) equals the \(f\tau\)
+reading by \(t_f\).
+One additional ordinary input at three is allowed as in
+Section~\ref{wild}.
+
+\item Write
+\[
+    \mathcal P=\Pi/FD=\mathcal P_f\oplus\Span{x_*},\qquad
+    m_f=\dim\mathcal P_f,\qquad p=m_f+1.
+\]
+There are no further extra inputs. Away from \(v_*\) assume pure
+\(gD_v\) and the following two-letter condition. For every
+\(r_0\in D_v^\perp\) and corresponding scalar Kummer
+\(r_0+\lambda R_0\), require a local threefold Kummer
+\begin{equation}\label{localtrial}
+           (\lambda k_v(r_0),\ g(r_0+\lambda R_0))
+                         \pmod{\lambda^2},
+           \qquad \inv_v(\beta\cup k_v(r_0))=0 .
+\end{equation}
+Purity makes the choice of \(R_0\) immaterial. On a coupled site
+the \(g\) torsion gives second terms \(b,f\beta\), hence removing
+the latter gives \(k_v(c\tau)=c(b+r\tau)\). This lies on the
+ramified line and satisfies \eqref{localtrial}.
+
+\item We have arbitrarily many direct split supplementary places
+\(j\) with \(\alpha=\beta=y=0\), unramified \(\rho_j\ne0\),
+\(b_j=c_j\rho_j\), \(\tau_j\) ramified, \(D_j=\Span{\tau_j}\)
+and \(L_j=e\Span{\sigma_j}+FD_j\). Use \(c_j=0\) and, when \(b\)
+is independent of \(\rho\), also \(c_j=1\). Use zero comparisons.
+Here \(k_j(c\tau_j)=cb_j\). In particular it vanishes on the
+private pairs with \(c_j=0\).
+\end{enumerate}
+
+The \(m_f\) rows \( (1,s,r) \) on the ordinary inputs also give
+the readings of \(\sigma,y,-C(f\beta)\) modulo \(E_0\) on these
+summands, with \(C(g\beta)=0\). We use either of two hypotheses.
+In \emph{rank three} these rows have rank three. In \emph{rank two}
+\(s=r\) for every row, with at least two different values. In rank
+two put \(k_*=z_f/z_g\), \(\ell=f+k_*g\). Assume the local rows
+\begin{equation}\label{ranktwo}
+             H_1=(-y,\ell\beta)\in L,\qquad
+             U_1=(\beta,-\ell y)\in L^\perp .
+\end{equation}
+On a coupled summand their inner parts are \(-r t_e,-r t_f\)
+and the remaining \(g\)-coordinates are pure. At \(v_*\) they are
+unramified with
+\[
+            -z_e y+2z_f\beta=0,\qquad z_e\beta-2z_f y=0
+\]
+since \(z_e^2=z_f^2=1\). At the supplementary places the rows vanish.
+
+\subsection{Arithmetic hypotheses and conclusion}
+
+Assume the graph realization, auxiliary split-prime prescriptions,
+localization conditions and preservation of the local comparisons
+of \cite[\texttt{grassmann.tex}, \texttt{frozensplit.tex},
+\texttt{aone.tex}]{base}. In particular we assume an initial scalar,
+the stated indices, independence of \(\tau,y\) modulo \(\rho,b\),
+the required direct auxiliary lines and the possibility of reserving
+a removable good negative place at which \(\tau\) is ramified and
+all other assigned characters and comparisons vanish. Assume the
+hypotheses of the paired terminal transfer of \cite[Theorem~1]{paired}
+for the additive character \(\beta\) and odd character \(y\).
+This includes the ordinary prime-value hypothesis of Schinzel
+used there for one irreducible polynomial of degree \(9[k:\Q]\).
+Finally suppose the scalar and threefold obstruction groups on the
+resulting twist are finite at three, with the signed adjointness,
+alternation and Kummer exact sequences above.
+
+\begin{theorem}\label{main}
+With these hypotheses there is a common scalar twist for which the
+marked graph class \(\eta\) is genuine. More precisely the two scalar
+and threefold classes \eqref{comparison} can be chosen genuine after
+common last-plane corrections. When the geometric descent and
+prime-to-three degree hypotheses of \cite[\textup{\texttt{scalarassembly.tex}}]{base}
+also hold, the rational-point implication there applies.
+\end{theorem}
+
+The theorem assumes one usable place \(v_*\). Neither the rank conditions
+nor the independence of the two additive characters proves its existence.
+Sections~\ref{completion}--\ref{terminal} prove the theorem. The last
+two sections explain the choice of frame and a local variant at three.
+
+
+\section{The first spaces}\label{completion}
+
+Set \(R=\Span{\alpha,\beta}\), and put
+\[
+ \Wz=\ker(\tau,y\mid W),\qquad
+ \mathcal P_0=\mathcal P\cap F\Wz .
+\]
+Evaluation by \(gy\) removes \(x_*\). The two ordinary evaluations
+\(f\tau,fy\) are independent. Thus \(\dim\mathcal P_0=m_f-2\).
+A test killing \(G_0\) reads the middle cost on \(\mathcal P_0\)
+independently of a lift to \(\Pi\).
+
+\subsection{Prescribing the tests}
+
+In rank three \(\beta\) reads a nonzero functional on
+\(\mathcal P_0\), by the third column of the readings matrix.
+Choose \(m_f-3\) further tests \(\mu_i\) which, with \(\beta\),
+give a basis of \(\mathcal P_0^*\). In rank two take \(m_f-2\)
+tests giving the entire dual basis. Initially use only ramified
+multiples of \(\tau\) at the tame coupled places. Their individual
+middle readings on the unramified \(f\) inputs have nonzero
+coefficients. Even with the single additional input at three,
+projection of \(\mathcal P_0\) to the tame inputs is injective,
+since \(f\tau\) reads the additional input nontrivially. Thus
+the indicated choices exist. They kill \(G_0,\tau,\rho,b,y\)
+on each of the indicated summands.
+
+Give each \(\mu_i\) a separate pair of supplementary places with
+\(c_j=0\). Add opposite nonzero multiples of \(\sigma_j\)
+in coordinates normalized by the pairing with \(\tau_j\).
+The readings on \(\tau,\rho,b\) still vanish in the sum.
+These changes kill \(G_0\), do not affect \(\mathcal P_0\),
+and give each test a private coordinate modulo \(D\).
+
+In rank three the four classes
+\[
+                 \sigma,\ y,\ C(f\beta),\ C(g\beta)
+\]
+are independent modulo \(E_0\). Indeed the ordinary summands
+give independence of the first three and the last is nonzero
+at \(v_*\). In rank two the same argument gives independence of
+\(\sigma,y,C(g\beta)\). Choose tests \(\theta_f,\theta_g\)
+dual to the last two costs in rank three, or just \(\theta_g\)
+dual to the last cost in rank two, killing \(\sigma,y,E_0\).
+For this construction use the old summands, excluding the
+supplementary ones. Extend by multiples of \(\sigma_j\) on
+the latter to kill \(\tau,b\), using the available \(c_j\).
+The tests then kill \(\rho\) as well. Add further disjoint
+private pairs with opposite coefficients as above.
+
+Let \(\mathcal T\) be the span of \(\alpha,\beta\), all \(\mu_i\)
+and the indicated \(\theta\)'s. Its dimension in both cases is
+\(p\), and \(\mathcal T\cap D=R\). The fixed \(\alpha,\beta\)
+annihilate \(\tau,\rho,b,y\) by scalar duality and reciprocity.
+In particular \(\mathcal T\) kills all these characters and \(E_0\).
+
+\subsection{Completing a single relaxed image}
+
+The zero indices give
+\[
+         \dim H=w,\qquad \dim E_0=w-p ,
+\]
+using \(\dim L=\dim E_0+2\dim D+p\) in \eqref{first}. We construct
+an \(H\) projecting onto \(\Wz\) with kernel \(R\), containing
+\(\mathcal T\), killing \(\sigma,b\), and inducing an isomorphism
+\begin{equation}\label{complete}
+                     H/\mathcal T\longrightarrow E_0^* .
+\end{equation}
+Here \(E_0^*\) denotes the ordinary linear dual. We give the
+details so that the supports of the \(\mu_i\) remain prescribed.
+
+Write \(U=U_o\oplus A\oplus B'\), where \(o\) excludes the
+supplementary places and \(A,B'\) are sums of one-dimensional
+supplementary coordinates. Take \(A_j=D_j\), \(B'_j\) the line
+of \(\sigma_j\) in the split identification. Choose the bases so
+that \(\sigma_j=A_j^*\), \(\tau_j=(B'_j)^*\).
+In particular \(\rho_j=A_j^*-(B'_j)^*\). Let \(c=(c_j)\) and
+let \(\mathbf 1\) denote the constant row. Omit every \(c\)
+constraint or \(b\) output below if \(b=0\).
+
+A vector of \(\Wz\) is represented by \(x\in U_o\) and \(n\in B'\)
+with \(y_o(x)=0\) and \(\tau_o(x)+\mathbf1 n=0\), modulo \(D_o\).
+Before choosing the \(A\) coordinates, consider the map
+\[
+    T(x,n)=\big(x|_{E_{0,o}},\ \sigma_o(x),\ b_o(x)-c n\big)
+      \quad\text{to }E_{0,o}^*\oplus\F\oplus\F
+\]
+with the last summand omitted as indicated. This is onto before
+quotienting by \(D_o\). Indeed \(\sigma_o,y_o\) are independent
+modulo \(E_{0,o}\), and \(\mathbf1,c\) are independent on the
+supplementary coordinates when both are used. Modulo \(T(D_o,0)\)
+we still have a surjection from \(\Wz\) to the quotient target.
+The prescribed \(p-2\) independent images of \(\mathcal T/R\)
+have specified lifts giving zero \(T\).
+Choose additional independent \(n\)'s supported on unused
+supplementary coordinates in the kernel of \(\mathbf1,c\).
+Take \(x\in D_o\) for these vectors to span \(T(D_o,0)\).
+Complete a section linearly, using arbitrary lifts on the
+remaining basis elements. Thus \(T\) on that section is onto
+and vanishes on all prescribed vectors.
+
+For each basis vector choose \(a\in A\) with
+\[
+       \mathbf1 a=-\sigma_o(x),\qquad
+                    c a=-b_o(x)+c n .
+\]
+Use zero on the prescribed vectors. The remaining free part of
+\(a\) is an arbitrary map to \(\ker(\mathbf1,c)\), zero on those
+vectors. The map to \(E_0^*\) now surjects modulo this kernel by
+the construction of \(T\). Since the source in \eqref{complete}
+and the target have the same dimension, choose the free part to
+identify the remaining kernel with \(\ker(\mathbf1,c)\). Adjoin
+\(R\). This proves \eqref{complete}. In particular
+\begin{equation}\label{relaxed}
+ \cU=\mathcal T,\qquad H^\perp\cap E_0=0,\qquad
+ A_E=R,\quad B_E=\Span{\tau,y}.
+\end{equation}
+
+\subsection{Exact intersections and realization}
+
+The plane intersection \(\Pi\cap FH\) maps to \(\mathcal P_0\)
+with kernel \(FR\), and is onto since \(FD\subset\Pi\).
+A plane \(v\) in this intersection lifts into \(B_P\) precisely
+when \(C(v)\) annihilates \(\mathcal T\). Indeed
+\(\mathcal T^\perp=H^\perp+E_0\), and the lift is unique by
+\eqref{relaxed}. The tests on \(\mathcal P_0\) kill \(G_0\)
+and remove all nonzero inputs. On \(FR\) the two independent
+\(\theta\)'s in rank three remove \(f\beta,g\beta\), leaving
+the torsion row and the mark. In rank two \(\theta_g\)
+removes \(g\beta\), while \eqref{ranktwo} gives the surviving
+combination. By the zero index and the displayed independent
+opposite rows we obtain the exact spaces
+\[
+\begin{array}{c|c|c}
+ & B_P & A_P\\ \hline
+ \text{rank three} &\Span{t_e,G_\alpha}&\Span{t_f,t_g}\\
+ \text{rank two}   &\Span{t_e,G_\alpha,H_1}&\Span{t_f,t_g,U_1}.
+\end{array}
+\]
+
+Use the Grassmann realization in \cite[\texttt{grassmann.tex}]{base}
+retaining the actual \(\alpha,\beta\) and a basis of \(\Span{\rho,b}\).
+The required orthogonality and dimension have just been verified.
+This realizes \eqref{relaxed} on one twist, with a global \(y\)
+having the assigned old restrictions. At the new direct places
+\(\alpha=\beta=\rho=b=0\). Use the scalar torsion multiple for
+\(y\), and the same multiple of the threefold \(f\) torsion times
+\(\lambda\) in the comparison, taking its actual last middle.
+The \(g\) trial in \eqref{localtrial} has zero second middle there.
+This last fact matters because a prescribed \(\mu_i\) need not
+vanish at a new graph place.
+
+
+\section{Two preliminary prescriptions}\label{prelim}
+
+Enlarge the recorded set at each step to include all previous changes.
+Use the same names for the continuing characters. Once the old
+local digits are fixed, all primitive equations are on this recorded
+set. We normalize cochains in the usual inhomogeneous convention.
+
+\subsection{The test against the second line character}
+
+Let \(z_\beta=-\beta^2/2\) pointwise, so \(dz_\beta=\beta\cup\beta\).
+Choose \(d\Theta_\beta=\beta\cup C_0\) by cohomological dimension.
+We prescribe
+\begin{equation}\label{betatest}
+ \sum_v\inv_v\big(
+ \Theta_\beta+z_\beta\cup\tau+
+                      \beta\cup(m_v-(\tau\beta))\big)=0 .
+\end{equation}
+The indicated local expression is closed by \eqref{diff}. A common
+frame change adds \(c\beta\) to \(m_v\), with zero change of
+invariant by \(dz_\beta=\beta\cup\beta\).
+
+Apply the split auxiliary switch of
+\cite[\texttt{frozensplit.tex}, \texttt{aone.tex}]{base}.
+At its first prime take \(\tau=y=1\) on Frobenius,
+\(\rho=b=0\), and all old additive readings zero. At the other
+prime take the old character readings zero and split the old
+primitives. The auxiliary detecting prime splits the fixed data.
+The new characters are \(\tau+\xi,y+\xi\), with all old
+localizations preserved. The new places are direct, all additive
+tests vanish there, and the scalar and threefold torsion supply
+the same comparisons as at the end of Section~\ref{completion}.
+The switch preserves the first spaces, with the new torsion and
+the new \(y\) in the displayed rows.
+
+Choose \(dz=\beta\cup\alpha\) on the old set. Local solubility
+follows at split places from scalar isotropy, and at nonsplit
+places from additive degree-two vanishing. Use degree-two
+injection. Since \(C_0\) changes by \(\alpha\cup\xi\), change
+\(\Theta_\beta\) by \(z\cup\xi\). At the new places \(\beta=0\).
+The only variable contribution to \eqref{betatest} is therefore
+the first prime reading of \(z\) times a nonzero residue. A
+commutator of positive elements dual to \(\beta,\alpha\) changes
+it by a unit, keeping every character reading fixed. This gives
+\eqref{betatest} by the same finite Frobenius prescription.
+
+Choose an old primitive \(d\kappa=C_0\) after this operation.
+Indeed \(dm_v=C_0-\tau\cup\beta\) locally and \(\tau\cup\beta\)
+has zero local class, giving the required degree-two solubility.
+
+\subsection{One extra pair in rank two}\label{extra}
+
+In rank three omit the following step. In rank two choose
+\begin{align}
+ dK_U&=-\rho\cup\beta-\alpha\cup y,&
+ dK_H&=\rho\cup y+\alpha\cup\beta .\label{kh}
+\end{align}
+These are the second middle equations for \eqref{ranktwo} after
+removing scalar second letters, so are locally and hence globally
+soluble. Put \(R_0=K_U-\kappa\). Then
+\[
+                  dR_0=-b\cup\alpha+\alpha\cup y .
+\]
+
+Take two split primes \(q_1,q_2\) of good reduction killing all old
+additive characters, with identical readings \(l\) on all old odd
+characters. Require
+\[
+             l(\tau)=l(\rho)=1,\qquad l(y)=l(b)=0 .
+\]
+Use the auxiliary pair construction of
+\cite[\texttt{aone.tex}, lines 636--709]{base}. Thus the two odd
+sources \(s_i\) have residue one at \(q_i\), vanish at the old
+places, are unramified elsewhere, and satisfy
+\(s_1(q_2)=s_2(q_1)=-1\). For the second reading one takes an
+additive character of residue one at the first prime and free old
+localizations. Reciprocity identifies its reading at the second
+prime with the required reverse reading. The two signs and fresh
+ramification ensure independence from the old fields.
+Require also
+\begin{equation}\label{r0}
+                           R_0(q_1)\ne R_0(q_2).
+\end{equation}
+The cochain is a local character there. A positive commutator dual
+to \(\alpha,y\), killing \(b\) in the \(y\) direction, changes this
+reading by a unit. It preserves every elementary and cross reading.
+This establishes compatibility of \eqref{r0} with the pair.
+
+Change \(\tau\) by \(s_1+s_2\). For completeness, write \(d=1\)
+for the old scalar and plane reading, \(d=-1\) for the old middle
+reading. In the split coordinates of the cited construction the
+local equations for an additive class of residues \(m_1,m_2\)
+and an odd class \(x+m_1s_1+m_2s_2\) with \(x\) old are respectively
+\[
+          -m_j=(d-1)m_i,\qquad
+               l(x)-m_j=(d-1)m_i,\qquad \{i,j\}=\{1,2\}.
+\]
+The additive equation uses reciprocity with \(s_i\), which cancels
+the diagonal reading. Thus the scalar and plane continuations are
+unique. The additive middle gains the residue line \((1,-1)\),
+realized with zero old localizations by Poitou--Tate since every
+old odd test has equal readings at the two primes. Call its
+generator \(\mu_0\). The odd middle gains \(n=s_1-s_2\).
+Both are on the new \(\sigma\) lines there. The first spaces become
+\begin{equation}\label{ranktwospaces}
+ \begin{split}
+ B_P&=\Span{t_e,G_\alpha,H_1,(n,0)},\\
+ A_P&=\Span{t_f,t_g,U_1,(\mu_0,0)} .
+ \end{split}
+\end{equation}
+The group \(\cU\) gains just \(\mu_0\). The two scalar spaces
+continue as before and \(y,\alpha,\beta\) are literal. In particular
+\eqref{kh} and \(\kappa\) are unchanged. Equation \eqref{betatest}
+persists because \(\beta=0\) there and the old primitives are
+unramified. The two residues prove independence of the new \(\tau\)
+modulo \(n,y,\rho,b\). Use \(n\) as an additional fixed odd row
+in the terminal transfer.
+
+
+\section{Paying the middle tests and matching}\label{terminal}
+
+\subsection{The ordered letters and the unordered one}
+
+We will prescribe the local second letters \(\Delta_v,Z_v\)
+over \(\beta,y\), respectively, before applying the paired transfer.
+Their permitted variations are specified below and use only the old
+data. The construction of \cite[Theorem~1]{paired} applies with
+\(\delta=\beta\). In particular \(\beta\cup y\) has zero local
+classes by scalar duality. The positive prime kills the additive
+characters, \(y,\rho,b\) and \(n\) if present, but reads \(\tau\)
+nontrivially. The independence needed here follows from the
+supplementary rows and, in rank two, the two private residues.
+All three places changed by that transfer, including the reserved
+negative place, have zero readings on every additive coordinate
+and on the prescribed fixed odd rows. The transfer preserves
+the first groups, with the new torsion rows and the same \(\cU\).
+
+On the final twist the ordered scalar points have letters
+\(\beta+\lambda\Delta,\ y+\lambda Z\) with
+\[
+               d\Delta=-\tau'\cup\beta,\qquad dZ=-\tau'\cup y .
+\]
+At the old places the changes in the prescribed second letters
+are \(c\beta,cy\) in one and the same frame. Both odd scalar
+generators are genuine by torsion and the ordering of \(y\).
+Thus \(K_B=0\) in the scalar problem. Ordering \(\beta\) gives
+\(\dim K_A\le1\), so Lemma~\ref{parity} gives \(K_A=0\).
+This is also \cite[Corollary~3]{paired}. We obtain actual scalar
+letters \(\alpha+\lambda Y+\lambda^2 W_\alpha\).
+The new \(Y\) is unordered. At \(v_*\) it lies on the unramified
+line since \(\alpha=0\) there. Add a global multiple of
+\(\lambda(y+\lambda Z)\) to the lift of \(\alpha\) to make
+\(Y=0\) at that one place.
+
+An explicit global trial for the middle in \eqref{comparison} is
+\begin{equation}\label{trial}
+                       m^0=\kappa+\Delta .
+\end{equation}
+It has exactly the required differential by \eqref{diff}. In
+particular it involves no primitive with a new Frobenius reading
+for each of the old tests \(\mu_i\).
+
+\subsection{Dependence on the actual scalar lifts}
+
+At each unchanged old place transport the specified comparison
+and \(\Delta_v\) in the same frame as the ordered letters. Such
+a common change adds \(c\beta,c\alpha,cy\) to \(m_v,Y_v,Z_v\)
+and \(c\beta\) to \(\Delta_v\). The lifts remain local Kummers
+since the same unit acts on the matched comparisons.
+Use these transported letters in the following calculation.
+
+Away from \(v_*\), division of the difference of two actual
+scalar comparisons over \(\alpha\) gives a two-letter scalar
+Kummer with first letter \(r_0=Y-Y_v\in D_v^\perp\) and second
+letter \(W_\alpha-W_v\). Subtracting \(\lambda\) times
+\eqref{localtrial} from the prescribed threefold comparison
+gives a valid middle target
+\[
+                         m_v-k_v(r_0)\pmod{E_{0,v}} .
+\]
+Division here uses the signed Kummer sequence with the chosen
+first representatives. A change of the second representative
+by an element of \(D_v\) is absorbed by pure \(gD_v\).
+At \(v_*\) we already have \(Y=Y_v=0\). The difference
+\(W_\alpha-W_v\) belongs to \(D_v=\Span{\beta_v}\).
+The last \(g\)-plane change therefore has a lift with unramified
+middle. That cost is killed by \(\alpha,\beta\) and all the
+\(\mu_i\), including \(\mu_0\).
+
+On every coupled summand the tests \(\mu_i\) and the correction
+\(k_v(r_0)\) lie on the same ramified line. At their private
+supplementary places \(b=0\), so \(k_v(r_0)=0\).
+The same holds at the pair of Section~\ref{extra} and at every
+new graph or split switch place where a \(\mu_i\) might be
+nonzero. Everywhere else the \(\mu_i\) vanish. Thus all the
+corrections have zero pairing with each \(\mu_i\), and with
+\(\beta\) by \eqref{localtrial}.
+
+At the three terminal places all the tests vanish. Local
+liftability there uses the direct comparison. At the removed
+place the new data are unramified. At the positive prime the
+ordered points can be taken sufficiently divisible over zero
+and the unordered second letter is a multiple of the scalar
+torsion digit. The \(g\) torsion has zero extra second middle
+and plane since \(b=\beta=0\). At the new negative prime the
+same division calculation holds after restriction to the sign
+field and projection to the appropriate signs. Here the additive
+condition on the ramified lines is zero. At all other good places
+use unramified lifts.
+
+\subsection{Prescriptions made before the transfer}
+
+By \eqref{trial} and the preceding calculation the discrepancy
+against \(\mu_i\) is exactly
+\begin{equation}\label{mutest}
+ \sum_{\rm old}\inv_v\big(
+       \mu_i\cup(m_v-\kappa-\Delta_v)\big).
+\end{equation}
+The difference in the second slot is a cocycle. Corrections
+in the common frame cancel, even if the actual \(Y\) depends
+on every local choice. Fix the zero comparison at the private
+pair of each test. Vary \(\Delta_v\) at one member of that pair
+through the multiples of \(\tau_v\) by choosing the ordered
+division over a local point with first class zero. This changes
+\eqref{mutest} by a nonzero unit times the chosen multiple because
+\(\mu_i\) there is a nonzero multiple of \(\sigma_v\) and
+\(\inv_v(\rho_v\cup\tau_v)\ne0\). The pairs are disjoint and
+the other tests have zero readings on this pair, apart from the
+\(\theta\)'s which are handled later. This makes all of
+\eqref{mutest} zero, including the test for \(\mu_0\) in rank two.
+The variations do not affect \eqref{betatest}.
+
+For rank two also use the freedom of \(Z_v\) at \(q_1\).
+Take \(Y_v=W_v=m_v=0\) at \(q_1,q_2\). Varying \(Z_v\)
+through multiples of \(\tau_v\) contributes only a last
+\(f\)-plane term, a pure local Kummer there. Choose \(Z_{q_1}\)
+so that
+\begin{equation}\label{bcharge}
+    \sum_{i=1}^2\inv_{q_i}\big(n\cup(K_H-Z_{q_i})\big)\ne0 .
+\end{equation}
+The varying coefficient is nonzero by the same local pairing
+with \(\sigma_{q_1}\). This leaves \eqref{mutest} unchanged.
+The two local points with their ordered first divisions can be
+chosen independently before the paired construction. Small
+divisible translations avoid exceptional fibres without changing
+the specified finite Kummer letters, as in \cite[\S2]{paired}.
+All targets required in the transfer have now been specified.
+
+\subsection{The remaining tests}
+
+On the terminal twist test the discrepancy of \(m^0\) against
+\(\cU\). The \(\alpha\) test is automatic. Indeed at the last
+letter the local difference of a valid comparison from the
+global trial is a middle cocycle, say \(d_v\). The pairing of
+\((d_v,0)\) against the genuine torsion row \(t_f\) sums to
+zero by the torsion comparison of \cite[\texttt{aone.tex},
+lines 468--475]{base}. This is the test against \(\alpha\)
+up to a unit.
+
+For \(\beta\), the expression in \eqref{betatest} with the
+global \(m^0,\tau'\) is a global cocycle and has sum of invariants
+zero. Subtract the corresponding local expressions. At the new
+places the additive character vanishes and the fixed primitive
+is unramified. Every local middle correction described above
+pairs trivially with \(\beta\). Thus the test equals the old
+\eqref{betatest}, hence is zero. For the other tests use
+\eqref{mutest}.
+
+In rank three add \(\lambda^2(c_f f+c_g g)\beta\) on both planes
+of \eqref{comparison}. Its two costs have invertible matrix
+against \(\theta_f,\theta_g\) by construction. In rank two add
+just \(\lambda^2 c_g g\beta\), which pays the test against
+\(\theta_g\). These costs are killed by the preceding tests
+since they belong to \(G_0\) on each old summand. The common
+scalar corrections are genuine by the ordered \(\beta\).
+Poitou--Tate duality now supplies a global character to add
+to \(m^0\) meeting all middle targets modulo \(E_0\), since
+the dual tests are exactly \(\cU\). We have a length-three
+threefold Selmer lift \(P_3\) of the mark with the actual
+scalar side. In particular \(G_\alpha\) belongs to the
+primary radical.
+
+\subsection{Removing the finite obstruction}
+
+In rank three \(A_P\) is generated by torsion. The finite
+\(K_A\) is zero and \(\dim K_B\le1\), so both kernels vanish
+by Lemma~\ref{parity}. The threefold obstruction is zero.
+
+In rank two consider the two primary entries in
+\eqref{ranktwospaces}. By \eqref{kh} the second middle on
+\(U_1\) has a global trial \(K_U+\Delta\), and the second
+middle on \(H_1\) has trial \(K_H-Z\). All other trial
+coordinates exist by the local second lifts and degree-two
+injection. The testing rows \((\mu_0,0),(n,0)\) have zero
+old components off \(q_1,q_2\) and vanish at the terminal
+places. At the two private places \(U_1,H_1\) vanish, so we
+use zero local continuations. At further good places the
+local terms are unramified. The first primary entry is
+therefore, up to a unit,
+\[
+ \begin{split}
+ &\sum_{i=1}^2\inv_{q_i}
+                \big(\mu_0\cup(K_U+\Delta_{q_i})\big)\\
+ &\hspace{12mm}=\sum_{i=1}^2\inv_{q_i}
+                \big(\mu_0\cup(K_U-\kappa)\big)\ne0
+ \end{split}
+\]
+by \eqref{mutest}, the opposite residues and \eqref{r0}.
+The second primary entry is nonzero by \eqref{bcharge}.
+Both are unchanged by the common local frame since
+\(\beta=y=0\) at the two private places.
+
+Thus the finite radical on grade \(A\) is zero. On grade \(B\)
+it has dimension at most one, hence is zero by Lemma~\ref{parity}.
+The mark is genuine and the finite obstruction groups equal
+their first kernels. The image of \(P_3\) can therefore be
+removed by last-letter corrections along \(H_1,(n,0)\).
+Their plane projections are multiples of \(\ell\beta\) and
+zero. These are allowed genuine scalar corrections, since
+\(\beta\) was ordered. This proves genuine matching in both
+ranks.
+
+Finally the integral graph recombination of
+\cite[\texttt{scalarassembly.tex}, lines 385--432]{base}
+uses the matching of these genuine projections modulo
+\(\lambda^3\), with their specified common lower digits. It
+applies without any change to the first graph representative
+\eqref{action}. Under the additional geometric and degree
+hypotheses this gives the stated descent. This proves
+Theorem~\ref{main}.
+
+
+\section{Changing the signed frame}\label{shear}
+
+Here is a useful way to meet the assumption \(b=0\) when \(b=u\rho\).
+Perform it before any auxiliary prescriptions. It is essential that
+the local conditions be verified in the resulting frame.
+
+Use an integer lift of \(c\in\F\). Change only the threefold basis,
+writing old coordinates as \(S\) times new coordinates, where
+\[
+ S=1+\lambda X+\tfrac12\lambda^2X^2\pmod{\lambda^3},
+                 \qquad X=c(eg^t+ge^t).
+\]
+Use the adjoint entry for \(X_{ge}\) if the lifted diagonal units
+differ. The Cayley transform gives a unitary lift. In coordinates
+\((m,p)\) the off-diagonal terms are \(c g^tp\) and
+\(\lambda^2c g m\), compatible with sign conjugation. Since the
+scalar projection remains fixed, the residual graph coordinates
+become
+\begin{equation}\label{sheared}
+    \widetilde p=p,\qquad \widetilde m=m-cp_g,\qquad
+    \widetilde d=d+cg m-\tfrac12c^2g p_g .
+\end{equation}
+Indeed \(p_{\rm old}=p_{\rm new}+\lambda^2(cg m_{\rm new}
++c^2g p_g/2)\) through the required precision. The transformation
+preserves the reduced graph pairing.
+
+Substitution in \eqref{action} gives
+\[
+  \widetilde\alpha=\alpha,\qquad \widetilde\beta=\beta-c\alpha,
+  \qquad \widetilde b=b+c\rho .
+\]
+For the last equality, the first middle and \(g\) digits differ
+by \(\rho\), so their commutator with \(X\) adds \(c\rho\) in
+the second middle entry. The transported mark has middle
+\(\beta+c\alpha\) and bottom
+\((\alpha\beta,\alpha+c\beta+c^2\alpha/2)\). Add the coboundary
+of the top vector \(-cf\) in the new frame. Its middle is
+\(c\alpha\) and bottom \((-c\alpha^2,-c\widetilde\beta)\).
+The result is \eqref{action} with the tilded characters, since
+\(1+1/2=0\) in \(\F\). The same lifted coboundary on the scalar
+plane changes \(y\) by \(-c\tau\).
+
+If \(b=u\rho\) take \(c=-u\). On coupled summands this subtracts
+\(c\) from both \(s,r\). The rank conditions persist. At \(v_*\)
+both \(\alpha,\tau\) vanish so \(\beta,y\) remain fixed. At new
+direct places make zero comparisons directly in the final frame.
+At a summand with \(\alpha=0\), full additive first planes and
+zero odd scalar condition, any second plane shift from the middle
+is pure and there is no ambiguity in \(Y\). Section~\ref{wild}
+treats a ramified summand. This verifies the changes in these
+cases. In a different local configuration \eqref{localtrial}
+must still be checked.
+
+\section{The additional ordinary input at three}\label{wild}
+
+We record the precise use of the ramified calculation as a
+conditional application. Assume the original deep signed
+hypotheses of \cite{wildinputs}, including an actual tangent
+comparison, the stated first-space descriptions and the full
+two-letter \(g\) assertion of \cite[\texttt{alocal.tex}]{base}.
+Before the shear suppose \(\rho=0\), \(\alpha\) is ramified,
+\(\beta\in U_{\rm nr}\) is unramified, and the following original
+completion is retained once. Here \(U_{\rm nr}\) denotes the
+unramified line, and \(K=\Q_3(\zeta)\).
+
+\begin{itemize}
+\item At a split completion \(K\), take
+\(D=\Span{\alpha,U_{\rm nr}}\). The two inner spaces have sum
+of dimension three and intersection \(U_{\rm nr}\), one being
+\(D\). Hence \(E_0=U_{\rm nr}\), \(G_0=D\), and the \(f\)-axis
+gives one extra input. Its \(f\tau\) reading is nonzero since
+\(\tau\) is outside the pure inner intersection.
+\item For the nonsplit completion with sign field \(K(i)\) and
+leading coefficient on \(\lambda i\), the involution negates both
+\(\lambda\) and \(i\). The base is \(\Q_3(\sqrt3)\). Use
+\(D=\Span{\alpha,U_{\rm nr}}\), \(D^\perp=\Span{\tau}\).
+The exchanged inner axes have intersection \(U_{\rm nr}\),
+entirely additive. Then \(E_0=0\), the \(f\)-projection has
+dimension three with pure part \(U_{\rm nr}\), and again there
+is just one extra input with nonzero \(f\tau\) reading.
+\end{itemize}
+
+In both cases \(g\) is the scalar axis, and \(e\beta\) in the
+opposite grade and \(f\beta,g\beta\) are pure. Thus \(\beta\)
+kills all middle costs. Subtract the pure \(g\alpha\) two-letter
+trial from the mark. This gives \((\beta,fy)\) in the opposite
+first condition. Hence \(y\in U_{\rm nr}\) in the split case
+and \(y=0\) in the nonsplit case, giving both rows
+\eqref{ranktwo}. The normalized readings are \((1,0,0)\).
+Under \eqref{sheared} they become \((1,-c,-c)\) since \(t_f\)
+identifies the middle \(\alpha\) reading with the \(f\tau\)
+reading. The two rows \eqref{ranktwo} change respectively by
+\(c t_e-ck_*G_\alpha\) and \(c t_f+ck_*t_g\). The original
+pure two-letter \(g\) trial acquires the middle \(-c r_0\),
+which pairs trivially with \(\widetilde\beta\) by scalar duality.
+All the tests \(\mu_i\) have zero component here. This proves
+the needed invariance without requiring a pure second trial
+in the new frame.
+
+If the original characters are over \(\Q\), all tame ramification
+of \(\beta\) occurs at the coupled places and \(\beta\) is
+unramified at three, a nonzero \(\beta\) must ramify at a tame
+coupled place. Indeed there is no nontrivial everywhere
+unramified cubic character over \(\Q\). Thus the extra zero
+slope together with a nonzero tame slope gives two distinct
+slopes. If both characters are unramified at three and there
+is no extra input there, a single tame slope \(r\) would instead
+make \(\beta-r\alpha\) everywhere unramified. In each case
+require the original inertia readings to survive in the working
+field. Whenever some \(B\ne0\), using the two permitted signs
+of \(t\) on duplicate copies of that place gives distinct \(s\)
+with the same \(r\). Together with a different \(r\) this gives
+rank three. Otherwise \(s=r\) throughout.
+
+For the ramified calculation the positive supplementary
+completions of \cite[\S6]{fillers} use \(\Q_3(\zeta_9)^+\)
+and \(C=[1+\pi^8]\), with \(\pi=\zeta_9-\zeta_9^{-1}\).
+Under the hypotheses there they give no extra inputs, admit
+\eqref{localtrial} and contribute \(1/2\) each to the adjusted
+scalar index, with zero excess. Thus one can use the original
+degree two and \((N-2)/3\) such copies for large odd
+\(N\equiv2\bmod3\), subject to the common degree and global
+index schedule. At the other original places one can for
+example retain eight degrees and use \(N-8\) a common odd
+multiple of the odd filler degrees and three. Use just one
+active copy at \(v_*\), with the nonzero unramified scalar
+choice on the others as in \cite{wildinputs}. This bookkeeping
+still requires the initial scalar and local realization hypotheses
+of Theorem~\ref{main}.
+
+\paragraph{Checks and scope.}
+The finite checks in \texttt{paired\_check.py} verify the
+residual conjugation, pairing and marked coboundary, together
+with elementary rank and direct trial identities. They do
+not certify the local existence hypotheses or the analytic
+prime-value assumption. This note makes no claim for a family
+without a usable \(v_*\).
+
+\begin{thebibliography}{9}
+\bibitem{base}
+\emph{Rational points on cubic hypersurfaces. A proposed reduction
+by marked plane sections}, research draft of 21 December 2026,
+snapshot \texttt{8983a79}, paper sources. Section and line
+references use that snapshot.
+\bibitem{paired}
+\emph{Paired scalar points}, companion research note,
+\texttt{C18/paired-family.tex}.
+\bibitem{graph}
+\emph{First graph and coupled places},
+research calculations \texttt{C14/result.md}.
+\bibitem{exceptional}
+\emph{Exceptional tame comparison},
+research calculations \texttt{C29/exceptional.md}.
+\bibitem{wildinputs}
+Ramified first-space and independence calculations,
+\texttt{C14/paired-graph.md}, \texttt{C15/wild.md},
+\texttt{C29/independence.md} and \texttt{C29/reciprocity.md}.
+\bibitem{fillers}
+Supplementary scalar completions at three,
+research calculations \texttt{C18/paired-delta.md}.
+\end{thebibliography}
+\end{document}

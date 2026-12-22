@@ -1,0 +1,416 @@
+\section{The neighboring lattice for odd rotations}\label{sec:negativeinterface}
+In the situation of Proposition~\ref{negative:hesse} assume from now on
+that $\delta=1$. We use the parameter $m$ below, unrelated to the
+dimension index in the preceding classification. A scalar character
+means a homomorphism on the positive group, with the specified sign
+under conjugation. We call the trivial sign additive and the
+cyclotomic sign odd. Odd classes identify with cubic Kummer classes
+$\kappa(T)$.
+
+\begin{proposition}\label{negative:interface}
+Assume \(d_0=9,\ m'=3\) in the notation there for the repeated determinant and
+singleton norm. We use \(D_0\) for the cubic parameter below. Keep the sign
+\(\delta=1\) so that the rotations are odd. Then, after excluding finitely many
+geometric isomorphism classes, the first digit \(L\) in the matrix
+\eqref{negative:matrix} below is independent of \(d,\theta\), even after any extension
+of the ground number field of degree prime to three. More precisely put
+\[
+ a=3\lambda m,\quad \lambda=\zeta^2-\zeta,\quad
+ D_0=2m(m^2-1),\quad v=(m+1)/(m-1),\quad
+ h=\frac{3m^2+1}{3(m^2-1)}=\frac{v^2+v+1}{3v}.
+\]
+For compatible choices of the nonzero signs, the three characters have radicands
+\[
+                d=\epsilon\kappa(D_0),\qquad
+                \theta=\epsilon'\kappa(v),\qquad
+                L=-\epsilon\kappa(h).
+\]
+The last formula uses Lemma~\ref{negativeconstant:character} below. All independence
+assertions concern classes after restriction to the positive group, or equivalently
+the corresponding odd characters over the base.
+
+In particular, relative to the actual elliptic model
+$Y(Y+\tau_{\rm mod})=X^3$, the first scalar digit is
+$\tau=\epsilon\kappa(\tau_{\rm mod})$. The ratio of the parameters
+of the second and first elliptics is $1/D_0$ modulo cubes.
+The first elliptic model here and below is the target of the
+Kummer isogeny, so the kernel on its source is odd.
+\end{proposition}
+
+\begin{proof}
+\subsection{The line labels}
+We recall why these are the relevant parameters. Proposition~\ref{negative:hesse}
+gives \(a^2\in\mathbf Q\) and \(a\in K=\mathbf Q(\zeta)\), and the sign of the
+discriminant of \(H\) is the squareclass of \(a^2\). The \(H\)-roots give the second
+rotation label on the Eckardt grid. The negative involution in this case inverts all
+rotation labels, so the permutation sign of these roots is \(\chi\). Indeed over \(K\)
+their nontrivial 3-cycle is in the line group. Conjugation by a permutation on three
+objects inverts this cycle precisely for an odd permutation. Thus \(a\in\lambda\mathbf
+Q\), as asserted. Also \(2a(a^2+27)\) has the cube class of \(D_0\) over \(K\).
+Inverting the parameter exchanges the two axes of the Hesse equation and is harmless.
+Cube-class comparisons of rational numbers over \(K\) already hold over \(\mathbf Q\),
+by corestriction. The equations may therefore be used over the rational parameter line
+with these coefficients.
+
+\paragraph{Generic lines.}
+
+First work over \(K(m)\) and write \(M=-9(3m^2+1)/2\). Untwist the Hesse equation by
+\(\sqrt[3]{D_0}\), giving
+\[
+\begin{gathered}
+ x^3+y^3+3txy+G(z,t)=0,\qquad H=G+t^3,\\
+ G=-\frac{(M^2+2M)z^3+(M^2-6M)z^2t-12Mzt^2+36t^3}{2(M+18)}.
+\end{gathered}
+\]
+The three Eckardt points have a grid of nine lines with labels the three vertices and
+the three roots of \(H\). For completeness all the other lines are also defined over
+the same two cubic radicals. Let \(A,B,C,D\) be the coefficients of \(H(z,1)\) in
+descending order, \(\Delta\) its discriminant and
+\[
+                    J_0(z)= H(z,1)+\frac{\Delta}{27A^2}.
+\]
+Factor \(x^3+y^3+3txy-t^3\) as the product of \(X_i=\zeta^i x+\zeta^{-i}y-t\),
+\(i=0,1,2\). For an ordering of the three roots \(r_i\) of \(H\), and a root \(u\) of
+\(J_0\), put
+\[
+ X_i=c_i(z-r_i t),\qquad
+ c_i=\frac{3(r_i-u)}{\prod_{j\ne i}(r_i-r_j)} .
+\]
+The sums of \(c_i\) and \(r_i c_i\) are \(0,3\) respectively by Lagrange
+interpolation, and the product of the \(c_i\) is \(27 A^3 H(u,1)/\Delta=-A\). Thus
+these equations are consistent, give \(x,y\) as linear forms, and satisfy the surface
+equation. Their eighteen distinct choices give the missing lines. This calculation is
+on the open where the normalizations make sense.
+
+For either of the two cubics use \(q=2B^3-9ABC+27A^2D\), changing the constant
+coefficient and discriminant when passing to \(J_0\). The two values of one choice of
+the Cardano radicand \((q+\sqrt{-27A^2\Delta})/2\), with independent square-root
+choices, are
+\[
+ \frac{27(3m+1)^3(3m^2+1)^3}{64(m-1)^2(m+1)},\qquad
+ -\frac{27(3m+1)^3(3m^2+1)^3}{64(m-1)(m+1)^2}.
+\]
+These identities follow by substitution. The discriminants are
+\[
+ -\frac{243m^2(3m^2+1)^4}{16(m-1)^2(m+1)^2},
+ \qquad
+ -\frac{243m^2(3m^2+1)^4}{(m-1)^2(m+1)^2(27m^2+5)^2}.
+\]
+Thus the positive line field is exactly
+\(K(m)(\sqrt[3]{D_0},\sqrt[3]v)\). The inclusion in one direction follows from the
+formulas. In the other direction one recovers the three vertices and the roots of
+\(H\) from their grid. The two radicals are independent by their orders at \(0,1\). In
+particular no third positive rotation parameter is present generically.
+Assume henceforth there are infinitely many such surfaces up to geometric isomorphism,
+as otherwise there is nothing further to prove. We make the rotation marking from a
+specialization retaining both
+independent radicals. Since the extension is generated by these two
+radicals and $\zeta$, and has exactly the same order there as
+generically, the action on the marked set of lines is identified
+on both fibres.
+
+\subsection{An integral change of lattice}\label{negative:lattice}
+Use $\lambda=\sigma^2-\sigma$ on the original Albanese $J$.
+For the Tate convention $T=\chi T_3J$ its reduction is the
+first kernel of $J$. Write $E_0$ for the residual three-space
+and $Z$ for its lower neighboring line as in
+Lemma~\ref{definitepair:model}. We write $d,\theta$ as rotation
+coordinates at first and identify their Kummer parameters below.
+Use the rotation model with \(\Gamma=A\rtimes\{\pm1\}\), where the negative element
+acts by minus on \(E_0=\mathbf F_3^3\), and fixes \(h,z\). Its fixed labels include a
+line of the \(12\) grid which we choose as the initial label. On positive rotations
+put \(d=x_2-x_1,\theta=x_3\). Extend both as odd characters with value zero on the
+negative element. Use the conclusion of the repeated radical reduction that the pure
+lattice has orthogonal elliptic vectors \(w,b,w'\) of norm 3, whose reductions are
+\(z,u,z\) respectively, with \(u=(1,1,1)\), and \((w'-w)/\lambda\) integral. The
+positive action on \(w,b\) is scalar. The axes are stable over the base. Normalize so
+the reduction of the divided difference has middle \(y=(-1,1,0)\), whence the
+singleton ratio for \(w'\) has first digit \(-d\) by
+Proposition~\ref{repeatedthree:shape}. These are the normalized radical data at
+discriminant one. To see the choice of \(y\), the coordinate differences of a vector
+in \(A\setminus I\) have three distinct entries. Permute coordinates so its zero is
+the third one and the other entries are \(-1,1\), choosing the initial line after this
+change. Choose signs of $w,w'$ and $b$ accordingly. In particular $\bar b$
+has no $z$ component since it has odd sign whereas $z$ has additive
+sign. One can arrange the negative element in this rotation
+marking by conjugating by a rotation in the full group of translations,
+using coprimality of two and three. The first two pure generators over \(z,u\) are the
+orthogonal norm-three generators at discriminant one. In particular they are not being
+chosen arbitrarily inside an abstract mod-three plane.
+
+We use \(H\) linear in the first variable, restricting on the middle to ordinary dot
+product and with \(H(h,z)=-1\) on reduction. Let \(T_0\) be the inverse image of
+\(z^\perp\) in \(T\). Put
+\[
+       T'=T_0+\mathcal O\,w/\lambda,\qquad
+       e_1=w/\lambda,\qquad e_2=w'/\lambda .
+\]
+This is integral and self-dual by the norm condition and the two indices, and it is
+stable since the axis is stable. It contains \(e_2\) since the divided difference lies
+in \(T_0\). The two unit orthogonal generators split it. They give genuine elliptic
+factors on the neighboring variety \(J'\) because the rational projectors are defined
+over the base, integral at three, and after clearing denominators prime to three give
+an isogeny of degree prime to three respecting the three-adic polarized splitting. The
+same observation applies to the usual map from the elliptic axis \(b\) into the
+remaining threefold and the map obtained by its adjoint. Here an invertible factor at
+three may be removed from the maps on the finite layers. The image of \(b\) in \(T'\)
+is primitive since it has nonzero middle.
+
+Lift \(h\) to \(T\) and put \(Q=\overline{\lambda h}\) in \(M'\), independent of the
+lift. Then \(Q\cdot e_1=Q\cdot e_2=1\), since the two powers of \(\lambda\) in the
+Hermitian product give opposite signs. Moreover \(Q^2=Q\cdot b=0\). Set
+\[
+        e=Q-e_1-e_2,\quad e^2=1,\quad e\cdot b=0 .
+\]
+Now \(Q^\perp/Q\) has the basis \(y,b,b^*\) with $b^*=(1,1,-1)$ in the old middle.
+Indeed \(e-e_2=Q+e_2-e_1\), so this new representative of \(y\) is the old divided
+difference modulo \(Q\). There is a unique lift of the middle \(b^*\) to \(Q^\perp\)
+perpendicular to \(e_1,e_2\), since it pairs trivially with \(e_2-e_1\) and both
+pairings change by the same amount upon adding \(Q\). It is perpendicular also to
+\(e\).
+
+All of \(M'\) has sign \(\chi\). This follows at once on \(e_1,e_2,Q\) and \(b\), and
+on \(b^*\) by its uniqueness and the middle action. For the lifts use the order-two
+subgroup in the compact Galois image on the Tate lattice, acting by the appropriate
+sign on the generators. Existence follows from the pro-three reduction kernel and the
+order-two complement in the finite image. On a stable elliptic line, changing its
+generator by a unit congruent to one modulo \(\lambda\) normalizes this involution
+without changing the norm. Indeed if the factor after division by its residual sign is
+\(a\), then \(a\bar a=1\), \(a\equiv1\), and the square root of \(a\) in the pro-three
+units is such a change. One may equivalently use the sign idempotents. For the other
+generators take lifts with the same residual sign, in the appropriate orthogonal
+summands. Their pairings are integral rational three-adic integers, so their
+reductions modulo \(\lambda^2\) already equal the constant Gram matrix. This includes
+the true lift of \(b\), of norm three. We may lift \(Q\) as the sum of the two
+elliptic generators with the chosen lift of \(e\). In the remaining threefold choose
+that lift perpendicular to \(b\), by adjusting the \(b^*\)-coordinate. This last
+adjustment may be made divisible by three since the pairing before adjustment is
+integral rational and zero modulo \(\lambda\). This lift of \(Q\) also belongs to
+\(\lambda T\). Indeed its difference from a sign-compatible lift \(\lambda h\) belongs
+to \(\lambda T'\), and \(\lambda T'/\lambda T_0\) has trivial sign, so the difference
+belongs to \(\lambda T_0\). Orthogonality through the two layers is all that is needed
+for the projection of the lift of \(d\). For coordinate calculations use the basis
+with \(Q=e_1+e_2+e\) and no \(b,b^*\)-component.
+
+To determine the first digit, remove the common scalar of \(e_1,b\). These are the
+same on the positive subgroup by assumption and on the order-two lift by the sign
+normalization. Thus \(D^\circ e_1=D^\circ b=0,\ D^\circ e_2=-d e_2\). On \(Q\), the
+middle of the first digit is that of the rotation displacement of \(h\), namely
+\[
+                    -x=-\theta b+d y.
+\]
+Indeed \(\lambda h\) is a representative of \(Q\) and dividing its displacement by
+\(\lambda\) gives that of \(h\) modulo the common extreme lines. Any correction to its
+representative by \(\lambda T'\) has zero displacement at this digit on the positive
+subgroup. There is no extra multiple of \(Q\) in \(D^\circ Q\), by pairing with
+\(e_1\). The remaining entries now follow by symmetry. Thus on $M'$ the positive
+action modulo $\lambda^2$ is
+$1+\lambda D$ with $D=\tau I+D^\circ$, and
+\begin{equation}\label{negative:matrix}
+\begin{aligned}
+ D^\circ e_1&=D^\circ b=0,& D^\circ e_2&=-d e_2,\\
+ D^\circ b^*&=L b-\theta e,&D^\circ e&=-\theta b+d e .
+\end{aligned}
+\end{equation}
+Here $L$ is an odd character by the scalar negative action on
+$M'$ and the semilinearity of the action on $\lambda$. The first elliptic and the
+elliptic source for \(b\) are forms of the same deck elliptic with equal residual sign
+and first digit. They are isomorphic over \(k\). Indeed their relative twist is a
+cocycle in \(\mu_6\) and the action of \(\mu_6\) on the two layers is faithful, with
+\(\mu_6\to(\mathcal O/\lambda^2)^\times\) an isomorphism. The indicated basis
+identifications on the two layers can also be implemented this way. The target of the
+first elliptic Kummer has a rational point of order three in the deck kernel and hence
+the model in Proposition~\ref{negative:interface}.
+
+For clarity, these splittings can be made by actual principal
+polarizations. Keep the original lattice away from three. The
+map $\lambda$ into the lattice $T'$ gives a quotient of $J$,
+with the appropriate sign twist, by the subgroup
+$\lambda^{-1}T'/T$ in its $3$-torsion. This subgroup is maximal
+isotropic since $T'$ is self-dual and $\lambda^\dagger\lambda=3$.
+The descended principal polarization has the original rational
+Hermitian form under the lattice identification. The image of $w$
+after the quotient map on the elliptic axis is divisible as a
+homomorphism by $\lambda^2$ on the source since $w/\lambda\in T'$.
+Divisibility at three suffices because this is equivalent to killing
+the corresponding finite kernel. Thus the new axis has polarization
+degree $3\cdot3/9=1$. The same holds for $w'$, and $b$ remains a
+degree-three axis by dividing instead by $\lambda$. The projections
+are defined over the base by stability of the polarized factors.
+Consequently we have a product of principally polarized varieties
+\[
+                 J'=E_1\times E_2\times C,
+\]
+with the two elliptics corresponding to $e_1,e_2$ and
+$C$ of dimension three. We include the sign twists of elliptic
+sources in the names of the factors. The isotropic line $z$
+also gives an intermediate dual pair $D^\vee,D$ with respective
+lattices $T_0$ and $T+T'$. Put $N=T_0/\lambda T_0$. Reduction identifies
+\begin{equation}\label{negative:common}
+ N=z^\perp\times_{z^\perp/z}Q^\perp.
+\end{equation}
+Indeed the common kernel in $T_0$ is $\lambda T_0$ and the dimensions
+are five. The kernel of $D^\vee\to J'$ is the additive line $z$.
+These lattice computations use the sign on $T$, so a quotient of
+Tate lattices itself still has to be twisted by $\chi$ to give a
+kernel of varieties.
+
+The affine line cocycle for the initial line has middle
+\[
+ (-x_1,x_2,0)=d b^*+\theta y+d b,\quad
+ x=(\theta+d,\theta-d,\theta)=\theta b-dy .
+\]
+It lies in $z^\perp$. Every nonidentity rotation of $A$ moves
+every line, so each stabilizer in the signed group has order
+prime to three.
+
+\subsection{Passing from the given specializations to generic elliptic directions}
+
+It suffices to argue when the set of the given parameters is infinite. In particular
+we do \emph{not} infer the existence of a geometric endomorphism on a generic fibre
+solely from an unbounded sequence of isogeny relations.
+
+Over a nonempty open in the parameter line use the polarized family of intermediate
+Jacobians of the smooth cyclic cubic threefolds (equivalently their Fano Albaneses),
+with the deck action. Geometric majority elliptic vectors of each fixed positive norm
+\(n\), including any finite tuples and their fixed pairings and first-kernel labels,
+vary in a constructible locus. One way to see this is to take maps from the fixed deck
+elliptic, based at zero, and their graphs in the product. With a fixed relatively very
+ample multiple of the polarization, degree on the elliptic source is fixed by \(n\).
+Thus the Hilbert polynomial of the graph is fixed. Being the graph of a map, the
+homomorphism condition, fixing the origin, the deck action and the equalities of the
+Rosati products and finite-torsion data are constructible conditions. Here one may
+pass first to a finite cover providing a line marking, then take the finite union of
+admissible markings. The norm itself can be measured by the degree of the pullback.
+Finiteness on each geometric fibre also follows directly from the positive definite
+Hom lattice of the specified deck type. Complements of these constructible conditions
+are constructible too.
+
+Consequently the geometric generic fibre has the indicated orthogonal norm-three
+vectors \(w,b,w'\), the equianharmonic pair with integral \((w'-w)/\lambda\), and
+exactly the three projective norm-two vectors in the pair, since all of this holds on
+the infinite set by the proof of Proposition~\ref{negative:hesse}. Here projective for
+a shortest vector means up to a unit. On a fibre with the indicated properties, the
+two-space spanned by the norm-two vectors is intrinsic. Its two coordinate axes
+\(w,w'\) are intrinsically the two eigenlines of the order-three rotation
+\(\alpha:(x,y)\mapsto(\zeta x,\zeta^{-1}y)\), by the three reflections, equivalently
+by their tangent directions. This identification also holds generically by the same
+constructibility. To label the axes one may use their eigenvalues. The axes are
+preserved individually by positive Galois, and also by conjugation because conjugation
+inverts both the automorphism and its eigenvalues.
+
+The third projective direction \(b\), of norm three and orthogonal to this pair, is
+stable. Here is a useful rigidity check that does not require proving generic absence
+of all further isogenies. Over a splitting field of the lines take the indicated
+reduction of \(b\) in the fixed plane. Two distinct norm-three directions in the
+complement having the same reduction would give a vector \((b_1-\zeta^i b_2)/\lambda\)
+of norm at most two if we choose \(i\) to make the real part of the inner product
+nonnegative. An integral divided vector exists because the maps agree on the first
+kernel, hence the difference factors through the isogeny. A norm-one direction is
+impossible by indecomposability, and norm two there is excluded. Over the positive
+group the reduction is fixed by all the rotations because it lies in the fixed plane,
+as may be read on the dense set of the marked specializations where the two radicals
+are independent. Over the negative group its line is stable likewise. The finite line
+action on this open is the one just calculated. All specializations retaining the two
+independent radicals retain the whole joint line and sign group. Thus after changing a
+sign the same uniqueness applies. These arguments also show that choosing an
+orientation of a shortest vector introduces at most the usual deck unit.
+
+The scalar of \(b\) agrees with that of one of the first two axes on the positive
+group. In more detail, the twist comparison in Proposition~\ref{negative:hesse}
+applies over the function field. The maps, degree identities and equalities of
+divisors used there may be taken on the indicated open by the graph argument, or
+obtained directly on the generic fibre once the three vectors have been supplied. The
+argument gives \(\tau_b=1/h\) and \(\tau_H/\tau_b\) of class \(D_0\). The two axes
+have parameters \(\tau_H D_0^{\pm1}\), since they are obtained from the untwisted pair
+by the two inverse characters of \(\alpha\). Thus precisely one agrees with \(b\), and
+the first-digit ratio of the other to this one is a nonzero multiple of
+\(\kappa(D_0)\). All these comparisons are over the positive field.
+In fact the repeated axis has parameter $\tau_H/D_0$, the singleton
+$\tau_H D_0$, so their ratio in singleton-over-repeated order is
+$1/D_0$ modulo cubes. For the target model $Y(Y+\tau_{\rm mod})=X^3$
+the digit is $\epsilon\kappa(\tau_{\rm mod})$ for a constant
+$\epsilon=\pm1$. Indeed the unit-parameter model has all its
+$3$-torsion over $K$ by its flexes and the coordinate scalings have
+exponents $2/3,1$ on $X,Y$. Comparing with $D^\circ e_2=-d e_2$
+fixes the same sign in $d=\epsilon\kappa(D_0)$.
+
+For the other rotation coordinate, the element acting by \(\alpha\) on the labels has
+zero \(\theta\)-reading. Indeed \((\alpha-1)T\) lies in the saturated pair, whose
+reduction is spanned by \(z\) and \(y\). On the rotation model the middle of its value
+at \(h\) (the extreme lattice vector, not the scalar parameter) is \(-x\). Thus \(x\)
+is proportional to \(y\), so \(x_3=0\). Its \(d\)-reading is nonzero. On the other
+hand the generator rotating the \(H\)-roots alone has zero \(d\)-reading by the
+just-computed ratio. This proves that \(d,\theta\) are separately the two asserted
+characters up to sign, rather than unspecified linear combinations.
+
+\subsection{The character and its support}
+
+Use the change of lattice from Section~\ref{negative:lattice}. Over the positive field
+the residual action on the neighbor is trivial, and over the negative sign it is
+scalar \(-1\). Removing the common scalar of \(w/\lambda,b\), the calculation of that
+section gives the same first digit
+\[
+  \left.D^\circ\right|_{b,b^*,e}=
+ \begin{pmatrix}0&L&-\theta\\ 0&0&0\\0&-\theta&d\end{pmatrix}.
+\]
+It is intrinsic once the residual bases are chosen because changing lifts does not
+change the first digit on the positive group when the residual action is trivial. The
+coefficient therefore gives an odd Kummer class \(L\) over \(\mathbf Q(m)\). Here one
+may choose sign-compatible lifts or extend the positive readings with value zero on
+the order-two complement. The extensions agree as cohomology classes.
+
+The divisorial support of this character is contained in the set used in
+Lemma~\ref{negativeconstant:character}. Indeed when the displayed Hesse form has
+\(D_0,h\) units and the two binary forms \(G,H\) have separable reductions over a
+residue field of characteristic different from \(2,3\), the surface and the cyclic
+threefold have smooth reduction. At a singular point of the surface the first two
+derivatives either force \(x=y=0\), which would give a multiple root of \(G\), or
+prescribe the two nonzero coordinates in terms of \(t\), giving a multiple root of
+\(H\). This also works in coordinates \(U,V\), independently of whether the auxiliary
+change to \(z,t\) is invertible, and without a resultant condition on \(G,H\). In fact
+the change \(z=V-U,\ t=[M V-(M+6)U]/6\) has unit determinant. The discriminant
+formulas now give precisely the stated possible geometric support, and good reduction
+also holds for the Gauss valuation at every constant prime outside two and three.
+Unramifiedness follows on the Tate modules, hence on all stable lattices, neighboring
+lattices and specified characters. At geometric valuations use the same argument in
+residue characteristic zero. Lemma~\ref{negativeconstant:character} therefore applies.
+
+Spreading the finite layers and all these chosen geometric homomorphisms 
+over a smaller open gives the same conclusions at specializations of 
+the indicated type. More explicitly, the homomorphisms extend after
+a finite cover and shrinking by proper smooth spreading. The
+norm-two directions and the repeated coordinate axes at the indicated
+specializations have the same intrinsic descriptions. The norm-three
+direction in their orthogonal complement is also unique there since
+the full majority elliptic space has dimension three. Thus these
+are the actual homomorphisms at those points, up to units.
+Orientations of $b,b^*,e$ may make the two chosen signs change,
+but the formula for $L$ is unchanged under the corresponding unit
+choices.
+
+\subsection{Independence away from finitely many parameters}
+
+Set \(v=(m+1)/(m-1)\). Then \(D_0\sim v(v+1)\) modulo cubes and \(h=(v^2+v+1)/(3v)\).
+Dependence would imply, for some \(a_1,a_2\in\{0,1,2\}\),
+\[
+                     v^2+v+1 =3 v^{a_1}(v+1)^{a_2} w^3
+\]
+with \(w\in\mathbf Q\). The use of the ground field here is legitimate by
+corestriction. There are two simple geometric branch points at the primitive cube
+roots of unity. Other branch points on the projective line occur at \(0,-1,\infty\)
+respectively when
+\[
+              a_1\ne0,\qquad a_2\ne0,\qquad 2-a_1-a_2\ne0\bmod3.
+\]
+If there are at least four branch points, the smooth model has genus at least two by
+Riemann--Hurwitz, and Faltings gives finiteness. Otherwise precisely one more occurs,
+and the pairs are \((0,0),(2,0),(0,2)\). By replacing \(v\) by \(1/v\), or by
+\(-1/(v+1)\), the equations reduce to \(v^2+v+1=3w^3\). Putting \(X=12w,\ Y=12(2v+1)\)
+gives \(Y^2=X^3-432\). This is the Fermat cubic via \(X=12/(A+B)\),
+\(Y=36(A-B)/(A+B)\) with \(A^3+B^3=1\). Its rational points are finite by the
+classical exponent-three theorem, including the finitely many missing coordinates of
+the birational map. Thus the dependence locus has only finitely many rational
+parameters. This proves the asserted independence with the same finite-exception
+convention as the geometric reduction.
+\end{proof}

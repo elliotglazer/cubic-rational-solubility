@@ -1,0 +1,10 @@
+D=5 p=61 order=21 size=63 scalar_trace=-1
+D=229 p=43 order=6 size=36 scalar_trace=8
+D=5 p=919 order=6 size=972 scalar_trace=-52
+    target n=4 nP=(496, 16) r=286 |(pi-pibar)/lambda|=18 soluble=True
+D=5 p=19 order=3 size=27 scalar_trace=-7
+    target n=1 nP=(2, 5) r=9 |(pi-pibar)/lambda|=3 soluble=False
+D=229 p=61 order=21 size=63 scalar_trace=-1
+    target n=7 nP=(3, 35) r=31 |(pi-pibar)/lambda|=9 soluble=True
+D=229 p=37 order=3 size=27 scalar_trace=11
+    target n=1 nP=(1, 11) r=9 |(pi-pibar)/lambda|=3 soluble=False

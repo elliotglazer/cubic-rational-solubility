@@ -1,0 +1,5 @@
+YA first 3 first image 1
+YB first 2187 first image 27
+JA first 3 first image 1
+JB first 243 first image 9
+all generator and graph tests passed

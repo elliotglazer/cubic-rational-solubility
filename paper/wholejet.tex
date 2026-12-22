@@ -1,0 +1,1291 @@
+\section{The relative lift on the Prym}\label{sec:wholejet}
+
+The prime choices in this section preserve the individual small
+isogeny conditions. They need not preserve the Kummer condition of the
+composite. We use its actual graph, and solve for the tame part of that
+graph by global classes supported on the polarization kernel. There
+are two difficulties. The graph has a term of filtration zero, and
+some polarization tests are already determined by the action on the
+extension defining the graph. We treat the latter tests by one more
+lifting problem on the fixed factor, with the local comparisons retained.
+
+\subsection{Statement and notation}
+
+Subscripts on varieties and residual modules are grades modulo two.
+Write $I\colon A\to P$, $J=jI$, $s=I^\vee$, $r=sj$ and $K=\Ker r$ as
+in the square of isogenies. We work at three throughout. We distinguish
+the Galois differential $\partial$ from the isogenies $d_i$.
+The exact sequences we need are
+\begin{equation}\label{wholejet:sequences}
+ 0\longrightarrow T_i\longrightarrow W_i\xrightarrow{j_i}U_i
+ \longrightarrow0,\qquad
+ 0\longrightarrow U_i\longrightarrow W'_i\xrightarrow{d_i}T_{i+1}
+ \longrightarrow0 .
+\end{equation}
+Cartier duality pairs $W_i$ with $W'_{i+1}$, $T_i$ with $T_i$ and $U_i$
+with $U_{i+1}$. The two left submodules in
+\eqref{wholejet:sequences} annihilate one another. We write $\pi$ for
+the projection in either sequence.
+
+We use the full line-group setting of the preceding constructions, over
+the working field $k$. To specify exactly the inputs to the argument,
+we recall them here.
+\begin{enumerate}[label=(\roman*)]
+\item The cyclotomic character $\chi$ is nontrivial. The line group
+contains the three independent rotations and the cyclic permutation,
+with simultaneous negative conjugation coupled to $\chi$. The binary
+sign $\epsilon$ is independent. The affine label action has all
+translations, and the relative action has the full geometric groups of
+Propositions~\ref{geometry:labels} and~\ref{geometry:relative}. We take
+the slicing degree sufficiently large. In particular the internal block
+size is divisible by three, and $\dim T>\dim U$ with $\dim T\ge 6$.
+\item We have an actual marked cocycle
+$\tau\in Z^1(k,W_0)$ with $j\tau=\eta$ the displacement of a chosen
+letter and $r\tau=\theta$. The marked lift uses the degree-one
+coordinate of the relative action. The linear and marked kernels will
+always refer to this action before adjoining any of the auxiliary
+cocycles.
+\item The initial $\tau$ is locally Kummer. Fix a finite set $\Sigma$
+containing the bad and ramified places, those over three, the infinite
+places and the places of the prescribed local data. At the split
+mixing place $\Gamma$ we have the pure cyclic permutation hypothesis
+and exclusions of Lemma~\ref{jet:exceptional}, $sQ=A$ on local
+three-primary completions, and the local three-primary torsion of $A$
+is killed by $\lambda$. At $\Gamma$ and at any designated auxiliary
+places where $F$ in both grades is acyclic, allow full ordinary local
+freedom. Call the other places of $\Sigma$ constrained.
+\end{enumerate}
+Here acyclic means vanishing of the local cohomology in degrees zero,
+one and two. We may enlarge $\Sigma$ at good places as in
+Lemma~\ref{jet:frobenius}, taking ordinary local data there.
+
+At $v\in\Sigma$ choose $p_v\in P_0(\ol{k}_v)$ with
+$\partial p_v=\tau_v$, and put $P_v^*=\lambda p_v\in P_1(k_v)$.
+A comparison through length $h$ uses a division of $p_v$ by
+$\lambda^{h-1}$. The local cocycle is its differential, plus a Kummer
+cocycle from the restricted tower on $K$, plus a coboundary in the full
+tower. At a full ordinary place use the full tower also for the Kummer
+correction. Both the correcting Kummer cocycle and the comparing
+zero-cochain start with zero on the first layer. One can achieve this
+convention by starting with no correction, extending existing witnesses
+and adding new Kummers and coboundaries in positive filtration only.
+We use the term \emph{pointed} for this convention on the comparing
+cochain. Local comparison under a cubic twist uses the same local
+twisting isomorphism throughout the diagram.
+
+\begin{theorem}\label{wholejet:lift}
+Under these hypotheses, for every $h\ge1$ there is a further cubic
+twist, locally trivial at $\Sigma$, and a cocycle
+\[
+ X_h\in Z^1\bigl(k,P_{h-1}[\lambda^h]\bigr),
+ \qquad \lambda^{h-1}X_h=\tau ,
+\]
+on the resulting tower with the indicated pointed comparisons and
+ordinary Kummer conditions everywhere. The ratio of twists can be
+taken unramified outside good primes of split cyclotomic sign,
+negative binary sign and trivial line action. At every added ramified
+prime the action fixes the chosen origin letter, the fixed-factor
+module is acyclic, and the individual $j,d$ Kummer conditions in
+both grades remain unramified. The corresponding assertion holds
+for their restrictions and quotients by the fixed factor.
+\end{theorem}
+
+An added prime can always be taken outside an arbitrary finite set,
+by including that set among the old places. The proof uses no
+uniformity in $h$.
+
+\subsection{The induction step and the graph}
+
+Suppose the theorem has been attained through length $n$, starting
+with $n=1$. Include all earlier auxiliary primes among the old places.
+We shall obtain length $n+1$, allowing changes of lower coefficients
+on the new twist. Filtration $l$ means the coefficient of $\lambda^l$
+in the CM lattice, of grade $l$ when the starting grade is zero.
+Equivalently the transition from length $n$ to $n+1$ has new kernel
+$W_n$. Use the lattice normalization of Lemma~\ref{jet:cone} and
+$\lambda^2=-3$.
+
+At a fresh moving prime $q$ take $\chi=1$, $\epsilon=-1$, trivial
+line action, and an involution on the letters inducing label inversion
+and fixing the marked letter over zero. Write $\varphi$ for
+arithmetic Frobenius. The involution on $T$ is chosen symplectic with
+\[
+                 t=\dim T^\varphi=\dim U^\varphi .
+\]
+This is possible. For the permutation involution the dimension on
+$U$ is the number of orbits minus two, by exactness of invariants.
+A transposition among other letters over zero can adjust the parity.
+On $T$ take identity on a symplectic summand of dimension $t$ and
+negative identity on its complement. On $F$ the action is $-1$.
+Choose the extension action so that
+\begin{equation}\label{wholejet:neutral}
+       a_q\colon U^\varphi\longrightarrow T_\varphi
+       \quad\text{is an isomorphism},\qquad
+       \tau(\varphi)=0 .
+\end{equation}
+Here $a_q$ is the first connecting map on the procyclic group,
+and a subscript $\varphi$ denotes coinvariants. We justify the
+simultaneous prime choices below. By duality the second connecting
+map $a'_q\colon T^\varphi\to U_\varphi$ is also an isomorphism,
+identifying the grades locally. Thus
+\[
+ W^\varphi=T^\varphi,\quad W_\varphi=U_\varphi,\qquad
+ (W')^\varphi=U^\varphi,\quad W'_\varphi=T_\varphi .
+\]
+
+\begin{lemma}\label{wholejet:graph}
+Let $\mathcal D$ be the local CM Tate lattice of $P$, with first
+layer $W$. Then $E_q=\lambda(\varphi-1)^{-1}$ is integral. Its
+reduction is the composite
+\[
+ E_{0,q}\colon W\longrightarrow U_\varphi
+      \xrightarrow{(a'_q)^{-1}}T^\varphi\longrightarrow W .
+\]
+At a twist ramified at $q$ choose a Frobenius lift killing the twisting
+character, and a tame generator $\delta_q$ on which the twisting factor
+is $\sigma^m$, $3\nmid m$. In any finite precision the ordinary
+condition on cocycles $X$ is exactly
+\begin{equation}\label{wholejet:localgraph}
+       X(\varphi)=v,\qquad
+       X(\delta_q)=\frac{\sigma^m-1}{\lambda} E_q v .
+\end{equation}
+For the unchanged twist the right hand side is zero.
+\end{lemma}
+
+\begin{proof}
+The map from the kernel of the reduction of $\varphi-1$ to its
+cokernel on the next layer, obtained by lifting and dividing the
+difference by $\lambda$, is $a'_q$. Indeed, in $P[\lambda^2]$ take
+the inverse image of $T$ under $\lambda$. Its quotient by the first
+$T$ under $j$ is precisely $W'$, with the second map in
+\eqref{wholejet:sequences}. The isomorphism of kernel to cokernel
+rules out elementary divisors of valuation greater than one. In a
+Smith basis the assertions about $E_q$ follow.
+
+For an integral lift of $v$ take $(\varphi-1)^{-1}v$ in the rational
+Tate space. Its class modulo the lattice is invariant, by integrality
+of the two differences in \eqref{wholejet:localgraph}. The
+differential on the lattice gives exactly that graph. Conversely the
+local three-primary point group is the group of invariants of the
+rational Tate space modulo the lattice, since the residue
+characteristic is different from three and the remaining local
+point group is uniquely three-divisible. Taking a lift of such a
+point gives the same formula. Changing the lift gives arbitrary
+coboundaries. For a finite-level cocycle the displayed evaluations
+suffice, since wild inertia and the other prime-to-three inertia have
+trivial action here and no homomorphism into the coefficient group.
+\end{proof}
+
+The separate $j,d$ conditions at these primes are unchanged. Indeed,
+for the ramified twist the inertia-fixed three-primary torsion is
+$W,W'$ respectively. A local point of three-power order has
+unramified Kummer class exactly when it lifts on inertia invariants.
+For $j$ the dimension of the unramified intersection is therefore
+$\dim(U^\varphi/jW^\varphi)=t$, and for $d$ it is
+$\dim(T^\varphi/d(W')^\varphi)=t$. These are already the full local
+dimensions by the kernel and cokernel counts on the fixed torsion.
+Both grades agree. Since $F$ is acyclic the same calculation applies
+after restricting or removing the fixed factor, by the exact
+sequences on the finite kernels and local points. On the three-part
+the local points of $A$ are zero. In particular the images of
+$T_\varphi$ in $W_\varphi$ and of $U_\varphi$ in $W'_\varphi$ are
+zero even though the graph of the composite can change.
+
+\subsection{Polarization tests and silent places}
+
+At an old place let $\mathcal L_{i,v}\subset H^1(k_v,W_i)$ be the
+image of the restricted $\lambda$ Kummers of $K$ for the homogeneous
+corrections. At full ordinary places use the full Kummers. We shall also
+need a condition $\mathcal T_{i,v}$ on $T_i$. At constrained places
+take the $g_i^0$ Kummer condition of $K_i\to D'_i$. At the other old
+places take the ordinary $j_i$ condition. Away from the old places
+take unramified conditions for now. Thus $\mathcal T_{i,v}$ maps
+into $\mathcal L_{i,v}$.
+
+The smaller condition on $T_i$ at constrained places is important.
+For a cocycle $t$ with class in $\mathcal T_{i,v}$ there is
+$p\in K_i(\ol{k}_v)$ with $\partial p=t$ and $j_i p$ rational.
+In particular $t$ itself is a restricted Kummer representative for
+$\lambda p$, with zero comparing cochain. The inverse image of
+$\mathcal L_{i,v}$ on cohomology would only give
+$t=\kappa_K+\partial w$ with $w\in W_i$ and $rw$ invariant. The
+boundary of this invariant at the next height could affect a test
+on $A$.
+
+Let $Z_i$ consist of all global dual tests of $\mathcal T_i$, with
+values in $T_i$ by the alternating polarization pairing. These include
+the projections of all the dual tests of $\mathcal L_i$ by
+\eqref{wholejet:sequences}. We now isolate exactly the dependence on
+the geometric translations in the evaluations of $Z_i$.
+
+Write $L=\F_3[\Omega]$, $L^0$ for degree zero, and
+$N_{\rm aff}$ for the affine label functions. Put $V=L^0/N_{\rm aff}$.
+By Proposition~\ref{geometry:relative} the kernel of the linear and
+permutation data on the extension and marked point is
+\[
+                 \mathcal H=\Hom(L/N_{\rm aff},T).
+\]
+We call this the shear group. The marked displacement uses a degree-one
+coordinate independent of $V$. For $h\in V_i(k)$, take a lift
+$h_0\in U_i$ and a further lift $w_h\in W_i$, and write
+\begin{equation}\label{wholejet:torsion}
+       \partial h_0=J u_h,\qquad x_h=\partial w_h-Iu_h\in Z^1(k,T_i).
+\end{equation}
+The class of $x_h$ is independent of the choices. Its restriction to
+the shear group is evaluation at $h$, identifying the signs on the
+geometric kernel. These are the Kummer classes for $g_i$ of the
+rational points $h$ on the quotient. Use only combinations which
+belong to $Z_i$, and choose a complement to them in $Z_i$. Call the
+complementary basis elements mobile.
+
+\begin{lemma}\label{wholejet:mobile}
+Over the kernel of the linear, permutation and sign data we can
+prescribe a shear, including the marked coordinate, and the
+evaluations of the mobile basis in both grades independently.
+\end{lemma}
+
+\begin{proof}
+The evaluations on the kernel in question are additive. Their image
+with zero shear is a submodule of a direct sum of copies of $T$ and
+$T^\chi$. Both are absolutely simple by the symplectic action, with
+only scalar endomorphisms, and they are inequivalent by the separate
+sign. A failure of surjectivity would give a nonzero combination of
+one grade factoring through an equivariant map
+$\mathcal H\to T_i$. Commuting first with the symplectic group
+identifies such a map with evaluation at a signed invariant of
+$L/N_{\rm aff}$. Every representative of such an invariant is constant
+on internal blocks. Indeed its change by a transposition is an affine
+label function supported on at most two letters, hence zero.
+The block size is divisible by three, so the representative has degree
+zero. It thus gives some $h\in V_i(k)$. After subtracting $x_h$ the
+combination inflates from the linear and permutation quotient. Its
+$H^1$ on $T_i$ is zero, since the central symplectic negative identity
+acts by minus one. This contradicts the choice of the complement.
+\end{proof}
+
+Choose finitely many additional good places, called silent test
+places, with $\chi=1$, negative binary sign and trivial line action.
+Take label inversion with an involutive lift fixing the origin letter
+and with a nonzero symplectic invariant space. There is no need for
+\eqref{wholejet:neutral} here. At each such place allow an extra tame
+subspace
+\[
+               E_v\subset H^1(k_v,T_i)/H^1_{\rm nr}(k_v,T_i)
+\]
+in $\mathcal T_{i,v}$, and its image in $\mathcal L_{i,v}$. Use the
+same space in both grades. We can choose these data so that the dual
+space of the relaxed $\mathcal T_i$ is precisely the mobile
+complement. In fact before relaxing, the dual tests are unramified
+there. The tame quotient pairs perfectly with the unramified dual,
+and injects into the tame quotient for $W_i$ by restriction to
+inertia. By Lemma~\ref{wholejet:mobile}, choose the shear to detect
+any desired nonzero $h$ and prescribe zero mobile evaluations. More
+explicitly start with an involutory lift on the finite cochain data.
+Its unramified evaluations are coboundaries. The vectors $h$ are
+invariant under this involution on the quotient of degree zero.
+Multiplying the lift by a shear changes their evaluations in
+$T_\varphi$ by arbitrary values on an independent list. The two
+signed invariant spaces are independent, since $\chi\ne1$. Take
+enough places by Chebotarev to separate the indicated subspaces in
+each grade. The union of the tame directions works for both signs.
+The added directions can outnumber the tests of a single grade.
+
+In what follows $\mathcal L,\mathcal T$ in a relaxed problem include
+these freedoms. A correction from $E_v$ uses a chosen residual
+cocycle. Lift its values into the Tate lattice of $K$, possible since
+$T_i\subset K_i[\lambda]$. Its lift need not be a cocycle. Require
+all the corresponding amplitudes below height $n$ to vanish in the
+actual equations. Only the final layer may retain such errors.
+At these places all fresh scalar characters vanish locally and
+we take zero scalar transport. They are included in the old set
+from now on.
+
+\subsection{Formal systems with the unramified condition}
+
+Let $q_i$ be moving primes and $A_i$ normalized additive Kummer
+characters, each ramified at $q_i$ and nowhere else, locally zero as
+a class at all old places and at the other moving primes. In this
+subsection and the prime construction the index of a prime is unrelated
+to a grade. Normalize $\delta_i$ so that $A_i(\delta_i)=1$ after
+identifying signs. The elementary scalar action has leading term
+$1+\lambda A_i$. Use variables $z_i$ of sign $\chi$ with $z_i^2=0$.
+For a finite set $I$ write
+\[
+   z_I=\prod_{i\in I}z_i,\qquad
+   \Psi_I=\prod_{i\in I}(1+z_i A_i).
+\]
+All formal cocycles below have this twisted action. In a paired
+product replace the variables of the second factor by their
+negatives, denoting the resulting factor by a bar. This is exactly
+one inversion, since $\ol{\Psi}_I=\Psi_I^{-1}$. For instance the
+coefficient on $z_M$ of a cocycle starting in $W_i$ has underlying
+module $W_{i+|M|}$.
+
+At each old place enlarge $\mathcal L_i$ to $\mathcal L_i^+$ by the
+specified initial local class if present. At a split place identify
+the two signs and take the same spaces in both grades, including
+both initial lines in the enlargement. In a coefficient of a primitive
+the paired modules can be $W_i$ and $W'_i$, whereas actual Tate
+duality pairs $W_i$ with $W'_{i+1}$. This explains the common choice
+at split places. At nonsplit places $H^2(k_v,\F_3)=0$ for the
+trivial scalar of the primitive.
+
+For the formal construction impose the following local cohomology
+conditions at old places, after taking out the scalar transports.
+Indices on annihilators are determined by Tate duality.
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Module&Constant coefficient&Positive coefficients\\
+\midrule
+$W$&$\mathcal L^+$&$\mathcal L$\\
+$W'$&$\mathcal L^\perp$&$(\mathcal L^+)^\perp$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Thus the opposite constant conditions are exactly the tests on
+positive coefficients. At positive squarefree degree each old local
+cup has zero class after summing the terms of that coefficient. At a
+split place the scalar transports cancel, and one factor in every
+remaining term is in the positive column.
+
+We construct compatible formal cocycles as follows.
+\begin{enumerate}[label=(\alph*)]
+\item Use bases of the global spaces with the constant conditions and
+unramified everywhere else. Include the marked $\tau$, using its
+specified representative. On the $W'$ side choose a basis adapted
+to projection to $T^\chi$. Its nonzero projections are independent
+mobile classes after a choice of basis of the mobile spaces.
+\item At a moving prime $q_l$, outside $I$, also use systems called
+sources. They have prescribed constant inertia residue in the
+invariant submodule, no higher residues there, and the positive
+conditions even at order zero at old places. Use a basis of residues
+at each site. These systems cost $1+|I|$ in the construction, and
+the systems in (a) cost $|I|$.
+\item At $q_i$ for $i\in I$ the formal class must be represented,
+after a local coboundary adjustment, by an unramified cocycle
+divisible by $z_i$. At each unused moving prime its class must be
+zero. Call the latter requirement external vanishing. In the
+construction preceding the final perturbation these requirements
+apply to every system through the chosen finite cost.
+\end{enumerate}
+
+We need two auxiliary pairs of systems. First, on $W'$ take the
+systems with zero constant projection class, and all sources, wholly
+inside $U$. This is possible at the constant level for classes by
+exactness and for residues because $(W')^\varphi=U^\varphi$.
+Use the inverse images of the indicated local conditions in
+$H^1(U)$, including any kernels of localization to $H^1(W')$.
+Use as opposite conditions on $U$ the projections of the corresponding
+$W$ spaces. This is exact by local duality. Take bases on the
+\emph{whole} global spaces for these conditions, even when a global
+class satisfying the projected conditions has no global lift to $W$.
+Second, when doing the extra step on $A$, take analogous systems on
+$F$ with zero homogeneous freedom at constrained places, ordinary
+freedom at the mixing place, and constant enlargement by $\theta$.
+Take the corresponding opposite columns too. At acyclic places the
+conditions on $F$ are automatic. No sources there are needed on $F$.
+
+We next prove that these systems can be constructed by adjoining one
+new prime at a time. All assertions concern finite lists of directions
+and finite degrees. At this stage there is no attempt to vary a
+highest coefficient.
+
+\subsection{Choosing a Frobenius above the linear data}
+
+\begin{lemma}\label{wholejet:prime}
+Given the systems on previously chosen directions, one can impose
+\eqref{wholejet:neutral}, zero evaluations of the surviving mobile
+$T$ tests in $T_\varphi$, and external vanishing at the new prime.
+One may simultaneously make zero each corrected Frobenius evaluation
+of a primitive of the cup coefficients of these systems used below,
+including linear combinations for the first derivative.
+\end{lemma}
+
+\begin{proof}
+The primitives in question have trivial scalar coefficients and are
+taken on finite cochain fields. Start on the quotient recording the
+linear, arithmetic and permutation data before the shear. Use the
+desired involution $s_0$ there and the commuting involution $a$
+which is negative identity on $T$ and trivial on the permutation and
+arithmetic data. Both have positive cyclotomic sign. Lift this
+subgroup simultaneously to the finite fields of the earlier data,
+including the shear, characters, cocycles, cup primitives and
+exponent-three ray fields. The kernel is a three-group by the
+successive cochain equations, so the extension on this subgroup
+splits. The chosen lifts kill all earlier scalar characters.
+
+For computing primitive values normalize the earlier cocycles to
+zero on the subgroup by averaging. This can be done compatibly with
+restriction to smaller systems. For $\tau$ its restriction has values
+in $T$, since the marked letter is fixed, and one need only change
+by a $T$ coboundary. Use the cup coboundary formula in changing
+the primitives. The corrected local evaluations are unchanged, as
+in Lemma~\ref{jet:frobenius}.
+
+On the kernel of these linear and permutation data and all earlier
+scalar characters, the projections of the two systems are additive,
+with values in the copies of $U,T$ respectively. We first realize a
+desired shear with all $T$ projections zero, including the higher
+coefficients, and with the mobile evaluations zero. For constant
+coefficients this is Lemma~\ref{wholejet:mobile}. Any earlier scalar
+values may be removed by the private inertia elements, which fix
+the original projections and the shear. For a positive monomial
+commute a zero-shear element realizing any constant projection values
+successively with the inertia elements for its indices. On each
+projected system this multiplies the value by the corresponding
+variable, or by zero for an absent index. This follows from the
+cocycle identity because the element being commuted acts trivially
+on the projected module. There are no additional projected $T$
+systems with zero constant term that need this adjustment, by our
+choice of the internal $U$ systems. Adjusting in increasing size of
+the monomial therefore gives the assertion, with the same adjustment
+on every restriction containing that monomial.
+
+With $[g,h]=ghg^{-1}h^{-1}$, commute the resulting element on
+the left with $a$. The shear is multiplied by $-2=1$ in $\F_3$
+and the $U$ projections disappear. The same holds for the separate
+$U,F$ cocycles since $a$ acts trivially there. Commute once more on
+the left with $a$, obtaining $\nu$. On the subgroup generated by
+the two factors of this second commutator, the $W,W'$ cocycles take
+values in $T,U$, respectively. Their paired products vanish and
+so every primitive under consideration is additive there. The
+commutator thus has zero primitive values. The $W'$ cocycles themselves
+vanish on it since the action on their submodule $U$ is trivial.
+
+On $\varphi=\nu s_0$ the $W$ systems now have values in $T$ and
+the $W'$ systems have literal value zero in the normalization. The
+former are local coboundaries, since $T_\varphi\to W_\varphi$ is
+zero once $a_q$ is invertible. The correction to an unramified
+primitive by the cup with a trivializing cochain is zero since the
+opposite cocycle is zero. The same conclusion holds with the factors
+reversed by taking the zero trivialization of the vanishing factor.
+The primitive on $s_0$ itself is zero by the involution and the
+normalization. These calculations apply to any indicated sum of
+cups as well.
+
+Finally we may make $a_q$ invertible by the original shear choice.
+The prescribed action on the fixed affine submodule $F$ is negative,
+so $U^{s_0}$ injects into $V$. We can prescribe any map from this
+space to $T_{s_0}$, which has the same dimension. The independent
+degree-one shear makes $\tau(\varphi)=0$ for the \emph{original}
+representative, compensating for its normalization if needed.
+Neither adjustment affects the previously proved assertions.
+
+All the abelian ray conditions still hold because the correction was
+a commutator. Require trivial Frobenius in the exponent-three quotient
+of a ray field with modulus sufficiently deep at the old and previously
+chosen primes. Chebotarev gives the prime with a choice of place above
+it realizing the displayed Frobenius. The trivial ray class modulo
+cubes gives a scalar of valuation one there modulo three, valuations
+zero modulo three elsewhere, and a local cube at the modulus. Earlier
+characters are zero at the new place by construction. Thus the scalar
+directions are mutually local cubes. One can take the new Frobenius
+lift in the decomposition group to kill its own scalar character by
+changing it by inertia.
+\end{proof}
+
+\subsection{Simultaneous transports and the induction on monomials}
+
+\begin{lemma}\label{wholejet:systems}
+The systems above can be chosen through any fixed finite cost, with
+compatible restrictions. The $W$ sources at constant order can be
+chosen entirely in $T$ with the stronger old conditions
+$\mathcal T$. At every constrained place these constant sources have
+restricted Kummer representatives with zero comparing cochain.
+\end{lemma}
+
+\begin{proof}
+At a new prime first consider a direction $B$, in normalized
+additive notation. At each old place choose $b_v$ with
+$B=\partial b_v$. At split places the choices differ by arbitrary
+elements of $\F_3$, simultaneously for all systems. The transported
+local classes in the new variable $w$ use the scalar $1-wb_v$,
+with the corresponding inverse after conjugation. When adding a first
+derivative to an ordinary basis element, pair its obstruction against
+all opposite constant tests. By Lemma~\ref{jet:local}, varying $b_v$
+changes these evaluations by the signed local cups of the two
+constants, with signs determined by the direction of differentiation.
+
+Consider any linear combination of these scalar tests annihilating
+all the available changes. Its corresponding signed sum of cups has
+zero class separately at every split old place. At the silent test
+places one may fix $b_v=0$, since there the first-column pairs are
+orthogonal already. Indeed the marked class is unramified, the
+homogeneous column includes the full unramified space, and the
+opposite tests annihilate the extra tame directions. The nonsplit
+old places have zero degree-two cohomology with these trivial scalar
+coefficients. Elsewhere the classes are unramified. Thus the sum
+has a global primitive by restriction to $k(\zeta_3)$, Brauer
+reciprocity and restriction-corestriction. Use the ramification
+convention of Lemma~\ref{jet:frobenius}. Choose a basis of these
+combinations and include their primitives before choosing the prime
+in Lemma~\ref{wholejet:prime}. The corrected evaluations vanish.
+Consequently all first-derivative obstructions can be removed by a
+\emph{single} choice of the $b_v$, by duality of finite vector spaces.
+This includes the auxiliary pairs on $U$ and $F$. The argument does
+not assert local vanishing for each constant pair separately.
+
+Here are the details for extending the systems in the two possible
+roles of the new prime. For all steps the top equation after matching
+proper subsets is an ordinary residual equation. Its old homogeneous
+freedom is the positive column. Prescribing a tame residue at a
+moving site leaves an unramified freedom and therefore takes
+unramified tests there. At an external site one may require zero
+class by including the opposite sources as additional tests. Indeed
+the difference between the enlarged and ordinary test groups is
+detected by the invariant inertia residues at these external sites,
+and the opposite constant sources realize every such residue. This
+is also the change-of-condition sequence of Poitou--Tate.
+
+The local prescriptions are compatible before testing globally. At
+a direction $q_i$, the part omitting $i$ is a coboundary by external
+vanishing on the smaller system. Lift its trivializer to the system
+with $i$ and extend the remaining $z_i$ multiples of unramified
+cocycles. This is possible coefficient by coefficient, since all
+other directions are trivial at $q_i$ and $z_i^2=0$. Choices of
+trivializer differing by an invariant alter the corresponding residue
+by that invariant. At a source use the stipulated residue, since all
+the formal directions are locally trivial there. At old places extend
+the prescribed transport and use a cocycle from the indicated column
+modulo coboundaries. Thus we may perform the top obstruction calculation
+with actual local extensions everywhere.
+
+\paragraph{A new source.}
+For a constant $W$ source with prescribed residue in $T^\varphi$
+use Poitou--Tate on $T$ with the relaxed stronger conditions. By
+Lemma~\ref{wholejet:prime} the opposite tests all have zero
+unramified class there. We can impose unramified conditions at all
+other moving sites. At these sites every such $T$ class maps to zero
+in $H^1(W)$. The same holds for the unramified coordinate at its own
+site. At constrained places take the literal representatives described
+above. For sources on the two $U$ systems use the ordinary opposite
+tests, and the earlier opposite sources when imposing external
+vanishing. They have zero class at the new prime by
+Lemma~\ref{wholejet:prime}. This constructs the needed constant
+sources, including those for $W'$.
+
+For an extension of a new source over older directions $I$, pair
+the last equation with the opposite basis systems over $I$, using
+conjugate variables. To test an external site, also use the opposite
+source there over $I$. The global differential against the full
+tester computes the top obstruction, since the error is already in
+the top monomial and every lower term cancels by the cocycle
+differential. In the sum of local pairings, the old terms vanish
+because the source uses the positive column even for its constant.
+At a direction both systems are divisible by that variable after
+local correction. At the new source the tester is locally zero, and
+at a tested external source the local prescription on the new system
+is zero. This proves solvability. It uses systems of cost at most
+$1+|I|$ already constructed before adding the prime.
+
+\paragraph{A new direction.}
+Let $X_I$ be a preceding system, possibly a source. Write the new
+cochain as $X_I+wR$. In graded notation the equation is
+\[
+                  \partial_{\Psi_I}R=-B\cup X_I .
+\]
+For a tester $Y_I$ on the opposite side, take the coefficient
+\begin{equation}\label{wholejet:cup}
+          G_I=[\langle X_I\cup\ol{Y}_I\rangle]_{z_I}.
+\end{equation}
+It has trivial scalar coefficients with the prescribed tester grade.
+Unless $I$ is empty and neither factor is a source, it has a global
+primitive. At old places this follows from the positive-column
+calculation or the presence of a source. At directions the common
+variable squares to zero after local correction, and at a source
+the other factor is locally zero. A tester source is taken at an
+external site distinct from any source of $X_I$. These conditions
+give the primitive by the same reciprocity argument as before.
+The remaining empty case was just handled by simultaneous transports.
+
+We adapt the calculation in Lemmas~\ref{jet:local}
+and~\ref{jet:frobenius} because earlier classes need only be
+divisible by a variable and the old conditions allow homogeneous
+changes. Write $\partial g_I=G_I$, taking a primitive unramified
+off the old and earlier places. After pairing with the full tester
+the global term is $B\cup G_I$, with primitive $-B\cup g_I$.
+Writing $X_I=\widetilde p+\partial_{\Psi_I}c$ at an old place gives
+the derivative term
+\[
+ b_v\widetilde p-B\cup c=b_vX_I-\partial_{\Psi_I}(b_vc).
+\]
+After taking the coefficient of the paired product this contributes
+$b_vG_I$ modulo coboundaries. Each homogeneous change of the new
+coefficients pairs to zero by the crossed columns. The local difference
+from the global primitive is therefore $\partial(b_vg_I)$.
+
+At every earlier moving prime $B$ is literally zero, so no
+normalization of the restriction of $g_I$ there is needed. At an
+earlier direction the local derivative and tester, after local
+correction, both contain the variable of that direction. Their
+product is zero. At an earlier source the tester is locally zero,
+and at an external tester source we have required a locally zero
+derivative. Finally at the new site write
+$X_I=\partial_{\Psi_I}t_q$. After removing this coboundary the
+derivative is required to be unramified. Its unramified freedom
+pairs trivially with the unramified tester. The remaining invariant
+is consequently the local cup of $B$ with
+$g_I-[\langle t_q\cup\ol Y_I\rangle]_{z_I}$ up to the common sign,
+as in \eqref{jet:primitive}. Thus Lemma~\ref{wholejet:prime} applies.
+The calculation using a tester source enforces zero at the
+corresponding unused site.
+
+Proceed in increasing monomial size, fixing solutions on each subset
+before passing to a larger one. An external tester for a derivative in
+the new variable has cost $1+|I|$, no greater than the cost being
+constructed, and uses only earlier sites. Thus all the required
+tests and primitives can be listed before selecting the new prime.
+This proves the induction.
+\end{proof}
+
+\subsection{The filtered equations with the actual graph}
+
+We next relate these formal systems to actual twists. Take binary
+parameters $e_i\in\{0,1\}$ selecting the scalar directions, with a
+common normalization of each scalar and its inertia generator as above.
+Use the finite additive calculation of Lemma~\ref{jet:finite}.
+We give details of the changes required by the nonzero leading
+graph.
+
+Use global continuous cochains unramified off the enlarged set.
+At old places include the local Kummer and comparing witnesses as
+unknowns. The Kummer parameter is taken on the restricted group
+itself, with compatible divisions. It is its \emph{parameter space}
+that we lift, without any assertion that the image of restricted
+Kummers in $P$ is saturated. Equivalently use the space of compatible
+lattice Kummer cocycles on the restricted group, including its
+coboundaries. A cocycle there reducing literally to zero is divisible
+in this space by the uniformizer with the grade changed. Indeed the
+corresponding point in the completion has zero first Kummer and
+therefore a rational division, which can be made the prescribed
+division because its differential is zero. Use the remaining divisions
+for the divided cocycle. This justifies the filtered lifting convention
+also when a group of local points has torsion. At a full ordinary
+place use the corresponding unrestricted parameter. At silent test
+places keep the tame error amplitudes as separate coordinates.
+
+At a moving prime include beside the global differential only the
+inertia discrepancy in \eqref{wholejet:localgraph}. Let
+$\mathsf D_{\rm u}$ be the residual reference differential with zero inertia
+as the local equation there. In applying Lemma~\ref{jet:cone} we need
+an obstruction projection only on compatible errors. Such an error
+has local cochains at the moving sites with the stipulated inertia
+discrepancies and differential equal to the restriction of the
+global error. Two choices differ by unramified cocycles, so its
+relative obstruction modulo the unramified conditions is well-defined.
+Vanishing means precisely that the error belongs to the boundary
+space of $\mathsf D_{\rm u}$. At the first nonzero grade of an actual
+error this compatibility follows by subtracting from the local
+cochain the genuine graph cocycle with the same Frobenius value.
+Below that grade the difference is a cocycle with both generator
+values zero and hence vanishes. At the old sites use the actual
+witnesses. For the artificial tame lifts this assertion is needed only
+when the preceding amplitudes are zero, and the residual error itself
+uses a genuine cocycle. It holds for the first mixed errors as well,
+using their formal local lifts.
+
+Choose the obstruction projection by linear extension off the
+compatible subspace, killing boundaries. Use $\mathsf H$ for an
+inverse on boundaries with image a chosen complement to the kernel
+of $\mathsf D_{\rm u}$, extended by zero on complementary summands.
+The retained obstruction spaces are dual to the opposite tests with
+unramified conditions at moving primes. Their dimensions are
+independent of the number of such primes. We do not keep the
+cokernel of an unrestricted tuple of inertia coordinates as obstruction
+space. The splittings can be chosen successively, preserving the
+previously chosen ones on earlier cochains. Indeed a newly allowed
+primitive of an old cochain with zero new inertia already factors
+through the older quotient. Its differential factors through that
+quotient, so the primitive vanishes on conjugates of the new inertia
+by the normalized cochain identity, and descends. The same compatibility on obstruction
+classes follows from retaining the unramified condition.
+
+Write $\mathsf L_e$ for the tuple with entries
+$e_i E_{0,q_i}X(\varphi_i)$ in the inertia coordinates and zero
+elsewhere. Using the constant $T$ sources from
+Lemma~\ref{wholejet:systems}, with their old witnesses, define
+$\mathsf S_e X$ to be the corresponding linear combination of source
+corrections. These are operators on arbitrary cochains by use of
+their indicated Frobenius values. They satisfy
+\begin{equation}\label{wholejet:triangular}
+ \mathsf D_{\rm u}\mathsf S_e=\mathsf L_e,\qquad
+ \mathsf L_{e'}\mathsf S_e=\mathsf S_{e'}\mathsf S_e=0,\qquad
+ (\mathsf D_{\rm u}-\mathsf L_e)(1+\mathsf S_e)=\mathsf D_{\rm u}.
+\end{equation}
+The middle identities use just the $T$ image of every source.
+Choose integral coordinate lifts of these operators preserving the
+two middle zeroes. This is possible by lifting the projection to $U$
+and the source landing in $T$ as complementary coordinate
+projections in the global cochains. No equivariant splitting is
+asserted. In using the two parities take the same coordinate lifts at
+repeated occurrences of a parity, since $\lambda^2=-3$.
+The last identity of \eqref{wholejet:triangular} is needed only on
+the associated graded.
+
+Write the actual unknown as $X=(1+\wt{\mathsf S}_e)Z$. In $Z$
+coordinates the reference operator is now the constant $\mathsf D_{\rm u}$.
+Starting with a lift of the reference solution at zero parameters,
+solve so that the lifted boundary inverse on the error is zero,
+correcting $Z$ in the chosen complement as in Lemma~\ref{jet:finite}.
+This is a triangular calculation since the graded operator on that
+complement followed by $\mathsf H$ is the identity. The residual
+representative is still $\tau$ by \eqref{wholejet:neutral}. The
+projection of the remaining error together with the genuine lower
+silent-place equations suffices to detect success by considering the
+first nonzero grade.
+
+\begin{lemma}\label{wholejet:degree}
+Suppose the required formal systems and external vanishings have
+been secured through cost $n-1$. For every $l<n$ the inclusion-exclusion
+expansions of $X,Z$ through grade $l$ have supports of size at most
+$l$. The coefficients of $X$ on $l$ distinct labels in grade $l$
+solve the mixed squarefree equations and are locally zero in
+cohomology at unused moving sites. At grade $n$ the support bound
+$n$ still holds for $Z$ and the retained obstruction. A possible
+term of size $n+1$ in $X$ at this grade is a constant $T$ source,
+with zero projection on the constrained fixed-factor comparisons.
+\end{lemma}
+
+\begin{proof}
+We count supports in additive groups before converting any output
+to digits. A term involving $r$ distinct variable labels in the
+global twisting action or old scalar transport costs at least $r$
+steps of filtration, one from each nonconstant scalar. Its
+contribution at exactly $r$ steps on $r$ labels is the formal one.
+Every positive graph term costs at least one step and can use only
+its own label. The order-zero term needs a separate induction.
+
+For the first half of the induction compute the equation for $Z$
+at height $l$ from earlier $Z$ coefficients, lifting the individual
+inclusion-exclusion coefficients without enlarging their supports.
+Before the new correction, a contribution of
+$\wt{\mathsf S}_e$ to $X$ at grade $l$ can have at most $l$
+labels, since its input was earlier and it uses only one new label.
+Applying the leading graph on top cannot add another because
+$\wt{\mathsf L}_e\wt{\mathsf S}_e=0$. The other leading graph
+terms use at most $l-1$ earlier labels and one more. A positive
+graph term of order $r$ uses $X$ through $l-r$ and has at most
+$1+l-r$ labels. All other terms satisfy the bound by the scalar
+calculation. Thus the grade-$l$ correction of $Z$ and the obstruction
+have at most $l$ labels. This half uses the induction on the
+\emph{actual} lower $X$, rather than just a formal inversion of the
+transformed operator.
+
+For the other half let $|I|=l<n$. In the global and old equations
+the coefficient on $I$ at height $l$ is exactly the squarefree
+equation on its proper coefficients. At a moving place $q_i$ in
+$I$, the part without $i$ is an unramified coboundary by induction.
+There is an extra graph contribution from the leading term on
+coefficients of height $l$ whose support omits $i$. Its value is
+in $T^\varphi$. To check that the top residue agrees with a formal
+local lift modulo invariants, remove the leading feedback temporarily.
+For a Frobenius value $v$ of the coefficient on $I\setminus\{i\}$
+at height $l-1$ we have $E_0v=0$. In compatible coordinates write
+$E=E_0+\lambda E_1+\cdots$ and
+$\varphi=\varphi_0+\lambda\varphi_1+\cdots$. From
+$(\varphi-1)E=\lambda$ we get
+\[
+                 (\varphi_0-1)E_1v=v-\varphi_1E_0v=v .
+\]
+The factor $(\sigma^m-1)/\lambda$ has been normalized to start
+with one. This identity is precisely the residue equation for the
+formal lift of the local coboundary on the part omitting $i$.
+All further differences in the prescribed residue at this order
+are invariant. At a site outside $I$ the mixed residue is zero
+since the graph contains that site's variable.
+
+Here is why a global formal extension with those residues exists.
+Match the earlier actual coefficients inside $I$ in increasing
+monomial size. Begin with the formal system for $\tau$. At $z_M$
+with $\varnothing\ne M\subsetneq I$, after matching all proper
+coefficients, a discrepancy of residues at $q_i$, $i\in M$, is an
+invariant by the tame relation. Subtract the corresponding source
+system in the remaining variables multiplied by $z_M$. Its cost is
+at most $1+l-|M|\le l$. What remains is an unramified homogeneous
+class away from the old places, with the positive conditions there.
+Match it by a basis system multiplied by $z_M$ and a lifted
+coboundary. The constant used here can be taken in the homogeneous
+space. A difference of old witnesses alone extends by transporting
+the witnesses. This gives an extension through the top monomial.
+At that monomial use the constant sources for the invariant residue
+differences just calculated. Finally apply the feedback correction
+of \eqref{wholejet:triangular}. It changes none of its own inputs.
+
+This proves that the residual mixed obstruction is zero, without
+assuming that the errors on repeated-label terms vanished. Any other
+solution at the top differs, before feedback, by an unramified
+homogeneous class and coboundaries. The extension just constructed,
+the alternative choices, and the feedback have zero external class
+by the formal construction and the $T$ image of the feedback.
+Consequently no term of size $l+1$ survives at this grade in $X$.
+Such a term could only come from $\mathsf S_i$ on a disjoint
+$l$-label coefficient of $Z$, whose projection to $U_\varphi$ is the
+same as that of $X$ and is zero. Integral remainders of this zero
+spend at least one more step. This proves the induction starting
+from \eqref{wholejet:neutral}.
+
+At $l=n$ use only the first half. The only excess term is the
+indicated leading source applied to $Z$ at grade $n$. Its image
+in the equation is a reference boundary. By the stronger choice in
+Lemma~\ref{wholejet:systems} it vanishes on projection to $A$,
+including the comparing zero-cochains at constrained places.
+\end{proof}
+
+We spell out the highest obstruction computed by this lemma. Use a
+tuple of $n$ distinct primes with the last site still to be chosen.
+On its earlier set $I$ of $n-1$ sites take the actual mixed system
+for the first factor of \eqref{wholejet:cup}. Take the earlier formal
+lift of the desired dual test for the other factor. At the earlier
+direction sites each class is divisible by the corresponding variable
+after local correction. At the last site the earlier classes are
+locally zero. The same derivative calculation as in
+Lemma~\ref{wholejet:systems} therefore applies. In particular a
+difference of top residue at the new site pairs with a locally zero
+tester, and the lower graph residues at earlier sites do not change
+the calculation. In the latter assertion, after removing local
+coboundaries the terms containing the variable of that site pair to
+zero by its square. The top feedback is a reference boundary.
+Thus the mixed obstruction is the corrected Frobenius value of a
+primitive of \eqref{wholejet:cup}, up to a common nonzero scalar.
+For $n=1$ this statement is made on the tests annihilating the
+first changes of transport. Compatibility of the splittings ensures
+that all the earlier data for this calculation are fixed before
+choosing the last prime.
+
+\subsection{Varying the highest coefficients}
+
+We arrange many primes in each of $n$ blocks. Only the mixed terms
+using one prime in every block need prescription. For each prime
+of the last block we can perturb the preceding Frobenius choice by
+products of commutators. Write $I$ for an ordered tuple of indices
+from the first $n-1$ blocks. Set
+\begin{equation}\label{wholejet:comm}
+ l_I=[\delta_{i_1},[\ldots,[\delta_{i_{n-1}},h]\ldots]],
+ \qquad c_I=[l_I,h'] .
+\end{equation}
+When $I$ is empty use $l_I=h$. All elements $h,h'$ below are of
+positive cyclotomic sign. Require zero earlier scalar values on
+them, by multiplying by the corresponding private inertias. This
+does not change their original residual evaluations.
+
+\begin{lemma}\label{wholejet:variation}
+For a fixed last prime, the increments on the tested top coefficients
+can be prescribed independently for the different tuples. Their
+annihilator consists at most of the tests inflated from the branch
+permutation and arithmetic data in $H^1(U)$, mapped to $H^1(W')$.
+For $n=1$ take the annihilator after including the available
+first transport changes.
+\end{lemma}
+
+\begin{proof}
+\paragraph{Tests with nonzero projection.}
+First take $h,h'$ acting trivially on the modules $W,W'$ and the
+letters. Prescribe $\tau(h)$ arbitrarily in $T$ using the degree-one
+shear, and $\tau(h')=0$ while prescribing the mobile evaluations on
+$h'$ independently. Lemma~\ref{wholejet:mobile} gives these freedoms
+even over the marked kernel for $h'$. A nonzero shear dependency
+cannot involve the marked coordinate, as proved there by the block
+degree calculation.
+
+On a formal cocycle each inertia commutation multiplies the value
+by its variable, or by its negative on the barred system, or by zero
+for an absent variable. Indeed the inner element has trivial action,
+so the inertia value of the cocycle itself cancels. The outer
+commutator kills the formal cocycle values and acts trivially on
+their modules. On a primitive it computes the antisymmetrization
+of the cup, since both factors now act trivially. Its increment on
+a tester $y$ on the matched tuple is thus
+\[
+                   -\langle\tau(h),\pi y(h')\rangle
+\]
+up to the common unit. The reverse term contains $\tau(h')=0$.
+A missing label gives zero. All lower primitive tests are preserved.
+These movements annihilate all tests with zero projection, and the
+pairing detects every nonzero projection.
+
+\paragraph{Tests in the branch module.}
+Let a remaining test be represented by $y\in H^1(U)$ with nonzero
+restriction to the kernel of the branch permutation and arithmetic
+actions. This remains detectable on the kernel also fixing the
+symplectic action, the shears including the marked coordinate, and
+the original mobile evaluations. Indeed the symplectic group is
+perfect and acts trivially on $U$. In the joint additive image of
+the subsequent kernel, the symplectic negative identity acts by minus
+on the shears and the mobile coordinates and by plus on $U$.
+Projecting onto the plus eigenspace preserves the latter value.
+Choose $h'$ in this kernel with $y(h')\ne0$. Take $h$ acting
+trivially on $T$ but with a permutation for which
+\[
+                     \langle\eta(h),y(h')\rangle\ne0 .
+\]
+The positive-sign shifts and internal permutations act transitively
+on the letters, and the differences from one letter span $L^0$.
+This proves existence by the branch pairing.
+
+For $n\ge2$ the first, innermost, commutation on a formal cocycle
+$Z$ now gives
+\begin{equation}\label{wholejet:omission}
+           z_i Z(h)+(1-h)Z(\delta_i),
+\end{equation}
+with the first sign reversed for a barred system. Every subsequent
+inertia commutation just multiplies by its variable. The inner
+element after the first commutation has trivial action on the
+formal module. Thus $c_I$ fixes all the previously constructed
+formal cocycle values. In \eqref{wholejet:omission} the second term
+can lose a label only from a source at that very index. On a primal
+source the constant residue is in $T^\varphi$ and $h$ fixes $T$.
+On the actual marked primal system the first-order active residue
+is likewise in $T^\varphi$ because the non-invariant contribution would
+come from $E_1\tau(\varphi)$, which is zero by
+\eqref{wholejet:neutral}. Hence on the matched top primitive the
+increment is
+\[
+                       -\langle\eta(h),y(h')\rangle
+\]
+up to the same convention on units. The other term contains
+$\tau(h')=0$. An unmatched tuple is unchanged.
+
+We give details about preservation of lower tests, since a source
+on the opposite side really can lose a label. In adding a last-block
+direction, a compatibility primitive of degree at most $n-2$
+in earlier variables cannot see all $n-1$ inertias unless the
+innermost one is a source. All subsequent inertias must occur as
+variables. The only maximal external vanishing needed is for the
+unshifted marked primal system. In fact a primal basis system
+multiplied by a monomial of positive degree uses at most $n-3$
+earlier variables when differentiated for the lower equations. A
+shifted primal source can cost one additional label, but a missing
+primal source label in \eqref{wholejet:omission} still contributes
+zero. Only one omitted label can ever contribute, since after the
+innermost commutation the action is trivial. For the unshifted
+marked system an external opposite source can account for the omitted
+innermost index. The affected primitive term then pairs with
+$\tau(h')=0$. Thus it vanishes as well. No unshifted opposite
+system involving the last direction is needed at maximal order.
+The top tester uses only the earlier directions. When the last
+prime is used as a source instead, the earlier tester itself has
+unchanged value there. These counts apply also when earlier sites
+include previously chosen members of the last block. A change would
+require every index in $I$ as well as the particular current prime.
+
+For $n=1$ the perturbed Frobenius still has literal marked value zero
+and the projected mobile evaluations are unchanged. An opposite
+cocycle can change in $U$, which gives zero unramified class in
+$W'$. No correction from this change enters the primitive since
+the marked local trivializer can be zero. From the differential of
+the primitive on $hh'$ and $h'h$ its increment is
+$-\langle\eta(h),h y(h')\rangle$ up to the common unit. Taking
+$h^{-1}$ in the transitivity argument gives the same range.
+We first apply this calculation only to tests unchanged by first
+transport variations, so their primitives exist. The variations of
+transport supply the remaining image.
+
+The commutators leave the ray prescription unchanged. Their primitive
+increments add, since they fix the cocycles, or at degree one fix
+the marked cocycle with value zero. A branch movement may affect a
+mobile coordinate, which can then be restored by the first family
+of movements without disturbing the branch increments. The resulting
+span assertion follows. If the branch restriction vanishes, the
+cocycle is inflated by the inflation-restriction sequence.
+\end{proof}
+
+\subsection{The relaxed top solution}
+
+By Lemma~\ref{jet:inflation} the exceptional branch tests in the
+full monomial situation are as follows. For odd $n$ there is the
+class $\eta$. For even $n$ there are the two skew possibilities on
+the affine labels, the integral simultaneous rotation difference
+and the exchange of the external and top coordinates. Denote the
+former endomorphism by $\mathsf D$ in this section, to distinguish
+it from the base curve $D$. The nonintegrated exchange is excluded
+at $\Gamma$ by Lemma~\ref{jet:exceptional}. Indeed, for an element
+from $H^1(U)$ the image in $H^1(Q)$ is unchanged on passage
+through $H^1(W')$. Thus being ordinary for the latter would require
+the ordinary $d$ condition there.
+
+The other tests vanish on actual lower solutions. The test in $W'$
+is $j\tau$ for odd $n$ and $J\mathsf D\theta$ for even $n$. These
+are ordinary dual Kummers locally, by the lower solution and the
+indicated integral maps. On the image of $X_n$ in the
+Tate--Shafarevich group the corresponding operators are respectively
+\[
+                    j\lambda^{n-1},\qquad
+                    J\mathsf D\lambda^{n-1}r .
+\]
+They are self-adjoint. In the second case the two commuting skew
+factors each contribute a negative sign. By
+Lemma~\ref{jet:alternating} the evaluations are therefore zero.
+The extra tame freedoms do not affect them, since the branch tests
+annihilate the $T$ residues. This use of alternation requires an
+actual lower solution, including vanishing of its lower artificial
+amplitudes.
+
+On any complement to the exceptional tests, prescribe the diagonal
+tensors of Lemma~\ref{jet:count} by Lemma~\ref{wholejet:variation}.
+Keep all the lower equations and all lower silent-place amplitudes.
+They vanish at the reference twist and have bounded additive
+dimensions and the support bounds of Lemma~\ref{wholejet:degree}.
+For the first layer with no earlier block the available transport
+choice is included at each independent new prime. The finite
+extraction then gives an actual twist satisfying the tested top
+equations simultaneously with the lower ones. The omitted top
+equations vanish by the preceding paragraph. If there are no tested
+top equations use the reference lower solution. We obtain a relaxed
+length-$(n+1)$ solution $\wh X$ with possible errors only in the
+$E_v$ at the last layer. From this point on all the primes just
+chosen are fixed old places. The silent test places remain available
+for the same top errors.
+
+\subsection{Comparison at the silent places}
+
+Put $X=j_n\wh X$ and $Y=sX$. Thus $X$ has source $Q_n$ and
+map $d_0\lambda_Q^n$ to $P_1$, and $Y$ has length $n+1$
+on $A$ with initial cocycle $\theta$. Both are genuine solutions
+with the projected local witnesses, since $j_n$ kills the last
+errors. A further $A$ step will mean a lift of $Y$ through one
+more $\lambda_A$, using these very comparisons at constrained
+places. The last layer allows new local coboundaries. At $\Gamma$
+use ordinary freedom.
+
+\begin{lemma}\label{wholejet:comparison}
+If this further step can be achieved, possibly after changing the
+relaxed solution while keeping its requirements, all its final
+silent-place errors can be removed.
+\end{lemma}
+
+\begin{proof}
+Use $x_h,u_h$ of \eqref{wholejet:torsion} with $x_h\in Z_n$ for
+the stronger conditions before relaxation. Consider the relative
+obstruction for lifting $X$ through the composite
+\[
+ Q_{n+1}\xrightarrow{d_{n+1}}P_n\xrightarrow{j_n}Q_n .
+\]
+Use an arbitrary global cochain lift and local lifts of the actual
+Kummer witnesses, including their comparing cochains. For instance
+lift the chosen local $P_n$ witnesses one step from the left,
+on the restricted group at constrained places. Ignore the artificial
+last residue in forming the genuine local lift at a silent place.
+The global differential and the differences from these local lifts
+give the relative obstruction on $W'_{n+1}$ before quotienting by
+any local freedoms.
+
+Under $d_{n+1}$ this obstruction gives the $T_n$ obstruction for
+lifting through $j_n$. Under $s$ it gives the $F_{n+1}$ obstruction
+of the further $A$ step. The two transposes on tests are the
+inclusion of $T_n$ and the map $I$ from $F_n$ into $W_n$, up to
+the conventional signs. By \eqref{wholejet:torsion} their values
+on $x_h,u_h$ agree up to sign modulo the global coboundary
+$\partial w_h$. Relative duality thus gives equal evaluations up to
+sign, including the local terms.
+
+At a constrained place we use the identical projected comparison,
+with no ordinariness assumption on $u_h$. At $\Gamma$ the test
+$x_h$ is ordinary for $j$, so $Iu_h$ dies in $H^1(P)$ locally.
+Surjectivity of $sQ$ on the three-part implies injectivity of
+$H^1(A)\to H^1(P)$ there on the three-part by local duality.
+Thus $u_h$ is ordinary. A change of ordinary lift, including a
+boundary from an invariant at the preceding height, pairs trivially
+with it. The other unrestricted places are acyclic on $F$.
+It follows that the further step kills the evaluation on $x_h$.
+
+Subtract the relaxed global lift from the lift used to compute the
+$T_n$ obstruction. By reciprocity its evaluation against $x_h$ is
+the pairing of the silent error vector with $x_h$, up to sign.
+All mobile tests already evaluate to zero on the selected error
+directions. Consequently the error is orthogonal to the whole
+original $Z_n$. By Poitou--Tate for change of local conditions on
+$T_n$ there is a global homogeneous correction with precisely this
+error vector and the stronger conditions elsewhere. At each new
+moving prime the condition on $T_n$ is unramified and its image
+in $H^1(W_n)$ is zero. At constrained places the correction has
+literal restricted witnesses as above. Subtracting it removes all
+errors, without altering the earlier solution or its $Q_n$ projection.
+Using this last comparison sequence avoids requiring a square error
+matrix in both parities.
+\end{proof}
+
+\subsection{One more movement on the fixed factor}
+
+We must obtain the further step of Lemma~\ref{wholejet:comparison}
+on the \emph{same} twist as a relaxed solution. We use a fresh pool
+in $n+1$ blocks. The reference solution at zero is now $\wh X$,
+including its local witnesses. The silent spaces may be retained,
+because at previously added places the ordinary $j$ condition is
+unchanged and the fixed factor is acyclic. The stronger polarization
+tests and the mobile complement are therefore unchanged. The basic
+Frobenius and system construction applies with the newly enlarged
+old set.
+
+Keep all the $P$ equations through height $n-1$, the true absence of
+errors through that height, and the relaxed obstruction at height
+$n$. Do not keep prescribed values of the last tame amplitudes.
+By Lemma~\ref{wholejet:degree} these retained functions have supports
+of size at most $n$. We need the following more precise property of
+the projected calculation.
+
+\begin{lemma}\label{wholejet:projected}
+For the degree-$(n+1)$ movement one may use the actual projected
+cochains and comparisons through height $n$. Their coefficients
+of full support in each grade are formal solutions with the
+projected local conditions. The increments on a tuple of $n+1$
+distinct indices in the extra obstruction are those of
+Lemma~\ref{jet:range} on $F$.
+\end{lemma}
+
+\begin{proof}
+First construct the systems of Lemma~\ref{wholejet:systems} in
+the first $n$ blocks through cost $n$, including the $F$ systems
+for the extra step. At the last prime use \eqref{wholejet:comm}
+with $n$ earlier inertias, now allowing \emph{both} $h,h'$ to
+have arbitrary values on the affine translations. They lie in
+the original linear kernel for $F$ and the signs, with arbitrary
+joint evaluations on the $F$ tests available on that kernel.
+Require trivial action on $T$. Restricting to the kernel of the
+symplectic group costs no such values by perfectness. Earlier
+scalar characters are again removed by private inertias.
+
+Although $h'$ need not fix the letters, $l_I$ acts trivially on the
+formal modules and has zero cocycle values through cost $n-1$.
+Indeed the only possible loss of a variable in
+\eqref{wholejet:omission} uses a source costing one. Thus $c_I$
+fixes all those cocycle values. For an external test through cost
+$n-1$ there are at most $n-2$ earlier variables and one tester
+source on an unshifted basis term. For the ordinary compatibility
+test through cost $n$ there are at most $n-1$ earlier variables
+and no tester source. A shifted source costs at least one of these
+indices. In each instance $l_I$ misses at least one required index
+on both factors. Its primitive commutator with $h'$ vanishes as
+well, by the cup differential and trivial scalar action. This proves
+all the needed lower compatibilities. At $n=1$ the first
+compatibility uses no earlier variable, and the same argument uses
+the original unramified systems. No external test at grade $n$
+is needed on $W$ after adding this last direction.
+
+In particular the first half of Lemma~\ref{wholejet:degree} holds
+at grade $n$ and its mixed \emph{equation} is soluble too. To see
+the latter explicitly, on a tuple wholly in the preceding blocks
+use the systems through cost $n$. On a tuple including a last-block
+member, its last derivative is tested against the preceding
+systems on at most $n-1$ indices. The compatibility just proved
+gives zero obstruction. A residue difference at the last step is
+handled by the constant sources as before. There is no need to
+prescribe an unramified value outside this tuple. The only possible
+extra term with $n+1$ labels in the correction of $X$ is the leading
+$T$ source at that height. Its projection through $j$ is zero and its
+local restricted witnesses have zero projection under $r$, including
+the comparison at every constrained place. At the mixing place
+ordinary freedom is enough. The silent amplitudes at this height
+also vanish on projection. This proves the support bound for the
+projected data.
+
+For the projected top calculation, lifting a lower coefficient
+across a fixed additional filtration step with no new label contributes
+only to smaller supports. An increment of filtration equal to the
+number of new labels is the scalar increment on the graded module
+and commutes with projection. Thus the projected full-support terms
+through height $n$ are formal cocycles. At every active prime their
+local classes vanish by acyclicity of $F$ in each grade. At a
+constrained old place the homogeneous point correction projects
+literally to zero and its comparing cochain is carried along.
+At $\Gamma$ the positive corrections are ordinary and pair to zero
+with the opposite ordinary tests. This gives exactly the crossed
+calculation for the projected systems. These assertions concern the
+mixed coefficients, even when smaller-support terms fail. Form the
+additional obstruction by lifting the projected cochain and the
+projected witnesses one step and applying the residual obstruction
+projection of Lemma~\ref{jet:cone}. Extend that projection linearly
+on arbitrary errors. When the retained equations hold this is the
+true obstruction. Terms from lower errors have strictly smaller
+support than their grade and cannot contribute to the highest
+mixed term.
+
+The earlier projected data on a fixed $n$-tuple have been chosen
+before the last prime, by compatibility of the splittings. The same
+is true of the opposite $F$ systems through that degree. The
+calculation of \eqref{wholejet:cup} now takes place on $F$ with
+these earlier projected data. Each of the $n$ inertia commutations
+multiplies by its variable on this module, since $h$ acts trivially
+there. Both factors of the outer commutator act trivially, so the
+increment on a tester $y$ is
+\[
+ -\beta\bigl(\theta(h),y(h')\bigr)
+       +(-1)^n\beta\bigl(\theta(h'),y(h)\bigr)
+\]
+up to a common nonzero scalar, where $\beta$ is the symmetric form
+on $F$. As before the corrected primitive has no change on
+unmatched tuples. This is the asserted range.
+\end{proof}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{wholejet:lift}]
+Apply Lemma~\ref{jet:range} to the last display. The remaining tests
+are equivariant $L\theta$ with $L^\dagger=(-1)^{n+2}L$ in the
+corresponding grade. At the mixing place we can require the tests to
+be ordinary for this additional layer. Under the local hypothesis of
+the theorem, adding a last-layer Kummer does not alter the local
+point in the three-primary completion. Indeed its image in the
+longer tower is the Kummer of a positive power of $\lambda$ times
+the point, hence zero. Changing a comparing cochain there by an
+invariant is permitted in Lemma~\ref{wholejet:comparison}.
+Lemma~\ref{jet:exceptional} therefore leaves only the scalar or the
+integral skew rotation difference according to parity. In particular
+a symmetric exchange at odd $n$ is among the movable tests for this
+\emph{extra} step. For an actual lower solution the remaining
+evaluations vanish by Lemma~\ref{jet:alternating}, since the factor
+$\lambda^n$ has the same adjoint parity as $L$.
+
+Use Lemma~\ref{jet:count} at degree $n+1$ with the retained functions
+of degree at most $n$. Their common zero set contains the reference
+relaxed solution. The preceding lemma gives independent diagonal
+increments on the tested top coordinates. This yields a twist with
+the retained equations and the further projected step, using the
+same comparisons. Lemma~\ref{wholejet:comparison} removes all the
+remaining errors. Retain the resulting full $P$ solution and its
+witnesses. The additional projected step need not be retained in
+the next induction. This completes the induction on $n$.
+
+All old split scalar choices are realized by the three local twisting
+isomorphisms. Use the chosen isomorphism on the entire diagram of
+isogenies and both grades at once. Its ambiguity acts trivially on the
+residual modules since $\sigma-1$ is an associate of $\lambda$.
+Thus the first comparing cochain stays zero and the same transport
+works for both fixed-factor generators.
+\end{proof}
+
+\begin{corollary}\label{wholejet:pointed}
+Assume $3^a$ kills the three-parts of $\Sha(A_i)$ in both grades of
+the resulting twist, and take $h\ge d+2a$ with $d\ge2$. There is a
+point $Y_*\in A_1(k)$ with a division $\wt Y\in A_0(\ol k)$ satisfying
+$\lambda\wt Y=Y_*$, $\partial\wt Y=\theta$. At the constrained places
+\[
+               \wt Y-rp_v\in\lambda^{d-1}A_{d-1}(k_v).
+\]
+At $\Gamma$ the difference belongs to $rP_0(k_v)$ on the three-part.
+The same constrained precision is inherited under the integral
+rotation difference.
+\end{corollary}
+
+\begin{proof}
+Project the solution to $A$ and reduce to length $d$. Its image in
+$\Sha(A_{d-1})$ is zero by divisibility through $2a$ further steps,
+since $\lambda^2=-3$. Thus it is globally Kummer. Choose a global
+division point $Z$ with differential equal to the projected cocycle
+as a cochain, adjusting by a kernel element if necessary. Put
+$\wt Y=\lambda^{d-1}Z$. At a constrained place a chosen local division
+of $p_v$ projects to a division of $rp_v$. The restricted correction
+projects to zero and the comparing cochain is killed by
+$\lambda^{d-1}$. Subtraction from $Z$ after the comparison gives
+a rational local point and hence the displayed congruence.
+At $\Gamma$ take a local division point $Z_v$ on $P$ giving the
+length-$d$ cocycle, absorbing the comparing cochain into that point.
+Then
+\[
+ \wt Y-rp_v
+  =r(\lambda^{d-1}Z_v-p_v)+\lambda^{d-1}(Z-rZ_v).
+\]
+Both parentheses are rational over $k_v$ by equality of the actual
+differentials. The last summand dies on the three-part by the local
+torsion condition. This proves the claim. The rotation difference is
+integral at three and commutes with $\lambda$, giving the last
+assertion on the three-primary completions.
+\end{proof}

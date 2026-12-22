@@ -1,0 +1,1 @@
+Negative Gale charts checked: 216 at ten digits, all three evaluations each.

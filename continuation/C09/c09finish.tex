@@ -1,0 +1,72 @@
+\section{Return to the cubic}
+\begin{proof}[Proof of Theorem~\ref{wild:main}]
+By Propositions~\ref{wild:axesprop} and~\ref{wild:modelprop}
+the given surface yields the marked lattice and models with the
+same common twist convention throughout. Choose the field and the recording places as in the proof of
+Proposition~\ref{wild:dim}. Its construction uses the local profiles
+before any primes realizing the first lift are chosen.
+Proposition~\ref{wild:firstlift} then supplies the two-layer class
+on that field, and Propositions~\ref{wild:move} and~\ref{wild:dim}
+give \eqref{wild:firsttable} and the witness when needed.
+Proposition~\ref{wild:row} supplies the primary rows and the
+projected third entries with their local continuations.
+Make the list of Section~\ref{wild:endsection} before choosing
+the primes of Proposition~\ref{wild:normprop}. That proposition
+preserves the first dimensions and primary ranks and gives
+the elliptic point with the ordered local comparison.
+Theorem~\ref{wild:end} now applies to the resulting common scalar.
+This proves the Kummer assertion.
+
+Take \(j(L_0)\) as geometric origin on the Albanese torsor.
+Its cocycle is \(j(gL_0)-j(L_0)\), the image of \(\eta\) by the
+marked line identification, for every twist since the branch lines
+are fixed by the deck action. The Kummer assertion makes that image
+zero in \(H^1(k,J_T)\). A rational origin identifies the torsor
+with \(J_T\). The self-intersection of \(j^*\Theta\)
+is a zero-cycle over \(k\) of degree \(\Theta^5/3!=20\).
+It contains a closed point of degree prime to three.
+The corresponding line on the cyclic threefold gives a point
+of \(X\) over that residue field by intersecting with the branch
+hyperplane, or by taking a point of the line if contained in it.
+The total degree over \(\Q\) is prime to three. Closed-point
+descent proves the assertion.
+\end{proof}
+
+\paragraph{Provenance of the external inputs.}
+The project labels here refer to the cubic-solubility manuscript
+at revision 8983a79. The Hesse form is
+\texttt{negative:form}. The geometric construction develops
+the additive sign version of the two neighbor constructions in
+\texttt{negativeinterface.tex} and \texttt{negativerank.tex},
+with the rational branch variant of \texttt{negativeold:surface}.
+The character calculation follows \texttt{negativeconstant:character}
+through the determination up to a constant and uses the collision
+at seven for that constant.
+For the Albanese embedding, polarization and minimal class see
+Clemens--Griffiths, \emph{The intermediate Jacobian of the cubic
+threefold}, (0.7)--(0.10), and Beauville, arXiv:1304.5588,
+p.~3. For the incidence and tangent results of
+Section~\ref{wild:actualaxes} see Roulleau, arXiv:0804.1861
+and arXiv:1001.4855, at the theorem numbers given there.
+The closed-point descent invoked here is Alexeev--Schreieder,
+arXiv:2609.15930v3, Theorem 1.2.
+The Fano input uses \texttt{fano:point} and the all-surfaces
+version of \texttt{fano:residual} in \texttt{mastergeo.tex}.
+There, line differences define a map from the primitive Picard
+lattice modulo three times its dual to the first kernel.
+It is an isomorphism in the full line group by irreducibility
+of the five-dimensional module. Over the connected family of
+smooth cubic forms with nonzero twist parameter it is a morphism
+of finite local systems, since all labelled line differences
+are torsion sections. Its rank is constant, giving the same
+identification on the present smaller line group.
+The prime input is the trace-zero case of
+\texttt{normprimes:product}. A separate supplement,
+\emph{A supplement on two primes on a cubic norm plane},
+gives the argument with a direct sum over multipliers in
+the last second moment. The split-column and fixed scalar
+arguments follow the constructions of \texttt{basejoint:columns}
+through \texttt{basejoint:edges} and \texttt{frozen:split}.
+The reduction of a more general cubic surface to the displayed
+Hesse equation, the analytic proof of the prime assertion and the
+three-primary finiteness hypothesis lie outside this argument.

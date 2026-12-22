@@ -1,0 +1,467 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\F}{\mathbf F}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\allowdisplaybreaks
+\emergencystretch=2em
+\begin{document}
+\begin{center}
+{\Large\bfseries Dyadic parity for anticyclotomic cubic characters}\\[5pt]
+22 December 2026
+\end{center}
+\begin{abstract}
+For an elliptic curve over a totally real field we compare the
+two-adic Selmer dimensions of a cubic anticyclotomic character
+and certain twists by characters of two-power order.
+The order-three symmetry identifies the two theta extensions
+on a common residual module. The comparison requires no
+reduction assumption at two and no finiteness hypothesis on
+a Tate--Shafarevich group. Together with the split-place
+nonvanishing argument in [A], it includes the prime two in
+the simultaneous exceptional-set bounds for the additive
+Hesse criterion.
+\end{abstract}
+
+\section{The comparison}
+
+Write $G_L$ for the absolute Galois group of a field $L$.
+For an elliptic curve $C$ write $V_2(C)$ for its rational
+two-adic Tate module. All characters below are continuous.
+The dimension of a Bloch--Kato Selmer group is taken over
+a finite extension of $\Q_2$ containing the character values.
+
+\begin{theorem}\label{compare}
+Let $B$ be a totally real number field, $H/B$ a CM
+quadratic extension, and $C/B$ an elliptic curve.
+Let $\chi$ be a character of $G_H$ of exact order three
+inverted by conjugation. Let $\xi=\chi\delta$ with
+$\delta$ a character of finite two-power order inverted
+by conjugation. Assume that
+\begin{equation}\label{local}
+    \delta|_{G_{H_w}}=1
+   \quad\text{at every nonsplit finite place of } B.
+\end{equation}
+Then
+\begin{equation}\label{par}
+     h(\chi)\equiv h(\xi)\pmod2,\qquad
+     h(\theta)=\dim H^1_f(H,V_2(C)\otimes\theta).
+\end{equation}
+\end{theorem}
+
+The condition \eqref{local} holds for the characters in the
+ring class argument when the varying place splits in $H/B$,
+as explained in \S6. We prove the theorem in \S\S2--5.
+
+\section{The two integral twists}
+
+For either $\theta=\chi,\xi$ let $3\cdot 2^n$ be its exact order, and write
+\[
+  E=\mathbf Q(\zeta),\quad \zeta=\zeta_{3\cdot2^n},\quad
+  F=E^+,\quad R=\mathcal O_F,\quad D=\mathcal O_E.
+\]
+Use compatible identifications of the fixed cube roots of unity
+in the two coefficient fields. Denote cyclotomic conjugation
+by a bar. At two the completion of $E$ is the compositum of
+the totally ramified two-power cyclotomic field and the unramified
+quadratic field. The decomposition group is the entire Galois
+group and conjugation induces the nonidentity residue automorphism.
+Hence $F$ has a unique dyadic place, totally ramified with
+residue field $\mathbf F_2$, and $E/F$ is unramified quadratic
+there. Put
+\[
+  \pi=2\ \ (n=0),\qquad
+  \pi=1+\zeta+\zeta^{-1}\ \ (n\ge1).
+\]
+This generates the prime of $R$ over two. Indeed in the second
+case $\pi=\zeta^{-1}(1-\zeta^3)/(1-\zeta)$, with denominator
+a unit and numerator of absolute norm four in $E$ by the cyclotomic
+polynomials. Thus $|N_{F/\mathbf Q}\pi|=2$. In particular $2/\pi\in
+R$.
+
+Fix a complex conjugation $c\in G_B$ at a real place. Let $D(\theta)$
+be the free integral lattice $D$ with $G_H$ acting by multiplication
+by $\theta$ and $c$ by the bar. This defines a finite-image
+$G_B$ action. Set
+\[
+                           A_\theta=C\otimes_{\mathbf Z}D(\theta).
+\]
+Concretely take the product of copies of $C$ in a $\mathbf
+Z$-basis and descend using the indicated integral matrices.
+Multiplication by elements of $R$ on the lattice gives endomorphisms
+over $B$. Multiplication by the fixed primitive cube root $\omega$
+gives an automorphism $j$ of order three over $H$, conjugated
+to its inverse by $c$.
+
+On extending coefficients from $F_\pi$ to the dyadic completion
+of $E$, the rational Tate module over $F_\pi$ identifies with
+$V_2(C)\otimes\operatorname{Ind}_H^B\theta$. Indeed the two
+embeddings of $E/F$ give the two inverse characters, exchanged
+by $c$. By Shapiro with finite local conditions and the Bloch--Kato
+description for abelian varieties, $h(\theta)$ is the $R_\pi$-corank
+of the two-primary Selmer group of $A_\theta/B$. This also
+follows by taking idempotents in the usual descent sequence
+over a common finite splitting field in characteristic zero.
+The integral action gives canonical identifications
+\begin{equation}
+    M=C[2]\otimes_{\mathbf F_2}\mathbf F_4
+          \ \xrightarrow{\ \sim\ }\ A_\theta[\pi],
+      \qquad P\otimes[a]\longmapsto P\otimes (2/\pi)a ,           \label{residue}
+\end{equation}
+where $[a]$ denotes the residue in $D/\pi D$. Indeed the kernel
+of multiplication by $\pi$ on $D/2D$ is $(2/\pi)D/2D$, and
+$A_\theta[\pi]\subset A_\theta[2]$. The action on $\mathbf
+F_4$ is multiplication by the reduction of $\chi$ on $G_H$
+and Frobenius on $c$, independent of $\theta$. In these identifications
+$j$ is the same scalar $\omega$ in the two constructions.
+
+\section{Integral symmetric forms and corank}
+
+Choose a totally positive $s\in F$ in the inverse different
+of $F/\mathbf Q$ generating it locally at two. Such an element
+exists by approximation, for example by choosing a nonzero
+residue in the fractional ideal modulo $\pi$ times that ideal
+and adding a sufficiently large totally positive rational integer
+in the latter. For $i\ge0$ use the symmetric integral form
+\[
+              b_i(a,b)=\operatorname{Tr}_{E/\mathbf Q}
+                                  (s\pi^i a\bar b)\qquad(a,b\in D).
+\]
+It is invariant under the descent action and under $j$. The
+form $b_0$ is perfect at two since the relative extension is
+unramified there and $s$ generates the inverse different of
+$F$ there. Let $\lambda_i:A_\theta\to A_\theta^\vee$ be the
+associated symmetric isogenies, using the principal polarization
+of $C$ on each coordinate over the splitting field. Thus $\lambda_i=\lambda_0\pi^i$
+and $\lambda_0$ has odd degree.
+
+We record why every $\lambda_i$ comes from a symmetric line
+bundle \emph{over $B$}. On the split power of $C$, a row $u$
+gives a sum map $m_u$ to $C$. Send the integral matrix $u^{\mathsf
+t}u$ to the class of $m_u^*\mathcal O_C(0)$. This extends additively
+to all integral symmetric matrices, functorially for integral
+changes of coordinates. In detail the theorem of the cube gives
+biadditivity of the cross-effect of the displayed rule on rows.
+Symmetry and the square formula give the diagonal coefficient
+$u_a^2$ and cross coefficients $u_a u_b$ in the basis of diagonal
+matrices and symmetric off-diagonal pairs. This proves independence
+of the presentation by rank-one matrices. The associated homomorphism
+is the given matrix under the product polarization. An invariant
+matrix therefore gives an invariant line bundle class. Rigidify
+at zero. Isomorphisms between representatives respecting the
+rigidification are unique, so the descent isomorphisms satisfy
+the cocycle identity. This gives the required symmetric bundle
+$\mathcal L_i$, also preserved by $j$.
+
+By [PS, Theorem~5], the Cassels--Tate pairing using $\lambda_i$
+is alternating for every $i$. The obstruction there vanishes
+by the actual line bundle. The theorem applies to the Néron--Severi
+class, with no need for $\lambda_i$ to be a principal polarization.
+Write $G$ for the two-primary Tate--Shafarevich group modulo
+its maximal divisible subgroup. It is finite by the usual Selmer
+descent and has a perfect pairing via $\lambda_0$ since this
+is an odd-degree isogeny. Multiplication by $\pi$ is self-adjoint.
+Each
+\[
+            \frac{G[\pi^a]}
+              {G[\pi^{a-1}]+\pi G[\pi^{a+1}]}\quad (a\ge1)
+\]
+has a perfect alternating pairing given by $(x,y)\mapsto \langle
+x,\pi^{a-1}y\rangle_{\lambda_0}$. Indeed the annihilator of
+$G[\pi^a]$ in $G$ is $\pi^a G$, so the condition on $y$ in
+that radical is $\pi^{a-1}y=\pi^a z$ for some $z\in G$. Then
+$y-\pi z\in G[\pi^{a-1}]$ and $\pi^{a+1}z=0$, as claimed. Its
+values are killed by two since $2/\pi$ is integral. The quotient
+dimension is the multiplicity of the length-$a$ elementary
+divisor and is even. Hence $\dim_{\mathbf F_2}G[\pi]$ is even.
+This step needs alternation for the powers as well as for $\lambda_0$.
+
+The divisible part has $\pi$-torsion dimension equal to its
+$R_\pi$-corank, and taking $\pi$-torsion is exact on quotienting
+by it because it is $\pi$-divisible. The Mordell--Weil contribution
+to $A_\theta(B)/\pi A_\theta(B)$ is its $R$-rank plus $\dim_{\mathbf
+F_2}A_\theta(B)[\pi]$, by the structure theorem over $R_\pi$.
+Consequently
+\begin{equation}
+        h(\theta)\equiv\dim_{\mathbf F_2}\operatorname{Sel}_{\pi}(A_\theta/B)
+                        -\dim_{\mathbf F_2}M^{G_B}\pmod2 .           \label{torsion}
+\end{equation}
+In particular any rational residual torsion contributes the same term on the two sides.
+
+\section{A single quadratic structure for the two descents}
+
+Use the theta group of $\mathcal L_1$ restricted to $M=A_\theta[\pi]\subset
+A_\theta[\lambda_1]$. It gives a central extension by $\mathbf
+G_m$. We use [PR, \S4.1, Proposition~4.5, Corollary~4.6 and
+Propositions~4.8 and~4.10]. In particular the commutator is
+the Weil pairing of the symmetric isogeny. Its connecting map
+on $H^1(M)$ gives a Brauer-valued quadratic form, whose polar
+form is cup product with this pairing up to sign. At each place
+$v$, the $\pi$-Kummer image
+\[
+           W_{\theta,v}\subset H^1(B_v,M)
+\]
+is its own orthogonal complement and the quadratic form vanishes
+there. Indeed $M$ is the full two-primary subgroup of $A_\theta[\lambda_1]$,
+orthogonal to the odd part. In the Kummer diagram the target
+map from the $\pi$ descent to the $\lambda_1$ descent is $\lambda_0$,
+invertible up to an odd integer. Thus $W_{\theta,v}$ is exactly
+the two-primary part of the latter Kummer image.
+
+\paragraph{The commutator.} On \eqref{residue} it is the product
+of the usual mod-two Weil form on $C[2]$ and the unique nonzero
+alternating form on $\mathbf F_4$ viewed as a two-dimensional
+$\mathbf F_2$-space. For the calculation pull back the line
+bundle by $C^2\to A_\theta$ with columns $(2/\pi)a,(2/\pi)b$
+over the splitting field. Its matrix is twice an integral symmetric
+matrix with half off-diagonal entry
+\[
+              \operatorname{Tr}_{E/\mathbf Q}((2/\pi)s a\bar b).
+\]
+The commutator on the two coordinate copies of $C[2]$ is the
+ordinary Weil pairing to this exponent. Indeed one may compute
+it on the pullback, since translations by the two points preserve
+the original bundle and their lifts pull back with the same
+commutator. Decompose the half-matrix into a sum of integral
+multiples of matrices $u^{\mathsf t}u$. Each doubled summand
+uses the pullback under $m_u$ of $\mathcal O_C(2[0])$, whose
+commutator on $C[2]$ is $e_2$. Tensor products multiply commutators.
+This gives exactly the stated exponent. Modulo two the displayed
+trace form factors through $D/\pi D$, with radical zero by
+perfectness of $b_0$ at two. Its diagonal is zero because $\operatorname{Tr}_{E/F}(a\bar
+a)=2a\bar a$ and $s$ is in the inverse different of $F$. The
+asserted uniqueness now follows since the residual field for
+the forms is $\mathbf F_2$.
+
+\paragraph{The extension.} Over an algebraic closure the two
+restricted central extensions are isomorphic over $M$ and identically
+on the center, because their commutators coincide. Their difference
+is an abelian extension of the constant finite group by a divisible
+group, hence splits. The set of such isomorphisms is a torsor
+under $\operatorname{Hom}(M,\mu_2)$. The order-three symmetry
+$j$ acts on each theta group by functoriality, since the corresponding
+line bundle is invariant. Scalar changes of a bundle isomorphism
+act trivially on the theta group. The two order-three actions
+therefore give an action on the isomorphism torsor. There is
+exactly one fixed isomorphism, by averaging and the absence
+of nonzero $j$-invariants in $\operatorname{Hom}(M,\mu_2)$.
+Every element of $G_B$ normalizes the simultaneous order-three
+action, carrying $j$ either to $j$ or to $j^{-1}$ on both sides.
+Uniqueness proves that the fixed isomorphism is Galois equivariant.
+Thus the quadratic forms coincide over $B$ and all its completions.
+
+\paragraph{The values.} The quadratic form has values in the
+two-torsion of the Brauer group. In fact on $M$ there is a
+Galois-invariant quadratic refinement of the commutator, the
+determinant of a two-by-two tensor matrix in bases of $C[2]$
+and $\mathbf F_4$. It is independent of bases since every invertible
+matrix over $\mathbf F_2$ has determinant one. Its polar form
+is exactly the tensor product above. For any cocycle $z$ the
+differential of $g\mapsto\det z(g)$ is the self-cup of $z$
+via the commutator. Hence that self-cup vanishes in cohomology.
+Polarizing the connecting map on $(z,z)$ now shows its double
+is zero.
+
+Consequently the local invariant maps give one system of $\mathbf
+F_2$-valued quadratic forms, unramified outside a finite set
+since at good odd places off the ramification the local Kummer
+images are the unramified subspaces. The sum of their evaluations
+on a global class is zero by Brauer reciprocity. Thus the two
+sets of local conditions are Lagrangians for a common global
+metabolic structure.
+
+\section{The local dimensions and parity}
+
+The parity formula is
+\begin{equation}
+ \dim\operatorname{Sel}_{\pi}(A_\chi/B)
+       -\dim\operatorname{Sel}_{\pi}(A_\xi/B)
+ \equiv\sum_v\dim_{\mathbf F_2}
+       W_{\chi,v}/(W_{\chi,v}\cap W_{\xi,v})\pmod2 .                 \label{kmr}
+\end{equation}
+Here $\pi$ in each Selmer symbol is its own uniformizer from
+\S2. To avoid any restriction on the residual dimension, use
+the proof of [KMR, Theorem~3.9 and Corollary~2.5] directly.
+In the orthogonal sum of local spaces at a finite set containing
+all exceptions, infinity and the dyadic places, take the two
+products of the $W$'s and the local image of global classes
+unramified elsewhere. This third subspace is its own orthogonal
+complement by Poitou--Tate and is quadratic-isotropic by reciprocity.
+In a split quadratic space the three pairwise intersection
+codimensions of three Lagrangians sum to zero modulo two. The
+two Selmer dimensions are the two intersection dimensions with
+the third space, plus the common dimension of the strict kernel.
+This proves \eqref{kmr}.
+
+At a split place $j$ is defined over $B_v$. The two local images
+and their intersection are therefore stable under this common
+scalar. Since $j^2+j+1=0$ on $M$, the quotient is an $\mathbf
+F_4$-space and has even $\mathbf F_2$-dimension.
+
+At a nonsplit finite place the two images actually coincide.
+Write $D_0=\mathbf Z[\omega]$ and use $D,R,\pi$ for $\xi$.
+Let $s_v\in G_{B_v}$ induce the nontrivial automorphism of
+$H_w/B_v$, and set
+\[
+             d_v=\delta(s_v c^{-1}),\qquad
+                 u=\omega+d_v\bar\omega .
+\]
+The expression $s_v c^{-1}$ belongs to $G_H$ after fixing a
+prolongation. The element $u$ satisfies $u=d_v\bar u$ and is
+one modulo $\pi$ since $d_v$ has two-power order. Multiplication
+by $u$ gives an injection
+\[
+     D_0(\chi)\otimes_{\mathbf Z}R\longrightarrow D(\xi)
+\]
+of local Galois lattices. It is equivariant over $H_w$ by \eqref{local},
+and for $s_v$ by precisely the identity on $u$. It has odd
+index. Indeed $D_0\otimes R\to D$ is an isomorphism at two
+by unramified quadratic base change and $u$ is a unit there.
+Hence the corresponding local isogeny $A_\chi\otimes R\to A_\xi$
+has odd degree and is an isomorphism on the $\pi$ kernels and
+Kummer images. It induces the identity in \eqref{residue}.
+
+Finally, the $\pi$-Kummer image of $A_\chi\otimes R$ is the
+ordinary two-Kummer image of $A_\chi$ under that identification.
+The tensor product here uses the constant integral lattice
+$R$, so its local points modulo $\pi$ are generated by $P\otimes1$
+for $P\in A_\chi(B_v)$ since $R/\pi=\mathbf F_2$. If $2Q=P$,
+a $\pi$-division is $Q\otimes(2/\pi)$, giving the same residual
+cocycle by \eqref{residue}. This proves the equality of images
+without an assumption about the reduction of $C$.
+
+At a real place the action on the $\mathbf F_4$ factor of $M$
+is multiplication by a nonzero cube root times Frobenius. This
+is a nonidentity involution, so the factor is a free module
+for the order-two group over $\mathbf F_2$. Tensoring with
+$C[2]$ with diagonal action is still free. Thus the local $H^1$
+is zero. Every summand in \eqref{kmr} is now even. Combining
+with \eqref{torsion} proves \eqref{par}.\hfill\(\square\)
+
+\section{Application at a split dyadic place}
+
+Use [A] for \texttt{C24/allodd.tex} and [O] for
+\texttt{C24/ordinary.tex}, with their definitions of the
+elliptic curves, fields and counting classes. Write
+$R_2(C/L)$ for the $\Z_2$-corank of the two-primary
+Selmer group over $L$ and $w(C/L)$ for the global root number.
+
+\begin{corollary}\label{pure}
+Let $B$ be totally real with solvable normal closure,
+$H=B(\zeta_3)$, $C/\Q$ a non-CM elliptic curve, and
+$M=B(\sqrt[3]x)$ for a noncube $x\in B^\times$.
+If a place $v_0\mid 2$ of $B$ splits in $H/B$, then
+\[
+ (-1)^{R_2(C/M)-R_2(C/B)}=\frac{w(C/M)}{w(C/B)} .
+\]
+\end{corollary}
+
+\begin{proof}
+Let $\chi$ be a faithful cubic character of $MH/H$.
+By the permutation identity
+$\Q_2[\operatorname{Hom}_B(M,\overline B)]\simeq
+\mathbf 1\oplus\operatorname{Ind}_H^B\chi$ after extending
+coefficients, the difference of the coranks is $h(\chi)$.
+Likewise the ratio of root numbers is the Rankin--Selberg
+sign $w(\chi)$ for the base change of $C$ twisted by $\chi$.
+The required Hilbert modular form is cuspidal and non-CM as
+in [O, \S1.2].
+
+Use the ring class quotient $\mathcal G$ of [A, \S1] with
+varying place $v_0$. Away from $v_0$ take a fixed conductor
+sufficiently divisible for $\chi$, enlarged as needed in
+the nonvanishing argument. For any finite character $\xi$
+agreeing with $\chi$ on the torsion of $\mathcal G$, the ratio
+$\delta=\xi/\chi$ factors through a free $\Z_2$-module.
+At every nonsplit finite place the torus modulo base scalars
+is compact and the fixed conductor makes its image finite.
+Hence $\delta$ is locally trivial there. Theorem~\ref{compare}
+applies, and $w(\xi)=w(\chi)$ since the characters at split
+places occur in reciprocal pairs.
+
+We spell out the prime restrictions in the two nonvanishing
+steps of [A]. For odd sign use [Gr, \S\S1.2--1.5.1] through
+(1.5.1.4) with the single split varying place.
+Condition (1.1.3.1) holds there and the local Eichler
+level is the conductor exponent. The argument uses neither a
+change of weight nor an ordinary Iwasawa comparison.
+The nonzero character component of the CM point is given by
+[AN, \S\S2.4.1, 4.2.1, Theorem~4.3.1 and Corollary~4.3.2].
+The Euler system [Eu, \S\S3.1--3.2] gives dimension one
+and finite corresponding Tate--Shafarevich component. The
+excluded CM case is impossible by open image. These steps
+impose no oddness assumption on the varying prime. Thus some
+$\xi$ of the prescribed torsion restriction has $h(\xi)=1$.
+
+For even sign, the compact torus projection and independent
+norm fibers of [A, \S2] use [CV, \S\S2.1.1, 2.2.2--3,
+Corollary~2.10]. These inputs permit the empty set of reduction
+primes for a totally definite quaternion algebra and a split
+quaternion algebra at $v_0$ above two. Finite Fourier inversion
+is in characteristic zero. This gives a character $\xi$ of
+the prescribed torsion restriction with nonzero central
+$L$-value. Apply [LR, Theorem~A] to obtain $h(\xi)=0$.
+Indeed (A1) is automatic. For (A2)--(A3) take complex conjugation
+in a $\Q_2$-basis in which it is diagonal with entries $1,-1$.
+By open image we may multiply by an element of $G_H$
+arbitrarily close to the identity acting by
+$\operatorname{diag}(1,u)$ with $u^2\ne1$. No integral
+eigenbasis is needed.
+
+In both cases \eqref{par} gives $(-1)^{h(\chi)}=w(\chi)$.
+\end{proof}
+
+\begin{corollary}\label{all}
+Under the field choices and geometric and counting inputs of
+[A, Theorem~1], its simultaneous exceptional-set bounds hold
+for \emph{all primes} on both curves.
+\end{corollary}
+
+\begin{proof}
+Include two among the listed inert primes in [A, \S3].
+The field $K$ there has an unramified even-degree completion
+at two, hence one containing $\zeta_3$. Every completion of
+its extension $R$ above this choice contains $\zeta_3$ as
+well. Thus Corollary~\ref{pure} applies to both pure cubic
+increases in the $C_a$ row, with $B=K,R$. The $C_b$ row
+already includes the prime two in [A]. The two arguments use
+the same fields at all primes, so the simultaneous bounds
+follow from [O, \S\S2--3] with unchanged degrees and
+discriminant exponents.
+\end{proof}
+
+In particular, if a surface in the stated additive Hesse
+criterion is everywhere locally soluble without a rational
+point, the lower bounds for the number of fields up to
+absolute discriminant $Z$, summed over the two curves, are
+\[
+     \gg Z^{1/3}/(\log Z)^2\quad\text{in class I},\qquad
+     \gg Z^{1/9}/(\log Z)^2\quad\text{in class III},
+\]
+where on each counted pair the Tate--Shafarevich corank is
+odd at \emph{every} prime simultaneously. This leaves the
+actual rank question open.
+
+\section*{References}
+
+Use [AN], [CV], [Gr] and [LR] as in [A] and [O].
+\begin{itemize}
+\item[Eu] J.~Nekov\'a\v r, \emph{The Euler system method
+for CM points on Shimura curves},
+\newline\texttt{webusers.imj-prg.fr/\string~jan.nekovar/pu/euler.pdf}.
+\item[KMR] Z.~Klagsbrun, B.~Mazur and K.~Rubin,
+\emph{Disparity in Selmer ranks of quadratic twists of
+elliptic curves}, Ann. of Math. 178 (2013), 287--320.
+\item[PR] B.~Poonen and E.~Rains, \emph{Random maximal
+isotropic subspaces and Selmer groups}, arXiv:1009.0287v2.
+\item[PS] B.~Poonen and M.~Stoll, \emph{The Cassels--Tate
+pairing on polarized abelian varieties}, Ann. of Math. 150
+(1999), 1109--1149, Theorem~5 (pp.~1120--1121).
+\end{itemize}
+\end{document}

@@ -1,0 +1,5 @@
+Equal-index signed degree examples: 120
+Complements to both elliptics and reduced surface bounds: pass
+Four prescribed odd support tests, both slopes: pass
+Rank-four completions with fixed first functional: 648
+Exterior-square equality, exhaustive 3x3 case: 2 solutions

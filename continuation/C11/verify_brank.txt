@@ -1,0 +1,6 @@
+Branch profiles and search bounds 2978 448 (8, 8, 6, 4)
+all nonzero test spaces 1931 vectors 66
+reducible spans 207 discriminant trials 539 rank-two 1185
+odd degree histogram [(11, 58), (12, 23), (14, 3), (17, 12), (18, 63), (20, 30), (24, 6), (26, 38), (30, 4), (32, 77), (36, 29), (38, 26), (40, 44), (42, 2), (44, 3), (48, 16), (50, 13), (54, 26), (56, 18), (57, 4), (58, 6), (60, 22), (61, 4), (62, 12)]
+left after e=1 forces h positive 940 vectors 44 k [(6, 4), (7, 9), (8, 14), (9, 32), (10, 47), (11, 46), (12, 77), (13, 113), (14, 100), (15, 149), (16, 197), (17, 152)]
+all checks passed

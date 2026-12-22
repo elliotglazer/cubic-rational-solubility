@@ -1,0 +1,2 @@
+degree 4 minor 4 norm gcd 2048383
+degree 8 minor 6 norm gcd 1

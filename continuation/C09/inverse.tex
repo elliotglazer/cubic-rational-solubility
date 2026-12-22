@@ -1,0 +1,712 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,amssymb}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\F}{\mathbf F}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\corank}{\operatorname{corank}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\allowdisplaybreaks
+\emergencystretch=2em
+\begin{document}
+\begin{center}
+{\bfseries Two rational elliptic curves suffice in the parity criterion}\\[4pt]
+22 December 2026
+\end{center}
+
+Use the notation and sources A, V, D, E, R of
+\emph{A parity criterion using elliptic curves over the rationals}
+(S, \texttt{578be73e6483}). This refinement uses two
+auxiliary elliptic conditions on the same moving scalar.
+The final section gives a second option on the field degrees.
+
+\begin{theorem}
+Let \(X/\Q\) be everywhere locally soluble and smooth, in the
+additive Hesse family of A1.2. A rational point follows if the
+ordinary rank parity conjecture holds for elliptic curves
+defined over \(\Q\) with a rational point of order three,
+after base change to fields \(M\) with
+\[
+              v_3([M:\Q])=1,\qquad v_2([M:\Q])\le1.
+\]
+It suffices to use fields disjoint from the line and sign
+field of \(X\). For each \(X\) only two rational elliptic
+curves enter, both fixed before the terminal prime choices.
+They are
+\[
+ E_a:\ v^2=u^3+(c-3u)^2,\quad
+ c=\frac{4(1-a/3)^3}{(1+a/3)^3-(1-a/3)^3},
+ \qquad E(1/b):\ Y(Y+1/b)=X_0^3 ,
+\]
+with \(a\) the Hesse parameter and \(b\in\Q^\times\)
+chosen below.
+\end{theorem}
+
+\section{One comparison for each elliptic factor}
+
+The elementary cases are already settled in A.
+Use the construction for the remaining parameters with
+\(E(U):Y(Y+U)=X_0^3\) and
+\[
+        U_0=T,\qquad U_1=T/D,\qquad D=2a(a^2+27).
+\]
+As in R put \(R=\corank_{\Z_3}\Sel_{3^\infty}\)
+and \(q=\corank_{\Z_3}\Sha[3^\infty]\), with the curve
+and field specified as arguments. For the mixed cases
+A11.2 and V we will impose, for \(i=0,1\),
+\begin{equation}\label{inv:goal}
+                         R(E(b/U_i)/k)=0 .
+\end{equation}
+For the remaining cases A11.3--5 only \(i=1\) is required.
+Use D so the latter alternatives cover every case at
+\(v_3(a)=1\) needing a construction.
+
+Here is why these conditions suffice. The parity assumption
+in the theorem gives even \(q\) on the two rational curves
+over the stated fields by the three-parity theorem cited
+in R. It also gives even \(q\) over \(k\) by the disjoint
+cyclic cubic argument of S1. For the second rational curve
+take \(X_i=bU_i\). The three factors in S(2) now give
+\begin{equation}\label{shift:res}
+ \Res_{k(\sqrt[3]{X_i})/k} E(1/b)
+       \ \sim_k\ E(1/b)\times E(U_i)\times E(b/U_i).
+\end{equation}
+Indeed the third original parameter \(1/(b^2 U_i)\) differs
+from \(b/U_i\) by a cube. The terminal fresh primes ensure
+the noncubeness and disjointness of these radicals and of
+\(T/D\), as in S1. The corank difference on the left over
+the base is even. Hence \eqref{inv:goal} implies that
+\(q(E(U_i)/k)\) is even for each required \(i\).
+By R it is at most one. For \(i=0\) this uses the point
+of infinite order in R2 as well as the Selmer rank two.
+For \(i=1\) the Selmer rank is one. Evenness thus forces
+the needed ranks. The same comparison for \(E_a\) over
+\(k(\sqrt[3]{T/D})\) and \(k\) gives an increase of one in
+Mordell--Weil rank as in S1. R now proves rational solubility.
+
+We prove \eqref{inv:goal} by the construction of S,
+replacing \(E_b\) there with \(E(b/U_i)\) for the
+indicated values of \(i\). The new torsion rows on the
+recording set are
+\[
+                        \beta-\tau+i d,
+             \qquad \beta=\epsilon\kappa(b).
+\]
+We keep \(A,B,B'\) as in S2, with \(B'=B+\langle\beta\rangle\)
+whether one or two conditions are imposed.
+The local odd dimensions of the auxiliary elliptics are
+denoted by \(k'_i\), their odd and additive spaces by
+\(K'_i,D'_i\). The required indices and intersections are
+\begin{equation}\label{inv:targets}
+ k'_i-h=1,\qquad
+ B'\cap K'_i=\langle\beta-\tau+i d\rangle,\qquad
+ A\cap D'_i=0 .
+\end{equation}
+
+\section{Local choices for two simultaneous inverse parameters}
+\label{sec:inversemixed}
+
+Here \(n=v_3(a)\ne1\). The case \(n=2\) uses V.
+Otherwise in this section use the A11.2 profiles with the
+odd working degree of D2. Start with the original copy
+counts, allowing bounded corrections to the excess of
+the \(\pi^2\) over the \(\pi\) copies of degree 27.
+The table gives the rational local cube class to impose
+on \(b\) at three. We first make \(k'_0=k'_1\).
+\[
+\begin{array}{c|c}
+ \text{case}& b\ \text{at three}\\ \hline
+ n<0&3\\
+ n\ge4,\ n\equiv1\pmod3&2D\\
+ n\ge2,\ n\equiv2\pmod3&2/D\\
+ n\ge6,\ 3\mid n,\ d_3\ne0&3D^2\\
+ n\ge6,\ 3\mid n,\ d_3=0&1
+\end{array}
+\]
+At every sign-split place both dimensions agree by duality.
+At places with \(d=0\) they agree by cube scaling.
+For the remaining wild places the checks are as follows.
+
+\begin{itemize}
+\item At \(n<0\), \(D\) has valuation divisible by three,
+as do the given rational copies of \(T\). Both auxiliary
+parameters have valuation one modulo three. The count in V5
+depends only on the valuation residue when it is nonzero.
+
+\item At \(n\equiv1\pmod3,\ n\ge4\), the negative rational
+copy has \(T\sim1/D\). Then \(b/T\sim2D^2\) has valuation
+two modulo three and \(bD/T\sim2\). Both have odd dimension
+one. At \(n\equiv2\pmod3\) the negative rational copies have
+\(b/T\sim2\) and \(bD/T\sim2D\), again of dimension one.
+For the unit \(2\), the two elliptic factors \(Y,Y+2\) have
+valuations divisible by three on every non-branch point,
+so the reading is in the rational unit line, attained by
+torsion. The other wild copies of V8 are split or kill \(d\).
+
+\item For nonzero \(d_3\) with \(3\mid n,\ n\ge6\) use
+the cubic and the two unramified quadratic copies of A11.2.
+On the cubic the given \(T\sim D\), the class of \(3\)
+vanishes, and the new parameters are the two nontrivial
+rational units \(D,D^2\). Their dimensions are both one
+by A7. On each unramified quadratic copy \(T\) is a unit
+and both auxiliary parameters have valuation one modulo
+three.
+\end{itemize}
+
+At nonsplit tame places with \(d=0\) no adjustment for
+equality is needed. In V8 take \(b\sim1\) at every
+nonsplit ramification of \(d\). The defaults have
+\(\tau=-d\), so both auxiliary rows there are ramified
+and have dimension one. For the non-V cases use D2's
+nonsplit cubic copies killing \(d,\theta\). The exception
+is the A11.2 profile with \(d_3=0\) and a rationally
+inert tame ramification of \(d\). In the special block
+there use \emph{three} negative rational copies alongside
+the three positive ones, in addition to the nonsplit cubic
+copy. Each additional negative copy has triple
+\((1,1,1)\) by A11.2, preserving \(k_1-k_2\) and decreasing
+\(k_F-2k_1\) by one. Compensate as in D2 by two further
+units of excess of the \(\pi^2\) copies. Impose \(b\sim D\)
+over this rational completion. On positive copies the
+auxiliary rows are \(0,d\), and on negative copies
+\(-d,0\). This gives three dimensions for each auxiliary
+elliptic.
+
+The common discrepancy \(k'_0-h=k'_1-h\) is bounded
+independently of the growing counts. On the degree-27
+copies all rational scalars become cubes, so inversion
+only interchanges the first two rows of the local table
+and leaves the padding row unchanged. The excess of these
+two types is bounded. The other growing blocks are
+sign-split or unchanged. The fixed discrepancies can be
+computed before selecting the degree. Adjust the common
+index to one using sufficiently many additional inert
+rational primes as in S2.1. For each prime \(\ell\)
+choose exactly one rational nonsplit completion and a split
+completion filling the remaining even degree. The prescribed
+classes on the rational copy are
+\[
+\begin{array}{c|cc|r}
+ &T&b&\text{change of }k'_i-h\\ \hline
+ +&1&\ell&1\\
+ -&\ell&\ell&-1
+\end{array}
+\]
+On the split completion take \(T=1\). As in S2.1,
+increase \(r_2\) by one for each minus prime, preserving
+the original three indices. This is feasible by taking
+sufficiently many \(T=1\) degree-27 copies with the
+required old congruence on their number. Each new place
+has \(d=L=\theta=0\) and uses the zero mark. This also
+works in V by the universal comparison of A2. The new places
+are bounded in number and leave the growth comparisons
+unchanged. Include them before the original interpolation.
+
+Select \(b\) after that interpolation by S2.3. In
+the preliminary product take \(3^j\), where \(0\le j\le2\)
+is the prescribed valuation residue at three, and likewise
+at the distinguished inert ramification where \(b\sim D\)
+is required. The remaining unit corrections, including
+the adjustment by one extra split rational prime, work
+as in S2.3.
+At each additional split place with ramified \(\beta\)
+the original rows are unramified. Subtracting the
+appropriate multiple of \(\beta-\tau+i d\) from a
+candidate in \(B'\cap K'_i\) leaves an unramified row
+that must vanish at the new place. The spanning choice
+of Frobenius readings proves both fixed intersections
+in \eqref{inv:targets}, exactly as in S2.3.
+
+Make one extra specification on this last choice. Include
+arbitrarily many additional split degree-one places with
+\[
+     d(F_v)=1,\qquad L(F_v)=\tau(F_v)=s(F_v)=\theta(F_v)=0 .
+\]
+These can be chosen by independence and Chebotarev as in
+S2.3. Require valuation one of \(b\) at each corresponding
+rational prime. These places will give the difference
+of the two matrix conditions in Section~\ref{inv:graph}.
+
+\section{The reciprocal auxiliary curve for the zero projection}
+\label{sec:inversezero}
+
+In A11.3--5 only the second elliptic rank is required.
+Here we use just one auxiliary elliptic curve
+\[
+            E_{\rm aux}=E(bD/T),\qquad
+            \tau_{\rm aux}=\beta+d-\tau .
+\]
+We describe the changes to S2, retaining the notation \(B'=B+\langle\beta\rangle\),
+\(\beta=\epsilon\kappa(b)\). With \(K_{\rm aux},D_{\rm aux}\)
+the two sums of local first conditions as there, we require
+\[
+  \dim K_{\rm aux}-h=1,\qquad
+  B'\cap K_{\rm aux}=\langle\tau_{\rm aux}\rangle,\qquad
+  A\cap D_{\rm aux}=0 .
+\]
+The former fixed intersections in the original systems
+must likewise be unchanged.
+
+Use exactly the fields and inert-prime conventions of that
+section. For type \(-\) change the nonsplit prescription to
+\(T\sim b\sim\ell\). Then \(D\sim1\) there so the auxiliary
+parameter is a cube. This again gives
+\(\dim K_{{\rm aux},v}-\dim K_{1,v}=-1\)
+and the same increase by one in \(r_2\). Type \(+\)
+still gives \(+1\) and requires no change to \(r_2\).
+Use \(n=v_3(a)\) and let \(r\) count the fixed additive
+surface rows. Throughout these profiles \(D\) is a cube
+at three.
+
+\subsection{Valuations at least six}
+
+Take \(b\) a cube at three. Write \(c_0\) for the extra
+surface dimension at the designated nonsplit tame places
+of D2, before adjoining any further inert primes. Set
+\(i=k_1-h\), equal to zero in A11.3 and A11.5 and two
+in A11.4. The required excess of \(\pi^2\) over \(\pi\)
+among the degree-27 copies is
+\[
+                   e=3-2r-2i-c_0 .
+\]
+Indeed it supplies \(k_F-2k_1\) together with \(c_0\).
+On these copies inversion exchanges the dimensions
+\(15,14\) at the scalars \(\pi,\pi^2\), respectively.
+The \(T=1\) copies at three do not change. Consequently
+the total wild difference \(\dim K_{\rm aux}-k_1\)
+at three is \(e\). The designated nonsplit tame copies
+of D2 have \(d=0\) and \(T=1\), and we take \(b\) to be
+a local cube there. They add nothing to this difference.
+Split copies always have equal elliptic dimensions.
+
+Take \(z=1-i-e\). If \(z\ge0\), use \(z\) new inert
+primes of type \(+\). If \(z<0\), use \(-z\) of type
+\(-\). These are bounded choices before the repetitions
+and field construction. Neither type affects \(k_F-2k_1\)
+or \(k_1-k_2\), so the value of \(e\) is unchanged.
+Choose the signature padding of D2 large enough for the
+required increase of \(r_2\). The index for the auxiliary
+curve is now \(i+e+z=1\). The additional zero marks
+with \(d=\theta=0\) continue to satisfy the restricted
+interpolation and the comparison of A13.4.
+
+\subsection{Valuation one}
+
+Use the tower of D3. The following table gives the wild
+difference in the fourth column, summed over three.
+\[
+\begin{array}{c|r|c|r|c}
+ \text{profile}&k_1-h&b\text{ at three}&
+      \text{wild difference}&\text{inert primes}\\ \hline
+ \text{A11.3 or A11.5},\ r=0&0&2&1&0\\
+ \text{A11.3},\ r=1&0&1&0&+\\
+ \text{A11.4}&2&6&-1&0
+\end{array}
+\]
+Only the nonsplit wild copies need checking. Write
+\(C_2=\Q_3(\sqrt3)\), \(C=\Q_3(\zeta_9)^+\),
+\(W=C(\sqrt{-1})\) as in D3.
+
+In the first row each of the two rational copies at
+\(T=9\) changes from dimension one to two, since
+\(2/9\) has valuation one modulo three. On \(W\) the
+condition changes from \(K(1)\) of dimension three to
+\(K(2)\) of dimension two. To verify the latter, take
+\(\pi^3=3(1-\pi^2)\) as in D3. The unit grades modulo
+cubes are \(1,2,4\), each of residue dimension two.
+Nonunit cases on \(Y(Y+2)=X_0^3\) give only the last
+grade since the valuations are divisible by three and
+\(2\) itself is Teichm\"uller modulo \(\pi^3\). For two
+unit factors with \(Y+1\) a unit the derivative is
+invertible. A cube of a unit is Teichm\"uller modulo
+\(\pi^3\), so uniqueness of the lift modulo \(\pi^3\)
+makes \(Y\) Teichm\"uller there too. Indeed the lift
+of the residue in the unramified field satisfies the
+equation modulo three. If \(Y+1\) is small, then
+\(1-(Y+1)^2\) is a cube. Depths one and two for \(Y+1\)
+would give nonzero grades two and four respectively,
+so again \(Y\) is Teichm\"uller modulo \(\pi^3\).
+For the reverse inclusion take the small roots with
+\(X_0=\pi u\) and \(u\) in the unramified field. Then
+\[
+                  \frac{1+Y/2}{(1+\pi u)^3}
+                              \equiv 1-\pi^4 u\bmod\pi^5 .
+\]
+Indeed \(Y/2\equiv\pi^3u^3/4\bmod\pi^6\). This gives
+all of grade four and proves the claimed drop by one.
+
+In the second row the \(W\) condition is unchanged. On
+\(C_2\) the parameter \(1/9\) has valuation two modulo
+three, giving dimension two again. Indeed over \(C_2\)
+the two valuation residues each contribute one unit grade
+besides torsion, respectively grades one and two. In the last
+row \(6/9\) on \(C_2\) has valuation one modulo three,
+so the dimension stays two. On \(C\) the parameter
+\(6/\pi\) has valuation two modulo three, giving dimension
+two instead of three. The other \(C\) copy changes from
+\(K(1)\) to \(K(6)\), both of dimension two by D3 and
+the unit calculation of S2. These valuation counts are the complementary
+grade rule of V5. The type \(+\) prime in the
+second row uses one ramified quadratic local extension
+of a rational completion of the base, as in that criterion.
+It adds one to the auxiliary index and leaves the old
+indices intact. This proves
+\(\dim K_{\rm aux}-h=1\) in every row.
+
+\subsection{Fixed spaces}
+
+Use the same new split primes of absolute degree one,
+the same local unit noncube at the selected active copy
+when present, and the same progression for the correcting
+prime as in Section 2 of the rational-curve criterion.
+The chosen values of \(b\) at three and at the new inert
+primes are now those specified above. On the fresh split
+copies the ramified line is \(\langle\beta+d-\tau\rangle\).
+As before it excludes \(A\) by the spanning readings,
+and subtraction of this row leaves only the possible
+multiple of \(\gamma_-\) in the odd intersection. At
+the chosen active copy
+\(\beta+d-\tau=\beta-d\), which excludes \(d\) because
+\(\beta\) is unramified nonzero there. Ramification of
+\(\beta\) at the fresh split places again excludes it on
+all the original systems and supplies the same arbitrarily
+large margin for the graph argument.
+
+At all later auxiliary sites both \(\beta\) and \(d\)
+vanish. The parameter there has reading \(-\tau\)
+instead of \(\tau\), spanning exactly the same graph.
+In the ordered change by \(\psi\), the torsion continuation
+is \(\beta+d-\tau-\psi\). Equivalently use its negative
+as generator, with old value one at the first ordered
+prime. Thus the scalar continuation and first-space
+proofs of the rational-curve criterion apply unchanged.
+
+\section{Avoiding the two extra subspaces simultaneously}
+\label{inv:graph}
+
+In the cases with a single auxiliary condition use S3.
+For two conditions keep the notation \(E=W\oplus V_0\),
+\(Z=\operatorname{graph}(P)\) and \(\dim W=w\) of S3.
+The two extra \(w\)-planes in \(E=A^\perp/B'\) are
+\[
+       L'_i=\im(K'_i\cap A^\perp\to E),\qquad i=0,1 .
+\]
+Their dimensions follow from \eqref{inv:targets} as in S3.
+Let \(U'_i\) be their projections to \(V_0\) and
+\(J_i=L'_i\cap W\). Choose linear maps \(C_i:U'_i\to W\)
+such that
+\[
+             L'_i=J_i+\{x+C_i x:x\in U'_i\}.
+\]
+The event \(\mathcal C\) of avoiding both is that the two
+maps
+\[
+             P-C_i:U'_i\longrightarrow W/J_i
+\]
+be invertible, with projection to the quotient understood.
+
+\subsection{Independent directions for the difference}
+
+The last set of places of Section~\ref{sec:inversemixed}
+will be called the designated places. Choose \(W=L_1\) in V8.
+In A11.6 choose \(W\supseteq L_2\) inside the image of
+the classes unramified at the designated places. There is
+room to do so. Adding \(m_0\) new split places increases
+\(u\) by \(2m_0\) and \(h\) by \(m_0\), while unramifiedness
+costs at most \(m_0\) dimensions and the fixed quotient has
+bounded dimension. Thus the excess over \(w\) can already
+be taken large before the extra primes. Both \(L_1,L_2\)
+are unramified there.
+
+At a designated place \(v\), the two auxiliary lines
+in the local odd space are spanned respectively by
+\(\beta_v,\beta_v+d_v\). Use these vectors extended by
+zero at every other place. They belong to \(A^\perp\).
+Their difference is the unramified vector \(d_v\), supported
+at this single place. It belongs to \(W\) since it belongs
+to both original elliptic spaces after projection.
+Consequently the two new vectors have a common projection
+\(x_v\) in \(U'_0\cap U'_1\). The local inertia coordinates
+at the designated places, modulo the common vector of
+\(\beta\) readings, give a map on \(E/W\). The \(x_v\)
+are independent if one designated place is omitted.
+
+On the image of the unramified classes at the designated
+places, one can similarly read the unramified coordinates
+modulo the constant vector with entries one. Indeed two
+unramified representatives cannot differ by a nonzero
+multiple of \(\beta\) modulo \(B\), and the restriction of
+\(B=\langle d,L,\tau\rangle\) here is exactly the constant
+line. This last map on \(W\) kills \(J_i\). To see this,
+a representative in \(K'_i\) for a vector of \(J_i\) can
+be made unramified at the designated places by subtracting
+a single common multiple of \(\beta\). Hence its coefficients
+on the lines \(\beta_v+i d_v\) are constant, and its
+remaining unramified readings are constant.
+On the other hand
+\((C_1-C_0)x_v\) has the reading of the single-place
+vector \(d_v\) modulo \(J_0+J_1\). Thus for a subspace
+\(S_*\subset U'_0\cap U'_1\) of arbitrarily large dimension,
+\begin{equation}\label{inv:difference}
+           C_1-C_0:S_*\longrightarrow W/(J_0+J_1)
+                        \quad\text{is injective}.
+\end{equation}
+Here \(S_*\) is spanned by the \(x_v\) with one place omitted.
+In V8 this subspace is disjoint from the projection onto
+\(V_0\) of the original \(L_2\), by the same inertia argument.
+The dimension of this latter projection is bounded as
+the new primes grow, since the original two elliptic conditions
+coincide at all added places. Explicitly the dimension is
+at most the sum of the dimensions of the second elliptic
+conditions on the original recording set. Projecting a vector
+to zero there leaves a representative in both old elliptic
+spaces.
+
+\subsection{A finite linear algebra estimate}
+
+The two invertibility events need not be independent. We
+prove directly that conditioning on their intersection
+increases each probability used in S3 by a factor less
+than \(1+3^{-20}\). The relevant prescriptions on \(P\)
+are of two kinds:
+\begin{enumerate}
+\item all values of \(P\) on a specified subspace \(D_*\)
+of dimension \(d_*\), where \(d_*=1\) for a line test
+and in V8 one can take the entire projection of \(L_2\)
+just discussed;
+\item all values of \(j\le4\) independent row functionals
+composed with \(P\).
+\end{enumerate}
+We allow the empty prescription. In a column test take
+\(j=0\), and in a row test take \(D_*=0\). Use enough
+designated places to take a subspace
+\(S'\subseteq S_*\) of dimension \(100+d_*\) disjoint
+from \(D_*\). For a line this costs at most one dimension.
+
+Write \(W_0\subset W\) for the common kernel of the
+\(j\) prescribed rows, taking \(W_0=W\) when \(j=0\).
+Choose \(T_*\subset S'\) of dimension \(t=25\) on which
+both \(P-C_i\) have images in \(W_0\). This choice uses
+only the prescribed data, since the requirement imposes
+at most \(2j\) linear conditions on \(S'\). Take a
+complement \(V'\) of \(T_*\) in \(V_0\) containing
+\(D_*\), and set \(S''=S'\cap V'\) and
+\(U_i''=U'_i\cap V'\). In particular
+\[
+                   \dim S''=75+d_* .
+\]
+Expose \(P|_{V'}\) and define
+\(R_i=J_i+(P-C_i)U_i''\subset W\). For \(\mathcal C\)
+to hold one needs
+\[
+              \dim R_i=w-t,\qquad W_0+R_i=W .
+\]
+Otherwise the remaining \(t\) columns cannot complete
+the invertible map for \(i\).
+
+We bound the probability that the linear map
+\[
+                W_0\longrightarrow W/R_0\oplus W/R_1
+\]
+fails to be onto when the two necessary conditions hold.
+Such a failure gives \(\ell_i\in W^\vee\) annihilating
+\(R_i\) with equal nonzero restrictions to \(W_0\).
+Indeed each coordinate projection is onto, so a nonzero
+annihilator of the joint map must use both coordinates.
+Write \(g=\ell_0-\ell_1\in W_0^\perp\), of which there
+are at most \(3^j\) choices. On \(S''\) one has
+\[
+             \ell_0(C_1-C_0)=-g(P-C_1).
+\]
+The right side is fixed by the row prescriptions, or zero
+when \(j=0\). Since \(\ell_0\) vanishes on \(J_0\),
+\eqref{inv:difference} shows that there are at most
+\(3^{\dim U'_0-\dim S''}\) choices of \(\ell_0\) for
+each \(g\). For a fixed such choice with nonzero restriction
+to \(W_0\), the probability of
+\(\ell_0(P-C_0)U_0''=0\) is at most
+\[
+                     3^{-(\dim U'_0-t-d_*)}.
+\]
+Indeed the remaining columns in any basis extending a
+basis of \(D_*\) vary independently by arbitrary elements
+of \(W_0\). Restricting to \(U_0''\) loses at most \(d_*\)
+free columns. Thus the probability of failure of the
+joint surjectivity with the necessary conditions is at most
+\[
+                  3^{j+t+d_*-\dim S''}\le3^{-46}.
+\]
+
+Under joint surjectivity the remaining \(t\) columns give
+two independent uniform square matrices on the two
+quotients. Thus the conditional probability of \(\mathcal C\)
+under any of the original prescriptions is at most
+\(p_t^2+3^{-46}\), with \(p_t=\prod_{j=1}^t(1-3^{-j})\).
+For the empty prescription \(W_0=W\) and
+\(\dim R_i=w-t\) fails for each \(i\) with probability
+at most \(\sum_{j>t}3^{-j}\), by the ordinary rectangular
+matrix count. Hence
+\[
+       \Pr(\mathcal C)\ge (1-3^{-t}-3^{-46})p_t^2 .
+\]
+Since \(p_t>1/2\), division gives the claimed multiplier
+\(1+3^{-20}\). It applies to arbitrary events on the same
+columns or rows by summing over disjoint prescriptions.
+
+\subsection{Completion of the construction}
+
+Use the counts at the end of S3 with this multiplier
+in place of \(1+3^{-30}\). Both failure totals are
+still strictly below one. Consequently the original
+first spaces and witnesses can be imposed together with
+both new conditions. In the single-condition cases
+the original S3 estimate applies unchanged, since the
+one new torsion row has nonzero \(\beta\) coefficient
+and the same dimension formula.
+
+The choices in S4 are exactly the required transport.
+Every subsequent new place kills \(d,\beta\) and is split,
+so the two auxiliary torsion lines are both the line of
+\(-\tau\), with the current \(\tau\). The sign change is
+irrelevant to the line and its annihilator. At the
+terminal ordered primes use the negative torsion
+representative if needed to normalize its value to one.
+All original conditions are therefore retained and
+each auxiliary elliptic has just one first class up to
+scale, the nonzero torsion. The signed dimension lemma
+of R gives \eqref{inv:goal}. This completes the proof
+of the theorem.
+
+\section{An alternative using only odd degrees}
+\label{shift:odd}
+
+There is also a parity criterion excluding even degrees,
+at the cost of allowing one additional factor of three.
+Use the rational curves of Section 1.
+
+\begin{proposition}
+The same conclusion follows from ordinary rank parity
+for the indicated rational elliptic curves over number
+fields \(P\) disjoint from the line and sign field with
+\[
+                   [P:\Q]\ \text{odd},\qquad
+                   v_3([P:\Q])=2 .
+\]
+\end{proposition}
+
+\begin{proof}
+Let \(\mathcal L_0\) denote the original line and sign field
+over \(\Q\). The hypothesis also gives evenness of \(q\)
+on fields of odd degree, disjoint from \(\mathcal L_0\),
+with three-adic degree valuation zero or one. Indeed take
+a cyclic cubic field over \(\Q\) disjoint from the Galois
+closure of the current field together with \(\mathcal L_0\).
+As in S1, compositing with it preserves \(q\) modulo
+two, preserves disjointness and raises the valuation by one.
+Repeat if necessary. In particular Section 1 applies without
+any further argument whenever the working field \(k\) has
+odd degree.
+
+For \(n=1\) write \(k/K\) for the quadratic step of D3,
+so \([K:\Q]\) is prime to six. Let \(\sigma\) be its
+nontrivial automorphism. For each rational elliptic curve
+\(C_0\) in the argument we need only evenness of
+\[
+        q(C_0/k(\sqrt[3]X))-q(C_0/k)
+\]
+for the corresponding \(X\) of Section 1. This is exactly
+the difference used in \eqref{shift:res}, or the difference
+for the curve \(E_a\) and \(X=T/D\).
+
+Choose the terminal prime places \(p,q\) of V10 and A5 over
+distinct rational primes, as given by the prime product
+theorem in the appendix of A. Require these rational primes
+to be unramified in \(k\) and \(\mathcal L_0\), outside
+three, the rational supports of all old scalars and \(b,D\),
+and the prime below the auxiliary site \(o\). These are
+finite exclusions made in advance. Since \(p\) has absolute
+degree one and is unramified, \(p^\sigma\ne p\). Otherwise
+\(\sigma\) would induce an automorphism over \(\Q_p\) of a
+completion equal to \(\Q_p\) and so would fix \(k\).
+The scalar change has nonzero valuation modulo three at \(p\)
+and zero valuation modulo three at every other place over
+the same rational prime. Each \(X\) is \(T\) or \(T^{-1}\)
+times a rational multiplier supported on \(b,D\). Thus \(X\)
+and \(X^\sigma\) have independent valuation vectors at
+\(p,p^\sigma\), also after adjoining \(\zeta_3\).
+
+Put
+\[
+     \alpha^3=X,\qquad {\alpha'}^3=X^\sigma,\qquad
+     L=k(\zeta_3,\alpha,\alpha'),\qquad
+     V=\operatorname{Gal}(L/k(\zeta_3)) .
+\]
+Kummer theory gives \(V\simeq\F_3^2\), with coordinates
+given by the two root exponents in the order shown.
+The extension \(L/K\) is Galois and
+\[
+         \operatorname{Gal}(L/K)= V\rtimes D_0,\qquad
+                         D_0=\langle c,t\rangle\simeq C_2^2 .
+\]
+Indeed \(k\) is disjoint from \(\mathcal L_0\), so \(k\)
+and \(K(\zeta_3)\) are distinct quadratic extensions of \(K\).
+The involution \(c\) fixes \(k,\alpha,\alpha'\) and inverts
+\(\zeta_3\). The involution \(t\) extends \(\sigma\), fixes
+\(\zeta_3\) and swaps the two roots. These prescriptions
+define commuting automorphisms since the two radicals are
+independent. On \(V\) their actions are negation and exchange.
+
+Write \(e_1,e_2\in V^\vee\) for the coordinate functions.
+Set \(N_\pm=\ker(e_1\pm e_2)\) and define
+\[
+                P_9=L^{D_0},\qquad
+                P_3^\pm=L^{N_\pm\rtimes D_0}.
+\]
+Their degrees over \(K\) are \(9,3,3\). Each field is
+disjoint from \(\mathcal L_0\) over \(\Q\). In fact inertia
+over \(p\) and \(p^\sigma\) generates \(V\). At \(p\)
+the first radical is totally ramified and the second
+unramified, and the roles are exchanged at \(p^\sigma\).
+The intersection \(L\cap K\mathcal L_0\) is unramified
+there, hence contained in \(k(\zeta_3)\). It equals
+\(K(\zeta_3)\) since \(k\cap K\mathcal L_0=K\).
+The three fields are fixed by \(c\), so their intersections
+with \(K\mathcal L_0\) equal \(K\). This proves the assertion
+by disjointness of \(K\) and \(\mathcal L_0\).
+
+For brevity write \(q(P)=q(C_0/P)\). We claim
+\[
+ q(k(\alpha))-q(k)=
+             q(P_9)-q(P_3^+)-q(P_3^-)+q(K).
+\]
+Use the rationalized dual of \(\Sha(C_0/L)[3^\infty]\),
+extending scalars to \(\overline{\Q}_3\). For each subgroup
+the dimension of its invariants equals \(q\) of its fixed
+field by restriction and corestriction. Decompose this
+representation into \(V\)-character spaces, indexed by
+\(V^\vee\) using a fixed primitive cube root. The subgroup
+fixing \(k(\alpha)\) is \(\ker e_1\rtimes\langle c\rangle\).
+Thus the left hand side is the dimension of the space for
+\(e_1\), since \(c\) exchanges the spaces for \(e_1,-e_1\)
+and the trivial-character term cancels. On the right, in
+the \(D_0\)-invariants, inclusion and exclusion removes
+the two lines generated by \(e_1+e_2,e_1-e_2\), including
+their intersection. The remaining characters are
+\(\pm e_1,\pm e_2\). The group \(D_0\) acts freely and
+transitively on this set, so evaluation on the \(e_1\)
+component identifies the invariants with that entire
+component. This proves the identity.
+
+All four terms on the right are even by the odd-degree
+hypothesis and the cyclic cubic argument. This supplies
+each required parity difference on the same terminal
+scalar and completes the proof.
+\end{proof}
+\end{document}

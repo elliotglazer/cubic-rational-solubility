@@ -1,0 +1,568 @@
+\section{A reversed construction for two exchanged axes}
+\label{sec:reversebridge}
+
+In this section $K=k(\zeta)$ is quadratic, with character $\chi$.
+We use the cyclic surface of Section~\ref{sec:cyclicbridge}.  The
+axis permutation is now exactly $i\mapsto\chi i$ on $\F_3$.
+We first describe the geometric condition used in the construction.
+In particular the sign of the binary roots will be \emph{equal} to
+$\chi$.  We will use a specific lift of the graph point, since
+uniqueness in Proposition~\ref{cyclicbridge:target} need no longer
+hold.  The abelian surface $B$ below is auxiliary to the choice of a
+plane section and is different from the threefold denoted by that
+letter in Section~\ref{sec:cyclicbridge}.
+
+\subsection{Coordinates and the two signs}
+\label{reversebridge:notation}
+
+Write $\bar a$ for the conjugate of $a\in K$. Use the normalized
+coordinates of \eqref{cyclicbridge:hesse}. Choose $x_0$ over $k$
+and $x_1,x_2=\bar x_1$ over $K$ on the three eigenspaces. Write
+$X_i^3=A_i x_i^3$ with $A_0=u$ and $A_2=\bar A_1$, and set
+\[
+       U=u A_1 A_2,\qquad d=\delta\sqrt[3]U,\qquad
+       w=[A_2/A_1]\in H^1(k,\F_3).
+\]
+Here the root of $U$ is the product of the three scalings,
+$d\in k$ by \eqref{cyclicbridge:lineaction}, and $w$ is an
+ordinary character since the displayed cube class over $K$ is
+anti-invariant. We assume $w\ne0$.
+
+When writing additively we use the same letters for coefficients and
+their cube classes. A cube class of $k$ has coefficients $\chi$.
+Over $K$ we identify the order-three coefficients using $\zeta$.
+Thus the equation of $X$ in these coordinates is
+\[
+  u x_0^3+A_1x_1^3+A_2x_2^3-3d x_0x_1x_2+(1-d^3/U)Z^3=0.
+\]
+On the plane cubic $\Gamma$ use $O=Q_{00}$ as geometric origin, and put
+\[
+       J=\operatorname{Jac}(\Gamma),\qquad
+       Q=Q_{01}-O,\qquad R=Q_{10}-O .
+\]
+The nine flexes are $O+iR+\ell Q$. Indeed the coordinate cycle and
+the diagonal rotation which give these changes of indices, with the
+appropriate orientations, act by translations. Their nonidentity
+powers have no fixed points on the curve, and an automorphism of an
+elliptic curve with nontrivial linear part has a fixed point. For
+$g\in G_k$ put $U_g=\sum_i d_i(g)$ in the notation of
+\eqref{cyclicbridge:lineaction}. That formula gives
+\begin{equation}\label{reversebridge:flex}
+ gO=O+w_g Q,\qquad gQ=Q,\qquad
+ gR=\chi_g R+\chi_g U_g Q,\qquad w_g=\chi_g(d_2(g)-d_1(g)).
+\end{equation}
+For example the second flex index of $gQ_{10}$ is
+$\chi_g(d_0-d_2)$, and subtracting $w_g$ gives $\chi_g U_g$.
+These formulas use chosen cube roots, thus also fix representatives
+of the cocycles when necessary.
+
+For a simple plane section initially allow arbitrary binary sign
+$\epsilon$. Label the three points by
+\[
+         gP_i=P_{\epsilon_g i+c_g},\qquad c\in Z^1(k,\epsilon).
+\]
+They also label the binary flexes of the companion. On
+$\mathcal T$ number the three factors by their \emph{omitted} axis in
+\eqref{cyclicbridge:Daction}. This changes cyclic differences by a
+cyclic permutation. The three rotation exponents in that ordering are
+$U_g+d_i(g)$, so over $K$ the shifts of their cubic labels relative
+to the companion are
+\begin{equation}\label{reversebridge:shifts}
+              u+U,\qquad u+w,\qquad u-w .
+\end{equation}
+
+Here is the precise normalization for $\epsilon=\chi$.
+Over $K$ use the model
+\begin{equation}\label{reversebridge:model}
+     l_0+l_1+l_2=0,\qquad l_0l_1l_2=\tau z^3,\qquad
+     \rho(z)=\zeta z,\quad\lambda=\rho-\rho^2.
+\end{equation}
+Write $P_i$ also for its flex at $l_i=z=0$, use $P_2$ as origin
+and use $P_0-P_2$ as generator of the first kernel. Denote by
+$E(\tau)$ this elliptic curve with the three forms individually
+defined, including over $k$ if $\tau$ is defined there.
+Its first kernel is ordinary. The model with label $1$ has full
+three-torsion over $K$. Indeed
+in the affine chart $l_1=1$ it is
+$Y^2=X^3+16$ with $X=-4z$, $Y=4(2l_0+1)$, and the nonzero
+three-division $X$-coordinates of the Weierstrass model satisfy
+$X^3=-64$.
+The cubic twist in this model acts by $\rho^{-[\tau](g)}$,
+since the third coordinate is multiplied by $\sqrt[3]\tau$ in the
+identification with label $1$. As
+$\rho^{-1}\equiv1+\lambda\bmod\lambda^2$, the first boundary of
+the displayed torsion generator is $[\tau]$ over $K$.
+The same boundary on a general point is
+\[
+                           [l_0/l_1].
+\]
+In fact the divisor of this ratio is $3(P_0)-3(P_1)$, the value
+at the origin is a cube and the leading coefficient at $P_0$ in the
+parameter $z/l_1$ is $-\tau$. The divisor calculation of
+Section~\ref{sec:cyclicinit} identifies the ratio with the first
+boundary up to a fixed sign. Its value at $P_0$ for the generic
+label fixes that sign. The identity specializes to every nonzero
+label since changing the smooth model by scaling $z$ leaves the
+ratio unchanged.
+
+A binary form can be written using three forms with the prescribed
+roots whose sum is zero, permuted equivariantly after a common
+scaling by Hilbert 90. This uses the unique relation up to scalar
+among the three forms. Cycling the roots acts by translation on the
+companion and reversing order induces negation on its Jacobian,
+as seen from the reflection fixing the origin. With $\epsilon=\chi$
+and a companion label $T$ the Jacobian and the three factors of
+$\mathcal T$ therefore have the descriptions
+\begin{equation}\label{reversebridge:labels}
+\begin{aligned}
+ E&=E(T)^\chi, & M&=T+u,\qquad M_0=M+U,\\
+ E_0&=E(M_0), & E_\pm&=E(M\pm w)\quad\text{over }K,\\
+ \mathcal T&=E_0\times\operatorname{Res}_{K/k} E_+ .
+\end{aligned}
+\end{equation}
+
+Here we write an elliptic label as an additive cube class whenever
+only its twist is relevant. The additional sign in $\mathcal T$
+is $\chi$, cancelling that in $E$.
+Points in $\mathcal T^\chi(k)$ have exchanged components related
+by \emph{negative} conjugation in these models. As the common
+parameter $t$ in Section~\ref{sec:cyclicbridge} varies, the original
+label is divided by $t$. Thus any prescribed $T$ is attainable after
+finding the section. The companion curve at that parameter has class
+the image of $c$ in $H^1(k,E)$, using the above oriented generator.
+
+\subsection{A surface for the choice of the section}
+
+Let $\phi:J\to J'=J/\langle Q\rangle$, let $\nu$ be its dual and
+put $R_0=\phi R$. Choose $\wt Q\in J'[3]$ with $\nu\wt Q=Q$ and put
+\[
+                        g\wt Q=\wt Q+h_gR_0 .
+\]
+Then $h$ is sign-valued. Its class is $-[d^3-U]$.
+To verify this, work over $K$, and use as untwisted model of $J$
+\[
+                   U x_0^3+x_1^3+x_2^3-3d x_0x_1x_2=0
+\]
+with origin $(0:1:-1)$. The change from $\Gamma$ uses the axis
+scalings with the same product. Their residual discrepancy is
+projectively a power of the free diagonal translation and so
+untwisting does not change the Jacobian. More explicitly, one divides
+the zeroth scaling by $\sqrt[3]U$ and retains the other two, obtaining
+a product equal to one. The Galois discrepancies are diagonal cube
+roots with product one, modulo the scalar diagonal.
+
+For $m_j=x_1+\zeta^jx_2+d\zeta^{2j}x_0$ one has
+$m_0m_1m_2=(d^3-U)x_0^3$. The ratio $m_1/m_0$ has divisor
+$3(Q)-3(O)$ and evaluates the $\nu$-boundary up to sign, since
+$\nu^\vee=\phi$ kills the indicated divisor class. In $x_1=1$ the
+ratio of its leading coefficients at $Q,O$ in the parameter $x_0$ is
+$(d^3-U)^2/27$. To see that this evaluates the boundary on $Q$, take the
+difference $(Q+V)-(V)$ with $V$ the formal point at the origin over a
+Laurent series field and note that changing parameter under translation
+contributes a cube. This proves the assertion up to sign, since
+restriction to $K$ is injective on the cohomology groups of
+exponent three in use.
+
+To determine the sign, the remaining ambiguity is the
+identification of $\ker\nu$ with $\bmu_3$ by the character
+attached to $Q$. Its value on $R_0$ is a primitive cube
+root constant relative to $\zeta$ in the connected family
+of Hesse models over $\Z[\zeta]$ with $3$, $U$ and
+$d^3-U$ inverted, since the pairing and the two sections
+are defined in that family. Thus one smooth fibre suffices.
+Take $\F_7$, $\zeta=2$, $d=3$, $U=1$ and $t^3=3$. With
+$Q=(0:1:3)$, $R=(1:0:6)$, chord and tangent addition gives
+\[
+ \begin{aligned}
+ V&=(1:5+t+t^2:2+6t+3t^2),\\
+ 2V&=(1:1+3t+5t^2:3+2t+2t^2),\\
+ 3V&=Q,\qquad \Frob(V)-V=(1:0:3)=2Q+R .
+ \end{aligned}
+\]
+One can use tangent direction $(1:1+3t+3t^2:0)$ at $V$,
+interchange the last entries for negation, and use $t^7=2t$.
+Taking $\wt Q=\phi V$ gives $h(\Frob)=1$. The Kummer value of
+$d^3-U=5$ is two since $5^2=4=\zeta^2$. This determines
+the minus sign.
+
+For a prescribed affine action $i\mapsto\epsilon_g i+c_g$ let $L_c$ be
+the cubic \'etale algebra of this set. For $\epsilon=\chi$ it can be
+written $k[t]/(t^3-c)$ using a multiplicative representative of $c$.
+Use the sum-zero subgroup, indicated by the superscript $1$, in
+\[
+ C=\operatorname{Res}^{1}_{L_c/k}J,\qquad
+ B=(\operatorname{Res}^{1}_{L_c/k}J')/\Delta\langle R_0\rangle .
+\]
+Here $\Delta$ in an abelian variety denotes the diagonal. The product
+polarization on the second sum-zero variety has kernel
+$\Delta J'[3]$, since the dual variety is the product modulo constants, and the
+polarization is the map from the sum-zero subgroup to that quotient.
+The order-three kernel used in defining $B$ is maximal isotropic,
+so the polarization descends to a principal polarization on $B$.
+
+Indeed over the algebraic closure an isomorphism between the line
+bundle and its translate by a generator of this cyclic subgroup can
+be scaled so its third iterate is the identity. Descent gives an
+ample line bundle on the quotient, whose polarization has degree
+$9/3^2=1$. As a morphism this descended polarization is unique by
+pullback along the isogeny, hence defined over $k$.
+
+Write $a:B\to C$ for the map induced by $\nu$ in every entry.
+Use the principal polarization to write its dual as
+$\pi:C^\vee\to B$. In the coordinates of $C^\vee$ consisting of
+triples modulo the diagonal,
+\begin{equation}\label{reversebridge:maps}
+ \pi[Z]=[(\phi Z_i-H)_i],\qquad \nu H=\sum_jZ_j,\qquad
+ {\mathfrak D}[Z]:=a\pi[Z]=(3Z_i-\sum_j Z_j)_i .
+\end{equation}
+The formula is independent of $H$ because of the quotient by
+$\Delta\langle R_0\rangle$, and $3H=\sum\phi Z_j$. On pulling back
+to the dual of the sum-zero variety the common $H$ disappears, giving
+the dual of the entrywise map. This checks the formula for $\pi$,
+since a homomorphism to a finite subgroup from a connected abelian
+variety is zero.
+
+The difference
+\[
+          (\lambda Y)_i=Y_{i+1}-Y_{i-1}
+\]
+gives an isogeny $B\to B^\epsilon$ whose square, after twisting again,
+is $-3$. Its adjoint is minus the same difference with source twisted.
+On $J$-triples the difference from triples modulo constants to sum-zero
+triples is an isomorphism, with the indicated sign twist. In integral
+coordinates after setting $Z_0=0$ it is a unimodular two-by-two map.
+
+
+\begin{lemma}\label{reversebridge:columns}
+The kernel $B[\lambda]$ has basis
+$e_1=\Delta\wt Q,\ e_2=(iR_0)_i$ modulo the defining subgroup.
+Their respective characters are $1,\epsilon\chi$.
+When $\epsilon=\chi$ both are ordinary, and their opposite
+boundaries under $\lambda^\chi:B^\chi\to B$ are
+\[
+                  (c,-h),\qquad (U,c).
+\]
+The first-kernel pairing with the opposite kernel pairs the two
+coordinates crosswise, up to one common nonzero scalar.
+\end{lemma}
+\begin{proof}
+Both displayed classes are killed by the difference and are
+independent, and $\deg\lambda=9$ follows from its square.
+Their transformations follow from the inverse index
+$\epsilon_g(i-c_g)$, with diagonal multiples of $R_0$ ignored.
+For $\epsilon=\chi$ use the respective lifts
+\begin{equation}\label{reversebridge:second}
+             L_1=(-i\wt Q)_i,\qquad L_2=(V+i^2R_0)_i,
+                        \qquad \nu V=R.
+\end{equation}
+Here $3V=R_0$, making the second triple sum to zero. Their
+differences are $e_1,e_2$. In the sign-twisted action,
+$\chi_g gV-V=U_g\wt Q$ modulo $R_0$ by \eqref{reversebridge:flex}.
+Substitution of $\chi_g(i-c_g)$ in the two triples gives exactly the
+displayed columns.
+
+To check the pairing one may use the integral $3$-adic Tate lattice.
+On the sum-zero lattice the alternating form is the product form.
+The lattice for $B$ is enlarged by the diagonal $R_0$ and carries
+the same rational form. Lift the two independent directions
+$\wt Q,R_0$ to a basis of the Tate module of $J'$. The two resulting
+summands, one for each direction on triples, are stable under the
+difference and each is isotropic.
+
+The enlargement takes place only on the second summand.
+Thus the form on first kernels, given by inserting the inverse
+difference in one argument of the Tate form and reducing modulo
+integral values, has zero diagonal entries. It is symmetric since
+the difference is skew adjoint, and perfect by isogeny duality.
+\end{proof}
+
+\subsection{The two bottom coordinates}
+
+For a simple section put $Y_i=P_i-O$ on $J$. Then $\sum_i Y_i=0$
+and $gY-Y=-w_g\Delta Q$ in the action permuting entries.
+Choose geometric $[Z]$ in $C^\vee$ with $\mathfrak D[Z]=Y$.
+The components of $\alpha_g=g[Z]-[Z]$ may be normalized to lie in
+$J[3]$ by making their zeroth entry zero. By
+\eqref{reversebridge:maps} they have the unique expression
+\[
+        \alpha_{g,i}=(-i^2 w_g+i p_g)Q+i q_gR\bmod\Delta,\qquad
+        \pi\alpha_g=-w_g e_1+q_g e_2.
+\]
+Indeed the sum of the chosen representatives is $w_g Q$, and a
+quadratic polynomial on $\F_3$ has sum minus its quadratic
+coefficient. In particular $\ker\pi$ is generated by $(iQ)_i$,
+of character $\epsilon$. The cocycle law gives
+\begin{equation}\label{reversebridge:p}
+\begin{aligned}
+ q_{gs}&=q_g+\epsilon_g\chi_g q_s,\\
+ p_{gs}&=p_g+\epsilon_g p_s-c_g w_s+\epsilon_g\chi_g U_g q_s .
+\end{aligned}
+\end{equation}
+
+On the axis side use $\theta=\partial_\lambda\wt D$ from
+Section~\ref{sec:cyclicinit}. Write a representative in
+$\mathcal N/\lambda\mathcal N$ using the three entries modulo
+$\lambda$ in omitted order and one last entry
+$(\sum v_i)/\lambda\bmod\lambda$.
+
+In these coordinates denote the first entries by
+$\beta_i=\gamma+i c$ and the last by $b$. We explain below why this
+description using Lemma~\ref{cyclicinit:filtration} remains valid
+when the signs are dependent. Since $\rho^{-m}\equiv 1+m\lambda$
+modulo $\lambda^2$, the cocycle law here is
+\begin{equation}\label{reversebridge:b}
+\begin{aligned}
+ \gamma_{gs}&=\gamma_g+\epsilon_g\chi_g\gamma_s,\\
+ b_{gs}&=b_g+\epsilon_g b_s+\epsilon_g\chi_g U_g\gamma_s
+                                      -\epsilon_g w_g c_s.
+\end{aligned}
+\end{equation}
+In the last equation the rotation contribution uses
+$\sum_i m_i=U$ and $\sum_i i m_i=-\chi w$.
+
+\begin{lemma}\label{reversebridge:identity}
+The graph construction, with the specific lift $\Delta^\sharp$ in
+the proof of Proposition~\ref{cyclicbridge:target}, applies also at
+dependent signs. One can choose the representatives just described
+with
+\begin{equation}\label{reversebridge:glue}
+           q=-\gamma,\qquad b=-p-wc+\eta c
+\end{equation}
+for a fixed scalar $\eta\in\F_3$. Here $wc$ denotes the pointwise
+product of cochains.
+\end{lemma}
+\begin{proof}
+First work at the generic section and generic coefficients. One can
+take $u$ and the two components of $A_1$ over the splitting field
+independent, with the last two interchanged by conjugation. Equivalently
+start with two independent parameters $a,b'$ and
+$A_1=a+b'\sqrt{-3}$. Over the splitting field this gives the three
+independent cube roots and hence all rotations. The ordered triple
+cover is geometrically integral by the description in
+Section~\ref{sec:cyclicinit}. Thus the frame group and the full
+binary $S_3$ are independent. The graph lift exists here and
+$\beta_i=\gamma+i c$ follows from Lemma~\ref{cyclicinit:filtration}
+after choosing representatives.
+
+Over the subgroup splitting the frame, roots and signs, the two
+characters $\gamma,b$ are those of
+\eqref{cyclicinit:characters} in the indicated order. For the second
+entry this uses $-\lambda D_0+f_{00}-f_{10}$ in the basis there.
+The tangent-ratio calculation of that section uses the same
+character on the binary curve for both coordinates. On $J$ it
+evaluates the divisor classes $Q$ and $-R$ on the division of
+$P_1-P_2$. For multiplication by three the pairing of such a
+divisor class with a kernel point is the Weil pairing, up to the
+common inversion convention. Indeed one pulls the divisor back by
+$[3]$ and takes the ratio of the resulting function under translation
+by the kernel point, which is the Cartier duality description.
+Now $3(Z_1-Z_2)=P_1-P_2$ and its division cocycle on this subgroup
+is $-pQ-qR$. The alternating pairing consequently gives
+\[
+                         \gamma=\xi q,\qquad b=\xi p
+\]
+there, with the \emph{same} $\xi=\pm1$.
+
+Take a rotation $g$ with $w_g=1,\ U_g=0$ fixing the binary roots,
+and a three-cycle $s$ with $c_s=1$ fixing the frame. Their images
+commute. In \eqref{reversebridge:p} the difference of the $p$-values
+on $gs,sg$ is $1$, whereas in \eqref{reversebridge:b} the
+corresponding difference for $b$ is $-1$. These differences are the
+values on the commutator because the latter fixes all coefficient
+data and has zero $w,c,U$. Hence $\xi=-1$.
+
+The cocycle $q+\gamma$ descends to the frame group times $S_3$,
+with coefficients $\epsilon\chi$. Its first cohomology there is
+zero. In fact there are no binary invariants, and in the first
+cohomology of the binary group the frame involution acts by $-1$.
+
+Thus a change by a coboundary in the axis module with constant
+first entries makes $q=-\gamma$ literally. By
+\eqref{reversebridge:p} and \eqref{reversebridge:b} the cochain
+$b+p+wc$ is now a cocycle with coefficient $\epsilon$, again
+inflated. This time its possible class is a multiple of $c$. To see this, restrict
+to the binary subgroup of order three and use that the remaining
+binary quotient has order two and the full binary group has no
+invariants in $\epsilon$. A bottom coboundary gives
+\eqref{reversebridge:glue}.
+
+Here are details on specialization. On the open of smooth coefficients
+and simple section the nine evaluations are sections over an
+ordering cover. A projected line of $X$ cannot coincide with the
+chosen plane line because a flex tangent is not a simple section.
+The rulings on the nine cones, their maps to the Albanese varieties
+and the graph point used in Section~\ref{sec:cyclicbridge} are
+defined in the corresponding smooth families. One can work \'etale
+locally, ordering the frame and normalizing the separable binary
+form to a fixed one, and use the relative Albanese homomorphisms
+of the rulings. The lattice presentation of $N$ is independent of
+the coefficients on this chart. The induced map from $N$ is given
+by the nine columns there, using fixed integral linear combinations
+of those columns for a lattice basis. The relations hold by
+separatedness. The polarization computation and the proof of
+Lemma~\ref{cyclicbridge:integral} hold in every fibre. In particular
+it identifies $N$ with its image throughout the chart. Equivalently
+the map onto that image is a closed immersion, being a proper
+homomorphism with trivial scheme kernel in every fibre.
+
+The explicit lift with third coordinate
+$-\lambda D_0+f_{00}-f_{10}$ on the chart therefore equals
+$\Delta^\sharp$ everywhere by the generic equality. Its Galois law,
+and its projection to $D$, extend in the same way. The final
+torsor calculation in Proposition~\ref{cyclicbridge:target} now
+uses only this lift, not uniqueness.
+
+For the cocycles, the orderings and division points just used
+belong to finite \'etale covers, as all kernels are finite \'etale
+on this open. The geometric choices on the two sides can be
+made in one fibre of their product. The relations for the
+displacements of every element of its finite monodromy group,
+including the normalizations by coboundaries, hold at the generic
+geometric fibre and therefore at every geometric fibre after
+transport by an \'etale path. Indeed the base is normal and integral,
+so the generic Galois group surjects onto the finite monodromy
+group. A specialized action is obtained by restriction. This also
+explains why we did not infer a vanishing of the inflated
+cohomology for a specialized smaller group.
+\end{proof}
+
+\subsection{The exact adjustment criterion}
+
+From now on put $\epsilon=\chi$. Write $\partial_f$ for the boundary
+of an isogeny $f$, and use $\mathcal T,N$ at the prescribed labels
+\eqref{reversebridge:labels} when the twist has been specified.
+
+\begin{proposition}\label{reversebridge:target}
+Let $c$ be nonzero, $w\ne0$, and let $\gamma$ be an ordinary
+character. Suppose that for some $T$ the following three classes are
+first Kummer at the indicated isogenies:
+\[
+\begin{array}{ll}
+ c & \lambda:E\to E^\chi,\\
+ z=(-w,-\gamma)& \lambda:B\to B^\chi,\\
+ \beta=(\gamma,\gamma+c,\gamma-c)&
+                      \lambda:\mathcal T\to\mathcal T^\chi .
+\end{array}
+\]
+
+Take geometric $\Psi\in B$, $A'\in\mathcal T$ with coboundaries
+$z,\beta$ and lift them through $\pi,\iota$ respectively to obtain
+$p,b$ as above. If
+\begin{equation}\label{reversebridge:test}
+                 [b+p+wc]\in
+                 \partial_\pi B(k)+\partial_\iota\mathcal T(k)
+                            \quad\text{in }H^1(k,\chi),
+\end{equation}
+then $X(k)\ne\varnothing$.
+\end{proposition}
+\begin{proof}
+The sum is a cocycle by the displayed laws. The two choices of
+points having the given exact coboundaries vary by rational points.
+Their lifts therefore change the sum by precisely the two boundary
+subgroups, up to coboundaries. The first subgroup includes $c$
+up to sign, since the class of $(-i^2 Q)_i$ in $C^\vee$ maps to
+$-e_1$ and has coboundary with $p=-c$. Thus we may attain the
+scalar multiple $\eta c$ in \eqref{reversebridge:glue}, with the
+desired equality of cochains after altering by a bottom coboundary.
+
+In fact $Y=a\Psi$ gives a section. The points $O+Y_i$ have sum a
+hyperplane and are permuted by the prescribed action. They are
+distinct because the pure cubic is transitive, so any coincidence forces
+a rational flex. A rational flex is impossible by
+\eqref{reversebridge:flex}, since the other two triples are
+interchanged and the first is translated nontrivially. Thus the
+section is simple. For this section the lift $[Z]$ of $\Psi$
+gives exactly its coordinates $p,q$ in \eqref{reversebridge:p}.
+
+There is no further obstruction from normalizing the lifts in
+Lemma~\ref{reversebridge:identity}. For fixed $Y$ the choices of
+$[Z]$ differ by the class of $(i(a_0 Q+b_0R))_i$ with constants
+$a_0,b_0$ in $\F_3$. This keeps $q$ fixed and changes $p$ by a
+multiple of $U$ by \eqref{reversebridge:flex}. On the axis side
+the invariant vectors of the sum-zero quotient in the first three
+entries are precisely the constant vectors, since the other two
+indices are interchanged. A lift of a constant vector gives the
+same freedom of adding an arbitrary multiple of $U$ to the bottom
+by taking a coboundary. Thus \eqref{reversebridge:glue} identifies
+the resulting axis class with the canonical graph class. As this
+lift of $\beta$ was obtained via $\iota$ from an actual point,
+its class in the first kernel of $N$ is Kummer. The first
+condition on $c$ gives a rational point on the corresponding
+companion. Apply the torsor implication of
+Proposition~\ref{cyclicbridge:target}, with the specialization in
+Lemma~\ref{reversebridge:identity}, to get the assertion.
+\end{proof}
+
+\paragraph{Second divisions.}
+The following coordinates will be used for implementing
+\eqref{reversebridge:test}. Lift $z$ to a cocycle in $B^\chi[3]$
+along $\lambda^\chi$, writing the second entries $p,q'$ relative
+to \eqref{reversebridge:second}. The earlier $q$ is $-\gamma$.
+In these coordinates the equations, with inhomogeneous differentials,
+are
+\begin{equation}\label{reversebridge:cochains}
+             dp=c\cup w+U\cup\gamma,\qquad
+             dq'=-h\cup w+c\cup\gamma .
+\end{equation}
+
+These follow from the columns in Lemma~\ref{reversebridge:columns}.
+The entry $p$ agrees with the previous one. Indeed the map from $B^\chi$
+to $C^\vee$ given by first applying $a^\chi$ and then minus the
+inverse difference takes $L_1,L_2,e_1,e_2$ to the classes with
+terms $i^2Q,iR,iQ,0$. Composing with $\pi$ gives
+$\lambda^\chi$, as is seen after applying $a$ and using
+\eqref{reversebridge:maps}.
+
+For the elliptic product lift through the same second division.
+Let $b_0$ be the second entry on $E_0$ and $k_*$ the sum of the
+two exchanged second entries. In these coordinates
+\begin{equation}\label{reversebridge:axiscochains}
+     b=b_0+k_*,\qquad db_0=-M_0\cup\gamma,\qquad
+     dk_*=M\cup\gamma+w\cup c .
+\end{equation}
+Indeed on each component the derivative is its cubic label,
+since the untwisted model has full three-torsion over $K$.
+Choose the split lifts on the untwisted model compatible with the
+sign involution, by averaging at order two. The sum of the two
+last differential terms before negating is
+$(M+w)\cup(\gamma+c)+(M-w)\cup(\gamma-c)$, giving the stated sign.
+This computation descends with the indicated twisted cup products, since
+the two entries are permuted and the involution acts on their
+second coordinates by the extra $\chi$. Use common roots for a
+coefficient and its conjugate, with the first displacement fixed
+as a cocycle. The formula for $b$ follows from the sum divided by
+$\lambda$ in the lattice basis. More precisely the map from
+$\mathcal T^\chi$ into $N$ by entrywise multiplication by $\lambda$
+composes with $\iota$ to $\lambda^\chi$. Its effect on a second
+division with top entry in the augmentation plane gives just this
+last coordinate.
+
+The freedom in $k_*$ induced by changing the two points but keeping
+their first cocycles is the corestriction of the opposite Kummer
+group on $E_+$ over $K$, by Shapiro and summation.
+For $b_0$ it is the opposite Kummer group on $E_0$.
+In particular the torsion shift by $M_0$ is available.
+If the actual points on the pair have already been chosen, we
+will instead keep $k_*$ fixed. A sufficient way of arranging the
+test is then to use actual global second divisions with
+\begin{equation}\label{reversebridge:equal}
+                         b_0=-p-k_*-wc .
+\end{equation}
+
+Write $Y_B,Y_0$ for the ordinary first Selmer groups on $B,E_0$
+and $X_B,X_0$ for their sign opposites. Write $X$ for the
+companion sign Selmer group and $Y$ for its ordinary opposite where
+there is no danger of confusion with the surface or the triple.
+Denote the ordinary local conditions on $B,E_0$ by $W_B,W_0$.
+By Lemma~\ref{reversebridge:columns} the local orthogonal of the
+allowed changes $(a_0,b_1)$ on the two branch second entries
+which keep \eqref{reversebridge:equal} compatible locally is
+\[
+   \{(r_1,r_2):\ (r_1,r_B)\in W_B,\quad
+              r_2-r_B\in W_0\ \text{for some }r_B\}.
+\]
+In fact the changes are the intersection of the opposite branch
+condition with the requirement that $a_0$ lie in the opposite
+unpaired condition. Orthogonals therefore add, and the pairing
+is crosswise. This description will be used also before the
+global Kummer assertions have been proved.

@@ -1,0 +1,209 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\FF}{\mathbf F}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\Tate}{\mathcal S}
+\newcommand{\Tr}{\operatorname{Tr}}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\Large\bfseries Reflection multiplicity and simultaneous plane sections\\[4pt]
+with prescribed local splitting\par}
+\medskip
+Working note \enspace $\cdot$ \enspace 22 December 2026
+\end{center}
+\begin{abstract}
+We give a parity formula for the multiplicity of the reflection
+representation of the even Weyl group in the rational
+two-primary Selmer representation. For every elliptic curve over
+every number field we construct infinitely many disjoint
+\(W(E_6)\)-extensions with this multiplicity at least four,
+using three plane sections and local splitting of the lines.
+The resulting lower bounds for two-primary Selmer corank gains
+are four over a degree-54 field and twenty-four over the splitting
+field. Finiteness of the two-primary Tate--Shafarevich group
+over the degree-54 field alone suffices for these rank gains.
+\end{abstract}
+
+\section{Statements}
+
+Let \(k\) be a number field and \(E/k\) an elliptic curve.
+Write \(W=W(E_6)\), \(V\) for its rational reflection
+representation and \(W^+\) for the kernel of its determinant.
+For a \(W\)-extension \(L/k\) put \(k_+=L^{W^+}\).
+For a geometric line \(\ell\) in the standard 27-element
+\(W\)-set, let
+\[
+       D_\ell=L^{\operatorname{Stab}_{W}(\ell)},\qquad
+       D_\ell^+=D_\ell k_+ .
+\]
+These fields have degrees 27 and 54 over \(k\), respectively.
+
+For a prime \(p\) and an intermediate field \(M\), put
+\[
+  \Tate_p(M)=(E(M)\otimes\QQ_p)\oplus
+              (T_p\Sha(E/M)\otimes_{\ZZ_p}\QQ_p),\qquad
+  s_p(M)=\dim_{\QQ_p}\Tate_p(M).
+\]
+By Kummer theory this dimension is the corank of
+\(\Sel_{p^\infty}(E/M)\). Restriction identifies this space
+with \(\Tate_p(L)^{\Gal(L/M)}\), by restriction and corestriction
+after rationalization. Let \(a_p\) be the multiplicity of the
+restriction of \(V\) to \(W^+\) in \(\Tate_p(L)\).
+Equivalently this is the sum of the multiplicities of \(V\)
+and its sign twist over \(W\). The restriction is absolutely
+irreducible, as follows by Frobenius reciprocity since \(V\)
+is absolutely irreducible and distinct from its sign twist.
+
+\begin{theorem}\label{thm:even}
+Suppose at each finite place where \(E\) has bad reduction,
+either the local degree of \(L/k\) is at most two or the place
+splits in \(k_+/k\). Then \(a_2\) is even.
+If \(E\) admits a \(k\)-rational isogeny of degree three,
+\(a_3\) is even as well.
+\end{theorem}
+
+\begin{theorem}\label{thm:construction}
+For every \(E/k\), any finite set of finite places \(S\)
+and any prescribed finite extension \(M/k\), there are
+infinitely many mutually linearly disjoint \(W\)-extensions
+\(L/k\), with compositum disjoint from \(M\), such that
+\begin{enumerate}
+\item Each \(L\) is the line splitting field of a smooth cubic
+surface with three smooth plane sections isomorphic over \(k\)
+to \(E\). Every local line splitting field at \(v\in S\)
+is contained in \(k_v(\mu_3)\).
+\item Three copies of \(V\) occur in \(E(L)\otimes\QQ\).
+Thus rank gains at least 18 over \(L\) relative to \(k_+\)
+and at least three over every \(D_\ell\) relative to \(k\).
+\item One has \(a_2\ge4\) and
+\[
+       s_2(D_\ell^+)-s_2(k_+)\ge4,\qquad
+       s_2(L)-s_2(k_+)\ge24 .
+\]
+If \(E\) admits a \(k\)-rational three-isogeny, the same
+statements hold at three.
+\end{enumerate}
+For either applicable prime \(p\), finiteness of
+\(\Sha(E/D_\ell^+)[p^\infty]\) for one line gives
+\[
+   \rk E(D_\ell^+)-\rk E(k_+)\ge4,\qquad
+   \rk E(L)-\rk E(k_+)\ge24 .
+\]
+No finiteness over \(L\) is required.
+\end{theorem}
+
+The same parity argument applies to an arbitrary smooth
+hyperplane section of a full-\(W\) cubic surface. Restriction
+of divisors always gives one copy of \(V\), by the geometric
+argument in the companion note \emph{A three-field parity formula
+for cubic surfaces with either large line group}. Thus under
+the local degree condition one obtains a second copy on
+restriction to \(W^+\), and the bounds in part 3 hold with
+four and twenty-four replaced by two and twelve.
+These are lower bounds on the Jacobian and do not settle
+solubility of the section or surface.
+
+\section{The parity calculation}
+
+In the blowup coordinates of the companion note let
+\(s_1,\ldots,s_5\) be the adjacent transpositions on the
+exceptional curves, and \(s_6,s_7\) the reflections in
+\(h-e_1-e_2-e_3,\ h-e_4-e_5-e_6\). Use the following
+subgroups of \(W^+\).
+\begin{itemize}
+\item \(B_{36}\) centralizes \(s_6s_7s_6\), the reflection in
+\(2h-\sum_i e_i\). The subgroup \(B_{72}\) stabilizes
+\(\{e_1,\ldots,e_6\}\).
+\item \(B_{40}'\) stabilizes the unordered triple
+\(\{\langle s_1s_2\rangle,\langle s_4s_5\rangle,
+\langle s_6s_7\rangle\}\). Its subgroup \(B_{80}\)
+preserves a cyclic ordering of this triple.
+\end{itemize}
+Each subscript is the index in \(W^+\), and each subgroup
+is normalized by \(s_1\). Write \(F_i\) for the corresponding
+fixed fields, using \(F_{40}\) for the field of \(B_{40}'\).
+
+\begin{lemma}\label{lem:char}
+For any prime \(p\),
+\[
+ a_p\equiv s_p(F_{72})-s_p(F_{36})
+                   +s_p(F_{80})-s_p(F_{40}) \pmod2 .
+\]
+\end{lemma}
+\begin{proof}
+The following are all the nonzero rows of the invariant
+dimensions for the 25 irreducible characters of \(W\).
+Characters differing by the reflection sign have the same
+row. The column labelled \(\#\) counts the characters.
+\[
+\begin{array}{rr|rrrr}
+ \dim&\#& B_{36}& B_{72}& B_{40}'& B_{80}\\\hline
+ 1 &2&1&1&1&1\\
+ 6 &2&0&1&0&0\\
+ 10&1&0&0&0&2\\
+ 15&2&1&1&1&1\\
+ 20&2&1&1&0&0\\
+ 24&2&0&0&1&1\\
+ 30&2&0&1&0&1
+\end{array}
+\]
+The calculation in \texttt{reflection\_checks.py} reproduces
+the table using \texttt{weyl\_parity.py} from the companion note.
+It generates \(W\) as
+permutations of the 27 explicit line classes, constructs all
+25 irreducible characters by inner products of tensor and
+exterior powers, and averages them on the four subgroups.
+It also checks the indices and normalization by \(s_1\).
+Exactly the pair of six-dimensional characters contributes
+odd parity. Apply this to \(\Tate_p(L)\) after extension of
+scalars, proving the lemma.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:even}]
+Each \(F_i\) is quadratic over the field fixed by
+\(\langle B_i,s_1\rangle\), with \(B_{40}'\) understood at
+index 40. Thus
+\[
+                     (-1)^{s_p(F_i)}=w(E/F_i)
+\]
+at \(p=2\) by T.~Dokchitser and V.~Dokchitser,
+\href{https://arxiv.org/pdf/0906.1815\#page=4}{\emph{Root numbers
+and parity of ranks of elliptic curves}, Corollary~1.6}.
+Their Theorem~1.8 gives the same assertion at \(p=3\)
+under the isogeny hypothesis.
+
+In fact all four global root numbers are positive.
+At a place of good reduction every factor is positive.
+When the decomposition group lies in \(W^+\), the cosets of
+\(B_i\) represented by even and by odd elements are two isomorphic
+sets for this decomposition group, via right multiplication by
+\(s_1\). Therefore the local factors occur in identical pairs.
+At any remaining place, including the infinite ones, the
+decomposition group has order two. The number of
+quadratic factors of \(F_i\otimes_k k_v\) is the number
+of transpositions on the cosets of the corresponding subgroup.
+If the generating involution is odd, it has no fixed cosets
+and this number is \(i\), even in all four cases. If it
+is even, the permutation has positive sign since the
+abelianization of \(W\) has order two. Indeed the simple
+reflections are conjugate involutions generating \(W\).
+The number of degree-one factors is even as well, by
+\([F_i:k]=2i\). Each local root number thus occurs with
+even multiplicity. Apply Lemma~\ref{lem:char}.
+\end{proof}
+
+\input{threeflex}
+\end{document}

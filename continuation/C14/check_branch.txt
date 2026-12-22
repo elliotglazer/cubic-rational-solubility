@@ -1,0 +1,2 @@
+4 separating-tangent and Vandermonde checks
+24 simultaneous graphs, max (p, extras, attempts) = (15, 11, 10)

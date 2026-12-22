@@ -1,0 +1,7 @@
+p = 13 smooth diagonal plane sections 9 independent extra jets 81
+p = 19 smooth diagonal plane sections 9 independent extra jets 81
+p = 31 smooth diagonal plane sections 9 independent extra jets 81
+p = 37 smooth diagonal plane sections 9 independent extra jets 81
+p = 43 smooth diagonal plane sections 9 independent extra jets 81
+primitive commutator signs 5103
+projected scalar annihilator tests 729

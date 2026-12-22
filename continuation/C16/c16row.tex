@@ -1,0 +1,267 @@
+\section{A single prime for the projected lower letter}
+\label{wild:rowsection}
+
+Keep the scalar dimensions of \ref{wild:dim} and, when \(m=5\),
+the nonzero entry \eqref{wild:witness}.  In this section the
+original sign of \(J\) has odd \(h,z,b,b^*\) and additive \(y\).
+Let
+\[
+ V_z=\{v\in H^1(k,\F_3):zv\in\Sel_\lambda(J^\chi)\}.
+\]
+This is the actual inverse image under \(v\mapsto zv\), including
+classes mapping to coboundaries.  Its local conditions contain the
+sum \(K_z\) in \ref{wild:move}.  At unused good places they are
+unramified since inertia acts trivially and \(z\ne0\).
+
+\begin{proposition}\label{wild:row}
+Under these hypotheses and the local choices of \ref{wild:mark}
+one further split prime preserves the first spaces of
+\eqref{wild:firsttable} under their scalar continuation, the lift
+through length two, and \(s\).  It gives additive primary radicals
+\(\langle s\rangle,\langle s-\theta\rangle,0\) on \(E_1,E_2,F\).
+On this twist there are a global \emph{cochain} \(\widetilde X_3\)
+lifting \(X_2\) and local three-layer Kummer continuations
+\(X_{3,w}\) of \(X_2\) such that the \(e_1,e_2,e\) entries of
+\(f\widetilde X_3\) agree with those of \(fX_{3,w}\) through length
+three in the local frames.  The cocycle error of \(f\widetilde X_3\)
+is zero on these three entries.  Here \(f=\lambda\colon J\to Y^\chi\)
+is the integral map in \ref{wild:lattice}.
+\end{proposition}
+
+\begin{proof}
+\noindent\textit{The linear functional.}
+For each \(w\) take any local Kummer continuation \(X_{3,w}\).
+Its image under \(f\) has \(e_1\) entries \(0,s,A_w\), in order
+from the first layer.  Choose a global cochain \(A\) with
+\(\partial A=-\tau\cup s\), possible by local solubility and the
+scalar degree-two injection.  Use unramified choices outside a
+fixed finite set throughout.  The lower letter has odd sign.  Put
+\begin{equation}\label{wild:rowfunction}
+ \mathcal L(v)=\sum_w \inv_w\big((A-A_w)\cup v\big),\qquad v\in V_z .
+\end{equation}
+One can compute this on the positive field and divide the summed
+invariants by two.  With the two-layer representative fixed, the
+local changes to \(A_w\), modulo coboundaries, are exactly the
+\(h\)-projections of the original first Kummer condition.
+Indeed the possible changes of a local Kummer continuation are
+the last-layer Kummers, by the successive Kummer sequences.
+Modulo \(\lambda\) the map \(f\) sends the last-layer change \(x\)
+to
+\[
+           x_h(e_1+e_2+e)+x_{b^*}(t-\beta_1).
+\]
+Local duality and \(\langle h,z\rangle=-1\) show that the annihilator
+of its \(h\) projection is exactly the local condition defining
+\(V_z\).  Thus the functional is well defined.  Poitou--Tate gives
+\begin{equation}\label{wild:rowpt}
+ \mathcal L=0\quad\Longleftrightarrow\quad
+ \text{one can choose }A,\ X_{3,w}\text{ with }A=A_w
+ \text{ after local coboundary adjustments}.
+\end{equation}
+Changing a local representative by a last-layer coboundary permits
+this adjustment, since \(h\) is a surjective scalar coordinate.
+
+Equivalently \(\mathcal L(v)\) is up to a common unit the
+Cassels--Tate obstruction of \(X_2\) against \(zv\).
+Indeed lift \(X_2\) one layer as a global cochain, adjusting the
+last cochain by its \(h\) coordinate to give exactly \(A\).
+The last error has zero \(h\) coordinate by the equation for \(A\).
+The contraction of the error against \(zv\) is therefore identically
+zero.  Taking zero as the global primitive in the cochain formula
+leaves the local discrepancies in \eqref{wild:rowfunction}.
+In particular \(\mathcal L(\theta)=0\) since
+\(\theta z=\partial(-b^*)\).  On the additive elliptic first spaces,
+\(\mathcal L\) is, up to a common unit, the primary row of \(s\)
+and that of \(s-\theta\), respectively.  For the first this follows
+directly by using the shortened \(e_1\) lifts in the primary formula.
+For the second take the \(e_2\) projection instead, which has
+the same residual adjoint \(z\) by \ref{wild:lattice}.  In particular
+\(\mathcal L(s)=0\) by alternation.
+
+\smallskip
+\noindent\textit{A local cup and a global primitive.}
+We claim that
+\begin{equation}\label{wild:rowsupport}
+                [s\cup v]=0\quad\text{in }H^2(k_w,\F_3)
+            \quad(d_w=0,\ v\in V_z).
+\end{equation}
+Nonsplit places have zero such cohomology group.  At split good
+places with a common graph both entries satisfy the same graph.
+This follows for \(z\) from the true \(w_1\) axis and the scalar
+action digit on \(z\).  At unused unramified places use the
+unramified conditions.  The split wild copies of the mixed profile
+have nonzero \(d\), and the marked wild fillers are nonsplit.
+At every initially prescribed split tame place with \(d=0\)
+the scalar is trivial and \(s=-\theta\) is unramified.
+As proved in Section~\ref{wild:mark}, the saturated inertia image
+on \(J\) is zero or reduces to \(b\pm z\), so every first
+Kummer \(zv\) has \(v\) unramified.  This proves
+\eqref{wild:rowsupport} even when the two unit roots collide.
+In particular at split places allowing an old \(\theta y\) shift,
+\(\theta\) pairs trivially with \(v\).
+
+It follows that for every \(v\in V_z\) we can choose an odd
+character \(h_v\) and an additive-coefficient cochain \(Z_v\) with
+\begin{equation}\label{wild:rowprimitive}
+                     \partial Z_v=s\cup v-d\cup h_v .
+\end{equation}
+Indeed restrict to \(K\) and then to the cyclic extension cut out
+by \(d\).  At places with \(d\ne0\) the local invariant is multiplied
+by three, and at the others use \eqref{wild:rowsupport}.  Brauer
+local-global injectivity proves vanishing over this cyclic extension.
+The cyclic relative Brauer group over \(K\) consists of cyclic
+algebras for the extension, so the cup is in the image of \(d\cup-\)
+on \(K\).  Project the second factor to the odd sign and descend
+by restriction and corestriction.  This proves the assertion including
+the coefficient signs.
+
+Take these choices linearly on a basis.  Choose also \(Z_0\) with
+\(\partial Z_0=d\cup\tau\), possible by \ref{wild:move} and the scalar
+injection.  For each pair \(a,b\) in the same additive elliptic first
+space choose \(\partial Z_{a,b}=a\cup b\).  Here local vanishing follows
+from isotropy at split places and the additive degree-two vanishing
+at nonsplit places.  Include the finite supports of all these choices
+in the old set, reimposing unramified conditions at added good sites.
+No new \(v\)'s arise from such an enlargement.
+
+\smallskip
+\noindent\textit{The single-prime transport.}
+Take an element \(\delta\in N\) with
+\[
+ \tau(\delta)=1,\qquad U_z(\delta)=L(\delta)=0,\qquad
+                         c\delta c^{-1}=\delta^{-1}.
+\]
+Use \(\tau\notin U_z+\langle d,L\rangle\) as in \ref{wild:move}.
+On one finite quotient containing the old data, take
+\(\delta=[c,\rho]\) with \(\rho\in N\) realizing the desired odd
+readings up to the common factor \(-2\).  This realizes literal
+inversion.  Replace \(h_v\) by \(h_v-h_v(\delta)\tau\) and
+\(Z_v\) by \(Z_v+h_v(\delta)Z_0\).  The equation
+\eqref{wild:rowprimitive} persists and \(h_v(\delta)=0\) for the
+new choices, without introducing additional ramification.
+
+Choose one new good split prime with Frobenius on the finite data
+\[
+                  F_0=\delta\prod_i[\sigma_i,\rho_i],
+                    \qquad \sigma_i,\rho_i\in N .
+\]
+The commutators will be specified below.  Every additive character
+on \(N\) invariant under \(c\) vanishes on this element.  In particular
+every old global additive character vanishes there.  Poitou--Tate
+therefore gives an odd switch \(\psi\) of residue one, zero at the
+old sites and unramified elsewhere.  The old additive spaces with
+their local conditions are unchanged.  Indeed pairing a new additive
+class with \(\psi\) kills its residue by \(\tau(F_0)=1\), and the
+converse follows from the zero old readings.  An odd class \(x\)
+continues as \(x+x(\delta)\psi\), by subtracting the new residue
+and imposing the graph.  Apply these calculations on each coordinate
+of \(Y\), also when the old coordinates have coupled conditions.
+They give persistence of \(V_z\) since the single new \(z\) condition
+is the ordinary graph.
+
+The tensor transport of \ref{wild:move} now takes a simpler form.
+For clarity we give the changes to the proof.  No condition on a
+functional \(\Phi\) is needed.  At \(F_0\), \(s\) and
+\(\xi_b-\xi_{b^*}\) vanish by their additive signs on \(N\).
+Use \eqref{wild:tensor} and \eqref{wild:movegraph}.  First impose no
+new condition on the provisional \(p\).  Its old dual tests vanish
+at the new prime, and the old primitives of their cups with \(d\)
+are additive on \(N\) under \(c\), so their readings vanish too.
+For the simultaneous three coordinates a test \((P,Q_*,D)\) has
+\(D=0\) locally at the new prime.  Indeed subtract its residue times
+\(\psi\) to obtain an old member of \(U_z\), which has zero reading
+there, forcing the residue to be zero.  As before, reciprocity of
+\((Q_*,D)\) with the provisional \(C\) kills the \(Q_*\) residue,
+and subtracting the torsion test removes the \(P\) residue.  Every
+remaining test is old and zero at the new place.  Its full dual
+extension exists by the frame argument of \ref{wild:move}, and
+its first coordinate on \(N\) is additive under \(c\).  Its
+evaluation therefore vanishes at \(F_0\).  This proves simultaneous
+transport with the same \(s\) and only the old shifts allowed there.
+All the old tests and their primitives can be listed before choosing
+\(\delta\) and the prime.
+
+\smallskip
+\noindent\textit{Changing the functional and the primary pairings.}
+Put primes on data for \(\tau'=\tau+\psi\).
+At an old place the second coordinate \(p\) of the tensor pair is
+\(c_wd\) on the positive local group.  The change in the prescribed
+lower \(A_w\) is \(-c_ws\), up to changes pairing trivially with
+\(v\).  Indeed a \(z\) shift through \(w_1,w_2,\lambda F\)
+contributes zero at this precision since its composition with \(f\)
+is divisible by \(\lambda^2\).  A \(\theta y\) shift through the
+true local \(e_2-e_1\) direction contributes a multiple of \(\theta\),
+which pairs trivially with \(v\) where used.  A lower affine
+coboundary on \(u,y,z'\) has no \(e_1\) contribution through this
+precision, since \(f\) reduces on this subspace to the line
+\(t-\beta_1\), with scalar first digit \(\tau\).
+
+The global cochain
+\begin{equation}\label{wild:rowchange}
+         (A'-A)\cup v-\psi\cup Z_v+(p-\psi d)\cup h_v
+\end{equation}
+is closed.  Indeed \(\partial(A'-A)=-\psi\cup s\) and
+\(\partial(p-\psi d)=\psi\cup d\), so \eqref{wild:rowprimitive}
+gives cancellation.  At an old place the last invariant equals
+that of \(c_ws\cup v\) by \eqref{wild:rowprimitive}, and
+\(\psi=0\) on the positive local group.  The old terms in
+\eqref{wild:rowchange} therefore give exactly the change in
+\eqref{wild:rowfunction}.  At the new prime \(v,h_v\) vanish as
+local classes.  Thus reciprocity gives the change of \(\mathcal L(v)\)
+as a fixed nonzero multiple of \(Z_v(F_0)\).
+Its value at \(\delta\) vanishes by inversion and the additive sign,
+since \(s,v,d\) vanish there.  These three characters also vanish
+on the commutators, so the readings add.  On each commutator the
+value is, up to the same orientation,
+\[
+                   s(\sigma_i)v(\rho_i)-s(\rho_i)v(\sigma_i).
+\]
+Here \(d\) vanishes on \(N\).  On global additive characters the
+kernel of restriction to \(N\) is just \(\langle\theta\rangle\).
+Consequently the commutators yield every linear functional on
+\(V_z/\langle s,\theta\rangle\).  The other two readings of
+\(\mathcal L\) already vanish.
+
+At the same prime we can prescribe the remaining entries of a common
+alternating form on the additive scalar space modulo \(\theta\).
+For each pair of first additive elliptic characters \(a,b\) on the
+same system the scalar change of the primary pairing follows from
+\eqref{wild:rowchange} with \(a,b\) in place of \(s,v\),
+\(Z_{a,b}\) as primitive and \(h_v=0\).  Indeed use the old
+unchanged local elliptic representatives and zero local representatives
+at the new site, since \(a,b\) vanish there.  The difference of
+absolute lower cochains has differential \(-\psi\cup a\).
+The same calculation now yields the exterior product of the same
+two readings.  All common rows agree by the identification following
+\eqref{wild:rowfunction}.  On the finite additive span of the tests,
+any pair of linear evaluations killing \(\theta\) can be realized
+on \(N\).  Products of commutators therefore realize arbitrary
+alternating entries after the row on \(s\) has been prescribed.
+Equivalently, extend that row on the quotient by \(\theta\) to an
+alternating form by completing a basis starting with \(s\).
+
+Choose the row so that \(\mathcal L=0\).  For \(m=1\) the desired
+additive radicals follow immediately.  For \(m=5\) the primary row
+of \(\theta\) on \(E_2\) is unchanged and nonzero by
+\eqref{wild:witness}.  The vector \(s-\theta\) is now in the radical.
+In the quotient by that line remove the nondegenerate plane
+containing \(\theta\) and its witness.  The remaining two-dimensional
+complement injects into the scalar quotient by \(s,\theta\), so its
+free alternating entry can make it nondegenerate.  This leaves
+precisely \(\langle s-\theta\rangle\).  There is no further condition
+from the first elliptic additive line or from the zero surface space.
+Each odd first space modulo torsion has dimension at most one, so
+alternation already determines its primary form.
+
+\smallskip
+\noindent\textit{The three projected entries.}
+Choose \(A,X_{3,w}\) by \eqref{wild:rowpt} on the resulting twist.
+Take the global cochain \(\widetilde X_3\) with \(e_1\) lower entry
+\(A\) under \(f\).  Its last error maps into the span of
+\(e_1+e_2+e,\ t-\beta_1\), with zero coefficient on the first vector
+by the equation for \(A\).  The three asserted entries thus have no
+cocycle error.  Any change of the last cochain alters the three
+entries by the same \(h\) coordinate.  Agreement on \(e_1\) therefore
+gives agreement on all three.  The remaining entries on
+\(\beta_1,t\) need not be closed globally at this stage.
+\end{proof}

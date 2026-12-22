@@ -1,0 +1,3 @@
+Negative tensor identities, both closed sums and associativity: 10000 triples
+Exact tame primitive: 177147 cochain evaluations
+Tame central extension relator including the mod-nine carry: 243 data

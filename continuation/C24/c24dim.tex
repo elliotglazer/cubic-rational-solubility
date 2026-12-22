@@ -1,0 +1,547 @@
+\section{Simultaneous first Selmer dimensions}
+\label{wild:dimsection}
+
+Use the local descriptions of \ref{wild:local} and \ref{wild:mark},
+the first lift of \ref{wild:first} and the two-prime movement of
+\ref{wild:move}. Superscripts \(+\) and \(-\) on the three systems of
+\(Y\) denote the additive and odd first kernels respectively. Write
+\(D=2a(a^2+27)\), \(h_0=(a^2-9)/(a^2+27)\), and use \(L\) for the
+odd digit associated to \(h_0\). All first groups below include torsion.
+
+\begin{proposition}\label{wild:dim}
+Under the stated marked-lattice and local solubility hypotheses, put
+\(m=1\) if \(\theta\) ramifies at some prime away from three, and
+\(m=5\) otherwise. There is an odd degree field \(k/\Q\) of degree
+prime to three, and a common scalar over \(k\) with a locally Kummer
+lift \(X_2=\eta+\lambda\xi\), such that \(s=\xi_h\) and \(\theta\)
+are independent and the first Selmer groups are as follows.
+\begin{equation}\label{wild:firsttable}
+\begin{array}{c|cc}
+ & + & -\\ \hline
+ E_1 & \langle s\rangle & \langle\tau,d\rangle\\
+ E_2 & A_2,\quad \dim A_2=m,\quad s-\theta\in A_2
+                  &\langle\tau-d\rangle\\
+ F & 0 & \langle\tau t,dt,(\tau+d)e\rangle
+\end{array}
+\end{equation}
+When \(m=5\), \(A_2\) contains \(s,\theta\) separately and its primary
+pairing \(b_2\) can be made to satisfy
+\begin{equation}\label{wild:witness}
+                  b_2(\theta,\gamma)\ne0
+        \qquad\text{for some }\gamma\in A_2\setminus\langle s,\theta\rangle .
+\end{equation}
+At each split toric place with \(d=0\) the local scalar is trivial and
+\(s=-\theta\). The additional marked places above three with \(d=0\)
+are nonsplit. In the notation of \ref{wild:move} one has
+\(\tau\notin U_z+\langle d,L\rangle\).
+\end{proposition}
+
+\subsection{The original local readings}
+
+Write \(K_i\) for the local odd first conditions, \(D_i\) for the
+additive ones, and use the same letters for their sums at a finite
+recording set. Local duality identifies \(D_i\) with the annihilator
+of \(K_i\), using the signed diagonal metric for \(F\). At a finite
+place \(v\) set \(n_v=\dim H^1(k_v,\F_3)\). This is one plus the
+indicator that \(v\) splits the sign, with an additional
+\([k_v:\Q_3]\) above three. At a split place the signs agree and
+\[
+ \dim K_1=\dim K_2=n_v/2,\qquad \dim K_F=n_v .
+\]
+Use \(K(U)\) for the odd elliptic condition given by the reading
+\(Y_0\) on \(Y_0(Y_0+U)=X^3\). Then \(K_1=K(T)\), \(K_2=K(T/D)\).
+
+We first record why \(d,L\) are independent at \(\Q_3\).
+At any odd tame ramification of \(\theta\) the valuation of
+\(a^2+27\) is positive and prime to three, by the radical
+\((a+3\lambda)/(a-3\lambda)\). The place splits the sign and local solubility implies that 3 is a
+local cube there. Indeed in \eqref{wild:hesse} the pair
+\(D^2 y_0^3-h_0 V^3\) has coefficient ratio 3 up to cubes at
+such a place. If 3 is a noncube the valuation of this pair is
+the smaller term valuation, with residue class \(2v(D)\bmod 3\).
+The terms \(D x_0^3,U^3\) have the two other residues. The mixed
+term with \(x_0 y_0\) is strictly above the minimum by the
+average of the three valuations, since \(h_0\) has negative
+valuation.
+At two the cyclic cubic character is unramified. Thus
+\(\theta\) annihilates 3 at every tame prime, and by reciprocity
+also at three.
+
+Write \(a=9u\). At \(u=\pm1\) the radical is a primitive sixth
+root, so the character at three is cyclotomic and kills 3.
+Changing \(u\) by a quantity of valuation exactly one multiplies
+the radical by a nontrivial unit of depth \(3/2\) in
+\(P=\Q_3(\zeta)\), using \(v_3(3)=1\). This gives a nonzero
+unramified cubic character. Indeed the reduction of
+\(((1+\lambda r)^3-1)/\lambda^3\) is \(r^3-r\) over \(\F_3\).
+Restriction to \(P\) detects the unramified character of \(\Q_3\)
+and detects vanishing of the pairing with 3 by the degree-two
+formula. Hence \(u\equiv\pm1\bmod9\). It follows that
+\(D\sim9,\ h_0\sim2/3\) modulo cubes, as required.
+
+The two rational wild choices of \ref{wild:first} have odd conditions
+\[
+\begin{array}{c|ccc}
+ (\tau,s)&K_1&K_2&K_F\\\hline
+ (-d,0)&\text{full}&\langle d\rangle&\langle dt\rangle\\
+ (d,\theta)&\langle d\rangle&0&\text{full}.
+\end{array}
+\]
+Here \(K(1)=0\) over \(\Q_3\). A unit pair \(Y_0,Y_0+1\) would
+have product \(2\bmod9\), and at the other valuations the equation
+gives cube readings. For \(K(1/D)\) the torsion and the first
+unit grade suffice, while \(K(D)\) contains its torsion and is
+annihilated by the nonzero reading \(\theta\) of the elliptic
+point used in the first lift. The surface follows from
+\ref{wild:local}. Use also the restrictions of both choices to
+\(P\). Rational exclusions persist by restriction and trace.
+On a negative copy over \(P\) the two pure axes of \(F\) are
+planes meeting in dimension one. In fact, decomposing by the
+quadratic involution, the \(t\)-plane is the sum of the two
+rational lines \(d,\theta\), and the \(e\)-plane is the whole
+rational additive space. On a positive copy both planes are
+the rational odd space.
+
+At tame primes take the negative defaults of \ref{wild:first}.
+The odd elliptic dimensions agree. If \(d\) ramifies, the two
+conditions are its torsion line by restriction from the split
+case and trace. Otherwise both are unramified. When \(m=1\) use
+also six positive copies at one tame ramification of \(\theta\).
+There the sign is split, \(d\) ramifies and
+\(\theta=c d\ne0\). At a positive copy \(K_2\) is unramified
+so \(\theta\notin D_2\). At a negative copy the pure unramified
+\(e\)-line in \(K_F\) excludes any additive pair with \(e\)
+coordinate a nonzero multiple of \(\theta\).
+
+At the split old tame places with \(d=0\) take the true
+\(e_2-e_1\) axis giving \(s=-\theta\) on the trivial scalar.
+The zero lift suffices for \(\theta=0\). The change at fixed
+scalar is allowed by \ref{wild:first}. Use one toric direction
+as in \ref{wild:mark}, adding six copies of the indicated
+odd-degree extension if the chosen place is nonsplit. There
+\(s-\theta\ne0\) and the additive surface condition excludes
+the pure \(e\) direction with this coefficient. Also reserve
+arbitrarily many unmarked toric copies in multiples of six,
+splitting the sign and killing \(d,\theta\), with \(T=1\).
+On each of these the two elliptic conditions are unramified
+and the additive surface condition is a diagonal
+\(\{(x,k_0x)\}\), \(k_0=\pm1\), with \(x\) in the full local
+space of dimension two. Only one sign is needed.
+
+\subsection{Local extensions at three and the indices}
+
+Use the local field
+\[
+        K_\circ=\Q_3(\sqrt[3]{3},\sqrt[3]{4},\Q_3(\zeta_9)^+).
+\]
+After adjoining \(\zeta\) the three radicals \(3,4,\zeta\)
+are independent by valuation and unit grades two and one over
+\(P\). None of their nonzero combinations lies on the unramified
+line of grade three. Thus their elementary abelian extension
+of \(P\) is totally ramified of degree 27. It follows that
+\(K_\circ/\Q_3\) is totally ramified of degree 27. It kills \(d,L,\theta\).
+Let \(\pi\) be a uniformizer. The odd dimensions here are
+\begin{equation}\label{wild:fillers}
+\begin{array}{c|ccc|r}
+ T&\dim K_1&\dim K_2&\dim K_F&\dim K_F-2\dim K_1\\\hline
+ \pi&15&15&29&-1\\
+ \pi^2&14&14&29&1\\
+ 1&13&13&26&0 .
+\end{array}
+\end{equation}
+Indeed \(K_F=K(1/T)t\oplus K(T)e\) by \ref{wild:local}.
+The first two rows are the complementary grades in \ref{wild:mark},
+where \(e_0=v_{K_\circ}(3)=27\) and the residue field is \(\F_3\).
+
+For the third row put \(V=2Y_0+1,\ x=\sqrt[3]{4}X,\ w=x+1\).
+Then \(V^2=x^3+1=w^3-3w^2+3w\). Since 2 is a cube the reading
+is \(1-V\), up to inversion on replacing \(V\) by \(-V\).
+Its image consists exactly of the images of units of depth
+\(>3e_0/4\), with depth now measured by \(v_{K_\circ}\).
+For every \(V\) above this depth, solve
+\(w=V^2/3+w^2-w^3/3\) by contraction on \(v_{K_\circ}(w)>e_0/2\).
+Conversely this range of \(w\) implies \(v_{K_\circ}(V)>3e_0/4\).
+If \(0<v_{K_\circ}(w)<e_0/2\), the ratio \(V^2/w^3\) is one to
+depth \(e_0-2v_{K_\circ}(w)>0\). Thus \(w=r^2\), with the sign chosen
+so that \(v_{K_\circ}(V-r^3)\ge e_0-v_{K_\circ}(w)/2>3e_0/4\). Comparing
+\(1-V\) with \((1-r)^3\) proves the assertion there.
+When \(v_{K_\circ}(w)=0\) choose the sign making \(1-V\) a unit.
+The same comparison works to depth \(e_0\).
+For \(v_{K_\circ}(w)<0\) the relative error in \(V^2/w^3\) has depth
+at least \(e_0-v_{K_\circ}(w)\), and the relative error in replacing
+\(1-r^3\) by \((1-r)^3\) has depth at least \(e_0-v_{K_\circ}(w)/2\).
+There is no equality case at \(e_0/2\). Branch readings can
+be obtained by continuity off the branch locus. Expansion
+of a cube and the logarithm above \(3e_0/2\) give one
+dimension for each \(3e_0/4<j<3e_0/2\) with \(3\nmid j\).
+There are 13 such grades.
+
+Take \(X_2=0\) at unmarked copies of \(K_\circ\). We may vary their
+relative counts in \eqref{wild:fillers} arbitrarily if their
+total is divisible by three. To see this, use the comparison
+in \ref{wild:first}. Here \(d=L=\theta=\eta=0\), and the
+affine correction in its notation is \(U=(\psi,\xi^0)\).
+The three linear tests vanish. In the remaining quadratic test
+\(\Omega(U\cup U)/2+U\cup y_0\) the varying terms are
+\[
+ \tfrac12\big(\psi\cup\langle c,\xi^0\rangle
+        -\langle c,\xi^0\rangle\cup\psi\big)
+            -\psi\cup\langle c,\xi^0\rangle,\qquad c=b^* .
+\]
+Indeed the scalar component of \(y_0\) is
+\(-\langle c,\xi^0\rangle\) because the upper mark vanishes.
+The displayed inner character is closed since \(c\) kills the
+possible \(z\) differential. Graded commutativity gives zero.
+Thus identical triples can be redistributed as asserted.
+Use six further marked \(T=\pi\) copies as in \ref{wild:mark}.
+Here the additive elliptic dimension is \(28-15=13\).
+We get \(s\ne0\) with \(s\) excluded from the additive \(t\)
+projection on \(F\). The six marked copies cancel their own tests.
+
+\subsection{The field and the recording set}
+
+Above three take \(m\) negative rational copies, six positive
+copies over \(P\), many negative copies over \(P\) in multiples
+of six, and a sufficiently large multiple of six copies of \(K_\circ\)
+as above. The degree \(N\) satisfies \(N\equiv m\bmod6\).
+At every initially specified tame prime take \(m\) rational
+defaults, the additional copies just prescribed in multiples
+of six, and fill the remaining degree by three identical
+defaults over the unramified extension of one third of that
+remaining degree. This extension has even degree, so the
+three places split the sign. This choice bounds the number of
+unintended toric copies even when \(N\) grows. All replacements
+are justified by the repetitions in \ref{wild:first}, the
+fixed-scalar shifts and the calculation following
+\eqref{wild:fillers}. Subsequent ramification in that first
+lifting procedure is at good places split in the line and sign
+field.
+
+For the finite places of the recording set \(S\) write
+\(k_i=\sum_{v\in S}\dim K_{i,v}\) and let \(l\) be the number
+of its finite sign-split places. In cardinalities below count
+only finite places of \(S\). Include the primes above three and
+all initial data. At further good unramified places the increments
+in \(k_1,k_2,k_F\) are \(1,1,2\) times the increment in \(l\).
+The same holds at added good sign-split scalar places by
+duality. Thus the following indices can be fixed before the
+field and the lift are constructed. First,
+\[
+                    k_1-k_2=m
+\]
+by the rational wild copies alone. Let \(c_0\) be the
+contribution to \(k_F-2k_1\) from the tame rational defaults
+and the optional nonsplit toric copies. It is independent of
+all growing multiplicities. Every sign-split copy contributes
+zero. Each rational wild copy contributes \(-3\). Choose
+the number of \(T=\pi^2\) copies minus the number of \(T=\pi\)
+copies in \eqref{wild:fillers} equal to \(1+3m-c_0\), using
+bounded counts of each. One can add six to both counts to
+accommodate the marked copies. All remaining fillers use \(T=1\).
+Consequently
+\[
+                      k_F-2k_1=1.
+\]
+Choose the signature with \(r_2=k_1-l-2\). Each \(T=1\)
+filler contributes 13 to \(k_1-l\) against degree 27, each
+quadratic wild copy contributes one against degree two, and
+the tame sign-split copies contribute zero. All remaining
+terms are bounded. Thus \(0\le r_2\le(N-1)/2\) for sufficiently
+many fillers. Polynomial approximation with an auxiliary
+Eisenstein prime gives a field with these completions and
+signature. Taking that prime unramified in any fixed finite
+disjointness data ensures disjointness by total ramification.
+
+After the first lift include in \(S\) its ramification and
+enough good places for the injections in \ref{wild:move}.
+Kill the \(S\)-class groups of \(k,k(\zeta)\) modulo three.
+Thus both relaxed scalar localization maps are injective.
+Use the spaces
+\[
+ U=\bigoplus_{v\in S}H^1(k_v,\F_3),\quad n=\dim U,\qquad
+ A=\langle s,\theta\rangle,\qquad B_0=\langle\tau,d,L\rangle .
+\]
+The odd space \(U^*\) is dual to \(U\) by the summed pairing.
+Write \(H,H^\perp\) for the images in the two spaces of
+the relaxed additive and odd classes, exact annihilators by
+Poitou--Tate. Since \(n=N+\#S+l\) and the relaxed odd group
+has dimension \(r_1+r_2-1+\#S\) by the \(S\)-unit formula,
+writing \(h_*=\dim H\) gives
+\begin{equation}\label{wild:indices}
+ h_*=1+r_2+l,\qquad k_1-h_*=1,\qquad
+ k_2-h_*=1-m,\qquad k_F-2h_*=3.
+\end{equation}
+At further switch sites outside \(S\) impose the common scalar
+graphs in both signs. Thus the same local conditions at \(S\)
+compute all subsequent scalar first groups in the moving
+\(H,H^\perp\).
+
+\subsection{Fixed intersections and available moves}
+
+The characters spanning \(A,B_0\) are independent within
+each list by the negative rational and positive quadratic
+wild copies. We have \(A\subset H,\ B_0\subset H^\perp\).
+The following entries list spanning elements.
+\begin{equation}\label{wild:intersections}
+\begin{array}{c|cc}
+ &A\cap D_i&B_0\cap K_i\\\hline
+ 1&s&\tau,d\\
+ 2&s-\theta\ (m=1),\quad s,\theta\ (m=5)&\tau-d\\
+ F\ \text{using }A^2,B_0^2&0&\tau t,dt,(\tau+d)e
+\end{array}
+\end{equation}
+Indeed the actual projections of \(X_2\) give \(s,s-\theta\)
+on the two elliptics. The negative wild copy excludes
+\(\theta\) from \(D_1\) and the positive tame copy excludes
+it from \(D_2\) when \(m=1\). When \(m=5\), \(\theta=0\)
+at each tame ramification of \(d\), and elsewhere at tame
+places it is unramified and zero at the new scalar sites.
+At the negative wild copies \(\theta\) belongs to \(D_2\)
+by the rational point on the elliptic of parameter \(D\)
+over the sign field. At the positive ones use the restriction
+of the full rational additive condition, and at the \(K_\circ\)
+copies use \(\theta=0\). For the odd elliptic rows the
+positive wild copy excludes \(L\) from \(K_1\) and the
+negative one excludes \(L\) from \(K_2\), with the positive
+one then imposing the relation on \(d,\tau\). The odd
+surface row follows from torsion and the projected \(dt\).
+All other combinations are excluded by the negative rational
+wild copy. On the additive surface the positive wild copy
+first forces the pair to have form \((s-\theta)(a_1,a_2)\)
+for constants \(a_1,a_2\). The marked copies of \(K_\circ\)
+exclude \(a_1\ne0\) and the chosen toric direction excludes
+\(a_2\ne0\).
+
+Let \(M_z\) denote the space \(M\) of \ref{wild:move}, the sum of \(D_1,D_2\) and the
+pure additive \(e\) condition of \(F\). Its annihilator is
+the intersection of \(K_1,K_2\) and the odd \(e\) projection
+of \(F\). Hence the old \(U_z\) in \ref{wild:move} is
+\(H^\perp\cap M_z^\perp\). At a negative rational wild
+copy it vanishes. There the independence of \(d,L\) forces
+the coefficient of \(L\) to vanish and fixes that of \(d\)
+if \(\tau\) were in \(U_z+\langle d,L\rangle\). The positive
+quadratic copy excludes the rational restriction of \(d\)
+from \(K_2\), giving the opposite coefficient. Thus
+\(\tau\notin U_z+\langle d,L\rangle\) for every assignment
+retaining the old tuples. Also \(\theta\in M_z\) locally
+by the two projections \(s,s-\theta\), and \(d\cup\tau=0\)
+locally by the profile. The required \(\theta y\) shift at
+split \(d=0\) places uses the true elliptic difference axis.
+The line readings vanish at subsequent switch sites.
+
+Write \(N_P\) for the number of quadratic wild copies.
+On each such copy \(M_z^\perp=0\). In fact at a negative
+copy \(K_1\) is the rational odd plane and the odd \(e\)
+projection is the rational additive plane. At a positive
+copy \(K_2\) is the rational additive plane and the odd
+\(e\) projection is the rational odd plane. Thus
+\[
+ \dim M_z^\perp\le k_1-2N_P,\qquad
+ \dim H+\dim M_z-n\ge 2N_P-1,
+\]
+\[
+ \dim(M_z\cap B_0^\perp)\ge n-h_*-4+2N_P>h_*.
+\]
+For the last inequality use \(n-2h_*=r_1+\#S-l-2\ge-1\).
+In particular the requirement that a move be nonzero on
+\(H\cap M_z\) leaves room beyond \(A\).
+For every target realizing the first two odd rows of
+\eqref{wild:firsttable}, \(U_z=0\). Indeed the common
+odd intersection is \(\langle\tau-d\rangle\), excluded by
+the odd \(e\) projection at the negative rational wild copy.
+Equivalently the target plus \(M_z\) is \(U\). These are
+the reachability conditions of \ref{wild:pivot}, since \(A\subset M_z\).
+
+\subsection{Choosing a single subspace}
+
+Put \(E=A^\perp/B_0\), so \(E^\vee=B_0^\perp/A\) and
+\(\dim E=v+w\), where \(v=n-h_*-3,\ w=h_*-2\).
+We seek \(Z=H^\perp/B_0\) of dimension \(v\) in \(E\).
+The two odd elliptic conditions reduce to avoiding
+\[
+       L_i=((K_i\cap A^\perp)+B_0)/B_0,\qquad i=1,2.
+\]
+By \eqref{wild:indices} and \eqref{wild:intersections}
+their dimensions are \(w,w\) for \(m=1\), and \(w,w-3\)
+for \(m=5\). Indeed one subtracts
+\(2-\dim(A\cap D_i)\) and \(\dim(B_0\cap K_i)\) from \(k_i\).
+The additive surface condition reduces to
+\[
+ (Z^\perp)^2\cap M=0,\qquad
+ M=\big((D_F\cap(B_0^\perp)^2)+A^2\big)/A^2
+                         \subset(E^\vee)^2 .
+\]
+Here \(\dim M=2n-k_F-3=2v\), since the odd fixed intersection
+has dimension three and the additive one is zero.
+
+Fix a splitting \(E=L_1\oplus V\) and let \(Z\) be the graph
+of a uniform random map \(V\to L_1\). This avoids \(L_1\)
+automatically. Write \(I=L_1\cap L_2\), and let \(V_2\)
+be the projection of \(L_2\) to \(V\). Subtract the graph
+of \(L_2/I\) from the induced map \(V_2\to L_1/I\).
+The resulting map is uniform. Its injectivity is equivalent
+to avoiding \(L_2\), and its target dimension is at least
+the source dimension. The probability of this avoidance
+is therefore at least
+\[
+ \prod_{j\ge1}(1-3^{-j})
+ \ge (1-1/3)(1-1/9)\Big(1-\sum_{j\ge3}3^{-j}\Big)
+ =136/243 .
+\]
+
+For a fixed pair of independent rows in \(M\), vanishing on
+\(Z\) is impossible if their restrictions to \(L_1\) are
+dependent, since a nonzero combination would vanish on
+\(L_1+Z=E\). Otherwise the probability of both vanishing
+is \(3^{-2v}\) by independence on a basis of \(V\).
+Counting projective pairs, the total cost is less than \(1/2\).
+
+For any nonzero single row the probability is at most \(3^{-v}\).
+In each of the four projective directions \((a_1,a_2)\)
+the space of rows \(x\) with \((a_1x,a_2x)\in M\) has dimension
+at most
+\begin{equation}\label{wild:rankone}
+       4+\sum_{j\in S}
+             \dim\{x_j:(a_1 x_j,a_2 x_j)\in D_{F,j}\}.
+\end{equation}
+Indeed a lift to \(D_F\) is allowed an error in \(A^2\) of
+dimension four. Compare each summand to
+\(n_j-\dim K_{1,j}\). A reserved split toric copy saves
+one on both coordinate axes and costs at most one on either
+diagonal. Each negative quadratic wild copy saves one on both
+diagonals, since the two planes meet in a line, and is neutral
+on the axes. A positive quadratic wild copy is neutral.
+The \(T=1\) copies of \(K_\circ\) are neutral since the two surface
+conditions coincide with the elliptic one. Good unramified
+and common scalar graph sites are neutral as well.
+
+Let \(C\) bound the sum of \(n_j\) over the remaining
+exceptional positions. This is independent of the growing
+counts. In particular the three residual default copies at
+each initially specified tame prime each have dimension two
+even as their local degrees grow. Take at least \(C+12\)
+reserved split toric copies, then at least that count plus
+\(C+12\) negative quadratic wild copies, rounding upward to
+multiples of six. Finally take enough \(T=1\) copies of \(K_\circ\)
+for the degree and signature requirements. The bound
+\eqref{wild:rankone} is at most \(n-k_1-8=v-6\) in all
+directions. Thus the total projective cost of dependent
+nonzero pairs is at most \(2\cdot3^{-6}\). Since
+\[
+             136/243-1/2-2\cdot3^{-6}>1/20 ,
+\]
+a simultaneous choice exists. No independence between the
+three systems was used.
+
+Denote the resulting target by \(H_*\). The additive
+elliptic dimensions follow from the identity
+\[
+ \dim(H_*^\perp\cap K_i)-\dim(H_*\cap D_i)=k_i-h_*.
+\]
+The analogous identity with \(2h_*\) gives the odd surface
+dimension. This proves the first-space assertions for the
+target. It is attainable by \ref{wild:pivot}, using the
+conditions checked above.
+
+\subsection{The last move in the tamely unramified case}
+
+Assume \(m=5\). Choose \(w_0\in H_*\cap D_2\) outside \(A\),
+and choose a hyperplane \(H_0\subset H_*\) containing \(A\)
+and excluding \(w_0\). Take
+\(x_0\in(M_z\cap B_0^\perp)\setminus H_*\).
+First reach \(H=H_0+\langle x_0\rangle\). This is allowed
+since \(w_0\in D_2\subset M_z\) implies \(H+M_z=U\).
+Use the last move of \ref{wild:move} with kernel \(H_0\)
+on \(H\) and new vector \(w_0\). The functional is nonzero
+on \(H\cap M_z\) by \(x_0\). Extend \(w_0\) by zero at all
+prior auxiliary graph sites. The additive character \(X\)
+of that move has this localization, residue one at site 2,
+and zero class at site 1. Its new class is the candidate
+\(\gamma\) in \eqref{wild:witness}.
+
+Before choosing site 2 take an absolute odd cochain \(\kappa_2\)
+lifting \(\theta\) on the current \(E_2\). On positive elements
+\[
+                   \partial \kappa_2=-(\tau-d)\cup\theta .
+\]
+Such a cochain exists with old support by degree-two injection,
+since \(\theta\in D_2\) and \(\tau-d\in K_2\) locally.
+Write \(\psi\) for the switch and \(q\) for the \(y\) component
+of the tensor correction in \ref{wild:move}. Then
+\[
+ \partial q=-\theta\cup\psi,\qquad
+             \kappa_2^{\mathrm{new}}=\kappa_2+\psi\theta-q
+\]
+gives the switched lift of \eqref{wild:k2switch},
+where \(\psi\theta\) denotes the pointwise product. Work on
+the positive subgroup with the compatible signs.
+
+Compute the new primary entry against \(X\) by subtracting
+local Kummer lifts of \(\theta\) from this absolute lift.
+At each old place \(\psi=0\) on the positive subgroup, and
+\(q\) there is a multiple of \(\theta\) up to coboundary.
+Indeed the tensor frame contributes only such a multiple
+on \(y\), and the allowed additional shifts are on \(z\)
+and \(\theta y\). At a split place the multiple pairs
+trivially with \(w_0\in D_2\) by elliptic isotropy. At a
+nonsplit place the \(y\) correction is odd, so proportionality
+to the additive \(\theta\) after restriction forces its class
+to vanish. Thus the old contribution is fixed independently
+of the two new choices. At site 1 the test \(X\) vanishes.
+At site 2 the upper \(\theta\) vanishes, so use the zero
+local lift. For arithmetic Frobenius \(F_2\), normalized
+inertia \(I_2\) and \(t_2=(\tau+\psi)(F_2)\), the tested
+reading up to the fixed tame sign is
+\begin{equation}\label{wild:witnessreading}
+ \kappa_2^{\mathrm{new}}(F_2)-t_2 \kappa_2^{\mathrm{new}}(I_2)=\kappa_2(F_2)-\xi_y(F_2).
+\end{equation}
+Here \(\kappa_2\) is unramified, and \eqref{wild:qreading} gives
+\(q(F_2)-t_2 q(I_2)=\xi_y(F_2)\). The right side of
+\eqref{wild:witnessreading} is fixed before site 1 is chosen.
+
+For the independent adjustment, on the positive line kernel
+\(\xi_y\) is the restriction of an odd cochain \(v_0\) with
+\begin{align*}
+ \partial v_0
+ &=-(\tau-d)\cup(s-\theta)+(\tau+d)\cup(s+\theta)-\theta\cup d\\
+ &=-\tau\cup\theta-d\cup s-\theta\cup d .
+\end{align*}
+Indeed on the first neighbor take the lower \(e_2\) digit
+minus the lower \(e\) digit. The ambiguity adds the same
+cochain to both. Their upper entries are \(s-\theta,s+\theta\),
+with \(b^*\) upper \(d\) and first digit \(-\theta e\)
+from \(b^*\). This gives the displayed differential.
+On the line kernel the upper mark vanishes, so the lower
+difference is exactly the coefficient of \(y=e-e_2\)
+modulo \(Q\).
+
+Choose positive elements with respective readings on
+\((d,\tau,\theta,s)\) equal to
+\[
+                 (1,-1,0,0),\qquad (0,0,1,-1).
+\]
+Independence within the two signs gives these elements.
+Project their commutator in the stated order to the odd
+part of the elementary abelianization of the positive line
+kernel under the negative involution, and call the result
+\(C^-\). Both \(v_0,\kappa_2\) restrict to odd characters there.
+On a commutator a primitive reads the negative alternation
+of its differential. Thus
+\[
+              v_0(C^-)=(-1)+(-1)-1=0,\qquad
+              \kappa_2(C^-)=-1-1\ne0 .
+\]
+Every ordinary scalar character kills \(C^-\), and all
+additive line-kernel characters kill it by sign. In particular
+the lower \(b-b^*\) difference is unchanged.
+
+Multiply the second Frobenius by a power of \(C^-\) on the
+finite old line-kernel quotient. The ordinary scalar readings,
+the additive line-kernel prescriptions and the graph
+requirements for site 2 are preserved. The compatibility
+for \(X\) is unchanged, and the remaining first-site choices
+in \ref{wild:move} apply to each second choice. They do not
+enter \eqref{wild:witnessreading}. That reading consequently
+varies through \(\F_3\) with fixed old contribution. This
+proves \eqref{wild:witness} and completes the proof of
+Proposition~\ref{wild:dim}.

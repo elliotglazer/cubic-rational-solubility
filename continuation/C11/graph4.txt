@@ -1,0 +1,10 @@
+p=5 j=0 tried=120 passed=41
+p=11 j=0 tried=1210 passed=110
+p=47 j=0 tried=101567 passed=2162
+p=89 j=0 tried=697137 passed=7832
+p=149 j=0 tried=3285599 passed=22052
+p=281 j=0 tried=22109361 passed=78680
+p=11 j=1 tried=2310 passed=110
+p=83 j=1 tried=1122990 passed=6806
+p, number checked [(5, 41), (11, 220), (47, 2162), (83, 6806), (89, 7832), (149, 22052), (281, 78680)]
+survivors []

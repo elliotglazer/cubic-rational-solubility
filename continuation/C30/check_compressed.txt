@@ -1,0 +1,8 @@
+affine linear dual invariants 1 H^1 3
+symmetric square invariants 4 H^1 0
+first alternating invariants 0 H^1 1
+affine alternating invariants 1 H^1 0
+81 centre stabilizers of orders prime to three
+2048 self-cup comparisons
+No first-order correction of the scalar cross term
+6561 normalized scalar commutators and scalar primitives modulo nine

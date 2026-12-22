@@ -1,0 +1,4 @@
+7 two orientations, three matrix types each, all cubic equations passed
+13 two orientations, three matrix types each, all cubic equations passed
+19 two orientations, three matrix types each, all cubic equations passed
+31 two orientations, three matrix types each, all cubic equations passed

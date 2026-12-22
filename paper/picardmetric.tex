@@ -1,0 +1,474 @@
+\section{The metric estimates for exchanged axes}
+\label{sec:picardmetric}
+
+The argument of Section~\ref{sec:picardsign} used a principal
+isogeny model. We now work directly in the mixed lattice.
+This allows an inert prime to occur to odd order in the gluing.
+We also record estimates for smaller three-primary levels.
+
+Use $O=\Z[\zeta]$, $\lambda=\zeta-\zeta^2=i\sqrt3$ and
+$N(a)=a\bar a$. Let $T$ be a unimodular Hermitian $O$-lattice
+of signature $(4,1)$, with form $H$ linear in the first entry.
+Let $L$ be the primitive positive part and $K=L^\perp$ of
+signature $(2,1)$, with
+\[
+ L=O w_1+O(w_1-w_2)/\lambda,\qquad H(w_i,w_j)=M\delta_{ij},
+ \quad M=m_*,\quad d=v_3(M)\ge2,\quad A=M/3>4 .
+\]
+Both $w_i$ are primitive. Let the period on the universal cover
+of a punctured smooth projective complex curve $B$ be a
+nonconstant holomorphic map to the ball of negative lines in $K$,
+equivariant for monodromy in $U(T)$ preserving the individual
+axis lines. All that is needed is this action projectively.
+Suppose the period lies in no mirror of a rational positive line.
+Suppose every peripheral operator is quasi-unipotent with the
+difference of a unipotent power from the identity of square zero.
+These are the usual conditions for a weight-one period with no
+additional constant positive factor. For the latter assertion,
+a positive rational line perpendicular to the varying negative
+line would be a rational Eisenstein Hodge subspace in each fibre.
+The Jordan condition is unchanged if a finite positive power
+comes from an actual family.
+
+We call the desired estimate the assertion that $g(B)\ge2$
+and the area of the period is bounded for fixed genus, in the
+metric of holomorphic sectional curvature $-1$. We use the
+following classification also for smaller numerical estimates.
+
+\subsection{Peripheral operators}
+
+Write $H(x)=H(x,x)$. Projection of $T$ to $K$ has image all of
+$K^\#$ by unimodularity and primitivity, with analogous statement
+for $L$. The two discriminant modules are identified by the
+gluing. Thus $K$ has elementary ideals $1,A,M$, by using the sum
+and divided difference on $L$ at three and the separate axes
+elsewhere. In particular all two-row minors of a pairing matrix
+on $K$ are divisible by $A$. The same holds for two-row minors
+of an operator taking $K^\#$ into $K$, by factoring through the
+inclusion $K\subset K^\#$.
+
+In $T/\lambda T$ the plane $D=L/\lambda L$ is totally isotropic.
+The reduction of $K$ identifies with $D^\perp$ there. The
+one-dimensional nonsingular quotient of this reduction has norm
+class $-1$, since the determinant of $T$ is $-1$ and we remove
+two hyperbolic planes. The units by which monodromy acts on the
+two axes agree modulo $\lambda$. Dividing each operator by a
+common unit we normalize its two actions to $(\xi,\xi^{-1})$
+with $\xi\in\mu_3$. This does not change the ball action.
+
+\begin{proposition}\label{picardmetric:ends}
+Apart from the identity, each normalized peripheral isometry has
+one of the following forms on the ball.
+\begin{enumerate}
+\item A central translation $x\mapsto x+n\lambda H(x,f)f$
+for a primitive isotropic $f\in K$ and $0\ne n\in\Z$.
+\item A reflection of order two fixing the mirror of a primitive
+$m\in K$ with $H(m)=2$.
+\item A rotation of order two, three or six around a negative
+unit line in $K$.
+\item An isometry of order three or six fixing a distinguished
+negative line $O h\subset K$ with primitive generator of norm
+$-M$, called a high center. Its square acts by scalar rotation at
+that point. In order six its cube is an order-two mirror reflection
+through the point as in the second case.
+\end{enumerate}
+For each high center one may assign an axis $w_i$ and a coefficient
+$a\in O$ such that
+\begin{equation}\label{picardmetric:lift}
+  \frac{\lambda}{M}(w_i+a h)\in T,\qquad N(a)\equiv1\bmod A,
+  \qquad H(K,h)\subset(M/\lambda)O .
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+First let the normalized operator $R$ act trivially on $L$.
+Then $B_0=R-1$ takes $K^\#$ into $K$. On $K$ it cannot have
+three nonzero eigenvalues, counted with multiplicity, since the
+determinant would be a nonzero multiple of $AM$ of absolute
+value at most eight. With two nonzero eigenvalues the second
+characteristic coefficient would be a nonzero multiple of $A$
+of absolute value at most four. If all eigenvalues vanish,
+$B_0^2=0$ and $B_0$ is skew-adjoint with totally isotropic
+image. In the nontrivial case this gives the central translation,
+since the coefficient of $H(-,f)f$ must be integral and purely
+imaginary.
+
+Otherwise there is one eigenvalue $\alpha\ne1$ of $R$, a sixth
+root of unity. With $v$ primitive on its eigenline,
+$B_0^2=(\alpha-1)^2 P_v$ for the orthogonal projector $P_v$.
+Consequently $H(v)$ divides $(\alpha-1)^2$ in $O$, and in the
+semisimple case divides $\alpha-1$. For a negative line the
+complement is positive definite, so this is the semisimple case.
+The absolute norm possibilities before the semisimple test are
+$1,2,3,4$. Residue excludes positive $1,4$ and negative $-2$.
+A positive line of norm two cannot have a nontrivial unipotent
+part on its complement. That binary space would have to be
+isotropic over $\Q(\zeta)$, whereas its negative determinant has
+class $M^2/6$ modulo norms, impossible at two. This will also
+show that no rational isotropic is perpendicular to such a mirror.
+
+We give the remaining exclusion of positive norm three even for
+$d=2$. It would require a nontrivial Jordan block at one and a
+primitive cube root $\alpha$. Reduction of $B_0$ on $T/\lambda T$
+has nonzero square since $(\alpha-1)^2/3$ is a unit and $v$ is
+primitive. Its rank is therefore two, the full characteristic-zero
+rank. Put $X_0$ equal to the saturation of $(R^3-1)T$. It is an
+isotropic line fixed by $R$. Its reduction $x$ is the intersection
+of the kernel and image of $\ol B_0$, since $B_0T$ is saturated
+at $\lambda$ and there is just one Jordan block of length three
+in the reduction, the other blocks having length one. Hence on
+$x^\perp/x$ the residual action is trivial. Indeed $x^\perp$
+contains $\ker\ol B_0$ and the image of $\ol B_0$, which together
+span that hyperplane.
+
+Now $X_0^\perp/X_0$ is a positive definite unimodular lattice,
+obtained by removing a hyperbolic pair. On it the projector
+$(R-1)/(\alpha-1)$ splits off the $\alpha$-line integrally
+since the residual action is trivial. That line has norm one.
+But the image of $B_0T$ in the quotient is in this line, and
+reduces to a nonzero line of norm class $-1$. Indeed
+$\im\ol B_0\subset D^\perp$ and the restricted form on this
+image has radical exactly $x$, by unitarity and
+$\ker\ol B_0\cap\im\ol B_0=x$. This contradiction finishes the
+trivial-axis case. The semisimple possibilities give the second
+and third entries of the proposition.
+
+\paragraph{Distinct axis phases.}
+Now put $g=R^2$, with distinct primitive cube roots on the axes.
+Its reduction is unipotent, by the flag $D\subset D^\perp$,
+since the sign on the middle quotient is killed. On $D$ its
+difference from one is a nonzero block with image the common
+axis reduction $Z$, as seen by applying it to the divided
+difference. All eigenvalues have three-power order. A primitive
+ninth root would take up all of the mixed part, with $g^3-1$
+a unit times $\lambda$ there and zero on $L$. This is impossible
+on the discriminant of exponent $M$. Both axis eigenvalues must
+occur on the mixed part. Otherwise kill the mixed part and the
+other axis by a monic polynomial of degree at most three, using
+the minimal polynomial on the mixed part if it already contains
+the other eigenvalue, and $(t-1)^2$ times the other linear
+factor if it contains neither. Applied to $g$ this is a multiple
+of projection onto the missing axis with multiplier of
+$\lambda$-valuation at most three. That valuation must be at least
+$2d$ by primitivity and unimodularity.
+
+If there is a Jordan block, its eigenvalue is one of the two
+primitive roots, say $\alpha$, and the mixed part has the other
+root $\beta$ simply. The saturated image of $g^3-1$ is isotropic.
+Its reduction is in $D^\perp$, hence in $D$ by isotropy, and
+fixed by $\ol g$, hence $Z$. On the positive definite unimodular
+quotient of the perpendicular by this line the only eigenvalues
+are $\alpha,\beta$, with multiplicities one and two. The action
+there is trivial modulo $\lambda$. Indeed the residual difference
+is square-zero, skew-adjoint, of even rank and with totally
+isotropic image in dimension three. The two eigensublattices
+therefore split integrally, since the projection denominators
+divide $\lambda$. Their reductions are anisotropic, as they are
+positive definite unimodular of ranks one and two. Each $w_i$
+has image divisible by $\lambda$ in this quotient, and after
+division has norm $M/3$, still divisible by three. Its divided
+image must reduce to zero in the corresponding eigenspace.
+This puts the reduction of $(w_1-w_2)/\lambda$ in $Z$, impossible.
+
+Thus $g^3=1$. Set $U=\ol g-1$. Suppose $U^2\ne0$. The latter
+operator is self-adjoint, so choose $b\in T$ with
+$t=H(U^2\ol b,\ol b)\ne0$. Then
+$\ol b,U\ol b,U^2\ol b$ span a nondegenerate subspace by the
+anti-diagonal entries of the Gram matrix. Indeed $U^3=0$ and
+$U^\dagger=-U+U^2$. Thus the three translates of $b$ give
+an orthogonal regular summand over the local ring at $\lambda$.
+Its rank-two complement $B_1$ reduces trivially under $g$, since
+a nonsingular orthogonal plane in characteristic three has no
+order-three isometry. The only fixed line in $\im U$ is
+$\langle U^2\ol b\rangle$, necessarily $Z$.
+
+Index the axes by the eigenvalues $\alpha_i$ of $g$. Put
+$b_i=\sum_{j=0}^2\alpha_i^{-j}g^j b$. These vectors are primitive
+on the regular summand eigenlines and reduce to $U^2\ol b$.
+Since $b_i$ is three times the corresponding projection,
+$H(b_i)/3\equiv t\bmod\lambda$. Write
+$w_i=c_i b_i+\lambda a_i$ with $c_i$ units and $a_i\in B_1$.
+Both $a_i$ have norm $-t$ modulo $\lambda$, since $9\mid M$.
+They are primitive on the two respective eigenlines of $B_1$.
+Thus both rank-two eigensublattices have determinant divided by
+three congruent to $-t^2=-1$ modulo $\lambda$. Away from three
+all eigenlattices are unimodular, since the projectors are
+integral. At least one of these rank-two spaces is positive
+definite, with global determinant $+3$, a contradiction.
+
+We conclude $U^2=0$ and $\rank U=2$ by skew-adjointness and
+nontriviality on $D$. All spectral projectors have denominator
+at most $\lambda$, since their numerators after multiplication
+by three reduce to $U^2$. Each rank-two eigensublattice must
+have elementary lengths $1,1$ at $\lambda$. Indeed both lengths
+are at most one by projection, and their sum is even since the
+determinant is rational. Lengths $0,0$ would give an orthogonal
+summand with trivial reduction of $g$, leaving a totally
+isotropic image of rank two in a nonsingular three-space.
+For lengths $1,1$ the Gram determinant divided by three is
+$-1$ modulo three by the off-diagonal product. Thus every
+rank-two eigensublattice has global determinant $-3$, and there
+is room for only one. As both axis roots occur twice or more,
+the multiplicities on $T$ are two and three. On the mixed part
+the simple eigenline is negative and the other eigenspace is
+positive.
+
+Let $h$ be a primitive generator of this negative line, with
+corresponding axis $w_i$. Its ambient rank-two eigensublattice
+$U_i$ satisfies $H(U_i,w_i)=\lambda O$ by the elementary lengths
+and by applying $\lambda$ times the projector to a vector pairing
+to one with $w_i$. Choose $u_0\in U_i$ with
+$H(u_0,w_i)=\lambda$. Then $h,u_0$ are a basis, so
+$-3=H(h)3/M$ and $H(h)=-M$. Moreover
+$u_0=(\lambda/M)(w_i+a h)$ with $a\in O$ by primitivity of $h$.
+Taking norms gives $N(a)\equiv1\bmod A$, so $a$ is a unit at
+all primes of $M$. Pairing against $K$ proves the last condition
+of \eqref{picardmetric:lift}.
+
+Finally $R$ has order dividing six. If it has order six, $R^3$
+fixes $L$ and commutes with $g$. By the first case its action is
+a reflection. Its distinguished line cannot be negative since
+it would have to be the line of $h$, whose primitive norm is
+$-M$. Thus it is a mirror reflection fixing the indicated point.
+This proves the classification.
+\end{proof}
+
+\subsection{The distances}
+
+For a primitive isotropic $f$ define the height
+\[
+                  y_f([Z])=\frac{-H(Z)}{4|H(Z,f)|^2}.
+\]
+For a positive vector $m$ write $m^\perp$ also for its mirror
+in the ball. Normalize the distance $\delta$ by
+\[
+        \cosh^2\big(\delta([v],[v'])/2\big)
+                     = \frac{|H(v,v')|^2}{H(v)H(v')}.
+\]
+
+\begin{lemma}\label{picardmetric:distances}
+The following bounds hold, with all vectors integral.
+\begin{enumerate}
+\item For an isotropic $f$ and any $x$,
+$A\mid |H(f,x)|^2$. For distinct isotropic lines
+$|H(f,f')|^2\ge 3^{d-1}A$.
+\item For a high center $h$ and any $x$,
+$|H(h,x)|^2/M$ is an integral multiple of $A$.
+For two high centers $H(h,h')/M$ is integral. Its norm is
+congruent to one modulo $A$ when their assigned axes agree,
+and $H(h,h')/M$ is divisible by $A$ when their axes differ.
+\item For negative $v$ and positive $m$,
+\[
+      \sinh^2\big(\delta([v],m^\perp)/2\big)
+                     =\frac{|H(v,m)|^2}{-H(v)H(m)} .
+\]
+For disjoint mirrors this gives the squared hyperbolic cosine $|H(m,m')|^2/(H(m)H(m'))$.
+\item The logarithm of $y_f$ is $1$-Lipschitz,
+$y_f y_{f'}\le1/(4|H(f,f')|^2)$ on distinct isotropic lines,
+and on $m^\perp$ we have
+$y_f\le H(m)/(4|H(f,m)|^2)$ when $H(f,m)\ne0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+The first divisibility follows by taking a binary Gram determinant.
+At three split off a unit line. The other two coordinates have
+pairings divisible by $\lambda^{2d-2}$, so the unit coordinate
+of an isotropic is divisible by $\lambda^{d-1}$. This gives
+the additional factor $3^{d-1}$ in the squared pairing of two
+isotropics. Such a pairing is nonzero on distinct lines.
+For high centers apply \eqref{picardmetric:lift}, including
+pairing the two displayed lifts. At each prime of $M$ it gives
+$a\bar a'H(h,h')/M$ integral, congruent modulo $A$ to minus the
+indicator of equal axes. The norm congruences for $a,a'$ give
+the result.
+
+The distance formulas follow by orthogonal projection, using
+the span of the normals for disjoint mirrors, with the limiting
+formula in case of tangency at infinity. For the height estimates
+take a negative unit vector $Z$ and write the isotropics as the
+sum of a multiple of $Z$ and a positive component of equal length.
+Cauchy--Schwarz gives the product estimate, and pairing with
+$m\perp Z$ gives the mirror estimate. The same decomposition for
+$f$ and $Z'$ negative unit shows the ratio
+$|H(Z',f)/H(Z,f)|$ is between
+$\cosh(\delta/2)-\sinh(\delta/2)$ and
+$\cosh(\delta/2)+\sinh(\delta/2)$, proving the Lipschitz bound.
+\end{proof}
+
+\subsection{Curvature estimates}
+
+Write $d^c=i(\bar\partial-\partial)/(4\pi)$, so
+$dd^c\log |z|^2$ on a disk gives unit mass at zero. In ball
+coordinates $\mathbf z$ the potential
+$-2\log(1-|\mathbf z|^2)$ gives by $dd^c$ the area form divided
+by $2\pi$ on the source. Use this division throughout the metric
+estimates and denote the resulting area over the base by $a$.
+
+\begin{lemma}\label{picardmetric:area}
+Let $t$ count nontrivial translation ends, and $o_j$ the orders
+of the nonidentity finite projective ends. Then
+\[
+             a\le 2g(B)-2+t+\sum_j(1-1/o_j).
+\]
+For the reverse estimate one may work on a finite level
+torsion-free projectively, count contributions at each lifted
+end, and divide by the degree. In particular if finite ends
+contribute at least $o_j-1+\epsilon$ per lift and translations
+at least $1+\epsilon$ per original end after this division, for
+fixed $\epsilon>0$, one obtains the desired genus and area bounds.
+\end{lemma}
+
+\begin{proof}
+Impose an ordinary congruence level in the conjugation action
+on integral lattice endomorphisms, for example modulo an odd
+rational prime. The congruence kernel has no torsion by the
+prime-adic logarithm and the kernel of conjugation is scalar.
+The induced finite cover of degree $n$ has ramification index
+$o_j$ at a finite end. Fill in all projectively trivial ends.
+Indeed their ball maps extend by boundedness and cannot reach
+the boundary by the maximum principle. Each lifted finite end
+goes through its fixed locus. The source with just the translation
+ends deleted is hyperbolic since otherwise the map on the universal
+cover is constant. Schwarz--Pick, Gauss--Bonnet and
+Riemann--Hurwitz give the bound. In the lower estimate each finite
+end has $n/o_j$ lifts and $o_j\le6$, so the asserted margins
+bound the number of ends and then $a$. If $g(B)\le1$, even in
+the absence of ends the estimates contradict positivity.
+\end{proof}
+
+We explain the local modifications used to obtain these lower
+bounds. In the torsion-free quotient add functions to the area
+potential, so that the modified potential is still plurisubharmonic.
+The differences from the original potential will be invariant
+under the relevant stabilizers and compatible on overlaps. After
+pullback, each difference defines a locally integrable function
+on the compact curve, using the growth described below at a cusp.
+Thus the modified positive measure has the same total mass,
+including atoms. The original potential has no atom at a cusp.
+Local finiteness in the ball follows from integrality, by bounding
+the coordinates of fixed-norm vectors whose centers, mirrors or
+horoballs meet a compact set. The bound follows by decomposing
+relative to a negative unit line through that set as in
+Lemma~\ref{picardmetric:distances}. These arguments work directly
+on local lifts if a tube is identified by its stabilizer.
+
+\begin{lemma}\label{picardmetric:cusp}
+For a primitive isotropic line take the horoball
+$y_f>Y=\sqrt3/(2D_0)$, with $D_0>0$. Inside mutually disjoint
+such horoballs one can obtain mass at least $D_0/(2\pi)$ per
+original translation end after division by the covering degree.
+\end{lemma}
+
+\begin{proof}
+Choose a frame with $f$ the first vector, the second a positive
+unit, and $H(f,e_3)=i/2$, with $e_3$ isotropic and no other
+nonzero pairings apart from the conjugate. For $Z=(z,w,1)$ we
+have $y=y_f=\operatorname{Im} z-|w|^2$ and a primitive central
+translation shifts $z$ by $\pm\sqrt3/2$. The area potential is
+$-2\log y$. At an end with local parameter $s$ and shift $t_0$,
+\[
+         z=\frac{t_0}{2\pi i}\log s+z_0(s)
+\]
+with $t_0>0$ and $z_0$ regular. Indeed
+$\exp(2\pi i z/|t_0|)$ is bounded and its winding must be one,
+giving these assertions. The single-valued $w$ is of at most
+square-root logarithmic growth and extends. Hence $y$ tends to
+infinity and the original potential has sublogarithmic growth.
+
+In $y>Y$ replace $-2\log y$ by its tangent at $Y$ as a function
+of $y$. The result is convex decreasing in the superharmonic
+height, with matching first derivatives. The change is intrinsic,
+and the new atom is $t_0/(2\pi Y)$. A translation end in the
+original curve has shift of magnitude at least $\sqrt3/2$ and
+the ramification indices over the end add to the degree. This
+gives the stated bound.
+\end{proof}
+
+\begin{lemma}\label{picardmetric:toric}
+A ball or complex-geodesic tube of radius $R$ allows mass
+$\cosh R-1$ per center hit or intersection, with multiplicity,
+when its modification is disjoint from the other modifications.
+For a center on a geodesic the two bounds can be imposed jointly
+with a common contribution, as follows. Set
+$P=\cosh R-1$ for the ball, $p=\cosh r-1$ for the tube, $P\ge p$.
+At a center hit where the curve meets the geodesic with order $i$
+and the point with order $j$, the joint mass is at least
+$p i+(P-p)j$. The additional point modification has support
+inside the closed radius-$R$ ball.
+\end{lemma}
+
+\begin{proof}
+Use ball coordinates based at the center with first coordinate
+normal to the geodesic. Write $x,y$ for their squared moduli.
+The potential is the supremum over $s,t\ge0$ of
+\begin{equation}\label{picardmetric:potential}
+ s\log x+t\log y-s\log s-t\log t
+             +(2+s+t)\log(2+s+t)-2\log2 .
+\end{equation}
+Use $0\log0=0$. The free maximum is at
+$(s,t)=(2x,2y)/(1-x-y)$. Restricting the supremum to any of the
+closed regions below gives a plurisubharmonic function, by the
+locally bounded upper envelope, or convexity and monotonicity in
+the logarithms with the limiting extension across the axes.
+The maximizing variables are locally bounded since $x+y<1$.
+First impose $s\ge p$, changing the potential only in the tube
+$2x/(1-x-y)<p$. Its difference depends only on
+$x/(1-y)=\tanh^2(\delta/2)$ for distance $\delta$ to the
+geodesic. Indeed the conditional maximum in $t$ is
+$(2+s)y/(1-y)$, and substitution gives this assertion. The new
+singular term is $p\log x$. This step thus works on a geodesic
+even without a chosen center.
+
+Next impose $s+t\ge P$. Since the previous constraint can only
+increase both variables, this changes nothing outside the
+indicated ball. For sufficiently small $x+y$ the optimum has
+$s+t=P$, giving singular terms
+\[
+             p\log x+(P-p)\log(x+y)
+\]
+up to bounded terms. This proves the estimate, including the
+single point case $p=0$. The difference is intrinsic since the
+two distances to the center and the geodesic determine $x,y$.
+More generally with additional linear inequalities the coefficient
+at a hit of coordinate orders $i_1,i_2$ is the minimum of
+$i_1 s+i_2 t$ on the allowed region when the minimum is attained,
+as is seen by dividing by $\log|s_0|^2$ for a local parameter
+$s_0$ and using the local bound on maximizing variables.
+\end{proof}
+
+\begin{theorem}\label{picardmetric:large}
+Under the hypotheses of this section with $A\ge39$, we have
+the desired genus and area bounds.
+\end{theorem}
+
+\begin{proof}
+Take all negative unit centers and all high centers arising as in
+Proposition~\ref{picardmetric:ends} with ball radius $R$ satisfying
+$\cosh R=6.01$. Take every norm-two mirror with tube radius $r$
+satisfying $\cosh r=2.01$, and the cusp cutoff $D_0=6.68$.
+Use the group translates of these objects.
+
+Here are the separations, using Lemma~\ref{picardmetric:distances}
+and the binary Gram divisibility. Two distinct centers have
+squared half-distance cosine at least $A$, including two units
+by the congruence to one modulo $A$. Two distinct mirrors have
+squared pairing at least $4+A$, since equality to four would
+give an isotropic perpendicular to a norm-two vector. For a center
+off a mirror the squared half-distance sine is at least
+$(A-2)/2$ by congruence to $-2$ for a unit's squared pairing or
+by \eqref{picardmetric:lift}. Thus the balls are disjoint, the
+tubes are disjoint, and a ball misses every nonincident tube.
+The horoballs are disjoint since $D_0^2<3\cdot3^{d-1}A$.
+They miss balls and tubes by the height estimates and
+\[
+                  D_0 e^R<2\sqrt3 A,\qquad D_0 e^r<\sqrt3 A .
+\]
+Apply the joint estimate on each tube with its incident balls.
+Only one point modification is active at a time on top of that
+tube's own modification. This yields at least $5.01$ per center
+hit, $1.01$ per other mirror hit and $6.68/(2\pi)>1$ per
+translation after division as above. The period is not contained
+in any mirror used here. Lemma~\ref{picardmetric:area} proves
+the theorem.
+\end{proof}

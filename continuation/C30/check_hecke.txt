@@ -1,0 +1,1 @@
+faithful 11232 all orbits 9 3456 same stabilizers 48 specified R 8

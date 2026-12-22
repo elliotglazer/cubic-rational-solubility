@@ -1,0 +1,238 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Removing the large-gluing twists from the decision problem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\FF}{\mathbf F_3}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\inv}{\operatorname{inv}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\disc}{\operatorname{disc}}
+\newcommand{\Br}{\operatorname{Br}}
+\newcommand{\BB}{\mathcal B}
+\newcommand{\cor}{\operatorname{Cor}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\nn}{\operatorname{N}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\res}{\operatorname{res}}
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\Large\bfseries Removing the large-gluing twists\\[3pt]
+from the cubic decision problem\par}
+\medskip
+Working note \enspace $\cdot$ \enspace 22 December 2026
+\end{center}
+
+\section{The high range with automorphisms}
+
+All equations and decision problems here are over \(\QQ\).
+We use \textup{[P]} and \textup{[R]} for the manuscripts on
+the irreducible and reducible norm--trace pencils, and
+\textup{[S]}, \textup{[T]}, \textup{[D]} for the supplements
+\emph{Three prime-value hypotheses for cubic norm--trace
+surfaces}, \emph{A tame prime in the tritangent case}, and
+\emph{Three off-diagonal characters and the minority factor}.
+The notation \(P(d_1,\ldots,d_r)\) means ordinary simultaneous
+prime values over the rational integers as in \textup{[S]},
+including positivity, irreducibility, nonproportionality and
+absence of a fixed prime divisor.
+
+Fix the following assumptions.
+\begin{itemize}
+\item[\textup{(E)}] Each elliptic curve over \(\QQ\) has
+finite three-primary Tate--Shafarevich group.
+\item[\textup{(P)}] \(P(9,9)\) and \(P(2,3)\).
+\end{itemize}
+The field in \textup{(E)} matters. No arithmetic hypothesis
+over a variable extension is used unless specified separately.
+
+For a smooth cubic surface let \(m\) be the dimension of
+the intrinsic minority factor \(W\) of its cyclic intermediate
+Jacobian, and \(N\) the exponent of its intersection with
+the pure complement, as in \texttt{partition:minority}.
+
+\begin{proposition}\label{prop:high}
+Under \textup{(E)} and \textup{(P)}, a single finite procedure
+decides every smooth cubic surface with a nontrivial geometric
+automorphism, \(m=2\) or \(3\), and \(N>3\).
+In this range the Brauer--Manin obstruction suffices.
+Neither a geometric finiteness theorem nor any value of its
+threshold is needed for this procedure.
+\end{proposition}
+
+\begin{proof}
+First a geometrically cyclic surface has \(m\le2\) and if
+\(m=2\) then \(N\mid3\). Indeed choose geometric coordinates
+so that one branch coordinate occurs as a separate cube,
+and let \(A\) scale it by \(\zeta=\zeta_3\), fixing the extra
+coordinate of the threefold. By the determinant factor in
+the degree-one residue representation, \(A\) acts by \(\zeta\)
+on the minority line and by \(\zeta\) on three majority
+directions, and by \(\zeta^2\) on the fourth majority direction,
+up to common inversion. For the deck operator \(\sigma\)
+scaling the extra coordinate by \(\zeta\), the minority
+eigenvalue is \(\zeta^2\) and the majority eigenvalue is
+\(\zeta\), with the same convention. The injective derivative
+on the minority line of the field of deck endomorphisms
+of \(W\) gives \(A|_W=\sigma^2|_W\). This proves \(m\le2\).
+At \(m=2\), the restrictions to \(C\) satisfy \(A=\sigma\),
+so \(\sigma-\sigma^2\) kills \(W\cap C\), as required.
+
+Thus the input is geometrically noncyclic. Apply the
+automorphism reduction of \textup{[P]}, Section 12.
+The possible answers before the pencil step are a point or
+a local obstruction. In the remaining case one has, over
+\(\QQ\), a norm--trace equation
+\[
+ \nn_D(u)=H(S,T),\qquad T=\Tr_D(u)/3,\qquad
+ H(s)=p s^3+s+r,\qquad G=H-1,\qquad
+ J=H+\disc(H)/(27p^2)
+\]
+with \(p\ne0\), \(D\) a cubic field, \(H,G\) separable and
+\(G,J\) irreducible. Both solubility and Brauer--Manin
+nonemptiness are preserved. In particular the six-Eckardt
+step of that reduction replaces the surface by an arithmetic
+twist in the same geometric class, so \(m,N\) are unchanged.
+By \textup{[D]}, the cubic \(H\) cannot be split. If it is
+irreducible use \textup{[P]}. Otherwise the binary parameter
+of \textup{[S]} uses \(P(2,3)\). The acceptance test in both
+cases is an effective finite computation of local conditions.
+\end{proof}
+
+\section{The exact residual classes}
+
+Let \(\mathcal A\) be the class of smooth cubic surfaces
+whose geometric automorphism group is trivial and whose
+line group does not contain \(W(E_6)^+\). Write \(\mathcal B\)
+for the class of the above normalized norm--trace equations
+with \(H\) split, \(D\) a field and \(G,J\) irreducible.
+Write \(\mathcal C\) for the following geometrically cyclic
+surfaces.
+\begin{enumerate}
+\item In the non-Fermat case, no trihedral line is defined
+over an extension of degree prime to three.
+\item In the Fermat case, no noncoordinate trihedral line
+is defined over such an extension.
+\end{enumerate}
+As in \textup{[P]}, a trihedral line meets the surface in
+three Eckardt points. In the Fermat case the coordinate
+vertices are the points of rank one for the first polar
+quadrics, and the coordinate lines join two such vertices.
+
+Also assume
+\begin{itemize}
+\item[\textup{(W)}] An everywhere locally soluble smooth
+cubic surface with line group containing \(W(E_6)^+\)
+has a rational point.
+\end{itemize}
+
+\begin{theorem}\label{thm:decision}
+Under \textup{(E)}, \textup{(P)} and \textup{(W)}, deciding
+the existence of a rational zero of a single polynomial of
+total degree at most three in any finite number of variables
+is algorithmically equivalent to deciding rational solubility
+on \(\mathcal A,\mathcal B,\mathcal C\).
+One may use separate algorithms on the three classes.
+The class \(\mathcal B\) has exactly \(m=3,N=3\).
+\end{theorem}
+
+\begin{proof}
+Use \texttt{decision.tex}, proposition \texttt{affine:decision}
+of the main manuscript. This is the step requiring
+\textup{(W)} in higher dimensions. It leaves the indicated
+line-group restriction on the original smooth surface.
+In the geometrically noncyclic case with a geometric
+automorphism the argument of Proposition~\ref{prop:high}
+works without the bound on \(m,N\), except precisely for
+\(\mathcal B\), which is passed to its own algorithm.
+The dimension and exponent there follow from \textup{[D]}.
+
+For a non-Fermat cyclic surface with a trihedral line over
+a prime-to-three extension, \textup{[P]}, Section 12, gives
+a point or a rational trihedral line. In the latter case
+the norm--trace reduction there has zero linear coefficient
+after depressing the cubic. To check this explicitly, the
+three Eckardt points belong to the unique branch plane, so
+their line is in that plane. The polar in the cyclic centre
+direction is a square vanishing on the whole line. In the
+equation
+\[
+        x^3+y^3+3Txy+pS^3+cST^2+(r-1)T^3=0
+\]
+the line is \(S=T=0\). Vanishing of that polar on the line
+forces zero directional components in \(x,y,T\) by the
+coefficients of \(x^2,y^2,xy\). Hence the polar is proportional
+to \(3p S^2+cT^2\), so \(c=0\). Here the case \(p=0\)
+has the direct \(S\)-point already.
+A separable cubic \(p s^3+r\) cannot split over \(\QQ\).
+Thus \textup{(P)} suffices also in this branch. For the
+Fermat surfaces outside \(\mathcal C\), the final Fermat
+proposition of \textup{[P]}, Section 12, uses just the
+irreducible pair hypothesis or a local test.
+
+All branches can be routed effectively. Compute the finite
+projective automorphism scheme and the 27 lines. Geometric
+cyclicity and the Fermat condition can be tested by
+elimination over the algebraic closure. The finite incidence
+sets give the trihedral lines and the degrees of their
+fields of definition. The remaining steps use explicit
+factorizations and the effective constructions of
+\textup{[P]}. No recognition of \(m,N\) is needed to
+route the procedures. Conversely each of the surface
+questions can be sent to the unrestricted polynomial
+procedure by affine charts.
+\end{proof}
+
+\section{Consequences and quantifiers}
+
+Under the same assumptions, the following changes to
+Theorem~\ref{thm:decision} are available.
+\begin{enumerate}
+\item With \(P(1,1,3)\) one can restrict \(\mathcal B\)
+to \(D\simeq J\), by \textup{[S]}. Thus \(D\) is determined
+by the two rational parameters. The common triple reduction
+case of \textup{[T]} can be removed as well. With the
+additional quadratic-field hypotheses of \textup{[T]},
+only fields \(D\) with no place of total ramification away
+from three need remain here.
+\item With \(P(1,3,3,9)\) one can omit \(\mathcal B\)
+altogether by \textup{[S]}, which also proves that this
+hypothesis implies \(P(1,1,3)\).
+\item Fix any integer \(B\ge3\) such that the geometric
+classes in \(\mathcal A\) with \(m\in\{2,3\},N>B\)
+form a finite set. This is a separate hypothesis. For
+example, \texttt{finiteness.tex}, proposition
+\texttt{gfinite:large}, gives such a threshold under its
+geometric endomorphism-ring and weak Bombieri--Lang
+hypotheses. Then, as an existence statement, the
+\(\mathcal A\)-algorithm can omit this range.
+\end{enumerate}
+Indeed in the last assertion the geometric automorphism
+group is trivial, so at most one rational isomorphism
+class occurs for each geometric class. The unique geometric
+isomorphism between two rational forms is Galois fixed.
+Hardwire one representative and its answer for each
+omitted class and test against the representatives by
+the projective isomorphism scheme. Every remaining call
+to the promised algorithm is in its specified range,
+even if \(B\) and the invariants have not been computed.
+This final reduction is nonuniform. An ineffective finiteness
+proof alone supplies neither the representatives nor the
+answer bits. All other reductions above are uniform given
+the stated implications. In particular they supply no
+general algorithm on \(\mathcal A\) or \(\mathcal C\).
+\end{document}

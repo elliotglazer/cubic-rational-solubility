@@ -1,0 +1,669 @@
+\section[Upper Selmer groups for exchanged axes]{Simultaneous control of the upper Selmer groups}
+\label{sec:reverseupper}
+\begingroup
+In the notation of Section~\ref{sec:reverseeuler}, put
+\[
+             \nu_*=(\nu_1,\nu_2),\quad
+             z=(-w,-\gamma),\quad M_0=T+u+U.
+\]
+The first pair will be an auxiliary sign class, distinct from
+the isogeny $\nu$. All dimensions are over $\F_3$.
+
+\begin{proposition}\label{reverseupper:main}
+Use the local preparation of Proposition~\ref{reverseeuler:main}
+with $w\ne0$ and $u,U$ independent. Assume either
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $h$ is independent of $u,U$, or
+\item $h$ is a nonzero combination of $u,U$ and the split
+component places of Lemma~\ref{reverseeuler:component} are
+available.
+\end{enumerate}
+Then there is a family of choices as in
+Proposition~\ref{reverseconic:local} for which the final spaces,
+denoted by a subscript $f$, satisfy
+\begin{equation}\label{reverseupper:target}
+\begin{array}{ll}
+ X_f=\langle T,c\rangle,&\dim Y_f=2,\\
+ X_{0,f}=\langle M_0\rangle,&Y_{0,f}=\langle\gamma\rangle,\\
+ X_{B,f}=\langle(c,-h),(U,c)\rangle,&Y_{B,f}=\langle z\rangle .
+\end{array}
+\end{equation}
+The ordinary companion pairing on $Y_f$ can be made
+nondegenerate by the variation in \ref{reverseupper:central}.
+The additional conditions required for the lower comparison are
+given explicitly below. Subject to the finiteness of the relevant
+$3$-primary Tate--Shafarevich groups, nondegeneracy implies all the
+upper Kummer assertions of Proposition~\ref{reversebridge:target}
+and realization by rational points of both opposite groups
+$X_{0,f},X_{B,f}$.
+\end{proposition}
+
+\paragraph{The finite-group implication.}
+The primary kernel on the Tate--Shafarevich group in each row has
+dimension at most one: in the companion row $T$ itself comes from
+torsion. The opposite kernel is zero in the last two rows since
+the indicated sign classes are torsion boundaries by
+\ref{reversebridge:columns}. In the first row it has dimension two
+by nondegeneracy. If $A,A'$ are the two finite $3$-primary
+Tate--Shafarevich groups, their orders are squares by the perfect
+alternating pairings from the principal polarizations. The isogenies
+are adjoints up to sign, so their images have the same order.
+Consequently the ratio of the orders of the two kernels is
+$|A|/|A'|$, a square. The primary kernel therefore has even
+dimension and vanishes, which is enough for the claim.
+This argument needs no exponent bound on the full groups.
+
+\subsection{Local linear algebra}
+At every new split place fix one component and identify $\chi$
+with the ordinary character there. A scalar class has coordinates
+given by valuation modulo three and the unit coordinate, the
+latter identified on unramified classes by Frobenius. If $T$
+ramifies, the two scalar Kummer lines are the lines of $T$ and
+$M_0$ respectively, on either side, by the torsion labels and
+their dimensions. If $c$ ramifies then on both sides the branch
+plane is spanned by $(c,-h),(U,c)$ by \ref{reversebridge:columns}.
+Indeed the valuations show independence and give the whole local
+dimension. For $c$ of valuation $i=\pm1$ and unit coordinate $a$
+this is the graph, from valuations to units, of
+\begin{equation}\label{reverseupper:slope}
+           (aI+\mathcal M)/i,\qquad
+      \mathcal M=\begin{pmatrix}0&U\\-h&0\end{pmatrix}.
+\end{equation}
+Here $U,h$ in the matrix are the unramified evaluations.
+The branch duality pairs the two coordinates against one another.
+To see this, use the sum-zero Tate lattice before the diagonal
+quotient and take separate Tate directions lifting $\wt Q,R_0$.
+Each direction on all entries is isotropic for the product
+alternating form and stable under $\lambda$, and the enlargement
+by the diagonal subgroup is on the second direction. The residual
+kernel generators lie on these two directions. Both diagonal
+entries of the residual form thus vanish. It is symmetric by
+$\lambda^\dagger=-\lambda$ and perfect, so is antidiagonal up
+to a common nonzero factor.
+
+At any switch from unramified condition to transverse graph,
+the common classes in the old and new groups are the old classes
+with zero evaluation. New valuations must annihilate all old
+opposite evaluations by reciprocity. In particular if the old
+opposite evaluation has full rank there is no new ramification.
+If all old evaluations on one side vanish, then in the space on
+that side with the local condition relaxed the units are a fixed
+linear function of the possible valuations: two classes with
+one valuation vector differ by an old class. For one scalar slot
+this excludes at most one slope if we want to prevent growth.
+
+\paragraph{Selecting evaluations.}
+At split primes we can prescribe arbitrary linear functionals on
+fixed finite-dimensional spaces of ordinary and sign characters,
+independently. Over $K$ restriction is injective, and the two
+images are in opposite eigenspaces. Apply Chebotarev, choosing
+the component to fix the simultaneous sign of sign evaluations.
+When a sign class is constructed by a generator matching old
+local data and one new prime, we can still prescribe the sign
+evaluations on that prime: the inverted elementary abelian group
+over $K$ meets the abelian ray extension of $k$ only through
+$K$. Ordinary evaluations must then respect the ray. We use
+this in particular for $w$ when every nontrivial old assignment
+is at a place where $w=0$. On prescribing zero local classes at
+nonsplit places one may take the element close to one for the
+quadratic ray.
+
+For ordinary characters we use a consequence of Poitou--Tate
+duality. To prescribe zero at the current old set $S$, given
+inertia coordinates at new split primes, and no other ramification,
+it suffices and is necessary that the inertia coordinates
+annihilate all sign classes unramified off $S$. Indeed these are
+the opposite classes for the local conditions zero at $S$ and
+unramified elsewhere. Apply exactness for relaxing the new
+places. Thus one can use one prime splitting all these sign
+classes, or opposite inertias at two primes with identical
+evaluations on them. We always include archimedean and $3$-adic
+places and primes of all fixed characters in $S$, and add the
+new places as we proceed.
+
+For a sign class $\xi$ unramified off the current set put
+\[
+                 L(\xi)=\sum_{v\in S}\cInv_v(\gamma,\xi).
+\]
+Here $\gamma$ denotes the prescribed ordinary local value.
+For global choices in Proposition~\ref{reverseconic:local},
+$\gamma$ ramifies outside the enlarged old set only at $q_r$,
+and ramifies there nontrivially. Therefore reciprocity identifies
+evaluation of $\xi$ at $q_r$ with $L(\xi)$ up to one common
+nonzero scalar. We have $L(X_0)=0$ by local duality.
+
+\subsection{Protected classes and local tests}
+\label{reverseupper:probes}
+Distinguish two cases:
+\begin{itemize}
+\item In case A some prescribed $\gamma$ lies outside the local
+condition of $Y$. Choose $\theta\in X$ with $L(\theta)\ne0$
+by using a local class at just one such place and trivial classes
+elsewhere. This is possible by local duality. The place is split
+since all nonsplit preparations have $\gamma=0$. Realize $\theta$
+with one additional split supporting prime $p_\theta$ by the
+preceding ray prescription. Use type $s$ of
+\eqref{reverseconic:table} there, taking $T=\theta$.
+\item In case B no such place occurs. Omit $\theta$ and
+$p_\theta$ throughout. Every subsequent assignment still has
+$\gamma$ locally in $Y$, since it has $\gamma=0$ or
+$\gamma=-T$ in the chosen component.
+\end{itemize}
+We call a zero of $F$ in the chosen component only a place of
+type $r$.
+
+\paragraph{Detecting a branch coordinate at $q_r$.}
+We construct $\nu_*\in X_B$ with $L(\nu_2)\ne0$.
+For independent $u,U,h$ proceed as follows.
+\begin{enumerate}
+\item Take $\nu_2$ with one new supporting prime $p_2$,
+trivial at preceding places. Require $w=u=U=\theta=0$
+and $h\ne0$ at $p_2$. Use type $x$ with $c=\nu_2$.
+\item Choose a split place $p_*$ with $w=u=U=\theta=0$,
+$\nu_2=-h\ne0$. Use type $r$ with $c$ of valuation one.
+\item Take $\nu_1$ equal to that $c$ at $p_*$ and trivial
+at all earlier places including $p_2$, with one more supporting
+prime $p_1$. Require $w=u=\theta=0$, $U\ne0$,
+$\nu_2=-h\ne0$ there, and use type $x$ with $c=\nu_1$.
+\end{enumerate}
+These choices are compatible by the preceding prime prescriptions
+and independence from the private supports of $\theta,\nu_2$.
+At $p_2$ the pair is the second torsion column and at $p_*,p_1$
+it is the first. Only $p_*$ contributes to $L(\nu_2)$, pairing
+the ramified $-c$ with nonzero unramified $\nu_2$.
+
+For dependent $h$ use a place $p_*$ as in
+Lemma~\ref{reverseeuler:component}. Take $\nu_*=(0,\nu_2)$
+with $\nu_2$ of valuation one there, trivial at all other old
+places and supported additionally at a single split prime $p_2$
+where $w=u=U=\theta=0$. Here $h=0$ locally. Take type $x$
+with $c=\nu_2$ there. Again only $p_*$ contributes and
+$L(\nu_2)\ne0$. Require the indicated classes $\theta,\nu_i$
+to vanish at every subsequent auxiliary prime unless specified
+otherwise.
+
+\paragraph{Tests at nonzero $w$.}
+Add a triple of type $r$ places with identical constant evaluations
+$w=u\ne0,\ U=-u$ in the chosen components and equal valuations
+of $c$ modulo three. In the independent case add a second triple
+with a different value of $h/w$. In the dependent case add a type
+$x$ place with $u=w=0,\ U\ne0$. The choices keep
+\eqref{reverseconic:linray}--\eqref{reverseconic:normray}.
+These tests will exclude hidden constant classes and will be used
+also in the lower comparison.
+
+\paragraph{Three common classes in each sign.}
+Take three successive new split places, each split completely in
+the extensions of all sign classes unramified off the preceding set,
+all earlier protected ordinary characters, and the ray field
+required to take a generator $\delta_i$ arbitrarily close to one
+at those places. Include $w$ in the splitting requirements.
+Take $\psi_i$ ordinary ramified there alone and zero at preceding
+places. By global reciprocity the local restrictions of $\delta_i$
+and $\psi_i$ span the same line: the only possible nonzero
+invariant of their cup is at this place, so is zero, and the
+local pairing under the sign identification is perfect alternating.
+Use types $x,y,x$ respectively, with $T=c=\delta_i$.
+At each of these places $u=U=h=0$, so the lines in the two scalar
+spaces and both coordinates in the branch are admissible.
+Write
+\[
+                  \Delta=\langle\delta_1,\delta_2,\delta_3\rangle,
+          \qquad P=\langle\psi_1,\psi_2,\psi_3\rangle .
+\]
+Require vanishing of these classes at all further auxiliary
+places changing the unramified conditions.
+
+The evaluations of the three ordinary characters on the eventual
+primes $q_x,q_y,q_D,q_s,q_r$ can be set, up to separate
+nonzero row scalars, to
+\begin{equation}\label{reverseupper:rows}
+ \begin{pmatrix}
+  1&0&0&0&-1\\
+  0&1&0&0&-1\\
+  0&1&1&1&0
+ \end{pmatrix}.
+\end{equation}
+Indeed reciprocity on $x,y,D,s,r$ computes each row by the
+negative old symbols at its own prime. The valuations of $r$
+coming from the cube multiplier do not count. At type $x$ the
+classes of $y,D,s$ coincide and can be freely set by $y$.
+The class of $r$ is $[3b^2y^2]$, adjustable using the coefficient
+$b$. The five entries sum to zero by $T=\delta_i$, as
+$[2]=[3]=0$ there. This gives the first and third rows.
+At type $y$ use $x$ a cube unit and adjust $[r]=[a^2 x^2]$
+to give the second. The two component residues of $A$ can be
+any nonzero cubes with nonzero sum and difference. Their sum
+or difference may take any prescribed nonzero value, avoiding
+zero in the other one, over a sufficiently large residue field.
+Indeed use the smooth cubic $X_1^3\pm X_2^3=d_1 Z^3$ with
+$d_1\ne0$, Hasse's bound, and exclusion of finitely many
+intersections with lines. Thus the coefficient choices are valid.
+
+\paragraph{A separate omitted-axis class.}
+Choose two new split places with identical evaluations on all
+sign classes unramified off the previous set, satisfying
+$u=w=0,\ U\ne0$ and zero on preceding protected classes.
+This is possible by independence of $u,U$, ordinary and sign
+separation and private supports. Take $\psi_0$ ordinary with
+opposite nonzero inertias there, trivial at preceding places
+and unramified elsewhere. Use type $x$ at the first and type
+$s$ at the second, prescribing $M_0$ to be the class of $\psi_0$
+in the chosen components. Then $\psi_0\in Y_0$ but
+$\psi_0\notin Y$ since $M_0$ and $T$ are different lines.
+At the type $s$ place $\psi_0$ is ramified and the branch condition
+is unramified. The row on the five primes is independent of
+\eqref{reverseupper:rows}: the $s,D$ entries differ by a
+nonzero value. Their difference tests $m=s/D$, a local cube at
+type $x$ and of class $T=\psi_0-U$ in the identification at
+type $s$, with nonzero local pairing against $\psi_0$ there.
+
+\paragraph{Ordinary classes for the companion.}
+Use two classes $\eta_1,\eta_2$ in A, only $\eta_1$ in B.
+Write $I=\langle\eta_i\rangle$. For each in succession take
+two type $s$ places and two type $x$ places with $u=w=0$,
+$U\ne0$, vanishing on all preceding protected classes including
+$\psi_0$. Within each pair take identical evaluations on all
+sign classes unramified off the preceding set. Give $\eta_i$
+opposite nonzero inertia coordinates within each pair and
+trivial old restrictions by Poitou--Tate. Set $T=\eta_i$
+under the split identification at the four places. This puts
+$\eta_i$ in $Y$ but outside $Y_0$, and at its type $s$ places
+in neither branch coordinate.
+
+Make all five terminal evaluations of $\eta_i$ zero. At type
+$s$ take $x$ a cube unit. Then $y,D,r$ have classes $0,[2],0$
+respectively, by $r\sim x^2 A\ol A$ and $[A]=[\ol A]=0$.
+Here $[s]=[D]+T$. At type $x$ take $y$ a cube unit and the
+same class for $b$ in the pair. Then $D,s$ have class zero,
+$r$ has class $[3b^2y^2]$, and $[x]$ is determined by $T$.
+In each pair the symbols with $T$ are zero and the other
+unit symbols cancel by the opposite inertias and identical
+evaluations, including those on $[2],[3]$.
+Keep these ordinary characters zero on later auxiliary places
+of nontrivial data. The extra type $x$ places also give a
+useful exclusion for the lower comparison. There the branch
+plane contains no nonzero vector with first component zero
+since $U\ne0$ is unramified and $c=T$ ramifies.
+The omitted-$0$ line $\langle T+U\rangle$ does not contain
+$\eta_i=T$. At these places $w=\gamma=0$.
+
+\subsection{Reducing the branch spaces}
+Throughout preserve
+\[
+ P^2\subset Y_B,\quad \Delta^2+\langle\nu_*\rangle\subset X_B,
+ \qquad P+I\subset Y,\quad P+\langle\psi_0\rangle\subset Y_0,
+ \qquad\Delta+\langle\theta\rangle\subset X,\quad\Delta\subset X_0.
+\]
+Use sums of spans in
+\[
+       H_Y=\langle P,I,\psi_0,w\rangle,\qquad
+       H_X=\langle\Delta,\theta,\nu_1,\nu_2,u\rangle ,
+\]
+adjoining $U$ to $H_X$ in the dependent case. We have
+\begin{equation}\label{reverseupper:intersection}
+      Y_B\cap H_Y^2=P^2,\qquad
+      X_B\cap H_X^2=\Delta^2+\langle\nu_*\rangle.
+\end{equation}
+For the ordinary statement, after subtraction of $P^2$ the
+private type $s$ places first remove the coefficients of
+$\psi_0,I$ by ramification. The type $r$ triple removes $w$
+by transversality. On the sign side subtract $\Delta^2$.
+The type $s$ place of $\theta$ removes its coefficients.
+The type $r$ triple removes $u$ after, in the dependent case,
+the extra type $x$ place removes $U$. In the latter case
+$p_*$ then excludes $\nu_2$ from the first coordinate.
+In the independent case $p_2$ excludes $\nu_2$ from the first
+coordinate because $\nu_1=0,\ \nu_2=c,\ U=0,\ h\ne0$
+there. At $p_1$ a remaining pair
+$(a_1\nu_1,a_2\nu_1+a_3\nu_2)$ has
+$\nu_1=c,\nu_2=-h\ne0,\ U\ne0$.
+Membership in the plane forces $a_2=0$ by the first coordinate
+and then $a_3=a_1$. This proves \eqref{reverseupper:intersection}.
+
+\paragraph{The local decrease.}
+While $\dim Y_B>6$, hence $\dim X_B>7$, seek a new split place
+of type $x$ or $r$ with nonzero evaluation images
+$E_Y,E_X\subset\F_3^2$ on these two spaces. Also arrange that if
+$E_Y$ is a line then $\mathcal M E_Y\not\subset E_Y$.
+This suffices. Switching to the ramified condition loses $\dim E_Y$
+old dimensions and can gain at most $2-\dim E_X$ new valuations.
+Only two lines need further attention. Let $b_1$ span the possible
+new valuation line, the annihilator of $E_X$ for the residual
+pairing. If there is a relaxed class with that valuation, its
+unit vector is determined modulo $E_Y$. If $b_1\notin E_Y$
+vary $a$ in \eqref{reverseupper:slope} to avoid that coset.
+If $b_1\in E_Y$ take $a=0$ and choose $i=\pm1$:
+the two possibilities $\pm\mathcal M b_1$ are distinct
+modulo $E_Y$. Thus one can forbid all new nonzero valuations.
+
+\paragraph{Independent case.}
+Use type $x$ with evaluation zero on $H_Y,H_X$.
+By \eqref{reverseupper:intersection} we can choose a nonzero
+$E_Y$ and avoid zero $E_X$. In the latter choice $U,h$ vary
+freely modulo $H_X$ by independence and private supports.
+The resulting matrices have no common invariant line, so if
+needed we can exclude also preservation of the selected $E_Y$.
+Two proper linear subspaces do not cover a vector space.
+This gives the required place by Chebotarev.
+
+\paragraph{Dependent case with two available slopes.}
+Write $h=\alpha u+\beta U$. At type $x$ prescribe
+$w=u=0,\ U=1$ and at type $r$ prescribe $w=u=1,\ U=-1$,
+in the chosen component. Set the other generators of
+$H_Y,H_X$ to zero. The matrices are
+\[
+ \mathcal M_x=\begin{pmatrix}0&1\\-\beta&0\end{pmatrix},
+ \qquad
+ \mathcal M_r=\begin{pmatrix}0&-1\\\beta-\alpha&0\end{pmatrix}.
+\]
+For $\alpha\ne0$ there is no common invariant line: their sum
+would force it to be the second axis. For $\beta=1$ already
+$\mathcal M_x$ has none. Under either hypothesis choose by
+\eqref{reverseupper:intersection} an element of $Y_B$ and an
+ordinary functional vanishing on $H_Y$ that gives a nonzero
+vector $v$ on this element. If $\langle v\rangle$ is not
+$\mathcal M_x$-invariant use type $x$. Otherwise take type $r$
+and add a multiple of this functional to any extension of the
+specified ordinary values. The vectors on this element have form
+$v_0+t v$. Each invariant line of $\mathcal M_r$ excludes at
+most one $t$ and there are at most two such lines. In the absence
+of lines exclude the possible zero. This gives the required $E_Y$.
+The sign evaluation can independently be made nonzero on $X_B$
+by \eqref{reverseupper:intersection}.
+
+After a type $r$ switch add two further places of that type with
+the same constant evaluations and valuations of $c$ to complete
+a triple for \eqref{reverseconic:normray}. It suffices to avoid
+increasing dimension at either. If still above target choose both
+evaluation images nonzero as above. If already at target both
+evaluations vanish. The unit vector in the relaxed group is
+then a fixed linear function of the possible valuation vector.
+Extend it to a matrix $J_1$ on $\F_3^2$ and take $a$ so that
+$\det(aI+\mathcal M_r-iJ_1)\ne0$, possible since this is a
+monic quadratic. This excludes growth. The entire triple thus
+decreases dimension, preserving all protected classes and the
+specified $L$-values.
+
+\paragraph{The common eigenlines.}
+It remains to handle $h=-U$. We also record a sufficient
+condition for $h=0$ here, with the component hypothesis still
+imposed. For each invariant line $\ell$ of $\mathcal M_x$
+let $Y_\ell$ be the ordinary scalar Selmer group defined by
+membership of the corresponding vector on $\ell$ in the local
+$Y_B$ condition, and let $X_\ell^*$ use the orthogonal scalar
+conditions. A sufficient assumption is
+\begin{equation}\label{reverseupper:line}
+                 \dim Y_\ell-\dim X_\ell^*<-\dim H_X
+                   \quad\text{for each }\ell .
+\end{equation}
+This difference is preserved by the type $x$ switches with the
+displayed evaluations, since the graph preserves $\ell$ and
+one scalar line is replaced by another.
+
+For $h=-U$, the lines are generated by $(1,1),(1,-1)$ and
+are anisotropic for the antidiagonal residual form.
+At a finite split place the branch condition is self-annihilating
+under this form times local duality, so the scalar condition
+is isotropic for the local scalar pairing. It has dimension
+at most $1+n_v/2$ there. At nonsplit finite places its
+dimension is at most $1+n_v$ by local cohomology. At a component
+place of \eqref{reverseeuler:pstar} it is zero.
+The scalar Greenberg--Wiles formula consequently bounds the
+difference in \eqref{reverseupper:line} by
+\[
+      1-\#\{\text{component places used}\}
+                      +\tfrac12\sum_{\chi_v\ne1,\ v\mid3} n_v.
+\]
+Indeed the archimedean terms are minus the number of archimedean
+places and thus cancel at least the baseline half-degree at three.
+The nonsplit degrees can be held fixed while increasing the number
+of component places by Lemma~\ref{reverseeuler:component}.
+As $\dim H_X\le7$ this gives \eqref{reverseupper:line}.
+For $h=0$ the only invariant line is the first axis, isotropic,
+so this last bound is not asserted.
+
+Under \eqref{reverseupper:line} first reduce each $Y_\ell$ to $P$.
+If oversized, $Y_\ell$ has an element outside $H_Y$ by
+\eqref{reverseupper:intersection}. Impose nonzero ordinary
+evaluation on each oversized scalar group while imposing
+$w=0$ and the other ordinary vanishings. On the sign side
+impose nonzero evaluation on each $X_\ell^*$ in addition to
+the type $x$ conditions, possible by \eqref{reverseupper:line}.
+These choices avoid at most two proper affine subspaces on each side.
+Opposite nonzero evaluation prevents new scalar valuations, so
+all oversized scalar groups decrease. Here temporary growth of
+the full branch spaces is harmless.
+
+Suppose now $Y_\ell=P$ on every invariant line and $\dim Y_B>6$.
+We can choose an ordinary evaluation on $Y_B$ whose image is
+not contained in any such line. Otherwise by avoidance of at
+most two subspaces, for some $\ell$ the projection modulo
+$\ell$ takes all of $Y_B$ into $H_Y$. In this projection
+$\psi_0,I$ are excluded by their type $s$ ramification.
+The $w$ coefficient vanishes too: at the type $r$ triple
+the projected graph is transverse because its slope preserves
+$\ell$, and all other probes there vanish. Thus the projection
+is in $P$. Subtract elements of $P^2$ to put the rest of
+$Y_B$ on $\ell$, a contradiction. On the sign side avoid
+zero evaluation on $X_B$ and on all $X_\ell^*$.
+The first excluded set has proportion at most $1/3$ by
+\eqref{reverseupper:intersection}, and each of the others
+at most $3^{-4}$ since $\dim Y_\ell\ge3$ in
+\eqref{reverseupper:line}. This gives the desired type $x$
+decrease without regrowing any $Y_\ell$.
+Thus in all the indicated cases we reach
+\begin{equation}\label{reverseupper:branch}
+       Y_B=P^2,\qquad X_B=\Delta^2+\langle\nu_*\rangle
+\end{equation}
+by \eqref{reverseeuler:indices}.
+
+\subsection{The two scalar spaces}
+Use only new split type $s$ places now, leaving the branch unchanged.
+Impose zero evaluations on $P,I,\psi_0,\Delta,\theta$.
+The targets are
+\begin{equation}\label{reverseupper:scalar}
+  Y=P+I,\quad X=\Delta+\langle\theta\rangle,\qquad
+  Y_0=P+\langle\psi_0\rangle,\quad X_0=\Delta ,
+\end{equation}
+omitting $\theta$ in B. The ordinary spaces contain the displayed
+subspaces, and no other combination of the protected ordinary
+classes, by the private places of $I,\psi_0$ where $M_0$ differs
+from $T$. Similarly $\theta\notin X_0$ in A by $L(\theta)\ne0$.
+The two differences of dimensions are $-1$, as at
+\eqref{reverseeuler:indices}. Thus whenever an ordinary group
+is oversized there are nonzero evaluations available on both it
+and its opposite with the required vanishings. Make them
+simultaneously nonzero on each oversized pair by avoiding at
+most two proper subspaces on either side. Each such ordinary
+space decreases by one without new valuations. For a pair at
+target both evaluations vanish, so use the free unit of $T$
+to avoid the one potentially growing slope. At most one pair
+needs this while a step is necessary. This proves
+\eqref{reverseupper:scalar}.
+
+\subsection{The five terminal primes}
+\label{reverseupper:end}
+Choose the global coefficient $A$ by the approximation in
+Proposition~\ref{reverseconic:local}. Additional coefficient
+primes with unit data are good unramified and change no ranks
+or rows. Choose the sign evaluations at $q_x,q_y,q_D$ to be a
+basis of $\Delta^*$, killing $u,U,h$. This is possible by private
+ramification. Use Theorem~\ref{reverseprimes:main} and
+Proposition~\ref{reverseconic:local}, with the additional
+ordinary specifications below. The rows on the ordinary classes
+are already forced by the old symbols. The sign evaluations at
+$q_r$ detect $L$ as above, in particular they vanish on $\Delta$.
+
+The table records, for each side, the total dimensions of the
+old local spaces changing to transverse conditions and the
+evaluation ranks into these spaces.
+\[
+ \begin{array}{c|rr|rr}
+ &\text{sign dimension}&\text{ordinary dimension}&
+       \text{sign rank}&\text{ordinary rank}\\\hline
+ B&8&8&7&6\\
+ 0&4&5&3&4\\
+ \text{companion A}&4&5&4&3\\
+ \text{companion B}&4&5&3&3
+ \end{array}
+\]
+Indeed the branch has four places of width two since $c=0$
+at $q_s$. Three places detect $\Delta^2$, and $q_r$ detects
+the seventh direction by $L(\nu_2)\ne0$. Removing the $s$
+column from \eqref{reverseupper:rows} still leaves rank three.
+For the scalar pairs $q_s$ is inert so the old sign dimension
+there is zero. When present, $\theta$ gives the fourth sign
+evaluation by $L(\theta)\ne0$. The extra ordinary rank in
+row $0$ comes from $\psi_0$, and $I$ contributes none.
+
+On each side the final dimension is bounded above by the old
+dimension minus its evaluation rank, plus the opposite old local
+dimension minus the opposite rank. This follows from reciprocity
+for the new valuations and the old kernel, including at $q_s$.
+With \eqref{reverseupper:branch} and \eqref{reverseupper:scalar}
+these are exactly the dimensions of \eqref{reverseupper:target}.
+They are attained by the indicated torsion and marked classes,
+with
+\begin{equation}\label{reverseupper:Y}
+ Y_f=
+ \begin{cases}
+ \langle\eta_1,\eta_2\rangle&\text{in A},\\
+ \langle\gamma,\eta_1\rangle&\text{in B}.
+ \end{cases}
+\end{equation}
+Indeed the valuations of $T,c$ at the five primes are respectively
+$(1,1,1,1,1)$ and $(1,1,-1,0,1)$ modulo three,
+and $\gamma$ has a new valuation at $q_r$.
+All local memberships follow from the preceding construction.
+The calculation imposes no mutual cubic symbols between the
+varying primes.
+
+For use in the lower comparison, consider ordinary pairs $(r_1,t_1)$
+whose local membership requires
+\[
+       (r_1,t_B)\in\mathcal L_{Y_B},\qquad
+       t_1-t_B\in\mathcal L_{Y_0}
+\]
+for some local $t_B$, using the final conditions.
+Both components are unramified outside the old set and $q_r$.
+Indeed pairing with the two copies of each $\delta_i$ and
+with $\delta_i$ on the omitted axis gives zero old symbols.
+Independence at $q_x,q_y,q_D$, vanishing at $q_r$ and absence
+of ordinary ramification at $q_s$ give the assertion by reciprocity.
+Also the intersection of these pairs with $\langle w,\gamma\rangle^2$
+is spanned by $z$ and $(0,\gamma)$. Subtract multiples of them
+to reach $(a\gamma,bw)$. At the nonzero-$w$ triple, the plane
+\eqref{reverseupper:slope} and omitted-axis line $\langle c\rangle$
+require $bw=ah$. In the independent case the two ratios $h/w$
+force $a=b=0$. In the dependent case the first component at
+$p_*$ forces $a=0$ by \eqref{reverseeuler:pstar}, and then $b=0$.
+
+\subsection{The remaining companion pairing}
+\label{reverseupper:central}
+We compute the change of the primary Cassels--Tate pairing
+on \eqref{reverseupper:Y} when comparing searches with one
+common input $v$ and hence the same $\gamma$.
+In A use $(a_1,a_2)=(\eta_1,\eta_2)$, in B use
+$(a_1,a_2)=(w,\eta_1)$. Their cup is locally zero: at every
+ramification place of one the other vanishes, and elsewhere
+both are unramified. Global vanishing follows by restriction
+to $K$, Brauer injectivity into the local groups there, and
+corestriction. Fix a continuous cochain
+$E_*$ with $dE_*=a_1\cup a_2$. These three entries give a map
+to the order-$27$ Heisenberg group (take the appropriate sign
+on the central coordinate). The two inputs are independent,
+so the commutator supplies the full centre. Include any extra
+ramification in the fixed congruences with good unit data
+before the prime search.
+
+Write $\Delta T=T'-T$, $\Delta c=c'-c$ in additive cube classes
+for two choices. Up to a fixed unit in $\F_3$, the change of the
+pairing on the ordered basis of \eqref{reverseupper:Y} is
+\begin{equation}\label{reverseupper:variation}
+       \sum_q v_q(\delta)\,E_*(\Frob_q),\qquad
+       \delta=\begin{cases}\Delta T&\text{in A},\\
+                            \Delta c&\text{in B}.
+              \end{cases}
+\end{equation}
+The sum is over the union of the two lists of linear primes,
+omitting the type $s$ primes in B. Count each place once,
+taking signed differences of valuations even for coincidences.
+The two inputs of $E_*$ vanish at each contributing prime, so
+its value is conjugacy independent.
+
+For the calculation use
+\href{https://arxiv.org/pdf/2103.08530\#page=11}{Morgan--Smith,
+Definition 3.2 and \S6.1}, with the local Kummer images of the
+full $3$-division sequence. Restriction to $K$ multiplies
+the pairing by two by
+\href{https://arxiv.org/pdf/2206.13403\#page=14}{Morgan--Smith,
+Corollary 4.9(3)}: point restriction and point norms preserve
+these local conditions. Over $K$ use the same basis of the
+two-step torsion sequences on the split model. For top cocycle
+$v$ and lower cochain $p$ on the twist of label $\tau$ the lower
+component of the differential is
+\[
+                       dp+j_1\,\tau\cup v
+\]
+for one fixed nonzero $j_1\in\F_3$, by the matrix of
+$\rho^{-\tau}$ on $3$-torsion of the model of trivial label.
+
+In A use a common cochain lift of $\eta_1$ for both searches.
+The differential changes by $j_1\Delta T\cup\eta_1$.
+Thus the primitive for its cup with $\eta_2$ changes by
+$-j_1\Delta T\cup E_*$. At the old places the twists agree
+and the same local lifts can be used. At varying linear primes
+the tests are zero, at $q_r$ the valuation change is zero,
+and elsewhere all comparisons are unramified.
+The local invariant of the primitive gives the claimed sum,
+with the two components of a split place contributing equally.
+For an inert prime the unramified Frobenius value is doubled
+on restriction, giving the same normalization.
+
+In B, a direct comparison on $\gamma,\eta_1$ would involve a
+field depending on the input prime. Instead use the actual points
+\eqref{reverseconic:point} on the pair. Their global Kummer lifts
+on the two-step sequences have top cocycles $\gamma+c,\gamma-c$
+and lower cochains $p_+,p_-$. In particular
+\[
+          d((p_++p_-)/2)
+                    =-j_1\big((T+u)\cup\gamma+w\cup c\big).
+\]
+Take this half-sum as the lower component of a cochain lifting
+$\gamma$ on the companion. Its differential is
+$-j_1(u\cup\gamma+w\cup c)$ and thus changes only by
+$-j_1 w\cup\Delta c$. The top cocycles are literal on $G_K$
+since their coefficients are trivial there. Up to this scalar
+the primitive change for pairing with $\eta_1$ is
+\[
+            \Delta c\cup E_*-(w\cdot\Delta c)\cup\eta_1 ,
+\]
+where the dot is pointwise multiplication. Its differential is
+$w\cup\Delta c\cup\eta_1$ by
+$d(w\cdot\Delta c)=-w\cup\Delta c-\Delta c\cup w$.
+At fixed places $\Delta c=0$. The test $\eta_1$ vanishes at the
+old places of nontrivial conditions except its own private sites.
+There $u=w=0$, so the half-sum is itself a local Kummer lift
+for the companion, since the three twists agree locally.
+At all new terminal sites $\eta_1$ is zero. At $q_r$ and
+sites only of type $s$ the primitive change is unramified.
+At all remaining good places away from three division of
+points is unramified, including when the representative of the
+twist has valuation divisible by three. The local invariant
+formula therefore gives \eqref{reverseupper:variation} in B too.
+
+By Theorem~\ref{reverseprimes:main} we can vary the central
+value at $q_x$ alone among the contributing linear outputs,
+holding fixed the common input and all previously imposed
+abelian and sign data. The valuation coefficient there in either
+individual list is one. Thus some choice has nonzero pairing,
+and hence a nondegenerate form in dimension two. In A this
+variation is independent of the changes over the cyclic field
+of $w$ by Corollary~\ref{reverseprimes:lift}, since
+$w,\eta_1,\eta_2$ are independent by their supports.
+In B it must be made jointly with those changes. The lower
+comparison will use the extra type $x$ exclusion of
+\ref{reverseupper:probes} for this purpose.
+This completes the proof of Proposition~\ref{reverseupper:main}.
+\endgroup

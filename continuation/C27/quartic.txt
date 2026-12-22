@@ -1,0 +1,5 @@
+basis checked
+dimensions Counter({243: 243})
+paired dim 0 Counter({243: 243})
+paired dim 1 Counter({243: 243})
+paired dim 2 Counter({243: 243})

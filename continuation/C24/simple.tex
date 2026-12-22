@@ -1,0 +1,254 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\F}{\mathbf F}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\rk}{\operatorname{rank}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\allowdisplaybreaks
+\emergencystretch=2em
+\begin{document}
+\begin{center}
+{\Large\bfseries The simple factors over the rationals\\[2pt]
+in the additive Hesse rank criterion}\\[5pt]
+22 December 2026
+\end{center}
+
+Use B, \emph{Fixed degrees for the two-curve parity criterion}
+(\texttt{bounded.tex}), and P, \emph{Counting the rank-parity
+exceptions required by a Hesse surface without rational points}
+(\texttt{exceptions.tex}). This note describes an alternative
+to an assumption on elliptic curves over number fields.
+It identifies the exact simple abelian varieties over
+\(\Q\) involved in the rank question. Simplicity will always
+mean simplicity over \(\Q\). None of these varieties is
+geometrically simple.
+
+For \(A/\Q\) let \(R(A)\) be the \(\Z_3\)-corank of its
+\(3^\infty\)-Selmer group over \(\Q\). We use conductor
+in the usual sense of the Artin conductor of the rational
+Tate module, choosing the auxiliary Tate prime separately
+at each place. Write \(E(h)\) for \(Y(Y+h)=X_0^3\).
+The other elliptic curve is
+\[
+ C_a\colon v^2=u^3+(c-3u)^2,\qquad
+ c=\frac{4}{r^3-1},\quad r=\frac{3+a}{3-a}.
+\]
+
+\begin{theorem}\label{simple}
+Let \(X/\Q\) be a smooth everywhere locally soluble surface
+in the rational additive Hesse family of B. For the
+nonelementary cases, use the field \(k\) of B, its terminal
+scalar \(T\), and \(D=2a(a^2+27)\). Put
+\[
+ A_2=\Res_{k/\mathbb Q}E(T/D),\qquad
+ A_F=\Res_{k/\mathbb Q}F_T,\qquad
+ A_1=\Res_{k/\mathbb Q}E(T).
+\]
+Use \(A_1\) only in the mixed and valuation-two cases.
+Each indicated variety is principally polarized over
+\(\Q\), has \(\End_{\mathbb Q}=\Z\) and is simple.
+Their dimensions, Selmer coranks, ranks known from
+explicit points and geometric isogeny types are
+\[
+\begin{array}{c|r|c|c|c}
+  A&\dim A&R(A)&\text{rank lower bound}&
+       A_{\overline{\mathbb Q}}\text{ up to isogeny}\\\hline
+  A_2&1250&1&0&E(1)^{1250}\\
+  A_F&2500&1&0&C_a^{2500}\\
+  A_1&1250&2&1&E(1)^{1250}
+\end{array}
+\]
+The elliptic curve \(C_a\) has no complex multiplication.
+If in one terminal choice all indicated lower bounds can
+be increased by one, then \(X(\Q)\ne\varnothing\).
+
+More quantitatively, if \(X(\Q)=\varnothing\), then for
+every sufficiently large \(Z\) there are
+\(\gg Z^{1/3}/(\log Z)^2\) mutually nonisogenous
+simple varieties of these forms for which the displayed
+lower bound is the exact rank, so the three-primary
+Tate--Shafarevich group has corank one. The conductor
+cutoff is \(Z\) for the two rows of dimension \(1250\)
+and \(Z^2\) for the row of dimension \(2500\).
+\end{theorem}
+
+Consequently it would suffice to prove a rank increase
+from zero to one when \(R=1\), and from one to two
+in the indicated \(R=2\) case with its given point.
+The latter case cannot be inferred merely by decomposing
+off a rank-one abelian subvariety, by simplicity.
+The assertion concerns a specific list of geometrically
+split varieties obtained by restriction of scalars. It
+does not establish either rank increase.
+
+\section{The non-CM calculation}
+
+\begin{lemma}
+For every \(a\in\Q\setminus\{0,3,-3\}\),
+\(\End_{\overline{\mathbb Q}} C_a=\Z\).
+\end{lemma}
+
+\begin{proof}
+The displayed equation has
+\(c_4=144(9+2c)\), discriminant \(-432c^3(c+4)\) and
+\[
+ j=-27\frac{(9r^3-1)^3(r^3-1)}{r^3}
+   =-27\frac{(9u^3-v^3)^3(u^3-v^3)}{u^3v^9},
+ \qquad r=u/v,\quad \gcd(u,v)=1 .
+\]
+A rational CM invariant is integral by the standard
+integrality theorem for singular moduli, for example
+A.~V.~Sutherland, \emph{18.783 Elliptic Curves},
+Fall 2023, Lecture 20, Corollary 20.13,
+\texttt{math.mit.edu/classes/18.783/2023/LectureNotes20.pdf}.
+Every prime other than three dividing \(uv\) gives a
+denominator here. If \(3\mid u\), integrality implies
+\(3v_3(u)\le3\). If \(3\mid v\), then \(9u^3-v^3\)
+has valuation two and \(9v_3(v)\le9\).
+The values \(r=\pm1\) are excluded by the original
+parameterization. Thus only \(r=\pm3,\pm1/3\) need
+consideration.
+
+At five and seventeen the models have good reduction.
+Direct counting gives the Frobenius traces
+\[
+\begin{array}{c|r|rr}
+ r &c&a_5&a_{17}\\\hline
+ 3&2/13&3&-3\\
+ -3&-1/7&-3&-3\\
+ 1/3&-54/13&-3&3\\
+ -1/3&-27/7&3&3
+\end{array}
+\]
+For instance the count is
+\(a_p=-\sum_{u\in\mathbb F_p}(\frac{u^3+(c-3u)^2}{p})\).
+Both traces are prime to the corresponding prime.
+The two roots of each characteristic polynomial have
+different \(p\)-adic valuations, so no positive power
+of Frobenius has a repeated eigenvalue.
+On the rational seven-adic Tate space the centralizer
+of any such power is therefore the same quadratic
+algebra as the centralizer of Frobenius. Its discriminant
+class is \(-11\) at five and \(-59\) at seventeen,
+respectively nonsquare and square over \(\Q_7\).
+
+If the geometric endomorphism algebra were quadratic,
+its tensor product with \(\Q_7\) would inject into
+each centralizer. Indeed all endomorphisms are defined
+over one finite extension, hence commute with a positive
+power of each Frobenius. The injection on the Tate module
+also follows by identifying it over \(\mathbf C\) with
+the completion of the period lattice. The dimensions
+would force both centralizers to be isomorphic, impossible
+since only one is split.
+\end{proof}
+
+\section{The endomorphism algebras}
+
+\begin{proof}[Proof of Theorem~\ref{simple}]
+Restriction of scalars gives a principal polarization
+over \(\Q\) by descent of the product polarizations,
+using the canonical one on the Jacobian \(F_T\).
+The dimension and rank statements follow from B and
+R by Shapiro and the equality of rational points of a
+restriction with points over the original field.
+In the last row the point is
+\[
+        (-D\alpha\beta,D\alpha^3),\qquad
+                 T=-D\alpha^3-D^2\beta^3
+\]
+in the ordered frame of R2, of infinite order there.
+The sufficiency of the three rank increases is R4.
+We verify simplicity and the conductor assertions.
+
+Use the normal closure \(F\) of \(k\) with \(\zeta_3\)
+adjoined. For \(x=T\) or \(T/D\), the \(m=1250\)
+conjugate radicals \(\iota x\) for embeddings
+\(\iota:k\to F\) are independent modulo cubes in \(F\),
+by the degree-one prime argument in P, Section 3. That
+proof works unchanged for \(x=T\) by omitting the
+rational multiplier \(b\). Over
+\[
+                 N_x=F(\sqrt[3]{\iota x}\mid\iota)
+\]
+the conjugate curves are identified with \(E(1)\)
+by the cube scalings of S1. The geometric endomorphism
+algebra of the restriction is \(M_m(\Q(\zeta_3))\)
+since the geometric endomorphism ring of \(E(1)\)
+is the Eisenstein ring. Over \(F\) the Galois action on
+this algebra is conjugation by independent diagonal
+cube roots of unity, one on each factor. Its invariant
+subalgebra consists of diagonal matrices. The remaining
+Galois group permutes the entries transitively and acts on
+their coefficients by the cyclotomic sign. The stabilizer
+of each embedding of \(k\) maps onto that sign by
+disjointness. The rational endomorphism algebra over
+\(\Q\) is consequently the scalar \(\Q\).
+
+For \(x=T/D\) the isogeny of E1 identifies \(A_F\)
+up to isogeny with the kernel of the relative trace
+\[
+    \Res_{k(\sqrt[3]x)/\mathbb Q} C_a\longrightarrow \Res_{k/\mathbb Q} C_a .
+\]
+After splitting the fields the kernel is the product
+of the sum-zero subvarieties on each triple, so is
+connected. Since \(C_a\) has no geometric complex
+multiplication, the space of geometric homomorphisms
+from \(C_a\) to this kernel, tensored with \(\Q\),
+is exactly the sum-zero permutation representation
+of P, Section 3. Its dimension is \(2m\).
+The geometric endomorphism algebra acts on that space
+as its full matrix algebra, equivariantly for Galois.
+The representation is absolutely irreducible over
+\(\Q_3\) by P, so its rational commutant consists of
+scalars. This gives the same conclusion for \(A_F\).
+
+In each case an integral endomorphism acting as a
+rational scalar on a period lattice is an integer.
+Hence \(\End_{\mathbb Q}=\Z\) as claimed. A nonzero proper
+abelian subvariety over \(\Q\) would supply a nonscalar
+idempotent in the rational algebra by projection using
+the polarization. This proves simplicity.
+
+\paragraph{Conductors and counts.}
+
+Use the distinct rational prime pairs \(p,q\) of P,
+Lemma 1, avoiding all fixed bad places. At \(p\) a
+single degree-one place of \(k\) has scalar valuation
+one. All other local factors and the permutation
+action on embeddings of \(k\) are unramified.
+On the corresponding elliptic factor tame inertia acts
+through the deck automorphism of order three, with
+no fixed vectors on the rational Tate space. The local
+conductor exponent is therefore two. On the trace
+kernel its action is by a three-cycle minus the trivial
+constituent tensored with the unramified two-dimensional
+Tate space of \(C_a\). This gives exponent four for
+\(A_F\). The same holds at \(q\). The remaining
+conductor factors are bounded independently of the
+pair because the field \(k\) is fixed, there is good
+reduction away from a fixed set and the new primes,
+and each fixed local field has finitely many cube
+classes. These arguments only use tame inertia at
+the two moving primes.
+
+Take the height parameter of P, Lemma 1, to be a
+sufficiently small fixed multiple of \(Z^{1/2}\).
+Then \(pq\) is at most a fixed small multiple of
+\(Z^{1/2}\), giving the stated two conductor cutoffs.
+If \(X\) lacks a rational point, at least one indicated
+rank lower bound is exact for each pair. Distinct pairs
+are distinguished by their conductor supports off the
+fixed set, so the selected varieties are pairwise
+nonisogenous over \(\Q\). The count follows.
+\end{proof}
+\end{document}

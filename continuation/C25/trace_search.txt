@@ -1,0 +1,3 @@
+hits: 2
+(Fraction(-8, 1), Fraction(9, 1), (Fraction(207, 4), Fraction(-143, 1), Fraction(11950, 343), Fraction(25, 7)))
+(Fraction(-8, 9), Fraction(1, 9), (Fraction(23, 36), Fraction(-143, 81), Fraction(11950, 343), Fraction(25, 7)))

@@ -1,0 +1,10 @@
+class two group of size 19683 old quotient exponent three, joint correction size 9
+p 7 distinct ordered roots verified 12
+p 11 distinct ordered roots verified 60
+p 13 distinct ordered roots verified 96
+p 17 distinct ordered roots verified 192
+p 19 distinct ordered roots verified 252
+p 31 distinct ordered roots verified 780
+p 37 distinct ordered roots verified 1152
+p 43 distinct ordered roots verified 1596
+p 73 distinct ordered roots verified 4896

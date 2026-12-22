@@ -1,0 +1,422 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,amssymb,mathtools}
+\newcommand{\F}{\mathbf F}
+\DeclareMathOperator{\inv}{inv}
+\DeclareMathOperator{\cor}{cor}
+\theoremstyle{definition}
+\newtheorem{lemma}{Lemma}
+\allowdisplaybreaks
+\emergencystretch=2em
+\begin{document}
+\begin{center}
+{\bfseries The second moment of the three-prime change}\\[4pt]
+A secondary surface comparison for \(s=\theta\)
+\end{center}
+
+We work in the notation of \texttt{wild.tex}, \texttt{identity.tex}
+and \texttt{C22/three-prime.tex}. Assume the positive local profiles
+with cyclotomic digit \(\mu=0\) wherever \(d\) ramifies.
+The computation takes place on the positive Galois group with
+the usual signs for descent. All sums of local invariants can be
+computed on the positive field and divided by two, including the
+two copies of each split place. Use the convention
+\(\partial a(g,h)=a(g)+a(h)-a(gh)\) there. Juxtaposition is
+pointwise multiplication. Uppercase \(H\) below is a cochain,
+not a scalar image.
+
+\section{A comparison before the ordered norm}
+Write \((d,u)=B^\dagger X_2\) and
+\(\partial A=-\tau\cup\theta\), so \(\partial u=-\tau\cup d\).
+The two surface lifts in the order \(t,e\) are
+\[
+ T_2=(dt,ut-\theta e),\qquad
+ Q_2=(de,-\theta t+(u+d^2/2)e).
+\]
+Here \(T_2\) is the projected class. We require both to be
+locally Kummer. To check \(Q_2\) at split ramification, the
+surface torsion on \(-e\) has lower
+\(\theta t-(\mu+d^2/2)e\), and the elliptic torsion has
+lower \(\mu+d^2/2\). Thus the discrepancy is
+\(\theta t-\mu e\) plus an additive elliptic lower on \(e\).
+All these terms are local first Kummers since \(\mu=0\),
+\(\theta\) is a multiple of \(d\), and the scalar line is
+\(\langle d\rangle\) on both axes. At trivial \(d\), switching
+\(t,e\) suffices on a toric diagonal or a common scalar graph.
+At the valuation-one rational site with \(T=9\), the additive
+diagonal is itself stable by this switch. At a wild site with
+\(d=\theta=0\) it suffices that the \(e\) condition contains
+the elliptic lower \(u\). At unramified sites with unramified
+data the assertion follows from unramifiedness.
+
+Choose absolute third cochains with
+\[
+          T_3:\ (r,-A-d\theta),\qquad
+          Q_3:\ (-A+Z,r+ud+H).
+\]
+Here \(r\) is an absolute third letter on the elliptic \((d,u)\),
+and
+\begin{align}
+  \partial Z&=\theta\cup d,\label{sec:z}\\
+  \partial H&=u\cup d+\tau\cup(d^2/2)
+                  -(d\cup d^2+d^2\cup d)/2 .\label{sec:h}
+\end{align}
+Indeed the first surface digits are \(\tau,\tau+d\), the
+second diagonal digits \(\mu+\tau^2/2,\mu+(\tau+d)^2/2\),
+and both second off-diagonal digits are \(-\theta\).
+The carry of \(d\) is identical in the two third letters on
+the leading coordinate. After subtracting the elliptic
+letter, the change of differential on that coordinate in
+\(Q_3\) is
+\[
+    -d\cup u-(\tau+d)\cup(d^2/2)
+                      -(\tau d+d^2/2)\cup d.
+\]
+Using
+\(\partial(ud)=-u\cup d-d\cup u-\tau d\cup d-\tau\cup d^2\)
+gives \eqref{sec:h}. The other two coordinates give
+\eqref{sec:z} and \(\partial(-A-d\theta)\) directly.
+These primitives exist on the old support by the scalar
+degree-two injection and the local Kummer lifts. Enlarge
+the support beforehand as in the three-prime construction.
+
+At each old place choose compatible true local third
+letters \((L_t,L_e)\) for \(T_2\) and \((K_t,K_e)\) for
+\(Q_2\), over the indicated representatives. For an additive
+first surface row \(x=x_t t+x_e e\), put
+\begin{equation}\label{sec:comparison}
+ \mathcal B(x)=\sum_v\inv_v\big(
+ (K_t-L_e-d\theta-Z)\cup x_t
+           +(L_t-K_e+ud+H)\cup x_e\big).
+\end{equation}
+Both factors on the left of the cups are cocycles, by the
+third-letter equations. Under the metric \((-1,1)\) the
+secondary pairing of \(Q_2\) with a primary radical row \(x\)
+is \(\mathcal B(x)\) plus
+\[
+ \sum_v\inv_v\big((L_e+A+d\theta)\cup x_t+
+                                  (r-L_t)\cup x_e\big).
+\]
+Thus exact local matching of the two \(T_3\) entries modulo
+terms annihilated by these tests identifies \eqref{sec:comparison}
+with the desired value. If \(x_e=kx_t\) for \(k=\pm1\),
+the extra term is \(-k\) times the corresponding secondary
+pairing with \(T_2\). In this diagonal case vanishing of that
+pairing suffices. The expression \(\mathcal B\) itself needs
+no global three-layer Selmer assumption.
+
+
+\section{Three additional independent entries}
+
+\begin{lemma}
+Make a three-prime tensor change with the old data, scalar
+matrix and tensor targets of \texttt{C22/three-prime.tex}.
+Suppose \(x'\) has the same old localizations as \(x\).
+Assume \([d\cup x_e]=0\) locally everywhere. Then one can
+freely vary the new value of \(\mathcal B(x')\) if \(x'_e\)
+has nonzero residue at one of the three primes. This freedom
+preserves all prescribed old Frobenius readings, the scalar
+matrix, and all three lower tensor equations. In particular
+the additive identity change of \texttt{identity.tex} can
+use it when \(x_e\) is independent of the retained additive
+coordinates including \(\theta\).
+\end{lemma}
+
+\begin{proof}
+Let \(U=(\psi,P,q,l)\) be the tensor cocycle in the
+three-prime construction. In particular
+\(\partial P=-d\cup\psi\). We have
+\[
+       \tau'=\tau+\psi,\qquad
+       u'=u+v,\quad v=\psi d-P,\quad \partial v=-\psi\cup d .
+\]
+Use in addition the module on three coordinates with
+successive signs odd, additive, odd. On the positive group
+the action is
+\[
+       (a,b,c)\longmapsto
+       (a,b+d_g a,c+d_g b+d_g^2 a/2).
+\]
+On a fixed sign involution use the indicated signs. Its
+first two coordinates are those of the tensor. In the
+fiber product of the tensor and this module over those
+coordinates, use exactly the same columns
+\[
+       \sum_{i=1}^3\cor_{\mathcal L/k}
+          (a_i\otimes (r_{\rm ten},(1,0,0))).
+\]
+Here \(r_{\rm ten}\) is the original first tensor vector and
+\(\mathcal L\) is the full line and sign field. Write
+\((\psi,P,n)\) for the extra projection. The columns give
+\[
+       \partial n=-d\cup P-(d^2/2)\cup\psi .
+\]
+Take \(Z'=Z\) and
+\begin{equation}\label{sec:change}
+           H'=H-vd+\psi d^2/2-n .
+\end{equation}
+Indeed the change in \eqref{sec:h} is
+\(v\cup d+\psi\cup(d^2/2)\), as follows by expanding
+\(\partial(vd)\) and \(\partial(\psi d^2/2)\), using
+\(v=\psi d-P\). In particular
+\[
+                   H'+u'd-H-ud=\psi d^2/2-n .
+\]
+
+The fiber product cocycle is locally a coboundary on the
+entire old set, because the old upstairs representatives
+sum to zero. Thus for common local coefficients \(c,b\)
+the restrictions are
+\[
+       \psi=0,\quad P=cd,\quad n=cd^2/2+bd.
+\]
+Use the same frame change \(1-c\lambda+c^2\lambda^2/2\)
+on both lifts, giving
+\begin{align*}
+ L_t'&=L_t-cu+c^2d/2,& L_e'&=L_e+c\theta,\\
+ K_t'&=K_t+c\theta,& K_e'&=K_e-c(u+d^2/2)+c^2d/2 .
+\end{align*}
+Consequently the first coefficient in \eqref{sec:comparison}
+is unchanged and the second changes by \(-bd\).
+The old invariant sum is unchanged by hypothesis.
+This also covers \(d=0\) with the particular frame furnished
+by the entire tensor. In the stated local profiles
+\([d\cup x_e]=0\) follows from the two scalar lines at
+ramification and unramifiedness elsewhere.
+
+At each new site \(d=\theta=0\), and the tensor targets give
+\(u'=0\). Both local two-layer classes vanish there, so use
+zero local third letters. Then the entire new contribution is
+\begin{equation}\label{sec:fresh}
+        \sum_i\inv_i\big(-Z\cup x'_t+(H-n)\cup x'_e\big).
+\end{equation}
+The cochains \(Z,H\) are unramified there with fixed readings
+on the old elementary quotient over \(\mathcal L\), since
+their differentials vanish on the line kernel. The new
+inertia columns have \(n=0\). Thus, up to the common tame
+orientation, the coefficient of \(n(F_i)\) is
+\(-x'_e(I_i)\).
+
+For completeness, vary the mutual symbols on one pair
+\(i,j\) in the construction. At \(g\) of sign \(\varepsilon\)
+the extra variations on the two \(n\) coordinates are
+\[
+             (\varepsilon d_g^2/2,\ d_g^2/2)\,
+                              \delta x_{ij,g}.
+\]
+This uses the same reciprocity as the tensor equations,
+since \(d_{g^{-1}}=-\varepsilon d_g\).
+For fixed sign and \(\theta_g=0\), add one to each of
+the symbols at \(d_g=0,1,-1\). These three entries exist
+by independence of \(d,\theta\) with both signs.
+The total and first moment vanish, and all terms containing
+\(\theta_g\) vanish. The second moment divided by two
+is one. This changes only \(n(F_i),n(F_j)\), by
+\((\varepsilon,1)\). The two signs give arbitrary variations
+on this pair. Using two edges gives arbitrary variations at
+all three sites. To implement the choices in finite pools,
+include the self-reading of \(n\) in each color. This is a
+finite refinement by an entry independent of the Frobenius
+lift. The transversal argument of the three-prime construction
+now applies with the refined colors, first solving the original
+equations and then adding the variations above. This proves
+the assertion by \eqref{sec:fresh}.
+\end{proof}
+
+The additional degrees of freedom leave the primary
+diagonal comparisons of \texttt{identity.tex} unchanged,
+since those use only old primitive readings and new
+residues. When the \(e\) coordinate is a fixed multiple
+of \(\theta\), every new residue of it vanishes. The
+lemma makes no assertion for that case or about preservation
+through the subsequent ordered norm.
+
+\section{Preserving the entire primary matrix}
+
+Here is a reinforcement for non-diagonal additive surface
+spaces. Let \(V\) be the span of all their scalar coordinates
+together with \(\theta\), viewed inside the old relaxed
+additive space. Assume that
+\[
+       [d\cup b]=[\tau\cup b]=0
+                 \qquad(b\in V)
+\]
+locally everywhere, as in the stated profiles. To check this,
+use the common scalar lines at nonzero ramified \(d\), the
+unramified condition at the remaining nonzero \(d\), and the
+two surface torsions at \(d=0\). For \(\theta\) the projected
+elliptic condition and the global primitive \(Z\) suffice.
+Let \(x\) be the chosen additive primary radical vector with
+\(x_e\) independent of \(\theta\). Choose \(\Phi\) on the
+relaxed additive space killing \(\theta\) with
+\(\Phi(x_e)=1\). Use the additive identity change of
+\texttt{identity.tex} with this functional and source \(x_e\).
+Any extra additive directions required literally unchanged
+must be killed by \(\Phi\).
+Write \(V_0=V\cap\ker\Phi\).
+
+\begin{lemma}
+The change in the preceding lemma can preserve every
+additive surface primary entry under the continuation
+of the old rows. It can also preserve the primary entries
+between any specified pairs of retained scalar directions
+of either sign with zero evaluation at all three primes,
+provided the additional directions to be retained are
+independent of \(\tau\) modulo \(d,L\) on the odd side.
+\end{lemma}
+
+\begin{proof}
+Enlarge the line and sign field to \(\mathcal L'\) by
+adjoining the characters in \(V_0\). One may likewise
+adjoin the indicated additional retained characters,
+omitting redundant generators and keeping \(\tau\)
+independent of all the adjoined directions. The extension
+on the positive group is elementary. Enlarge \(\Sigma\)
+by good sites to kill the upstairs class group modulo
+three, keeping unramified conditions at these old sites
+and taking zero there for the localizations of the
+auxiliary additive scalar columns. The graph space
+is unchanged. The proof of the three-prime construction
+over \(\mathcal L'\) is the same. Its ordinary prescribed
+readings vanish on precisely the additional kernels that
+are needed to descend to the enlarged line kernel. In
+particular \(\Phi\) vanishes on \(V_0\), and \(w_1\) in
+the column construction can annihilate all retained odd
+directions and \(d,L\) with reading one on \(\tau\).
+The choice \(w_2=x_e\) annihilates the old odd relaxed
+image. Take the three upstairs functionals with sum zero,
+and their representatives with literal sum zero, as before.
+
+For each \(b\in V\) choose linear systems of lower letters
+\[
+          \partial A_b=-\tau\cup b,\qquad
+          \partial R_b=-d\cup b.
+\]
+Use \(A_\theta=\xi_y-d\theta\) and \(R_\theta=Z+d\theta\).
+The two absolute lowers are \(A_b\) on \(t\)
+and \(A_b+R_b\) on \(e\). Require
+\[
+                   R_b(F_2)=0\qquad (b\in V_0).
+\]
+Each \(R_b\) restricts to a character on the enlarged kernel.
+For a basis of \(V_0\) starting with \(\theta\), commutators
+of elements dual to \(d,b\) control the indicated readings
+independently, preserving the ordinary scalar readings and
+\(\Delta\) of the tensor construction. The latter uses
+\(\partial\Delta=-L\cup d+\theta\cup(s+\theta)\) and
+\(s=\theta\). Choose the element dual to \(b\) to kill
+\(L,d\). The separate commutator dual to \(L,d\) preserves
+these \(R_b\) readings. Make all adjustments before taking
+the last functional by negation.
+
+Extend the tensor by one two-coordinate module for each
+basis element \(b\) of \(V_0\) other than \(\theta\),
+with the same action as on the \(\psi,q\) coordinates but
+with \(\theta\) replaced by \(b\). Use the same columns
+as before in the fiber product, obtaining
+\[
+       \partial P_b=-b\cup\psi,\qquad
+            A'_b=A_b+\psi b-P_b,\qquad
+                 \partial A'_b=-\tau'\cup b .
+\]
+For \(\theta\) this is the original \(q\) equation. In
+particular \(A'_\theta(F_2)=0\) by its tensor target.
+For every other basis element impose
+\(P_b(F_2)=A_b(F_2)\). Its new inertia entries are zero.
+Its first moment on an edge incident to site 2 is
+independent of the old equations. Indeed vary that basis
+coordinate alone with \(d=\theta=0\), subtracting the
+symbol at the zero coordinate to keep the signed totals.
+This gives the same two sign variations as in the \(q\)
+equation. Conversely take every additional coordinate zero
+in the original tensor variations and in the second moment
+variations. Include the new self-readings in the finite
+colors. This proves that the prescribed data are compatible.
+Both absolute lowers for every retained \(b\in V_0\) now
+vanish at site 2 and are unramified at all three sites.
+At old places both change by the common frame \(-cb\).
+
+We check the primary entries even when both rows change.
+There is one additive character \(\nu\), zero on the old
+set, such that the continuation of every \(a\in V\) is
+\(a'=a+\Phi(a)\nu\). Indeed the continued source minus
+the old source gives \(\nu\), and the other basis directions
+are retained literally. At fresh site \(i\) write
+\[
+       a=\Phi(a)g_i,\qquad
+       \nu=-g_i+\delta_{i2}\tau',
+\]
+where \(g_i\) is the old unramified source there.
+Use a linear choice of global lower letters on the
+continued rows extending the displayed prescriptions
+on \(V_0\). These exist by the same local cup
+conditions and scalar injection.
+
+For two rows and one coordinate write \(a,b\) for their
+old characters and \(D_a,D_b\) for the corresponding old
+lowers. The scalar digit \(t_0\) is \(\tau\) or \(\tau+d\),
+according to the coordinate. Let \(D'_a,D'_b\) denote
+the new lowers on \(a',b'\), and write
+\[
+  \alpha=\Phi(a),\quad\beta=\Phi(b),\quad
+  b_0=\alpha b-\beta a,\quad
+  D'_{b_0}=\alpha D'_b-\beta D'_a,\quad
+  \Delta D_a=D'_a-D_a.
+\]
+Here \(b_0\in V_0\). Let \(\sum_{\rm met}\) denote the
+sum over the two coordinates with weights \((-1,1)\).
+The cochain
+\[
+       \partial\Lambda
+           =\sum_{\rm met}(a\cup b-b\cup a)
+\]
+admits a primitive \(\Lambda\) on the old support by
+local Kummer isotropy and scalar degree-two injection.
+It restricts to a character over \(\mathcal L'\), since
+all coordinates there are multiples of the same source.
+Thus the three readings of \(\Lambda\) sum to zero.
+The cochain
+\begin{equation}\label{sec:alternating}
+ \begin{split}
+ \sum_{\rm met}\big(&\Delta D_a\cup b-\Delta D_b\cup a
+                 +D'_{b_0}\cup\nu
+                 +(t_0+\psi)\cup(\nu b_0)\big)
+                              -\psi\cup\Lambda
+ \end{split}
+\end{equation}
+is closed. Indeed \(\partial\Delta D_a=-\psi\cup a-
+\alpha(t_0+\psi)\cup\nu\), and
+\(\partial(\nu b_0)=-\nu\cup b_0-b_0\cup\nu\).
+This verifies every cancellation in \eqref{sec:alternating}.
+
+On the old set \eqref{sec:alternating} is precisely the
+alternating difference of absolute lower cups. Local
+Kummer lower cups change only by the common scalar frame,
+which contributes zero by metric isotropy. At a fresh
+site the first two terms combine to
+\(-\Delta D_{b_0}\cup g_i\), unramified on both factors.
+The next term vanishes in invariants because \(D'_{b_0}\)
+vanishes at site 2 and is unramified elsewhere.
+The fourth term vanishes since \(b_0=0\) there.
+The final terms sum to zero by the three readings of
+\(\Lambda\) and the common scalar residues.
+Hence reciprocity shows zero net change on the old set.
+For the actual fresh primary cups only site 2 can contribute.
+There the absolute alternating expression is
+\(-D'_{b_0}\cup\tau'=0\). Local lifts can be chosen on each
+axis by the two surface torsions with zero off-diagonal
+second digit since \(\theta=0\). Their alternating expression
+is zero as well. The primary pairing is alternating and
+two is invertible, so the entire primary matrix is unchanged.
+
+For an additional pair of literal retained directions
+with zero fresh readings, the same comparison uses only
+the first two and the last terms of \eqref{sec:alternating},
+with the primitive for their own alternating cup.
+This primitive is again a character on the enlarged
+kernel, so its three readings sum to zero. The comparison
+applies equally to the elliptic metrics. Finally the
+second moment can still vary \(\mathcal B(x')\), since
+\(x'_e(I_2)=1\). This proves the reinforcement.
+\end{proof}
+\end{document}

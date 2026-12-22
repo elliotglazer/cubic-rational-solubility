@@ -1,0 +1,94 @@
+\section{Changing relaxed scalar images}\label{sec:grassmann}
+
+Let $K=k(\mu_3)$ be quadratic over $k$. Use the words additive and odd
+for coefficients $\F_3$ and $\mu_3$, respectively. Fix a set $S$
+containing the places over $3$ and the archimedean and initially bad
+places. Let
+\[
+ U=\bigoplus_{v\in S}H^1(k_v,\F_3),\qquad
+ U^*=\bigoplus_{v\in S}H^1(k_v,\mu_3).
+\]
+Use the sum of local Tate pairings. The two relaxed groups consist of
+global classes with no restrictions at $S$, unramified elsewhere except
+for any previous auxiliary sites with specified mutually annihilating
+conditions. Their images at $S$ are exact annihilators by Poitou--Tate.
+Suppose both localization maps are injective, and denote their images by
+$H,H^\perp$. Initially one can guarantee this without auxiliary sites
+by killing the $S$-class groups of $k$ and $K$ modulo three. Indeed
+restriction to $K$ is injective, and class field theory there applies
+to either group with zero localization.
+
+At a new prime split in $K$, use Frobenius and tame inertia coordinates
+$(u,m)$. Choose compatible generators so the pairing with $(u',m')$
+of the other sign is $u m'-m u'$ up to a common nonzero factor.
+Let $\tau\in H^\perp$ be the current torsion character. A switch
+uses an odd character $\xi$, trivial on $S$ and on previous auxiliary
+sites, of residue one at each new prime and unramified everywhere else.
+At the new primes the odd condition is the span of $\tau+\xi$, and the
+additive condition is its annihilator. Replace $\tau$ by $\tau+\xi$.
+
+\begin{lemma}\label{grassmann:formula}
+Let $A\subset H$ and $B\subset H^\perp$ be subspaces to retain, with
+$\tau\notin B$. Suppose arbitrary evaluations of both signs annihilating
+$A,B$ can be realized simultaneously at split primes trivial on the
+line field. Use this hypothesis for the full spaces unramified off the
+union of $S$ and the previous auxiliary sites, with no local constraints.
+It suffices that these prescriptions be compatible on the initial fields,
+since all additional ramification used below is at fresh primes.
+
+By successive two-prime switches one can reach any subspace $H'\subset U$
+of the same dimension containing $A$ and annihilated by $B,\tau$.
+Both localization maps remain injective. The retained classes in $A,B$
+are literally unchanged.
+\end{lemma}
+
+\begin{proof}
+It suffices to replace $H$ by
+\[
+  \ker F+\langle w\rangle,\qquad
+ F\ne0\text{ on }H,\quad F(A)=0,\quad
+ w\notin H,\quad w\perp\langle B,\tau\rangle.
+\]
+Indeed for $H'\ne H$ take $w\in H'\setminus H$ and a hyperplane
+containing $H'\cap H$. This increases the intersection dimension.
+
+Write $\Sigma$ for the union of $S$ and all previous auxiliary sites.
+Extend $F$ to the full additive space unramified off $\Sigma$. At two
+new split primes $q_1,q_2$ prescribe evaluations $F,-F$ there.
+Prescribe odd evaluations $v_1,v_2$ killing $B$ with
+$v_1(\tau)=1$ and $v_2$ given by pairing $w$ with the old odd class at
+$S$ in the local normalization just chosen. In particular $v_2(\tau)=0$.
+Choose $q_2$ first. There exists an additive $X_2$ with residue one at
+$q_2$, no other new residue, localization $w$ at $S$ and zero at
+$\Sigma\setminus S$. Indeed the unramified coordinate at $q_2$ is
+free, so the Poitou--Tate test is precisely the equality defining
+$v_2$ against every old odd class unramified off $\Sigma$. When
+choosing $q_1$ we can now prescribe $X_2(\mathrm{Fr}_{q_1})$
+arbitrarily, by its private ramification at $q_2$. These choices use
+Chebotarev on finite fields of definition. By Poitou--Tate again there
+exists a switch $\xi$, since the additive evaluations are opposite
+on the full old space.
+
+If a new relaxed additive class has residues $m_1,m_2$, reciprocity
+against $\xi$ and the new conditions give
+\[
+                   m_1v_1(\tau)+m_2v_2(\tau)=0.
+\]
+Hence $m_1=0$. Subtract $m_2 X_2$ to obtain an old class $x\in H$.
+The condition at $q_1$ reads
+$F(x)=-m_2 X_2(\mathrm{Fr}_{q_1})$. The one at $q_2$ follows from
+this one by the same reciprocity, since $\tau$ vanishes at $q_2$.
+Taking the private reading zero gives exactly the stated image.
+The condition $w\notin H$ ensures additive injectivity.
+
+A new odd class zero at $S$ has equal residues at the new sites by
+reciprocity against old relaxed additive classes, since $F\ne0$.
+Subtract that multiple of $\xi$. The result is old and locally zero
+at $S$, hence zero. But $\xi$ itself fails the new condition at
+$q_1$ since $v_1(\tau)=1$. This proves odd injectivity.
+The old $A,B$ vanish at both primes and $\tau+\xi$ is the new
+torsion character with unchanged image at $S$. In subsequent steps
+the evaluation compatibility persists. In fact inertia at the new
+sites separates any additional scalar characters modulo the full
+previous spaces, and has trivial image on the original line field.
+\end{proof}

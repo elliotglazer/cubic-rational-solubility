@@ -1,0 +1,10 @@
+B 43881 s mod 729 8 ell 3 grade delta-1 3 97 R,s 45 5 7 s 0
+B 50865 s mod 729 26 ell 4 grade delta-1 5 97 R,s 45 5 7 s 0
+B 59013 s mod 729 2 ell 2 grade delta-1 1 97 R,s 45 5 7 s 0
+B 65124 s mod 729 11 ell 2 grade delta-1 1 97 R,s 45 5 7 s 0
+B 8379 s mod 729 20 ell 2 grade delta-1 1 97 R,s 45 5 7 s 0
+p,r,Y,s,x,y,d 97 45 47 5 38 10 79
+traces 12 -24 -777
+Frobenius polynomial, descending (1, -12, 84, -173, 8148, -112908, 912673)
+irreducible mod 53
+no eigenvalue ratios of torsion, certified mod 53

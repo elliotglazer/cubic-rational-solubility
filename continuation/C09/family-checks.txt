@@ -1,0 +1,32 @@
+wild.tex 204f120fb5a87dd720e8a8ecfc911fcb4a5dd818c0691e7652059a2698be480d 75 labels 69 distinct references
+  clean build, 54 pages
+additive.tex d9a3e043675f8a897d2523ab83964eba57960685188bac2a97f059ecd530d275 97 labels 85 distinct references
+  clean build, 60 pages
+degrees.tex d9d7eb4cd7df858bd168821d6143f0c6fa33cf4497b90580656626409ca76b16 0 labels 0 distinct references
+  clean build, 4 pages
+elliptic-input.tex c0a327609120e988e0bbe5e825b7fb00136bca97ad81ef83f8a82ed17ff53ac3 0 labels 0 distinct references
+  clean build, 3 pages
+rank-input.tex 9908eabe0b7f4fe36787cdb2dbe95f169d50c28ea828291210626f8c1b725af1 0 labels 0 distinct references
+  clean build, 4 pages
+rational.tex 578be73e648308c04d0018138ebfbce8fe2b6d7bb687e598d4aa8b76fc33f305 7 labels 5 distinct references
+  clean build, 8 pages
+inverse.tex 83614b9f8322f4380db30833544bc676d08a1d30de622c56287ab9127f59a484 8 labels 6 distinct references
+  clean build, 9 pages
+universal_check matched
+extension_checks matched
+../C16/comparison_check matched
+../C18/check_additive matched
+../C24/branch_check matched
+../C24/profiles_check matched
+../C24/ordered_check matched
+../C24/twisted_check matched
+checks matched
+geometry_check matched
+degree_checks matched
+elliptic_checks matched
+rank_checks matched
+../C24/shift_check matched
+inverse_checks matched
+Verified 7 sources and 15 finite tests.
+142 pages in seven local builds.
+Ordinary rank parity remains a hypothesis.

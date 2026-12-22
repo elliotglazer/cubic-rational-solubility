@@ -1,0 +1,4 @@
+Formula (3) has 654 terms before reducing the outside cubic, no residual r or r^2.
+Both grid restrictions (5) verified exactly.
+Hessian formula (5) verified exactly from 1013 terms.
+Norm constants verified.

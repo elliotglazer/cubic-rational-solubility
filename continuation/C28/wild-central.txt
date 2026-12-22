@@ -1,0 +1,10 @@
+Exponent 5
+307 2 1
+919 2 0
+Exponent 7
+2251 2 2
+2287 2 2
+2971 2 2
+9109 4 0
+Reversed weight for 919 2
+Reversed weight for 9109 2

@@ -1,0 +1,711 @@
+\section{The remaining metric bounds at depth two}
+\label{sec:smallmetric}
+
+We use the peripheral alternatives of
+\ref{picardmetric:ends}, the distance formulas of
+\ref{picardmetric:distances}, the curvature and cutoff conventions
+of \ref{picardmetric:area}, \ref{picardmetric:toric},
+\ref{picardmetric:cusp}, and the shell estimate of
+\ref{picard18:shell}. Write $O=\Z[\zeta]$, $\lambda=\zeta-\zeta^2$,
+$N(\alpha)=|\alpha|^2$ for $\alpha\in O$,
+$M=m_*=9c$, $A=M/3$. In this section $3\nmid c$ and $c$ is a
+positive Eisenstein norm.
+
+\begin{theorem}\label{smallmetric:main}
+Assume the hypotheses on the fivefold, monodromy and orthogonal
+decomposition in Theorem~\ref{picardsign:main} with $d=2$ instead of
+$d\ge3$. Use the corresponding weight-one period with the
+peripheral hypotheses in Section~\ref{sec:picardmetric}. If $c>1$ and the period is nonconstant, the complete
+base curve has genus $g\ge2$. At any fixed genus the area is bounded
+independently of the curve and of $c$.
+\end{theorem}
+
+We give the proof in several steps. Divide area by $2\pi$ throughout.
+A tube or a ball of charge $b$ means one of radius
+$\operatorname{arcosh}(1+b)$. A cusp cutoff $D$ gives a charge at
+least $D/(2\pi)$ per primitive translation. The area argument needs
+strictly more than $o-1$ per lifted center of order $o$, one per
+lifted ordinary reflection end and one downstairs per cusp. All
+strict margins below are uniform. The period is contained in no
+rational positive-vector mirror since a constant orthogonal positive
+line would give a further elliptic factor over a finite cover.
+
+\subsection{The range \texorpdfstring{$A\ge39$}{A >= 39} and a lattice splitting}
+
+For $A\ge45$ one may apply \ref{picardmetric:large}.
+In fact for \texorpdfstring{$A\ge39$}{A >= 39} take center balls of charge $5.01$, ordinary
+mirror tubes of charge $1.01$ and cusp cutoff $6.68$. At an incident
+center and mirror use the joint toric constraints
+$s\ge1.01$ and $s+t\ge5.01$, with $s$ normal to the mirror and $t$
+tangent. Both constraints together need no larger neighborhoods:
+the unconstrained optimizer has coordinates
+$2x/(1-x-y),2y/(1-x-y)$, for squared moduli $x,y$ in the ball, and
+imposing either constraint does not decrease either optimizer
+coordinate. For the point constraint this follows by retaining
+their ratio at fixed sum.
+
+With $R=\operatorname{arcosh}(6.01)$, $r=\operatorname{arcosh}(2.01)$
+the three separation tests for two centers, two mirrors and a
+nonincident center and mirror are respectively
+\[
+   A>6.01^2,\qquad 1+A/4>2.01^2,\qquad A-1>\cosh(R+r).
+\]
+For the cusps use
+$6.68^2<9A$, $6.68 e^R<2\sqrt3 A$ and $6.68e^r<\sqrt3 A$.
+These inequalities verify all required separations. All finite
+orders are at most six, so the charges suffice. Below $39$ the
+only possibilities with $c>1$ are $A=12,21$, by the norm condition.
+
+Whenever there is a negative unit vector $v$ in $K$, the mixed
+lattice has a splitting
+\begin{equation}\label{smallmetric:frame}
+     K=O v\perp O b\perp O c_0,\qquad
+     H_K=\operatorname{diag}(-1,A,3A).
+\end{equation}
+Indeed take the orthogonal complement and divide its form by $A$.
+The result is integral of determinant three by the elementary
+ideals. Its nonzero norm class modulo three is $+1$. To see this,
+over three the homogeneous lattice has orthogonal basis
+$(w_1-w_2)/\lambda,w_1+w_2$ of norms $2A,2M$. Lift the gluing image
+of the first basis vector divided by $A$ into the dual complement
+as $x/A$. This is possible since the class is killed by $A$.
+The opposite discriminant pairing gives
+$H_K(x,x)/A\equiv-2\bmod3$. The divided form modulo three has
+rank one. A primitive shortest vector of norm $m$ in the divided
+lattice extends to a basis whose squared pairing is at most $m^2/3$
+by Eisenstein reduction. Thus $3\ge2m^2/3$. The residue excludes
+$m=2$. Splitting off the unit vector proves
+\eqref{smallmetric:frame}.
+
+\subsection{The case \texorpdfstring{$A=21$}{A=21}}
+
+Take the cusp cutoff $D=6.60$ and ordinary mirror tubes of charge
+$p=1.05$, writing $r$ for their radius. At negative unit centers
+take balls with $\cosh R=6.62$. At high centers take balls with
+$\cosh R_h=6.01$, to be shrunk in the tangent direction when
+incident to a mirror.
+
+The unit balls are mutually disjoint. In the splitting
+\eqref{smallmetric:frame} the squared half-distance cosine
+between distinct unit centers is $1+21n$, $n>0$ represented by
+$(1,3)$ over $O$. The value $22$ is not a norm and $n=2$ is
+not represented, leaving at least $64$. For high centers on the
+same assigned axis the squared half-distance cosines are norms
+congruent to one modulo $21$, and for distinct axes they are norms
+of multiples of $21$. Thus the high balls are mutually disjoint
+using the lower bound $43$. The squared normalized pairing of
+distinct mirrors is at least $25/4$, sufficient for disjointness of
+tubes. The horoballs are disjoint and miss the mirror tubes since
+$D^2<9\cdot21$ and $D e^r<\sqrt3\cdot21$.
+
+\paragraph{Adjusting the high centers.}
+Off mirrors a high center can have order three only. Use just the
+smaller ball with hyperbolic cosine $3.01$ there. Indeed its distance
+from a unit center is at least $2\operatorname{arcosh}\sqrt{21}$
+and from a mirror at least $2\operatorname{arsinh}\sqrt{21/2}$.
+These suffice, as does $D\exp(\operatorname{arcosh}3.01)<2\sqrt3\cdot21$
+for the horoballs.
+
+Suppose a high center $h$ belongs to a mirror of normal $m$.
+In orthonormal ball coordinates at $h$ write $x,y$ for squared
+moduli in the normal and tangent directions. Use in addition to
+the mirror constraint $s\ge p$ the toric constraint
+\[
+                   s+4t\ge P,\qquad P=5.01 ,
+\]
+where $s,t$ are dual to $\log x,\log y$. The extra correction is
+supported in
+\begin{equation}\label{smallmetric:ellipsoid}
+                      (P+2)x+(P+8)y\le P
+\end{equation}
+since imposing the tube constraint can only increase both moment
+coordinates. At a lifted center with coordinate orders $i,j$ the
+charge is at least the minimum of $is+jt$ under the constraints.
+For order three this gives at least $P/4+3p/4>2$. For order six
+the cube is reflection in the mirror and the square acts by a
+scalar rotation on the tangent plane of the ball. Hence $(i,j)$
+is $(1,4)$ or $(5,2)$ modulo six, giving respectively at least
+$P$ or $5p>5$. The order-two end is covered by the mirror alone.
+
+To check separation of \eqref{smallmetric:ellipsoid} the only
+nearby test vectors $v,f,m'$ are respectively unit centers with
+$|H_K(v,h)|^2/M=21$, primitive isotropics with $|H_K(f,h)|^2/M=21$,
+and nonincident mirror normals with $|H_K(m',h)|^2/M=21$.
+Larger values are at least $42$, enough for separation even before
+shrinking the high ball. For the three vectors $v,f,m'/\sqrt2$
+the squared coordinate moduli in the frame at $h$, in order
+negative, normal, tangent, are
+\[
+      (21,9.5,10.5),\qquad (21,10.5,10.5),\qquad
+      (10.5,6.25,5.25).
+\]
+Indeed $|H_K(v,m)|^2\equiv-2\bmod21$ and is at most $40$, which
+is not a norm. Similarly $|H_K(f,m)|^2$ is a positive multiple
+of $21$ at most $42$, and $42$ is not a norm. Finally
+$|H_K(m',m)|^2$ is four modulo $21$, greater than four and at most
+$46$, also not a norm.
+
+Write a row as $(L,U,V)$ and take respectively $b'=3.81,2,.53$.
+Direct substitution gives
+\[
+  (1+.12P)\left(\frac{U}{1+.12(P+2)}
+             +\frac{V}{1+.12(P+8)}+b'\right)<L .
+\]
+By Cauchy's inequality on \eqref{smallmetric:ellipsoid},
+$\sqrt{Ux}+\sqrt{Vy}+\sqrt{b'(1-x-y)}<\sqrt L$.
+The squared normalized pairing exceeds $b'$ throughout, and
+the three respective thresholds are $3.81$, $D/(2\sqrt3)$ and
+$.525$, as required.
+
+
+\paragraph{The unit centers.}
+The only regions of the unit ball already used are caps cut out
+by ordinary mirror tubes and horoballs. A mirror or cusp giving
+such a cap has primitive vector $\alpha v+b$ up to a unit,
+with $N(\alpha)=19,21$ respectively, in the frame
+\eqref{smallmetric:frame}. Indeed a nonzero third coordinate or
+a middle coefficient of norm greater than one would give squared
+pairing with $v$ at least $61$, enough for separation.
+There are twelve choices of $\alpha$ in either case, by unique
+factorization.
+
+In the ball coordinates at $v$ put $r^2=|z_1|^2+|z_2|^2$,
+$t=2r^2/(1-r^2)$ and $Y=z_1/r$, using the first positive direction.
+On a shell the caps, up to phase of $Y$, have equations
+\begin{equation}\label{smallmetric:cap}
+  |rY-a_0|^2<k^2(1-r^2),\qquad
+  (a_0^2,k^2)=(19/21,p/21),\quad (1,D/(42\sqrt3)).
+\end{equation}
+This follows by pairing with the indicated vectors and applying
+the distance and height formulas. We use \ref{picard18:shell}
+with full deduction on every cap. In the notation of the numerical
+calculation below, each unit hit is therefore charged at least
+\[
+       5.62-\frac{12}{\pi}(.091+.059)>5.04.
+\]
+This finishes \texorpdfstring{$A=21$}{A=21}. Here and below the shell bound is applied to
+the lifted individual balls, pulling the period curve back to
+the ball charts on a torsion-free level. Coincidence of an angular
+projection with the boundary circle along a positive-measure subset
+of a regular shell would force the curve to be contained in the
+corresponding rational geodesic, which is excluded.
+
+\subsection{Cusp widths for \texorpdfstring{$A=12$}{A=12}}
+
+There is no vector of norm two in $K$. At two the lattice splits
+as a unit line and a part with all pairings in $4O$. If a norm-two
+vector existed the coefficient on the unit line would have norm
+two modulo four, impossible by inertness. Thus the only ends of
+nontrivial projective monodromy are unit centers of order at most
+six, high centers of order three and translations. Denote the
+normalized area by $a$, the numbers of high ends and translation
+ends by $H$ and $C$, and put $U=\sum 1/o$ over unit ends of orders
+$o$. The upper bound is
+\begin{equation}\label{smallmetric:upper}
+                     a\le 2g-2+5U+2H/3+C .
+\end{equation}
+We shall show
+\begin{align}
+              C&\le a/6-U/3,                    \label{smallmetric:C}\\
+              a&\ge 5.998U+.8H/3+1.059 C,       \label{smallmetric:U}\\
+              a&\ge 8.8H/3.                     \label{smallmetric:H}
+\end{align}
+If no unit center exists in the lattice, one can instead use
+disjoint balls of charge $2.01$ at high centers and cutoff $6.30$
+at cusps by $3.01^2<12$, $6.30^2<9\cdot12$ and
+$6.30\exp(\operatorname{arcosh}3.01)<2\sqrt3\cdot12$.
+For the remainder suppose the unit frame
+\eqref{smallmetric:frame} exists.
+
+We first establish \eqref{smallmetric:C}. For \texorpdfstring{$A=12$}{A=12} the
+principalized lattice $K'$ in Section~\ref{sec:picardsign} is
+obtained in any unit frame by dividing $b$ by $2\lambda$ and $c_0$
+by six. At two take the middle subgroup of the discriminant.
+At three the integral enlargement of the specified index is unique:
+the two positive coordinates on the displayed enlargement have
+norm-one coefficients, so nonintegral contributions of equal depth
+cannot cancel modulo three. The negative coordinate of an element
+of $K^\#$ is already integral.
+
+For clarity, the initial residual labeling and the area formula of
+Section~\ref{sec:picardsign} still apply in depth two. In the local
+basis of \eqref{picardsign:ker}--\eqref{picardsign:deep}, whose
+construction works unchanged for $d=2$, the residual projective
+matrix acts as $\operatorname{diag}(\pm1,1,1)$. The unit frame
+determines three residual lines in $K'/\lambda$: the image of $K$
+itself is the first line and the image of $\lambda^{-1}K\cap K'$
+is the plane spanned by the first two. The three lines are obtained
+from this flag by orthogonality. In the residual four-label model
+order the finite points $x,y,0,1$ so that the lines have generators
+\[
+               (1,1,-1,-1),\quad(1,-1,0,0),\quad(0,0,1,-1)
+\]
+respectively. The only possible nonidentity permutation is
+$(12)(34)$. On the ordered cover the first digit of the operator
+in the positive plane, projected away from the first line, is
+diagonal in the basis $f_1,f_2$ of \eqref{picardsign:glue}.
+Indeed the error is in $\lambda K$, whose positive coordinates
+are divisible by $\lambda^2$. Hence its two diagonal entries in
+the sum and difference basis agree. In the four-label first-digit
+formula \eqref{picardrestriction:first} the difference of these
+entries is a nonzero multiple of the winding of $x-y$: the four
+cross edges contribute equally to both, and the other pair $34$
+has fixed difference. Consequently $x-y$ is a cube on the ordered
+cover. We need no vanishing of the first digit between the negative
+and positive directions.
+
+Let $n=1$ or $2$ be the degree of this connected ordering cover.
+Divide all degrees and counts on it by $n$. Write
+$d_0=\deg[X:Y:Z]=\deg[x:y:1]$ and let $m_I$ be the sum over
+$I=(1:1:0)$ of the minimum order of $Z,X-Y$, using normalized
+local coordinates with one a unit. The Hodge norm calculation
+\eqref{picardsign:area} gives $a=2d_0/3$. It uses only the ordered
+configuration and the integral for the minority differential.
+The degree of $x-y$ is $d_0-m_I$.
+
+At a unit end the principalized period is a product of three elliptic
+curves with product polarization. Indeed the negative direction is
+a unit vector and its complement in the displayed frame becomes
+the standard positive binary lattice. Such a point cannot arise
+from an interior configuration. At a single pair collision the
+stable cyclic cover has compact type with one elliptic component
+and one genus-two component. The latter has irreducible theta
+divisor, so this case is impossible too. A triple cluster gives
+nontrivial unipotent monodromy. Hence two disjoint pairs must
+collide. Their residual negative line is the difference of pair
+sums, since the residual directions of the two disk pieces are
+the two within-pair differences. It must be the first line above,
+so the pairs are $12,34$, giving $I$. The orders of
+$1/x,(x-y)/x$ are positive and congruent modulo three since $x-y$
+is a cube. If the original order $o$ is even the ordering cover
+ramifies with degree two, otherwise it does not. Indeed the
+projection of the unit rotation to the residual action changes
+the sign of the first line exactly for even order. For $o=3,6$
+the contributions to $m_I$ are thus at least one and one half,
+respectively. At $o=2$ the ordered local twists on the two disk
+directions are both trivial, forcing both orders to be multiples
+of three. We conclude that $m_I\ge3U$.
+
+At a translation end there is a triple cluster of contact $l$,
+and the ordering cover is unramified. Its primitive isotropic
+line on $K'$ is generated by a lift of the boundary circle.
+A positive turn of the cluster acts by
+\[
+          z\longmapsto z\pm\lambda H_K(z,f')f'
+\]
+with $f'$ primitive in $K'$. Indeed the three parallel twists
+upstairs are on disjoint circles with classes
+$f',\zeta f',\zeta^2 f'$ of sum zero, the edges of the two-vertex
+dual graph. The first two classes are primitive and span a
+saturated sublattice by crossing each of those edges and returning
+on the third. The twists act by adding
+$\sum_{j=0}^2\langle z,\zeta^j f'\rangle\zeta^j f'$ up to sign.
+With the alternating form $\Tr(H_K/\lambda)$ this gives the
+coefficient stated above. A finer nested pair twist commutes with
+this action and must be projectively trivial since the end is a
+translation. The residual isotropic line is the sum of the triple
+labels in the four-label model, equivalently the vector constant
+on the triple and zero on the remaining letter. This follows also
+by orthogonality to both within-triple differences represented
+inside the disk.
+
+Write $f=\gamma f'$ for the primitive isotropic representative in
+$K$. In the principalized basis it has coordinates
+$(a_0,2\lambda b_0,6c_1)$. All are divisible by $2\lambda$ by
+the isotropic equation and inertness at two. Comparing with the
+integral central translation on $K$ gives
+$l=|n_0|N(\gamma)$ with $0\ne n_0\in\Z$. Thus $12\mid l$.
+If the triple includes both labels $1,2$, the residual line
+has nonzero third coordinate, so $\lambda^2\mid\gamma$ and
+$36\mid l$. These latter two types occur at the intersections
+of $X-Y=0$ with the other pair-collision lines away from $Z=0$,
+and contribute at least $l$ to the zero divisor of $x-y$.
+The remaining two types are on $Z=0$ away from $X-Y=0$, giving
+the corresponding pole contributions. We obtain
+\[
+          C\le(d_0-m_I)(1/12+1/36)\le a/6-U/3 ,
+\]
+as claimed.
+
+
+
+\subsection{Tubes and an area estimate for the unit centers}
+
+We prove \eqref{smallmetric:U}. Use the frame
+\eqref{smallmetric:frame} at a unit center to mark the two
+geodesics $G=c_0^\perp,J=b^\perp$. They are intrinsic to that
+center by the uniqueness of the shortest direction in its
+orthogonal complement. Use the following parameters:
+\[
+   P=5.998,\qquad p=1.81,\qquad r=.30,\qquad D=6.66,\qquad q=.8 .
+\]
+Give $G,J$ tube charges $p,r$, respectively, the unit centers charge
+$P$, the high centers charge $q$ and the cusps cutoff $D$.
+The corresponding finite radii are $R_G,R_J,R,R_h$.
+
+At an intersection of orthogonal geodesics use the toric potential
+with $x,y$ the squared moduli of the ball coordinates normal to
+$G,J$, respectively. Restrict the two moment variables by
+$s\ge p,t\ge r$ and at a unit center also by $s+t\ge P$. Away from
+intersections use only the individual tube constraint. Imposing the
+two tube constraints cannot decrease either moment at the optimum:
+with $s$ fixed, the free optimum has $t=(2+s)y/(1-y)$ and vice
+versa. Thus the changes for the individual tubes are supported in
+their indicated neighborhoods, and their interaction is confined
+to the overlap. The further adjustment for the point is supported
+in its radius-$R$ ball with projection bounds
+\begin{equation}\label{smallmetric:clip}
+ \cosh d_G\le 1+\frac{2(P-p)}{2+p},\qquad
+ \cosh d_J\le 1+\frac{2(P-r)}{2+r} ,
+\end{equation}
+where $d_G,d_J$ are distances along the geodesics to the
+perpendicular projections. This follows from the same optimum
+calculation since the projection onto $G$ retains the second
+coordinate and similarly for $J$.
+
+Put $Y=\sqrt3/(2D)$. At an incident cusp and geodesic take Siegel
+coordinates $(z,w)$ as in \ref{picardmetric:cusp}, with height
+$y=\operatorname{Im}z-|w|^2$ and geodesic $w=0$. The potential
+$-2\log y$ is the supremum over $s\ge0,t>0$ of
+\[
+  -t\operatorname{Im}z+s\log|w|^2-s\log s+s\log t+s+2\log(t/2)+2 .
+\]
+Use the constraints $s\ge b_0$ for an incident tube of charge $b_0$
+and $t\ge2/Y$ for the horoball. This gives a plurisubharmonic
+potential by the upper-envelope formula. Without the cusp constraint
+the free $t$ increases when imposing the tube constraint. Thus the
+cusp adjustment remains supported at $y\ge Y$. Conversely the
+maximizing $s$ without the tube constraint after the cusp correction
+is $2|w|^2/\min(y,Y)$. Thus within the cusp the adapted tube has
+bounded width $|w|^2\le b_0Y/2$. Without the cusp adjustment the
+tube potential is the same as in ball coordinates up to the change
+of frame. This follows by maximizing first in $t$ and using
+$|w|^2/\operatorname{Im}z=\tanh^2(\operatorname{dist}(G,-)/2)$
+for $G:w=0$.
+
+Near a translation end the resulting potential equals
+$-(2/Y)\operatorname{Im}z$ up to a bounded term and possibly an
+additional term $b_0\log|w|^2$ in the appropriate centered
+transverse coordinate. By the logarithmic asymptotic for $z$ and
+extension of $w$, the atom gives at least $D/(2\pi)$ in normalized
+area per unit central translation. We use here that the curve is
+contained in none of the geodesics used in the construction.
+
+\paragraph{Separation.}
+All neighborhoods and distances are taken before quotienting by
+the torsion-free group. We use the Lipschitz bound on log height
+in addition to the distance formulas.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item Two distinct tubes of the same family have normals of equal norm
+$d\in\{12,36\}$. The hyperbolic cosine squared of half the distance is the
+norm of the pairing divided by $d^2$. This is an Eisenstein norm. For two
+$G$ normals write the second vector in the first adapted frame as
+$(36a_0,3b_0,c_0)$. Thus $N(c_0)=1+36N(a_0)-3N(b_0)$. Apart from the value
+one this is at least 16. For four, seven, thirteen the corresponding
+$N(b_0)$ is respectively $12N(a_0)-1,12N(a_0)-2,12N(a_0)-4$, excluded
+modulo three, four, three. These exhaust the possible norms between one and
+sixteen congruent to one modulo three. For two $J$ normals the second
+vector is $(12a_0,b_0,c_0)$, $N(b_0)=1+12N(a_0)-3N(c_0)$ and apart from one
+this is at least four. These give strict separation as $1+p<4$, $1+r<2$.
+\item The exceptional value one gives two asymptotic geodesics. Multiply
+one normal by a unit to make their difference $\kappa f$ for a primitive
+integral vector at their common cusp. On $G$, $f$ has the form
+$(a_0,b_0,0)$ with $N(a_0)=12N(b_0)$, necessarily $N(b_0)=1$ by
+primitivity, since $12$ has only inert and ramified prime factors. On $J$
+the analogous claim holds with 36. In particular the respective
+divisibilities of $f$ have norms $12,36$. The difference of the two normals
+has divisibility at least $d$, so $|\kappa|^2/d\ge3$ for two $G$ and
+$\ge1/3$ for two $J$. To compare the two $w$-coordinates in the Siegel
+chart of the preceding calculation, a unit-length normal to the first
+vertical geodesic can be taken to be the transverse coordinate vector.
+Adding $(\kappa/\sqrt d)f$ shifts its zero set in $w$ by absolute value
+$|\kappa|/(2\sqrt d)$ in the frame of \ref{picardmetric:cusp}, where the
+pairing with $f$ has magnitude $1/2$. Thus the actual squared differences
+are at least $3/4,1/12$ in that frame. The vertical neighborhoods cannot
+meet even with clipping, since these lower bounds exceed $2pY,2rY$
+respectively.
+\item For $G,J$ the squared normalized pairing is $3N(c_0)$ in the
+displayed coordinates for the second normal of type $J$. If $N(c_0)=1$ then
+$N(b_0)=12N(a_0)-2$, impossible modulo four. Thus they are orthogonal or
+else separated by at least $2\operatorname{arcosh}3>R_G+R_J$. Orthogonal
+pairs meet in a negative unit center because their two normals split off
+orthogonally. The full interaction of their two tube corrections is
+confined to the overlap as checked by the moment calculation of the
+preceding calculation.
+\item The cusp neighborhoods are disjoint by $D^2<3\cdot3\cdot12$. For a
+nonincident cusp and tube, the squared pairing divided by the norm of the
+normal is at least its norm by divisibility. Thus they miss by $D
+e^{R_G}<2\sqrt3\cdot36$, $D e^{R_J}<2\sqrt3\cdot12$. No two orthogonal
+geodesics share a cusp. A tube modified near an incident cusp only shrinks
+there.
+\item Two negative unit centers $v$ and $v'=(a_0,b_0,c_0')$ have squared
+half-distance cosine $1+12(N(b_0)+3N(c_0'))$. If both coordinates are
+nonzero this is at least 49, strictly exceeding $(1+P)^2$. If $c_0'=0$ they
+share $G$, because the primitive $c_0$ of the frame remains the long
+perpendicular in the complement of $v'$. If $b_0=0$ they share $J$ for the
+same reason. Their point adjustments have disjoint supports by
+\eqref{smallmetric:clip}, since the two right hand sides are less than
+$\sqrt{13}$ and $\sqrt{37}$ respectively.
+\item A nonincident tube misses the unit ball entirely by
+$R+R_G<2\operatorname{arsinh}6$, $R+R_J<2\operatorname{arsinh}\sqrt{12}$.
+To check the cusp at a unit center use the coordinates of $f$ there. When
+both positive coordinates are nonzero one has $N(H_K(f,v))\ge48$, so $D
+e^R<2\sqrt3\cdot48$ suffices. When either vanishes, project to the relevant
+geodesic, which can only increase height since $f$ lies in the geodesic
+plane. With $R_G',R_J'$ the distance bounds of \eqref{smallmetric:clip}, we
+use
+\[
+        D e^{R_G'}<2\sqrt3\cdot12,\qquad D e^{R_J'}<2\sqrt3\cdot36 .
+\]
+\item Finally the high-center balls miss all the other regions. Their
+distances to one another and to the unit centers are at least
+$2\operatorname{arcosh}\sqrt{12}>R+R_h$. Their distance from the cusps is
+enough by $D e^{R_h}<2\sqrt3\cdot12$. A primitive high center in the unit
+frame has the form $(12\lambda a_0,\lambda b_0,c_0)$ by its divisibility.
+Here
+\[
+                   N(b_0)+N(c_0)=12N(a_0)-1 .
+\]
+Thus both norms are one modulo three, and neither can equal one by reducing
+the other modulo four. Both are therefore at least four. These two norms
+are the respective squared hyperbolic sines of the half-distances to the
+two tubes' axes. As $2\operatorname{arsinh}2>R_G+R_h$, both tubes miss.
+
+\end{enumerate}
+
+The local adjustments are intrinsic under stabilizers. Their
+differences from the original potential define one global correction
+on the curve. Local finiteness away from cusps follows by discreteness
+and bounded lattice coordinates in bounded regions. Near a cusp
+only the adapted vertical tubes need be added locally and they
+are separated in transverse coordinates. Thus the curvature
+estimate with the stated cusp atoms gives \eqref{smallmetric:U}
+since $D/(2\pi)>1.059$.
+
+
+\subsection{The second area estimate for \texorpdfstring{$A=12$}{A=12}}
+
+We now ignore all preceding charges to prove \eqref{smallmetric:H}.
+Around each high center take a ball of radius
+$R_*=\operatorname{arcosh}(11.3)$, writing $Q=10.3$. We need to
+control intersections among these balls.
+
+Let $h$ be the primitive negative vector of a high center. Its norm is
+$-36$ and its divisibility on $K$ is exactly $36/\lambda$. Indeed in the
+coordinates at the end of the preceding calculation the two positive
+coefficients $b_0,c_0$ are units at $\lambda$, giving equality there. At
+all other primes the asserted divisibility from the gluing already equals
+the norm ideal. Write $B'$ for the projection of $K$ onto the positive
+plane perpendicular to $h$. It has determinant 12 by primitivity and the
+determinant of $K$. Its pairings are integral and coincide with the
+original pairings modulo 12 by the divisibility. Each $y\in B'$ lifts to
+\[
+                  y+\tau h/\lambda\in K,\qquad
+                  \tau\bmod\lambda=\phi(y).
+\]
+Here $\phi$ is an $O$-linear functional on the residual space of $B'$, by
+primitivity of $h$ and the projection formula.
+
+The shortest norm on $B'$ is at most four by the reduction argument of the
+frame construction (the bound is $\sqrt{18}$). Norms one and four are
+excluded by the $K$ residues modulo three, and two modulo four. Reducing a
+basis with shortest norm three gives the Gram matrix
+\[
+                   \begin{pmatrix}3&\lambda\\-\lambda&5\end{pmatrix}
+\]
+up to units: the off-diagonal entry has norm at most three, and zero would
+give a vector of norm four. Thus use the model
+\[
+   B'=\{(d,2e): d=\lambda l-e,\quad l,e\in O\}
+\]
+in orthonormal coordinates. The functional $\phi$ does not vanish on
+$(\lambda,0)$. Otherwise its kernel in $B'$ would have every norm zero
+modulo three. But $h^\perp\cap K$ contains vectors of unit norm locally at
+$\lambda$, by the coefficient $b_0$ of the preceding paragraph being a unit
+there: the orthogonality relation on $(a,b,c)$ is $\bar a_0 a-\bar b_0
+b-\lambda\bar c_0 c=0$ and allows $a$ a unit. After multiplying both
+coordinates by a sign and the first by an appropriate cube root we have
+$\phi(y)=l\bmod\lambda$. Indeed rotation of the first coordinate changes
+$l$ into $\zeta l+(1-\zeta)e/\lambda$.
+
+Consider a different high center represented by $h'$ with overlapping ball.
+Its assigned axis must be the same by the opposite-axis distance bound
+$12^2>11.3^2$. Write
+\[
+       h'=\sigma h+(36/\lambda)x,\qquad
+       \sigma\in O,\quad N(\sigma)\equiv1\bmod36,\quad x\in K .
+\]
+To see this, use the integral vector $u_0=(\lambda/36)(w_i+s h)$ from
+\eqref{picardmetric:lift}. All pairings on its rank-two eigensublattice
+in the ambient fivefold are divisible by $\lambda$, so
+$H(u_0,u_0)=(1-N(s))/12$ is a multiple of three (the form here is that of
+the ambient unimodular lattice). Thus $N(s)\equiv1\bmod36$, and similarly
+for the second vector. Subtract the two $u_0$'s to obtain the displayed
+formula using $s'$ invertible modulo $36/\lambda$.
+
+Put $x=y+\tau h/\lambda$ and $\kappa=\sigma-12\tau$. Then
+\[
+       h'=\kappa h+(36/\lambda)y,\qquad
+       N(\kappa)=1+12m,\quad m=\|y\|^2,\qquad
+       m+\operatorname{Tr}(\bar\kappa\tau)=0\bmod3.
+\]
+The last relation follows by expanding $N(\sigma)$. The squared
+half-distance cosine is $N(\kappa)$, hence $1\le m\le10$. In the model of
+$B'$ the only possibilities are:
+
+\begin{itemize}
+\item $m=5$, $N(\kappa)=61$, with $d=-\zeta^i e$, $i=\pm1$, $N(e)=1$.
+\item $m=8$, $N(\kappa)=97$, with $d=2\zeta^i e$, $i=\pm1$, $N(e)=1$.
+\item $m=9$, $N(\kappa)=109$, with $d$ three times a unit, $e=0$.
+\end{itemize}
+
+Indeed $m=N(d)+4N(e)$, and $d+e$ is divisible by $\lambda$. If $e=0$, the
+only extra candidate is $m=3$, with $l$ a unit, excluded by the trace
+relation and $\kappa$ a unit at $\lambda$. For $e$ a unit, $N(d)\le6$ and
+$d$ is a unit modulo $\lambda$. Thus $N(d)=1,4$. The case $i=0$ gives
+$l=0\bmod\lambda$, excluded by the trace relation. Larger norms for $e$
+exceed the bound.
+
+In the ball coordinates based at $h$, let $n$ denote the unit direction of
+such an $h'$. Its complex line is that of $y$ and its phase varies as that
+of $y/\kappa$. For $m=5,8$ there are two lines per case. On either line
+there are at most six directions, in two triples under multiplication by
+$\zeta$. Indeed one can take $\kappa$ to be respectively
+$9+4\zeta,11+3\zeta$ or their conjugates, up to a common unit scaling of
+$h'$, by unique factorization at the split primes 61 and 97. Then
+$\tau\bmod\lambda$ is fixed by the trace relation, so three choices of $e$
+remain per representative. For $m=9$ there is just one line with at most
+twelve directions, in two sixth-root orbits, using $12+5\zeta$ and its
+conjugate at 109. We can insert all listed directions when taking upper
+bounds for angular losses.
+
+\paragraph{Counting the overlaps.}
+
+On a shell $2|z|^2/(1-|z|^2)=t\le Q$ in the ball at $h$ put
+$r_t=\sqrt{t/(t+2)}$ and $Y=\langle n,z/r_t\rangle$ for a unit direction
+$n$. For $N=N(\kappa)$ the cap cut out by this direction is
+\[
+        \left|r_t Y-a_N\right|^2 < k_N^2(1-r_t^2),\qquad
+             a_N^2=\frac{N}{N-1},\quad k_N^2=\frac{Q+2}{2(N-1)} .
+\]
+This is the ordinary ball distance formula with $h'$ as center. Write
+$\beta_N,\nu_N$ for the half-angle and the harmonic measure on the cutting
+circle as in the numerical calculation below. On the full range we have
+\[
+        \beta_{61}<.094,\qquad \beta_{97}<.051,\qquad
+        \beta_{109}<.038
+\]
+in radians. Each cap requires
+\[
+      \Re Y>\frac{a_N-k_N\sqrt{1-r_t^2}}{r_t}
+             \ge \frac{\sqrt N-1}{\sqrt{N-1}\,r_Q}>.960 .
+\]
+The function in the middle is decreasing up to $r_Q$ since
+$k_N<a_N\sqrt{1-r_Q^2}$. This also means the preceding bound controls the
+arguments of all nonzero projections in a cap: the center of the cutting
+circle has squared distance minus squared radius greater than one on the
+normalized disk (or verify $a_N^2-k_N^2(1-r_t^2)>r_t^2$). Thus the extreme
+argument in the cap occurs on the unit circle.
+
+No two such caps overlap. On distinct complex lines the absolute inner
+products are bounded by $\sqrt{7/10}$ from the listed coordinates, whereas
+simultaneous real projections above $.960$ would require real inner product
+greater than $2\cdot.960^2-1=.8432$. On the same line compare phases. For
+61 and 97 the two triples differ by twice the argument of the indicated
+generator up to $2\pi/3$ since the conjugates have the same residue at
+$\lambda$. For 109 use the argument modulo $\pi/3$. The least gaps within a
+line are respectively greater than $.90,.52,.18$ radians, directly from
+those generators. These exceed the doubled half-angles. This proves
+multiplicity at most two for the high-center balls. Assign a ball full area
+where it is alone and half on overlaps.
+
+By \ref{picard18:shell}, with a deduction of one half for each
+cap and with twelve caps per norm, the normalized charge per lifted
+hit is at least
+\[
+        10.3-\frac6\pi(.610+.119+.051)>8.81 .
+\]
+Here the three terms are the respective integral bounds below.
+The fractional allocations sum to at most one by the multiplicity
+bound just proved. This gives \eqref{smallmetric:H}.
+
+\subsection{Numerical bounds for the shell tests}
+
+We include details for reproducing both angular computations above.
+For a test ball of charge $Q$ the shell of parameter $t$ has
+$r^2=t/(2+t)$. A cap is of the form \eqref{smallmetric:cap},
+with $Y$ a unit-direction projection of the ball coordinate divided
+by the radius $r$. Write $l=k\sqrt{1-r^2}$, $\beta$ for the
+half-angle of the arc cut out on the unit circle, $\nu$ for its
+harmonic measure on the interior cutting circle. In every case
+$a_0>r$ on the specified interval. By the inscribed-angle formula
+\[
+ \cos\beta=\frac{a_0^2+r^2-l^2}{2a_0r},\qquad
+ \cos((1-\nu)\pi)=\frac{a_0^2-r^2-l^2}{2rl}.
+\]
+Set $\beta=0,\nu=1$ when the cap is empty.
+The last two columns in the table bound $\max\beta$ in radians
+and $\int_0^Q\beta/\nu\,dt$, respectively.
+\[
+\begin{array}{cccccc}
+ Q&a_0^2&k^2&\text{mesh}&\max\beta&\text{integral}\\
+ \hline
+ 5.62&19/21&.05&.02&.076&.091\\
+ 5.62&1&6.60/(42\sqrt3)&.02&.069&.059\\
+ 10.3&61/60&6.15/60&.1&.094&.610\\
+ 10.3&97/96&6.15/96&.1&.051&.119\\
+ 10.3&109/108&6.15/108&.1&.038&.051
+\end{array}
+\]
+
+Here is an interval algorithm verifying all entries. The function
+$\nu$ is nonincreasing over these intervals. In fact its cosine
+expression above is
+\[
+ \frac{2(a_0^2-k^2)+(a_0^2-1)t}{2 k\sqrt{2t}},
+\]
+decreasing throughout the specified range for each row. The
+maximum $\beta$ occurs at the clipped critical value of $r^2$.
+The following pseudocode uses $A_0=a_0^2$, $K_0=k^2$,
+$R(t)=t/(2+t)$, and $\operatorname{up}(x)$ an upper bound for
+$\arccos(\min(x,1))$.
+\begin{verbatim}
+sum = maximum = 0
+for consecutive mesh points i,j in [0,Q]:
+    r = R(j)
+    u = (A0-r-K0*(1-r))/(2*sqrt(r*K0*(1-r)))
+    if u >= 1: continue
+    v = 1-up(u)/pi
+    z = max(R(i), min(r,(A0-K0)/(1+K0)))
+    b = up((A0+z-K0*(1-z))/(2*sqrt(z*A0)))
+    sum = sum+(j-i)*b/v
+    maximum = max(maximum,b)
+\end{verbatim}
+For instance, keep enclosing intervals rounding outward after
+each operation to multiples of $10^{-16}$, with
+$3.1415926535897932<\pi<3.1415926535897933$. Use the lower
+endpoint for $u$ in the comparison and for the argument of
+$\operatorname{up}$. Return zero for arguments at least one.
+Otherwise bisect for the smallest multiple of $10^{-6}$ between
+zero and $1.570800$ whose cosine is certified at most the supplied
+argument. Evaluate cosine by its Taylor polynomial through degree
+24 with an error allowance $10^{-16}$. Rounding the two outputs
+up to the next listed bounds gives the table.
+
+\paragraph{Combining the estimates.}
+Divide \eqref{smallmetric:C}--\eqref{smallmetric:H} through by
+$a>0$, writing $U,C,H$ temporarily for the normalized variables.
+At fixed $H$, the upper bound for $5U+C$ from
+\eqref{smallmetric:C} and \eqref{smallmetric:U} occurs at
+\[
+ U_*=\frac{1-1.059/6-.8H/3}{5.998-1.059/3},
+ \qquad C_*=1/6-U_*/3 .
+\]
+Indeed the two linear ceilings in $U$ for $5U+C$ have slopes of
+opposite signs. The resulting upper bound for $5U+C+2H/3$ is
+increasing in $H$, so we can put $H=3/8.8$ by
+\eqref{smallmetric:H}. Substitution gives a strict upper bound
+less than $.9996$. Restoring the original variables,
+\eqref{smallmetric:upper} now implies $.0004a<2g-2$. This finishes
+the proof of Theorem~\ref{smallmetric:main}.
+

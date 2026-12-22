@@ -1,0 +1,658 @@
+\section{The signed character in low degree}
+\label{sec:signeddegrees}
+
+Keep $E=\Q(\zeta)$ and $\lambda=\zeta-\zeta^2$.
+Write $s=\lambda u$, $Z=-\lambda z$ and
+\[
+ D=1-s^2,\quad X=s Z^3,\quad W=2Y-3(s^2+2)X+D^3,\qquad
+ W^2=(D^3-3(s^2+2)X)^2+4X^3.
+\]
+Our arithmetic model has $u,z,w=W/\lambda$ rational, as in
+\eqref{signedmodel:rat}. We take $s,Z$ generically nonzero. We first
+record two local conditions at individual points and then treat curves
+on the model.
+
+\begin{proposition}\label{signeddegrees:local}
+At a rational point on this chart the extension $E(\sqrt[3]{Y})/E$
+is the base change of a cyclic cubic extension of $\Q$, allowing
+the split case. Its cubic character vanishes at three and at every
+denominator prime of $u$. At a ramified rational prime $\ell$,
+$3$ is a cube modulo $\ell$ and $\ell$ splits in $E$.
+\end{proposition}
+
+\begin{proof}
+Put $B=2-3u^2$ and $x=-X=9uz^3$. Then
+\[
+ Y+\bar Y=-D^3-3Bx,\qquad Y\bar Y=x^3.
+\]
+Conjugation extends by $\overline{\sqrt[3]Y}=x/\sqrt[3]Y$ and
+commutes with multiplication of the root by $\zeta$, giving the
+descent.
+
+\paragraph{At three.}
+Write $a=v_3(u)$, $d=v_3(D)=v_3(B)=\min(0,1+2a)$ and
+$m=v_3(x)=2+a+3v_3(z)$. Put
+$D'=D/3^d$, $B'=B/3^d$, $x'=x/3^m$ and $y_0=Y/\lambda^{3m}$.
+Then $y_0$ is a unit of $\Q_3(\lambda)$ of norm $x'^3$,
+so $x'\equiv1\bmod3$. We have $m\le2d$, since otherwise the trace
+term $-D^3$ has strictly dominant valuation $3d<3m/2$.
+
+For $r=2d-m>0$ the trace gives
+\[
+ v_\lambda(y_0+(-1)^m\bar y_0)\ge\min(3r,2+r).
+\]
+Hence $m$ is odd. When $r=1$, one has $a\ge0$ since $m\equiv 2d\bmod3$
+for $a<0$. Thus $D'^3+B'x'\equiv0\bmod3$, improving the bound.
+Consequently $y_0-\bar y_0\equiv0\bmod\lambda^4$ in every case
+with $r>0$. As $\Nm(y_0)\equiv1\bmod9$, we get
+$y_0\equiv\pm1\bmod\lambda^4$. This is a cube by the logarithm on
+$1+\lambda^2\mathcal O$.
+
+For $m=2d$ write $T=Y/3^{3d}$. If $a\ge0$, then $a\equiv1\bmod3$,
+so $D'\equiv1$ and $B'\equiv2\bmod27$. We obtain
+$\Tr(T-1)\equiv0\bmod9$ and
+$\Nm(T-1)\equiv x'^3+2+6x'\equiv9\bmod27$.
+This is impossible since the norm valuation would make $T-1$
+three times a unit, whose trace is nonzero modulo three.
+If $a<0$ put $u_0=3^{-a}u$, $K=3^{-1-2a}/u_0^2$,
+$w_0=x'/u_0^4$ and $T'=T/u_0^6$.
+Then $w_0\equiv1\bmod9$ since it is a cube with residue one. Also
+\[
+ \Nm(T'-1)=w_0^3-3w_0+2+3K(1+2w_0)+3K^2+K^3.
+\]
+The first three terms give a multiple of $81$. If $v_3(K)=1$
+the last three terms are each $27$ modulo $81$ since $K/3\equiv1\bmod3$.
+Otherwise $v_3(K)\ge3$. Thus $T'\equiv1\bmod\lambda^4$,
+again a cube.
+
+\paragraph{Away from three.}
+At a denominator prime of $u$ write $T=Y/D^3$, $w_0=x/D^2$.
+The reduced trace for integral $w_0$ is $-1+3w_0$ and the product
+is $w_0^3$. Also $w_0$ has the same residue as $(z/u)^3$.
+For unit $w_0$ the roots are cubes after a quadratic extension
+of the residue field, by writing them as $b_1^3,b_2^3$
+with $b_1+b_2=-1$, $b_1b_2=w_0$. Being a cube descends by
+taking norms. For positive valuation one unit root reduces to
+$-1$ and the product gives the other. For negative valuation
+the two roots have equal valuation by comparison with the trace.
+It is divisible by three, and after removing a cube each residue
+squared is a cube. These arguments also work in residue
+characteristic two. Hensel lifting proves splitting.
+
+An inert prime cannot ramify in a cyclic cubic by tameness.
+At a split prime with integral $u$ and unit $D$, the same valuation
+argument for $x$ of nonzero valuation, and the unit product for
+$v_\ell(x)=0$, show there is no ramification. If $d=v_\ell(D)>0$,
+the coefficient $B$ is a unit. The valuations of the trace and
+product force $v_\ell(Y)$ to be divisible by three except possibly
+when
+\[
+               v_\ell(x)=3d,\qquad 1+81u(z/D)^3\equiv0\bmod\ell .
+\]
+In the residue field $u^2=-1/3$ gives $[u]=[3]$ modulo cubes,
+so cancellation requires that $3$ be a cube there.
+\end{proof}
+
+\begin{theorem}\label{signeddegrees:main}
+Let $\Gamma$ be a smooth geometrically integral projective curve
+over $\Q$ of genus at most one satisfying \eqref{signedmodel:S}
+and \eqref{signedmodel:rat} over its function field, with
+$d=\deg(s)>0$. Suppose the cubic character defined by $Y$
+is geometrically ramified at $r$ places. Then $r=6n$,
+$d\ge3n$, and, if $n>0$,
+\[
+               d\ge5,\qquad
+ 2n\ \le\ \deg\left(\frac{1+3u^2}{3uz}\right)\ \le\ 3d-2n .
+\]
+If $\Gamma=\Pj^1$ and $d\le4$, then $Y$ is a cube in $E(\Gamma)$.
+\end{theorem}
+
+The result for genus one allows unramified covers. It does not
+exclude higher degrees in either genus.
+
+\paragraph{Branch locations.}
+Over the base curve each pole of $s$ splits for the character over
+its residue field after extending constants to $E$. Indeed in
+the variables $X'=X/s^4=(Z/s)^3$, $Y'=Y/s^6$ the limiting
+equation for integral $X'$ is
+\[
+                 (Y')^2-(3X'+1)Y'=(X')^3 .
+\]
+For unit $X'$ the two reduced roots are cubes over at most a
+quadratic extension, using $b_1+b_2=1$, $b_1b_2=-X'$.
+The argument at denominator primes in
+Proposition~\ref{signeddegrees:local} applies verbatim,
+including for nonunits.
+The same valuation test at other places allows geometric
+ramification only at $s=\pm1$ with $Z/D$ a unit of residue
+cube $1/(9s)$. Thus every such closed point on $\Gamma$
+contains $E(\sqrt[3]3)$ in its residue field. The total
+geometric count is $6n$, with $3n$ above each of $s=\pm1$.
+This gives $d\ge3n$.
+For $t=(1+3u^2)/(3uz)$ we have
+$t^3=D^3/(s^2X)$, so $t^3=9$ at these points.
+If $n>0$, then $t$ is nonconstant by rationality,
+and these points require $\deg(t)\ge2n$.
+
+\paragraph{The elliptic quotient.}
+Use the genus-four fibration $C$ over $s$ defined by the
+equation in $W,Z$ and the map
+\[
+ \pi:C\longrightarrow \mathcal E',\qquad
+ \mathcal E':\quad Y^2-3(s^2+2)XY+D^3Y=X^3 .
+\]
+Write $O$ for the point at infinity on $C$ and use $\widehat P$,
+$\widehat{-P}$ for the two points at $Z=0$ above
+$P=(0,0),-P$. The deck map is $\rho:Z\mapsto\zeta Z$.
+
+On $\mathcal E'$ the discriminant is $-243D^9(1+s^2+s^4)$.
+At infinity use $X',Y'$ above. The singular fibres are two
+$I_9$, four $I_1$ and one $I_2$ at infinity by the nodal
+equations and the discriminant. Thus the elliptic surface
+is a K3 surface and Shioda--Tate gives geometric rank
+at most $20-2-16-1=1$.
+The section
+\[
+              R:\quad X=D^3/s^2,\qquad Y=D^3(s+1)^3/s^3
+\]
+meets the zero section simply at zero and nowhere else, and
+meets the node at infinity. At $s=\pm1$ its component
+contributions are both $3(9-3)/9=2$.
+Indeed the critical abscissa of the cubic in the completed
+square is $-D^3/A+O(D^6)$, with $A=-3(s^2+2)$, and its
+critical value has order nine. The translated abscissa
+has order three since $X/D^3\to1$ and $-1/A\to1/9$.
+The smaller valuation in the two node parameters is thus
+three. The elliptic height is $4+2-4-1/2=3/2$.
+It is primitive at three. A section of height $1/6$ must
+miss the zero section since the maximum sum of local
+contributions is $40/9+1/2$. It must meet the nonidentity
+component at infinity by the denominator. The other two
+contributions, multiplied by nine, would sum to 30, impossible
+for two entries in $\{0,8,14,18,20\}$.
+
+A nonzero torsion section must likewise miss the zero section,
+meet the identity component at infinity, and have the two
+numerators summing to 36. These must both be 18. Tripling
+then gives all components zero, forcing the triple to vanish.
+The $I_1$ torus permits only cyclic torsion, hence it is exactly
+$\langle P\rangle$. The Kummer map evaluating $Y$, of divisor
+$3[P]-3[O_{\mathcal E'}]$, vanishes on $P$ since the leading
+coefficient there with parameter $X$ is $1/D^3$. It vanishes
+also on $R$ and hence on $\mathcal E'(E(s))$. We use here
+the usual evaluation homomorphism on degree-zero divisor
+classes, normalized at infinity where the leading coefficient
+is a cube. Its invariance under principal equivalence follows
+from Weil reciprocity.
+
+
+\subsection{A regular fibred model}
+\label{signeddegrees:s1}
+
+Work geometrically. The generic fibre has the point $O$. The following list
+describes a regular model $S$ including its vertical components.
+
+\begin{itemize}
+\item At $s=0$ make the base change $r^3=s$ and use $v=rZ$ to get good
+reduction. The diagonal action $(r,v)\mapsto(\zeta r,\zeta v)$ fixes the three
+points $O,\widehat P,\widehat{-P}$ on the special fibre. At infinity on the
+hyperelliptic curve a uniformizer is $W/v^5$, of weight one, so all three
+quotient singularities have type $1/3(1,1)$. Resolve them. The central
+elliptic component $E_0$ has multiplicity three, with three multiplicity-one
+$(-3)$ curves $H_O,H_+,H_-$ attached, one for each section. Thus $E_0^2=-1$.
+\item At $s=\pm1$ the original fibre has outer normalization $E_s$ given by
+$(W/Z^3)^2=81s^2+4s^3Z^3$. Use the inner chart $R=Z/D,\ W_1=W/D^3$. Its
+equation is
+\[
+ W_1^2=(1-3(s^2+2)sR^3)^2+4D^3s^3R^9.
+\]
+There are two inner rational components $A_\pm$ according to the sign of $W_1$
+relative to $1-9sR^3$. They meet at three nodes of thickness three over
+$R^3=1/(9s)$. The join to the outer component has charts $Zr'=D,\ W_0=W/Z^3$
+with $r'=1/R$, and $W_0^2=((r')^3-3(s^2+2)s)^2+4s^3 Z^3$. Thus the outer
+component meets each inner component once. Resolving the three inner nodes
+gives three chains of length three between $A_+$ and $A_-$, with two
+intermediate $(-2)$ curves per chain. All multiplicities are one. Write $V_s$
+for the whole fibre minus $E_s$.
+\item At the four remaining sixth roots of unity, the cubic on the right in
+$X$ has one nonzero double root, with discriminant of order one. Each
+irreducible fibre has three nodes and elliptic normalization. At infinity use
+$X'=X/s^4=(Z/s)^3,\ W'=W/s^6$. The special equation is
+$(W')^2=(X'+1)^2(4X'+1)$ with three nodes of thickness two since the
+discriminant has order two. Thus the resolved fibre has elliptic central
+component and three $(-2)$ curves meeting it twice each.
+\end{itemize}
+
+One verifies directly using $ds\wedge dZ/W$ and $Z$ that
+\begin{equation}\label{signeddegrees:eq1}
+ \begin{aligned}
+ K_S &=6O+3F_\infty+E_0+2H_O-2V_1-2V_{-1},\\
+ \mathrm{div}(Z)&=\widehat P+\widehat{-P}-2O+V_1+V_{-1}
+                                      -F_\infty-E_0-H_O.
+ \end{aligned}
+\end{equation}
+Indeed in the inner charts the two orders are $-2,1$ since the relative
+differential in the semistable nodal chart is a dualizing generator. This
+remains true on the inserted chains. At infinity the orders are $3,-1$. At
+zero the pulled back differential is $3r\,dr\wedge dv/W$. At $O$ the relative
+differential $dv/W$ has a zero of order six. In the exceptional chart use a
+local fibre coordinate divided by $r$. This gives order two at $H_O$, zero at
+the other two exceptional curves. Similarly $Z=v/r$ gives the displayed
+orders. The section $O$ meets $H_O$ at zero and the outer component at each of
+$\pm1$. Adjunction in \eqref{signeddegrees:eq1} gives $O^2=-1$ and then
+$K_S^2=-1$.
+
+The topological Euler number is $37$. Starting at $2(2-8)=-12$ the increments
+are $9$ at zero, $11$ each at $\pm1$, $3$ at each of the four other finite
+singular parameters, and $6$ at infinity. The constant part of the Jacobian
+vanishes. Inertia at zero acts by the deck group, eliminating the Prym, and
+the elliptic quotient has nonconstant $j$. Thus the irregularity is zero, and
+Noether's formula gives $\chi=3,\ p_g=2,\ h^{1,1}=31$.
+
+\subsection{The nine sections and their lattice}
+\label{signeddegrees:s2}
+
+For $j=0,1,2$ set
+\[
+ \begin{array}{c|cc}
+ & Z & W\\ \hline
+ S_{0,j}& \zeta^j D/s & 2D^3(3s^2+1)/s^3\\
+ S_{+,j}&-\zeta^j(s+1)&(s+1)^3(3s^2+3s+1)\\
+ S_{-,j}&-\zeta^j(s-1)&(s-1)^3(3s^2-3s+1).
+ \end{array}
+\]
+The images on the elliptic quotient are $R,R+P,R-P$ where $R$ is the section
+above. Write $D_{ij}=[S_{i,j}-O]$ in $J=\mathrm{Jac}(C)$. Use the height
+pairing obtained by projecting off the fibre components and $O$ in the
+intersection lattice, then reversing sign. Since the trace is zero, it is
+positive definite modulo torsion. More explicitly, restriction of divisor
+classes onto the generic fibre modulo components and $O$ identifies the
+quotient with $J(\mathbf C(s))$. Divisors extend by closure, and after
+subtracting a multiple of $O$ the kernel consists of vertical classes by
+taking the divisor of an extended rational function. Orthogonal projection is
+over the rationals and uses the inverse intersection matrices of the
+components not meeting $O$.
+
+The resulting Gram matrix, multiplied by six, has entries
+\begin{equation}\label{signeddegrees:eq2}
+ (6\langle D_{ij},D_{i'j'}\rangle)=
+ \begin{cases}
+  13 & (i,j)=(i',j'),\\
+  -2&i=i',\quad j\ne j',\\
+  1&i\ne i',\quad j=j',\\
+  4&i\ne i',\quad j\ne j'.
+ \end{cases}
+\end{equation}
+Here are the component calculations. All these sections miss $O$, including in
+the exceptional chart at zero. At zero their row indices $0,+,-$ specify
+$H_O,H_+,H_-$. The contribution is zero involving $H_O$, otherwise $2/3$ on
+the same component and $1/3$ between different ones, by inversion of the star
+matrix. At $1$ the three rows meet $A_-,E_1,A_+$, respectively. At $-1$ they
+meet $A_+,A_-,E_{-1}$. The contribution restricted to the two inner components
+has diagonal $2/3$ and off-diagonal $1/3$. Indeed the three length-three
+chains in parallel give a conductance of one, and the two outer edges have
+unit conductance each. At infinity the sections meet the inserted components
+indexed by $j$, giving $1/2$ for equal columns and zero otherwise. Each
+section has square $-3$ by \eqref{signeddegrees:eq1} and adjunction. In a
+given row the different columns are disjoint directly in the charts. These
+facts give \eqref{signeddegrees:eq2} within a row. Between rows, they give the
+displayed entries minus six times any actual intersection multiplicities. But
+the sums of the three $D_{ij}$ in each row are the pullbacks of $R,R\pm P$,
+equal modulo torsion. Thus the sum of the cross-pairings of two rows must be
+the computed within-row sum $9/2$, already attained before subtracting
+intersection multiplicities. This proves \eqref{signeddegrees:eq2}.
+
+Dropping the last column in the two signed rows gives a rank-seven Gram matrix
+of determinant $243/8$ before multiplying by six. The trivial lattice from the
+fibre, $O$, and the components has rank $2+3+2\cdot8+3=24$. Its absolute
+determinant is $3\cdot81^2\cdot2^3$ by the component matrices, or the spanning
+tree count at each of $\pm1$. Thus the sections and this lattice reach
+$h^{1,1}$ with absolute determinant $3^{14}$. In particular the index in the
+geometric Mordell--Weil group modulo torsion is a power of three.
+
+
+\subsection{Saturation for the rational form}
+\label{signeddegrees:s3}
+
+All geometric Mordell--Weil torsion is generated by $H=[\widehat P-O]$, of
+order nine. To see this, specialization at zero after the cubic base change is
+injective on torsion and inertia acts via $\rho$, hence all torsion is fixed
+by $\rho$. The fixed classes are generated by the pullback from $\mathcal E'$
+and $H$. Indeed over the algebraic closure of $\mathbf C(s)$ a fixed class has
+a deck-invariant divisor. If the translate of a divisor differs by the divisor
+of a function, the cyclic norm of this function is constant. Scale it to norm
+one and apply Hilbert 90. Deck-invariant divisors are sums of orbits and
+ramified points. Use $[\widehat{-P}-O]=-H$ and $3H=\pi^*P$. The pullback is
+injective, since otherwise this ramified prime-degree cover would factor
+through a nontrivial étale isogeny. Consequently any rational class
+represented as $\pi^*Q+iH$ has $Q$ rational over the function field in use.
+The elliptic torsion is $\langle P\rangle$ by the elliptic quotient
+calculation, proving the assertion.
+
+Conjugation for the rational form sends $H$ to $-H$ and sends a pair of
+indices $(i,j)$ to $(-i,-j)$ with signs interchanged. Thus there is no
+rational torsion. A basis up to index a power of three for $J$ over the
+rational parameter field is
+\[
+ U=D_{00},\quad V=D_{01}+D_{02},\quad
+ B_0=D_{+0}+D_{-0},\quad B_1=D_{+1}+D_{-2}.
+\]
+Indeed the only relations in the geometric section lattice modulo torsion are
+the two row-sum differences by \eqref{signeddegrees:eq2}. For an invariant
+combination modulo these relations, its difference from its conjugate is a
+multiple of the difference of the two signed row sums. Subtracting a suitable
+multiple of a relation between one signed row sum and the first row makes the
+coefficient array invariant. The remaining orbit sum is $2(U+V)-B_0-B_1$.
+These equalities hold on rational combinations without torsion by the
+preceding paragraph.
+
+Suppose
+\begin{equation}\label{signeddegrees:eq3}
+                  3L=aU+bV+c B_0+d' B_1
+\end{equation}
+for a rational class $L$. Then $\pi_*L=mR$ with $3m=a+2b+2(c+d')$. This uses
+the primitivity at three of $R$ and the absence of rational torsion for the
+signed elliptic quotient. We claim $c+d'\equiv a+2b\equiv0\bmod3$. At $s=1$
+let $A$ denote the component class $A_+-E_1$ in the degree-zero lattice of
+vertices modulo graph Laplacians. Then $A_--E_1=-A$ and $A$ has order nine.
+For instance a potential giving one unit at $A_+$ and minus one at $E_1$ has
+values $2/3,1/3$ at $A_+,A_-$, interpolating in steps of $1/9$ along the three
+chains. The sum of the two component classes is zero by the potential one on
+both and zero at $E_1$.
+
+The deck permutation of the three chains agrees on this graph with a Galois
+element over $E$, since their nodes are labelled by $R^3=1/9$ in the inner
+chart. Consequently $\rho$ fixes the component class of every $E(s)$-rational
+point. Equivalently, use the multidegrees of a rational divisor modulo
+vertical divisors. Therefore $3L$ and $(1+\rho+\rho^2)L=\pi^*\pi_*L$ have the
+same component class. Substitution gives
+\[
+           (-a-2b+c+d')A=-3m A,\qquad 3(c+d')A=0 .
+\]
+This proves the congruences.
+
+After subtracting multiples of three on the right of
+\eqref{signeddegrees:eq3}, which amounts to changing $L$, we may now write
+\[
+      3L=a\pi^*R+c(1-\rho)X_*,\qquad
+                X_*=D_{+0}-\rho^2D_{-0}.
+\]
+Since $\pi_*X_*=2P$ and $(1-\rho)^2=-3\rho+1+\rho+\rho^2$, this implies
+\[
+                  (1-\rho)L=-c\rho X_*+2cH+\tau,\qquad 3\tau=0.
+\]
+Specialize at zero after the cubic base change. The left side specializes to
+zero by inertia. The class $X_*$ specializes to the specialization of $2H$ by
+the two signed rows in the table. Hence $\tau=0$. But at $s=1$ the left side
+has zero component class, and the right side has class $3c A$ since $X_*$ has
+class $-A$. Thus $3\mid c$.
+
+It remains to rule out $3L=a\pi^*R$ with $3\nmid a$. In this case $(1-\rho)L$
+is torsion specializing to zero at zero, so $L=\pi^*Q+iH$ by the fixed-class
+description. Then $aR=3Q+iP$, contradicting primitivity at three in the free
+group. This proves saturation. In order $U,V,B_0,B_1$, six times the Gram
+matrix is
+\begin{equation}\label{signeddegrees:eq4}
+ \begin{pmatrix}
+ 13&-4&2&8\\-4&22&16&10\\2&16&28&4\\8&10&4&34
+ \end{pmatrix}.
+\end{equation}
+
+\subsection{Two height bounds for the curve}
+\label{signeddegrees:s4}
+
+Use $g\le1$ for the genus of $\Gamma$. The intersection numbers in the first
+bounds are degrees on $\Gamma$ of pullbacks from $S$, whether or not the map
+to the horizontal curve in $S$ is birational. Write $I=\Gamma.O$,
+$I_\pm=\Gamma.\widehat{\pm P}$, $I_*=I+I_++I_-$. We have
+\begin{equation}\label{signeddegrees:eq5}
+                           2I_*\le 5d.
+\end{equation}
+To see this, take the quotient point $R_\Gamma$ on $\mathcal E'$ over the
+normalized base curve $\Gamma$. Work on the minimal elliptic surface after
+base change. Each intersection of multiplicity $j$ with one of $O,\widehat
+P,\widehat{-P}$ gives intersection of $R_\Gamma$ with the corresponding
+elliptic section of multiplicity at least $3j$. Indeed away from zero the
+quotient is locally a cube map along these three sections. At infinity use the
+scaled variables. At $s=\pm1$ near the two inner points use the smooth chart
+\[
+   (Y/D^3)^2 + (1-3(s^2+2)X/D^3)(Y/D^3)=D^3(X/D^3)^3,
+        \qquad X/D^3=s(Z/D)^3 .
+\]
+Here $X/D^3$ is a parameter at each of the two points, also after base change.
+The chart is minimal there as $dX/W$ is a dualizing generator. At zero the
+quotient parameter has order $3j+\operatorname{ord}(s)$ by the exceptional
+charts in Section~\ref{signeddegrees:s1} and the total ramification of the
+smooth quotient after adjoining $r$. Distinct intersections occur at distinct
+parameter points of the normalization.
+
+If $R_\Gamma$ is torsion then no such intersection is possible by injectivity
+of specialization of torsion to the smooth group in residue characteristic
+zero, since $R_\Gamma$ is not any of the three sections. Otherwise apply
+\href{https://arxiv.org/pdf/2002.01906}{Ulmer--Urzúa, Theorem~7.1} to
+$3R_\Gamma$ of infinite order. The three sections all go to zero by étale
+multiplication in the smooth group. Each contact of order $3j$ or higher
+contributes at least $3j-1\ge2j$ to the total excess multiplicity at the zero
+section. The bound is $2g-2-2d+\delta\le5d$, since the nonconstant semistable
+elliptic surface has Euler characteristic $2d$ and $\delta\le7d$ singular
+fibres. This proves \eqref{signeddegrees:eq5}.
+
+Put $e_0=\Gamma.E_0$, $h_O=\Gamma.H_O$ and $b'=\Gamma.(V_1+V_{-1})$. By
+\eqref{signeddegrees:eq1}
+\[
+      I_*=3I+d+e_0+h_O-b',\qquad K_S.\Gamma=2I_*+d-e_0 .
+\]
+
+A second relation follows by taking the divisor of $t=D/(sZ)$,
+since the zero fibre is $3E_0+H_O+H_++H_-$. Namely
+\[
+  \mathrm{div}(t)=2O+E_1+E_{-1}
+       -(\widehat P+\widehat{-P}+2E_0+H_++H_-).
+\]
+The two supports are disjoint. For $n>0$ this gives
+$\deg(t)=2I+2d-b'$. All geometric branches of the cubic character
+meet the inner components or the chains between them, so $b'\ge6n$.
+Consequently
+\[
+ 3\deg(t)=2I_*+4d-2(e_0+h_O)-b'\le9d-6n .
+\]
+This proves the two asserted degree bounds for $t$.
+
+We now treat $n>0$ and $d\le4$. Then $d$ is three or four, and
+$(s,Z)$ defines a birational map of $\Gamma$ to its image.
+In fact at a branch the residue of $Z/D$ generates a field of
+degree three over $E$, already on the normalization of that image.
+The image degree over $s$ therefore is at least three and divides $d$.
+In particular the horizontal curve on $S$ gives a single generic
+orbit of length $d$ with no hyperelliptic pair. Its degree-zero
+class $L=[\Gamma-dO]$ has reduced Mumford degree $d$ and admits
+a unique effective representative after adding $dO$.
+Here we use the uniqueness of hyperelliptic reduction in degrees
+at most the genus. Equivalently, a moving divisor of degree at
+most four contains a hyperelliptic pair, since any map to the line
+of degree $m\le4$ independent of the degree-two map would bound
+the genus by $m-1$ on the product of the two lines.
+The rest of the argument for a horizontal curve of this type uses
+no branch assumption, so it will also apply in the last subsection.
+
+Since $b'\le2d$ and $e_0+h_O\le d$, we obtain $I\le\lfloor7d/6\rfloor\le d$.
+The total degree of poles of $Z$ on the normalization is at most
+\begin{equation}\label{signeddegrees:eq6}
+                    2I+d+e_0+h_O\le4d\le16.
+\end{equation}
+Also, adjunction gives $\Gamma^2\ge -2-6d$. The Jacobian height of
+$L=[\Gamma-dO]$ is bounded by the negative square of this horizontal divisor
+before projection, since the vertical component correction is nonnegative and
+adjusting by the whole fibre does not change this degree-zero square. Thus
+\begin{equation}\label{signeddegrees:eq7}
+              \langle L,L\rangle\le 2+6d+2d I+d^2\le74 .
+\end{equation}
+
+\subsection{Finite exclusion over the prime 59}
+\label{signeddegrees:s5}
+
+Write $L=aU+bV+c B_0+d' B_1$ and use the hyperelliptic involution to make the
+first nonzero entry positive. The zero class is impossible, since $L$ has
+reduced degree $d=3$ or 4. Test the integral vectors of
+\eqref{signeddegrees:eq4} of squared length at most 444 with this convention.
+The diagonal of the inverse of \eqref{signeddegrees:eq4} is
+$(4/27,4/27,1/12,1/18)$, so one may take absolute bounds $8,8,6,4$. Discard a
+vector if for some $i,j\in[-5,5]$ one has
+\[
+ |a+i+j|+2|b+i+j|+|c-i|+|c-j|+|d'-i|+|d'-j|+|i|+|j|\le4.
+\]
+Here one must check a torsion issue. Changing signed rows separately might
+introduce a nonzero multiple of $3H$. In fact shifting by $i,j$ as displayed
+changes the class by $3(j-i)H$. To use this discard it thus suffices to
+require $i\equiv j\bmod3$, in addition to the displayed inequality. With that
+requirement the discard represents the class as a sum of at most four signed
+sections. Change negative terms to hyperelliptic conjugates and reduce. An
+irreducible degree-three or degree-four orbit without hyperelliptic pairs
+cannot result.
+
+The remaining 1,775 vectors are handled by \texttt{checks/signed-quartics.py}
+as follows. Use the smooth rational equation
+\[
+ w^2=\big(4(9uz^3)^3-((1+3u^2)^3+3(2-3u^2)9uz^3)^2\big)/3
+\]
+on the good specializations $u=1,\ldots,45$ in $\mathbf F_{59}$. All are
+smooth since $(-3u^2)^3\ne1$. Use the formulas for the four generators and
+specialize the Jacobian class by ordinary Cantor addition. The implementation
+drops any test where a generator is zero, simply to use a uniform chart. A
+sample consists of a reduced Mumford divisor of degree four and its monic
+projection polynomial $z^4+\sum_{i=0}^3 p_i z^i$.
+
+For degree three a single sample excludes the vector. A divisor with a
+representative of degree at most three must have one in every good residue
+fibre. This also follows since the image of the relative third symmetric
+product is proper. For degree four suppose there are at least 33 samples. By
+\eqref{signeddegrees:eq6} the image of $\Gamma$ in $\mathbf P^1_u\times\mathbf
+P^1_z$ is birational to $\Gamma$ with a primitive defining equation $M(u,z)$
+of degrees at most 16 in $u$ and four in $z$. Normalize its coefficients to be
+integral primitive polynomials over $\mathbf Z_{(59)}$. At every sample its
+reduced coefficient tuple over $\mathbf F_{59}$ specializes to a scalar
+multiple, possibly zero, of the Mumford tuple. Indeed the Abel map of the
+fourth symmetric product to the Jacobian is an isomorphism over nonspecial
+classes of degree four. The specialized class is nonspecial by its reduced
+degree. In a neighbourhood of this point over the parameter scheme this
+identifies a regular relative effective divisor, whose projection to the
+$z$-line is represented projectively by a regular coefficient tuple. The
+proportionality identities on the generic fibre therefore hold after
+specialization, including where the chosen polynomial tuple has a common zero.
+
+The leading coefficient $M_4$ cannot vanish identically after reduction.
+Otherwise the other coefficients have at least 33 zeros and all vanish
+identically. For each $i=0,1,2,3$ seek a rational function $A_i/B_i$ with both
+degrees at most 16 such that the pair before removing common factors satisfies
+$A_i=p_iB_i$ at every sample. Use Euclidean rational reconstruction. More
+precisely interpolate $p_i$ to $P$ modulo the vanishing polynomial $V$ of the
+sample set and use consecutive remainders starting at $V,P$, keeping the
+coefficients of $P$. Stop at the first remainder $A$ of degree at most 16. If
+its coefficient $B$ of $P$ has degree greater than 16, the vector is
+impossible. To see this, the remainder pair and its predecessor form a basis
+of the polynomial relation lattice $a\equiv bP\bmod V$. The predecessor has
+first degree greater than 16, while the stopping pair has larger second degree
+than the predecessor. Any combination involving the predecessor with first
+degree at most 16 must use a strictly larger coefficient degree on the
+stopping pair, so its second degree is at least that of $B$. The vanishing
+remainder case is immediate. When both degrees pass, cross multiplication at
+the 33 or more samples identifies $A/B$ with the reduced coefficient ratio
+since the cross difference has degree at most 32. No demand on leading
+coefficient values at individual samples is needed.
+
+Combine the four reconstructed ratios into a primitive polynomial tuple with
+the least common denominator, and require degree at most 16 in $u$. If its
+quartic discriminant in $z$ is nonzero, require the product of factors of odd
+multiplicity to have degree at most eight. Indeed the discriminant square
+class in characteristic zero belongs to the degree-four field extension, so
+every odd valuation is a branch value. Hurwitz allows at most $2g-2+8\le8$ of
+them. Thus the discriminant over $\mathbf Q[u]$ is a scalar times a square
+times a polynomial of degree at most eight. Reducing modulo 59 preserves this
+bound unless the discriminant vanishes identically. Removing common factors
+from the projected tuple changes the discriminant only by sixth powers.
+
+For clarity the test for odd multiplicity works also above degree
+$59$. For the nonzero discriminant polynomial $f$ take
+$H=f/\gcd(f,f')$. This is the product up to a scalar of the
+irreducibles of multiplicity prime to $59$. While $H$ has positive
+degree, accumulate $\deg H$ with alternating signs starting at
+plus, divide $f$ by $H$, and replace $H$ by $\gcd(H,f)$ using the
+new $f$. Each factor originally included contributes its degree
+exactly when its multiplicity is odd. For the remaining polynomial
+recurse on its $59$th root, since $59$ is odd.
+
+The vectors with fewer than 33 samples are
+\[
+          (2,2,0,0),\quad(3,3,0,0),\quad(4,4,0,0).
+\]
+The additional survivors of the rational reconstruction and discriminant tests are
+\[
+           (1,2,0,0),\quad(2,3,0,0),\quad(3,2,0,0),\quad(4,3,0,0).
+\]
+All seven have $L=(a-b)U+b\pi^*R$ with $|a-b|\le1$. The last term is the
+pullback of the point $[b]R$ minus three times $O$, giving a degree-three
+representative. With $|a-b|=1$ the degree-four representative is the sum of
+that pullback and a section or its hyperelliptic conjugate, incompatible with
+an irreducible fourth orbit with no conjugate pair. When $a=b$ the
+degree-three representative excludes degree four and in degree three shows the
+quotient point is defined over $E(s)$. In that case its ordinate class is
+trivial by the elliptic quotient calculation. This finishes the geometric
+branch exclusion.
+
+\subsection{Rational parameter curves}
+\label{signeddegrees:s6}
+
+If $\Gamma=\mathbf P^1$ and $d\le4$, geometric unramifiedness gives a constant class of
+$Y$ over $E$. At each pole of $s$ this class splits by the argument on branch
+locations. Thus a nontrivial constant class forces three to divide the degree
+of every pole and hence $d=3$.
+
+For $d=3$ without ramification either the quotient point lies over $E(s)$ or
+$(s,Z)$ generates the whole function field over $E$. In fact if $Z$ is in
+$E(s)$ then $Y$ is there too, since the extension has odd degree. In the
+latter, primitive case an irreducible triple cannot include a hyperelliptic
+pair. Sections~\ref{signeddegrees:s4} and~\ref{signeddegrees:s5} apply
+verbatim without any branch hypothesis and give a point over $E(s)$ after all.
+In either case $Y$ is a cube over $E(s)$, proving the final assertion of
+Theorem~\ref{signeddegrees:main}.\hfill$\square$
+
+
+\begin{corollary}\label{signeddegrees:involution}
+Suppose in addition that $\Gamma$ is generated by the model coordinates,
+$d\le4$ and $Y$ is nontrivial modulo cubes in $E(\Gamma)$.
+Then $\Gamma$ has genus one, $d$ is two or four and changing $w$
+to $-w$ induces an involution with genus-zero quotient.
+The cubic cover obtained by adjoining a cube root of $Y$ is
+geometrically connected and unramified.
+\end{corollary}
+
+\begin{proof}
+The character is geometrically unramified by
+Theorem~\ref{signeddegrees:main}. A geometrically constant class,
+over $E$, belongs to $E^*/E^{*3}$ by inflation and restriction,
+including when the curve lacks a rational point. The pole argument
+of Section~\ref{signeddegrees:s6} would force $d=3$, in which
+case its proof works for either genus. Thus the asserted cover is
+geometrically connected. Riemann--Hurwitz forces genus one.
+
+If $s,Z$ generate the function field over $E$, the same argument
+of Sections~\ref{signeddegrees:s4} and~\ref{signeddegrees:s5}
+excludes $d=2,3,4$. For clarity in degree two,
+an orbit without hyperelliptic pairs cannot reduce to signed
+sections over $E(s)$ by geometric integrality.
+Of the seven surviving vectors, the pure pullbacks have reduced
+degree three. The remaining sums of a pullback and a signed
+section have reduced degree four, since $[b]R$ for $b\ge2$ is
+neither $R$ nor its inverse. Degree one is immediate by
+projection to $\mathcal E'$.
+
+It follows that $\Gamma$ has the asserted involution, and $d$
+is even. The involution sends $Y$ to $-X^3/Y$, inverting its
+cubic class. If the quotient had genus one, the involution would
+be translation by a two-torsion point over the algebraic closure.
+Such a translation acts trivially on the three-torsion in the
+degree-zero Picard group, which classifies the geometric
+unramified cubic covers with chosen character. This contradicts
+inversion of the nonzero class.
+\end{proof}
+

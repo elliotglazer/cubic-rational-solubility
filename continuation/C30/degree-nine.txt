@@ -1,0 +1,13 @@
+50 integer specializations
+100 integer specializations
+150 integer specializations
+200 integer specializations
+250 integer specializations
+300 integer specializations
+350 integer specializations
+400 integer specializations
+450 integer specializations
+500 integer specializations
+550 integer specializations
+600 integer specializations
+600 exact specializations, six independent basis coefficients at each.

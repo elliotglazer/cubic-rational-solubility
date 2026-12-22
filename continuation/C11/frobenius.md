@@ -1,0 +1,61 @@
+# C11 · The cube case of the nine-line arrangement and wild discs through degree eight
+
+Provisional, 22 December 2026. This strengthens `wild.md` by replacing the degree-five hypothesis in its statement with $d=\deg u\le8$. For the additive case this extension refers to the same outer analytic disc in its equation, without requiring the degree-five distribution of `directions.md`. I give a direct proof, independent of the section calculation of `wild.md`, §2. The relevant input in the project is `notes/fano-signed-skeleton.md`, §§1–2.
+
+## 1. The cube case
+
+Let $k$ be algebraically closed of characteristic three and
+$$
+          Q(x,y,z)=xyz(x^2-y^2)(y^2-z^2)(z^2-x^2).
+$$
+For $f=(x:y:z)$ over $k(T)$ with $Q(f)$ a **nonzero cube**, $f$ factors through Frobenius on the parameter line. In other words all coordinate ratios are cubes. One cannot iterate this conclusion merely from the original cube hypothesis.
+
+Suppose otherwise. Take a counterexample of smallest degree $d_0$ with coprime forms of degree $d_0$. The transformation $(x:y:z)\mapsto(yz:zx:xy)$ preserves the cube condition since the new $Q$ is $-(xyz)^3Q$. It also preserves having a noncube ratio by inversion. Its degree is $2d_0-M$, where $M$ sums the minimum of the two positive orders over the coordinate vertices. Thus $M\le d_0$.
+
+As in the cited note, $W=\det(f,f^{(3)},df)$ has degree $5d_0-2$. At every point, writing $r$ for the order of $Q(f)$ and $m_4$ for the local contribution to $M$, one has
+$$
+                        \operatorname{ord} W\ge 2r/3-m_4 .
+$$
+There are no exceptional parameter points in this version. Indeed at one line the order is at least $r-1$, enough for $r\ge3$. At the intersection of $j$ lines the two extremal intersection orders $m,n$ give $r=(j-1)m+n$. In coordinates over $\mathbf F_3$ centred at the intersection the determinant is $(x-x^3)dy-(y-y^3)dx$ up to sign, so has order at least $m+n-1$ and at least $m+n$ when $m\equiv n\bmod3$. For $j=2$ use $r\ge3$, for $j=3$ use the improved bound since $3\mid r$, and for $j=4$ use $m_4=m$ and $n\ge3$ since $3\mid n$. This verifies the inequality. A nonzero $W$ would give $5d_0-2\ge6d_0-M$, impossible.
+
+Thus $df=\gamma f+\beta f^{(3)}$ in any frame, as $f$ is nonconstant. Summing logarithmic derivatives of the nine lines gives
+$$
+                   0=d\log Q=-(x^2+y^2+z^2)\beta .
+$$
+If $\beta\ne0$, differentiation of the conic equation gives also $x^4+y^4+z^4=0$. This quartic does not contain the smooth conic, as witnessed by $(0:1:\sqrt{-1})$. Thus a nonconstant curve cannot occur. We conclude $\beta=0$ and all coordinate ratios have zero differential, giving the asserted cubes.
+
+## 2. The double Fermat residue
+
+Suppose $r_1,r_2,r_3,r_4$ are all nonzero over $k(T)$ with sum zero and product a square. Put
+$$
+ A=r_1+r_2,\quad B=r_1+r_3,\quad C=r_2+r_3 .
+$$
+If $ABC$ is a nonzero cube, all the ratios $r_i/r_j$ are cubes. To verify, use the identity
+$$
+ 16\prod r_i=(A^2+B^2-C^2)^2-4A^2B^2.
+$$
+Choose $Z$ with $Z+1/Z=(A^2+B^2-C^2)/(AB)$, so $Z\ne\pm1$. Put $H=(A-ZB)/C$, whose inverse is $(A-B/Z)/C$. Then
+$$
+   A/C=(Z^2-H^2)/(H(Z^2-1)),\qquad
+   B/C=Z(1-H^2)/(H(Z^2-1)).
+$$
+Consequently $Q(H,Z,1)=-H^3(Z^2-1)^3 AB/C^2$ is a nonzero cube. Section 1 makes $H,Z$ cubes and hence all ratios of $A,B,C$ cubes. Recovering $r_i$ linearly proves the claim.
+
+## 3. Consequence for the signed analytic domains
+
+Use §3 of `wild.md` for the analytic domains. At a geometric Gauss valuation with
+$$
+      v(g)=0,\qquad v(R-1)=1/3,\qquad
+      h=\bar g,\quad c=\overline{(R-1)/3^{1/3}},
+$$
+the lifts $r_i$ of `wild.md` are units and the residual tuple with $r_4=1$ has
+$$
+ \sum r_i=0,\qquad \prod r_i=h^2,\qquad ABC=c^3
+$$
+in residue. The last identity follows from $(r_1+r_2)(r_1+r_3)(r_2+r_3)=(r_1+r_2+r_3)\sum_{i<j\le3}r_i r_j-r_1r_2r_3$, the second symmetric function being $-c^3-h^2$. Section 2 makes each $r_i$ a cube and thus $h$ a cube as well. If $h$ is nonconstant its degree $n$ is a positive multiple of three.
+
+The additional factor of three comes from inertia as follows. A tame centre is already excluded by the project note, as explained in `wild.md`, §3. If the orbit of the disc under wild inertia $I$ has size at least three then $d\ge3n\ge9$. If the disc is invariant, the induced action on its residue parameter is via translations. For the nontrivial translation case, the $r_i$ are themselves fixed by $I$. Indeed the Tate coordinates give a branch of the lift over $\mathbf Q_3$ in a neighbourhood in the lifted Tate parameter. On the additive outer disc the cube root used in `wild.md`, §3 is given by the unique logarithmic cube root of the principal unit and the ground meromorphic factors after adjoining $\lambda$. Wild inertia fixes these factors and $\lambda$. In either description, if a constant $3^{1/3}$ occurs in normalizing a residue its possible factors $\zeta$ reduce to one. The invariant field on the residue line is rational, generated by $\prod_{a\in A_0}(T-a)$ for the finite translation group $A_0$. Apply §2 in that field. Then $h$ is a cube there and $n\ge3|A_0|\ge9$.
+
+If translations are trivial, the open-disc argument in `wild.md`, §4 implies both $h$ and $c$ are cubes in $k(T)$, since there are no points fixed by $I$ in the disc. We can also take cube roots of the $r_i$ by the first application of §2. The new tuple has product $(h^{1/3})^2$ and its pair-sum product is $c$, known independently to be a cube. Thus §2 applies a second time, giving $h^{1/3}$ a cube and $n\ge9$.
+
+Combining with the smooth elliptic argument for constant $h$ in `wild.md`, §1, proves the stated extension through degree eight. In particular a path of geometric discs with $v(g)=0$ cannot change from $v(R-1)>1/3$ to $v(R-1)<1/3$ on this unit locus. A crossing with nonzero adjacent slope would supply the forbidden nonconstant residue of $c$.

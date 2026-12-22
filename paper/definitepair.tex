@@ -1,0 +1,570 @@
+\section{The line group and definite pairs}\label{sec:definitepair}
+
+We isolate the part of the rational splitting problem in which two
+of the five dimensions have the same complex multiplication type.
+A finite action on these two dimensions need not be abelian. Even
+after separating two characters on the cyclotomic field, a descent
+element can exchange them. We first give coordinates in which to
+test for this exchange.
+
+\subsection{A common preliminary field}\label{definitepair:field}
+
+Start over a number field $k_0$. We may pass to finite extensions
+of degree prime to three when proving solubility, by
+\href{https://arxiv.org/pdf/2609.15930v3}{Alexeev--Schreieder,
+\emph{Two proofs of the Cassels--Swinnerton-Dyer conjecture for cubic
+surfaces}, Theorem~1.2}. A Brauer--Manin adelic point remains orthogonal to
+the full Brauer group after such passage. Indeed evaluation on
+the extended points, summed over places, is evaluation of the
+corestriction on the original points. The same observation holds
+for any finite extension.
+
+\begin{lemma}\label{definitepair:fieldlemma}
+Let $\Gamma$ be the joint image on the lines, the Tate lattice at
+three, the cyclotomic sign $\chi$ and any fixed finite Galois data.
+Let $U$ be a pro-three Sylow. One may realize $U$ as the image over
+a finite extension of degree prime to three. If $\chi$ is nontrivial,
+one may instead retain a negative normalizer $s$ of $U$ of two-power
+order. In this case the new ground field $k$ and $K=k(\mu_3)$ have
+images
+\[
+          \langle U,s\rangle,\qquad \langle U,s^2\rangle
+\]
+respectively. The normalizer of $U$ in $\ker\chi$ maps onto the
+normalizer of its image in any finite quotient of $\ker\chi$.
+\end{lemma}
+
+\begin{proof}
+Reduction of the Tate lattice modulo three, together with the finite
+data, has open normal pro-three kernel. Hence $U$ is open, of
+index prime to three, and is the full preimage of a Sylow in the
+finite quotient. In that quotient a negative translate of the Sylow
+is conjugate back to it by a positive element. Take an odd power of
+the resulting negative normalizer to remove the odd part of its
+order. It lifts to a two-power element of the same order, by lifting
+in the preimage of its cyclic group through the pro-three kernel.
+For instance the lifts of the required order in finite quotients
+exist by the Sylow theorems and one uses compactness. Taking fixed
+fields gives the assertion.
+
+For the last statement one can work in a common finite quotient.
+Any lift of a normalizing element carries the Sylow to another
+Sylow of the preimage of its image. Conjugate back inside this
+preimage, then compensate for the image of the conjugator by an
+element of the Sylow itself.
+\end{proof}
+
+In particular if $s^2$ is nontrivial it must be retained in the
+positive image. We will explicitly indicate uses of the smaller
+group $U$ alone.
+
+\subsection{A rotation model of the lines}
+
+Here $\zeta_d$ is an auxiliary primitive cube root used
+\emph{inside the root lattice}. Put $\lambda_d=\zeta_d-\zeta_d^2$,
+$\OO_d=\Z[\zeta_d]$ and $u=e_1+e_2+e_3$ in $\OO_d^3$.
+Use the positive form
+\[
+               (x,y)_d=\Tr_{\Q(\zeta_d)/\Q}
+                          \sum_{i=1}^3 x_i\ol{y_i}.
+\]
+It corresponds to the \emph{negative} of the intersection pairing
+in Section~\ref{fano:class}. In particular the norm labels for
+intersection in Section~\ref{sec:ellipticaxis} use the opposite sign.
+
+\begin{lemma}\label{definitepair:model}
+One may take
+\[
+ R=\OO_d^3+\Z\,u/\lambda_d,\qquad
+ \Lambda=\{x\in\lambda_d^{-1}\OO_d^3:\ \textstyle\sum x_i\in\OO_d\}.
+\]
+The projections away from the anticanonical class of the $27$
+lines, with one choice of overall sign, are
+\begin{equation}\label{definitepair:labels}
+   \ell_{ij}(a,b)=
+        \frac{\zeta_d^a e_i-\zeta_d^b e_j}{\lambda_d},
+ \quad (i,j)=(1,2),(2,3),(3,1),\quad a,b\in\F_3 .
+\end{equation}
+Write $h=u/\lambda_d$, $z=\lambda_d e_1$ on reduction in
+$M=R/3\Lambda$. Then
+\[
+      M=\F_3 h\oplus E\oplus Z,\qquad
+      E=\langle e_1,e_2,e_3\rangle,\qquad Z=\F_3 z.
+\]
+The form $(\, ,\,)_d$ has $(h,z)_d=1$, $(z,z)_d=0$,
+$(h,h)_d=2$ and restricts to minus dot product on $E$, orthogonal
+to $h,z$. One may replace $h$ by $h-z$ to make it isotropic.
+
+For $v\in\F_3^3$ let $r_v$ multiply coordinate $i$ by
+$\zeta_d^{v_i}$, and let $p$ cyclically permute the three coordinates
+by $(123)$. These elements lie in the Weyl group $W$. On $M$,
+\begin{equation}\label{definitepair:rotations}
+ \begin{split}
+ r_v h&=h-v-(v\cdot v)z,\qquad
+ r_v x=x-(v\cdot x)z\quad(x\in E),\qquad r_v z=z,\\
+ p h&=h,\qquad p z=z .
+ \end{split}
+\end{equation}
+For $\ell=\ell_{12}(0,0)$ the mark satisfies
+\[
+ \eta(r_v)=(-v_1,v_2,0)\pmod Z,\qquad
+ \eta(p)=-h\pmod Z.
+\]
+\end{lemma}
+
+\begin{proof}
+The displayed root lattice is integral and even. Its determinant is
+$3^3/3^2=3$, and
+\[
+       h,\ \zeta_d e_1,\ e_1,\ \zeta_d e_2,\ e_2,\ \zeta_d e_3
+\]
+have the Cartan matrix of $E_6$, with $h$ at the trivalent vertex.
+Thus they give a basis by the determinant. Pairing first with
+$\OO_d^3$ and then with $h$ gives the stated dual. Each line projects
+to a vector of norm $4/3$ in one fixed nonzero class modulo $R$.
+To have this norm in $\Lambda$ the numerators must have sum of
+ordinary Eisenstein norms two, so two are units and one is zero.
+Their residues must be opposite. This gives exactly
+\eqref{definitepair:labels} and their negatives. The $27$ displayed
+vectors are congruent modulo $R$, since in numerator coordinates
+one may add a multiple of $u$ modulo $\lambda_d$. Negating the
+marking if necessary gives the labels.
+
+For use below, an isometry of $R$ lies in $W$ if it fixes the
+generator of $\Lambda/R$. Indeed the norm-two vectors are the
+roots, so after composing with reflections such an isometry preserves
+a simple chamber. The remaining diagram group has order two. All
+reflections act trivially on the discriminant, whereas $-1$ does
+not, so a nontrivial diagram operation cannot occur. This proves
+the assertion. It applies to the rotations and to $p$, by the
+displayed labels, and also to a permutation multiplied on all
+coordinates by its sign and to negative conjugation in any single
+coordinate.
+
+The three vectors $\lambda_d e_i$ agree modulo $3\Lambda$.
+Pairing the displayed generators gives the asserted Gram entries
+and proves independence. For a unit rotation in coordinate $i$,
+\[
+ \frac{\zeta_d-1}{\lambda_d}e_i=-\zeta_d^2 e_i
+                                  \equiv -e_i-z\pmod{3\Lambda},
+ \qquad (\zeta_d-1)e_i\equiv -z\pmod{3\Lambda}.
+\]
+Taking products gives \eqref{definitepair:rotations}. The mark
+formula follows from \eqref{definitepair:labels}, using
+$(p-1)\ell=(-u+3e_2)/\lambda_d$.
+\end{proof}
+
+The action on $M$ is faithful, and $-1$ on $M$ does not occur in $W$.
+Indeed distinct roots reduce to distinct vectors. Their difference
+has positive square among $2,4,6,8$ whereas a vector of $3\Lambda$
+has square $0$ or $3$ modulo nine, by writing it as three times a
+projection away from the anticanonical class. One can therefore
+recover the action on every root, and $-1$ is excluded by the
+discriminant.
+
+\begin{proposition}\label{definitepair:sylow}
+Identify the rotation group $V$ with $\F_3^3$, and put
+\[
+ I=\langle u\rangle,\quad
+ A=\{v:\textstyle\sum v_i=0\},\quad
+ g=r_{e_1}p,\quad P=V\rtimes\langle p\rangle .
+\]
+Then $P$ is a Sylow three-subgroup of $W$. Up to changing the marking
+the image $S$ of a pro-three Sylow on the lines is one of the following
+groups or is trivial.
+\[
+\begin{array}{c|l}
+  |S| & S\\ \hline
+ 3 & \langle e_1\rangle,\ \langle e_1+e_2\rangle,\ I\\
+ 9 & \{v_3=0\},\quad {\rm Rep}=\{v_2=v_3\},\quad A,\quad
+                         C_9=\langle g\rangle\\
+ 27 & V,\quad H_3=\langle A,p\rangle,\quad B_3=\langle A,g\rangle\\
+ 81 & P .
+\end{array}
+\]
+If $X$ has points everywhere locally, it has a point in the trivial
+case and the three cases contained in $\{v_3=0\}$.
+\end{proposition}
+
+\begin{proof}
+We bound the order of any three-subgroup of the orthogonal group on
+$M$. It fixes a nonzero vector, by counting orbits. If the fixed
+space has an isotropic vector, the stabilizer of its line acts on
+the two outer lines and on a nondegenerate three-space, with kernel
+of order $3^3$. Indeed in a Witt decomposition the unipotent
+entries are determined by the middle component of the transform
+of a dual isotropic vector, as in \eqref{definitepair:rotations}.
+In dimension three a three-group similarly has order at most
+three. A fixed isotropic line gives a kernel of order three, and a
+fixed vector of nonzero norm leaves a binary orthogonal group of
+order prime to three. If all fixed vectors in $M$ have anisotropic
+span, remove one nondegenerate line at a time until reaching an
+isotropic fixed vector or dimension at most two. In dimension four
+the isotropic-line bound is $3^2$ by the same argument. This proves
+the bound $81$, attained by $P$.
+
+For a subgroup of $V$, independent negative conjugations and signed
+permutations classify lines and planes by the support of a generating
+vector or of a defining linear form. For any other subgroup of $P$,
+its intersection with $V$ is $p$-stable and hence is $0,I,A$ or
+$V$, since $p$ has just one Jordan block. A lift $r_v p$ is carried
+to $p$ or $g$ by rotation conjugation and simultaneous inversion,
+since $(p-1)V=A$. In the second case the intersection must contain
+$I$ since $g^3=r_u$. Finally $p$ is conjugate to a rotation of
+support two, and $\langle I,p\rangle$ to $A$. In fact the matrix
+$(\zeta_d^{ij})_{0\le i,j\le2}/\lambda_d$ is unitary and preserves
+$R$, sending the coordinate vectors into $R$ and $h$ to $-e_1$.
+Choose its overall sign to act trivially on the discriminant. It
+diagonalizes $p$ while commuting with $I$. This proves exhaustion.
+
+It suffices for the last assertion to treat $\{v_3=0\}$ over the
+Sylow field. Take the three $(3,1)$ lines with fixed phase on
+coordinate three and the three $(2,3)$ lines with a different fixed
+phase there. Each pair has positive trace product $1/3$, so the
+corresponding lines are skew. They form a stable six. Their
+contraction descends to a form of the plane, since the contraction
+over the algebraic closure is unique up to automorphism of the
+plane. The form has local points and splits by Brauer--Hasse--Noether.
+Take a rational point outside the image of the six and descend
+solubility through the prime-to-three extension.
+\end{proof}
+
+\subsection{Two equal tangent characters}
+
+Let $J=J_1$ have a deck-stable abelian subvariety of dimension two
+defined over $k_0$, on both of whose holomorphic differentials
+$\sigma$ has the same eigenvalue. Write
+\[
+ T=\chi T_3(J),\qquad F=\Q_3(\zeta),\qquad \OO=\Z_3[\zeta].
+\]
+Let $C$ be the rational Tate space of this surface inside $T[1/3]$,
+with the common sign included. Write $W_3$ for its orthogonal
+complement under the Hermitian form $\mathcal H$ of
+Section~\ref{sec:finalpacket}. The restrictions are nondegenerate
+by the polarization. In particular $T[1/3]=W_3\perp C$. Put
+\[
+                    L=T\cap C,\qquad D=L/\lambda L\subset M .
+\]
+Here we use Lemma~\ref{fano:residual}, identifying $T/\lambda T$
+with $M$ via $\lambda$ on the three-torsion, which cancels the
+sign. The displayed inclusion holds by saturation.
+
+\begin{lemma}\label{definitepair:characters}
+On $C$ the positive action, meaning the action over $k_0(\mu_3)$,
+is a common scalar character times a finite action defined over
+$\Z[\zeta]$. Include the finite action in
+Lemma~\ref{definitepair:fieldlemma}. On $U$ the action is either
+scalar or has two distinct orthogonal character axes $C_1,C_2$.
+In the second case write $\psi:U\to\F_3$ for the logarithm to base
+$\zeta$ of their quotient character. A negative normalizer $s$
+preserves both axes if $\psi\circ\operatorname{Ad}(s)=-\psi$ and
+exchanges them if $\psi\circ\operatorname{Ad}(s)=\psi$. These are
+the only possibilities.
+\end{lemma}
+
+\begin{proof}
+Choose $E_0$ of $j$-invariant zero with the prescribed deck type.
+Over the algebraic closure the abelian surface is isomorphic to
+$E_0^2$ with this deck action. Indeed its complex period lattice
+is free of rank two over the Eisenstein integers since these form
+a principal ideal domain. A basis is complex-linearly independent,
+as otherwise its real span has dimension at most two. This gives
+the required isomorphism of complex tori, hence of abelian varieties.
+The homomorphisms descend to the algebraic closure of the number
+field by rigidity of homomorphisms of abelian varieties. On the
+integral module of deck-compatible maps from $E_0$ the action is
+therefore finite, linear on the positive group and semilinear on
+the negative coset. Evaluation tensors this module with the elliptic
+Tate line.
+
+A finite three-group has complex irreducible degrees powers of
+three. Thus its two-dimensional representation splits into
+characters. The eigenvalues lie in $\mu_3$, since a primitive
+ninth root has degree three over $\Q(\zeta)$ and higher three-power
+roots have still larger degree. The axes in the distinct case
+are consequently defined over $\Q(\zeta)$ for the finite action,
+and over $F$ on the rational Tate space. They are orthogonal
+since the finite action preserves the Hermitian form after
+removing the common elliptic character. Conjugating by $s$
+inverts the scalar roots of unity, giving the assertion about
+$\psi$.
+\end{proof}
+
+\begin{lemma}\label{definitepair:glue}
+If $U$ is scalar on $C$, it acts trivially on $D$. For distinct
+characters write $L_i=\OO w_i=T\cap C_i$. Then either
+$L=L_1+L_2$ and $U$ acts trivially on $D$, or, after a unit
+rescaling of $w_2$,
+\[
+          L=\OO w_1+\OO\frac{w_1-w_2}{\lambda}.
+\]
+In the latter case the action on $D$ is upper unipotent with
+upper entry a nonzero multiple of $\psi$. In particular $\psi$
+then factors through $S$.
+\end{lemma}
+
+\begin{proof}
+A scalar pro-three subgroup acts trivially on reduction.
+For distinct characters the two spectral projectors of an
+element separating them have denominators dividing $\lambda$,
+since the eigenvalues differ by $\lambda$ times a unit. Thus
+\[
+      L_1+L_2\subset L\subset\lambda^{-1}(L_1+L_2).
+\]
+By primitivity of each $w_i$, the first quotient has dimension
+at most one and any extra generator has nonzero components on
+both sides modulo $\lambda$. This gives the displayed basis.
+Its upper entry on reduction is the difference of the two
+eigenvalues divided by $\lambda$, reduced modulo $\lambda$.
+The common scalar reduces to one. The last assertion follows
+from the injection into $M$.
+\end{proof}
+
+\begin{proposition}\label{definitepair:separate}
+Suppose $\chi\ne1$ and the two $U$-characters are distinct.
+If the finite positive projective image on $C$ is noncyclic, one
+can choose a negative normalizer $s$ preserving both axes. For
+cyclic projective image the axes are preserved by the whole
+positive group, and the negative coset either preserves them
+or exchanges them.
+
+In every case with a preserving lift, the odd-dimensional
+Corollary~\ref{properprecision:oddcase} applies provided the
+positive rational algebra on $W_3$ over the chosen field is
+$\End_F(W_3)$ and the arithmetic hypotheses of that corollary
+hold there.
+\end{proposition}
+
+\begin{proof}
+Let $G$ be the original positive projective image. Its
+three-Sylow has order three by Lemma~\ref{definitepair:characters}.
+If its normalizer contains an element inverting that subgroup,
+lift it to the positive normalizer of $U$ by
+Lemma~\ref{definitepair:fieldlemma}. This element exchanges the
+two eigenspaces. Thus if the negative lift exchanges them we can
+compose with this positive element and again pass to a two-power
+lift, preserving the action on the pair.
+
+Here is the small finite-group calculation for the remaining
+case. Regard $G$ as a finite subgroup of $\mathrm{PGL}_2(\C)$.
+The stabilizers of points are cyclic by the faithful action on
+the tangent at a fixed point. Every nonidentity element fixes
+exactly two points. If $m_i>1$ are the stabilizer orders at
+representatives of the exceptional orbits, counting pairs of
+elements and fixed points gives
+\[
+                 \sum_i(1-1/m_i)=2-2/|G|.
+\]
+With two orbits both orders are $|G|$ and the group is cyclic.
+Otherwise there are three orbits, with orders
+$(2,2,n)$ or $(2,3,n)$ for $n=3,4,5$ in the second family.
+If just one orbit has stabilizer order divisible by three, the
+two fixed points of a generator of the three-Sylow are in that
+orbit. An element carrying one to the other normalizes the
+three-Sylow by uniqueness in the cyclic stabilizer of the second
+point. It exchanges the points and acts by inversion. This leaves
+$(2,3,3)$, where $|G|=12$ and the faithful action on an orbit of
+four points identifies the group with $A_4$.
+
+For $A_4$ use the original positive action on $L$, before the field
+restriction. Two different projective involutions have anticommuting
+linear lifts. Indeed they commute projectively, and after the first
+is diagonalized the second must exchange its two eigenlines,
+since there is only one diagonal projective involution. Their
+reductions still anticommute. The positive action on $D$ is
+therefore absolutely irreducible, and the three projective
+involutions remain distinct on reduction. An element of $U$
+cycling them acts nontrivially on $D$.
+
+Take the minimum $\lambda$-valuation $m$ of all pairings on $L$.
+The form $\lambda^{-m}\mathcal H\bmod\lambda$ is nonzero,
+hence nonsingular on $D$ by irreducibility. Its multiplier for
+the positive action is one modulo $\lambda$. If $m$ were even
+this would be a symmetric form, impossible since a binary
+orthogonal group over $\F_3$ has order prime to three. Thus
+$m$ is odd and the form is alternating. Now a negative element
+acts on this form with multiplier $-1$, since the original
+semilinear multiplier is congruent to one and
+$\ol\lambda=-\lambda$. Hence it has determinant $-1$ on $D$.
+The normalizer of a nontrivial upper unipotent subgroup in
+$\mathrm{GL}_2(\F_3)$ is triangular, and its conjugation
+multiplier on the upper entry is the ratio of diagonal entries,
+equal to their product. Thus $\psi\circ\operatorname{Ad}(s)=-\psi$
+by Lemma~\ref{definitepair:glue}. This settles $A_4$ too.
+For cyclic $G$ the positive group preserves the two axes by
+centralizing a nontrivial projective element of order three.
+
+For the last assertion use the field $k$ of
+Lemma~\ref{definitepair:fieldlemma}. The three factors
+$W_3,C_1,C_2$ are stable under the whole semilinear action. Their
+positive algebras are jointly the full product, since they are
+distinct simple modules with the stated full individual actions.
+Equivalently the kernels of these actions in the image algebra
+are distinct maximal two-sided ideals, so one can apply the
+Chinese remainder theorem.
+
+Each axis has a unique self-dual lattice, since the norm of a
+generator has even $\lambda$-valuation. It is stable since the
+action has unit multipliers. On each axis $s$ acts by conjugation
+times a unit, so $s^2$ acts by a norm congruent to one modulo
+three and of two-power order. It therefore acts trivially there.
+For $L'=T\cap W_3$ its discriminant group $(L')^\#/L'$ is
+equivariantly identified with $L^\#/L$ via projection of
+$T/(L+L')$, by self-duality of $T$. In particular $s^2$ acts
+trivially on this group too. Enlarge $L'$ to a stable self-dual
+lattice by the argument of Lemma~\ref{properprecision:choices}.
+At every stage the new discriminant group is a subquotient
+of the preceding one. On its nonzero $\lambda$-torsion take
+$U$-invariants, which are nonzero, and an $s$-stable line in
+these, possible since $s^2$ acts trivially. A lift pairs
+integrally with the lattice and has norm in
+$\lambda^{-1}\OO\cap\Q_3=\Z_3$. Adjoining it reduces the
+discriminant length by two. This supplies the claimed lattices.
+Here the Tate algebras do not change under a scalar cubic twist,
+since its action on each element differs by multiplication by a
+common scalar. This proves the applicability assertion.
+\end{proof}
+
+\subsection{Residual possibilities}
+
+\begin{proposition}\label{definitepair:table}
+In the eight cases of Proposition~\ref{definitepair:sylow}
+left after the six-line argument, the following table gives the
+fixed space and the possible shape of $D$ when it is not fixed
+pointwise. In the first row the perpendicular is taken in $E$,
+and in rows involving $v$ it is understood that
+$v\in E\setminus M^S$.
+\[
+\begin{array}{c|c|l}
+ S&M^S&D\text{ with nontrivial action}\\ \hline
+ I & Z+u^\perp &\langle y,(r_u-1)y\rangle,\quad (r_u-1)y\ne0\\
+ {\rm Rep} & Z+\langle e_2-e_3\rangle & Z+\langle v\rangle\\
+ A & Z+\langle u\rangle & Z+\langle v\rangle\\
+ H_3 & Z+\langle u\rangle &\text{none}\\
+ V & Z & Z+\langle v\rangle\\
+ C_9,\ B_3,\ P & Z & Z+\langle u\rangle
+\end{array}
+\]
+
+Suppose $S=C_9$ or $B_3$. Every negative two-power normalizer
+acting nontrivially on the lines separates the two axes.
+For $P$, write its action on $Z$ as $\alpha$ and its induced
+action on $Z^\perp/Z$ as $\epsilon\tau$, where $\epsilon=\pm1$
+and $\tau$ is a permutation. Then it separates the axes if and
+only if $\alpha\epsilon=-1$.
+\end{proposition}
+
+\begin{proof}
+The fixed column follows from \eqref{definitepair:rotations}.
+For $C_9$ the fixed equation for $g$ first forces the
+$h$-component to vanish since $e_1$ is outside $(p-1)E$. The
+remaining $E$-component is a multiple of $u$ orthogonal to
+$e_1$, hence zero.
+
+In row $I$ we have $(r_u-1)^2=0$. In the other rows $D$ cannot
+contain a vector with nonzero $h$-component. Indeed two independent
+rotations would give two independent differences, whereas the
+differences on $D$ span at most one dimension by
+Lemma~\ref{definitepair:glue}. In row $C_9$ the difference under
+$g$ would have nonzero coordinate sum in $E$, so it could not be
+in $M^{C_9}=Z$ as required. Thus $D\subset E+Z$ in these rows.
+Any nonzero rotation difference then gives $Z$. For $H_3$ the
+fixed space of the rotations is already fixed by $p$. If
+$Z\subset D$ and an element projecting to $p$ acts, the line
+$D/Z$ is fixed by $p$ in $E$, hence is spanned by $u$. This
+proves the table.
+
+In the last row of the table $U$ cannot act scalarly and
+$L\ne L_1+L_2$. The upper character of the action on $D$ is a
+nonzero multiple of the sum of the rotation coordinates. Let
+$s$ be as in the statement. It preserves $Z$ since $Z=M^S$.
+On $Z^\perp/Z$ the action is a signed permutation. Indeed the
+vectors of dot square one have exactly one nonzero entry. It
+normalizes $\langle p\rangle$ on this quotient, so the signs
+are all the same. Writing the action as $\epsilon\tau$, the
+conjugation multiplier on the upper entry of $D$ is
+$\alpha/\epsilon=\alpha\epsilon$. This proves the criterion
+for $P$ by Lemma~\ref{definitepair:characters}.
+
+On $B_3$ and $C_9$ the sum of the rotation coordinates equals
+the exponent of $p$ in the quotient action. If the upper entry
+is preserved then $\tau$ centralizes $p$, so $\tau=1$ since its
+order is a power of two. Also $\alpha=\epsilon$. Thus the
+action on the associated graded of $Z\subset Z^\perp\subset M$
+is a scalar. A two-power element with this property is itself
+scalar, since its quotient by that scalar is unipotent.
+The negative scalar is excluded by faithfulness on the roots
+and the discriminant. This leaves trivial action on the lines,
+as asserted.
+\end{proof}
+
+\begin{corollary}\label{definitepair:fixed}
+Suppose $X$ has points everywhere locally. If $D$ is fixed
+pointwise by $U$ and its restricted form is nonzero, then
+$X(k_0)\ne\varnothing$. In particular the case of equal
+$U$-characters is impossible for $V,C_9,B_3,P$ and gives a
+point for $\mathrm{Rep}$. In the remaining rows the only
+pointwise fixed $D$ still to consider is
+$Z+\langle u\rangle$.
+\end{corollary}
+
+\begin{proof}
+Pass to the field with image $U$. If the two characters are
+equal, any primitive lift in $L$ of a vector of nonzero norm
+generates a stable rank-one Tate lattice. If they are different,
+Lemma~\ref{definitepair:glue} forces the split lattice, with
+the two reductions orthogonal. Some axis must then have
+nonzero norm. Either way the lift hypothesis of
+Proposition~\ref{axis:point} holds directly by reducing the
+stable rank-one lattice modulo $\lambda^2$, so that proposition
+applies. The assertions about the rows follow from the fixed
+column. In row $I$ the fixed space has a radical of dimension
+two and a nondegenerate one-dimensional quotient.
+\end{proof}
+
+In particular for $I$ the remaining fixed plane pairs trivially
+with the mark by \eqref{definitepair:rotations} and the formula
+for $\eta(r_v)$. In this fixed-plane case both residual axes
+have actual elliptic realizations over the field with image $U$.
+Indeed in the description by $E_0^2$ the two characters of the
+finite action are defined over $\Q(\zeta)$. An eigenvector can
+be cleared of prime-to-three denominators in the integral Hom
+module, primitive at $\lambda$. In the scalar case take any
+two generators of the lattice. The resulting elliptic images
+are stable under $U$ and have independent first kernels by
+the split lattice description. Hence the quotient argument of
+the result~\ref{axis:quotient} applies in this case.
+
+\begin{remark}\label{definitepair:depth}
+Here is a further constraint when a negative element exchanges
+the two axes. Write
+$\mathcal H(w_i,w_i)=3^d c_i$ with $c_i\in\Z_3^\times$.
+One can use the same $d$ and $c_1\equiv c_2\bmod3$, since
+the axes are exchanged and the norm of a unit reduces to one.
+In the nonsplit basis of Lemma~\ref{definitepair:glue} the
+entry valuations for the Hermitian matrix, with respect to
+$\lambda$, are
+\[
+               \begin{pmatrix}2d&2d-1\\2d-1&2d-2\end{pmatrix},
+\]
+since the last diagonal entry is $3^{d-1}(c_1+c_2)$.
+The elementary divisor lengths are therefore $2d-2,2d$.
+Thus if $D$ is totally isotropic a nonsplit exchange requires
+$d\ge2$. For the split lattice both lengths are $2d$.
+\end{remark}
+
+These arguments give no general stopping theorem for exchanged
+characters or a repeated character with $S=A,H_3$. In particular
+the repeated case of $H_3$ cannot be treated by counting the
+same elliptic Kummer direction twice. On the field with image
+$U$ the two elliptic projections on first kernels are, up to
+a change of basis, pairing with $z,u$. Their values on the mark
+are independent characters. On $A$ the first is zero and the
+second is a nonzero multiple of $v_1-v_2$, whereas on $p$ the
+first is nonzero. At a good split place away from three at which
+the scalar twist has valuation one, the two characters are
+unramified. The elliptic first-kernel torsion Kummer line,
+in contrast, is ramified there, since scalar inertia fixes
+only the first kernel in the three-primary torsion. Thus in
+this case a single Kummer direction modulo torsion would
+not suffice for the projected mark.

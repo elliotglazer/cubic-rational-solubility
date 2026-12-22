@@ -1,0 +1,494 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\F}{\mathbf F}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Norm}{\operatorname{N}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\allowdisplaybreaks
+\emergencystretch=2em
+\begin{document}
+\begin{center}
+{\Large\bfseries Simultaneous parity at a density-one set of primes\\[2pt]
+for the additive Hesse criterion}\\[5pt]
+22 December 2026
+\end{center}
+\begin{abstract}
+For the elliptic curves and cubic fields in the Hesse
+rank criterion, one can test the parity of the
+Tate--Shafarevich corank at any prime in a common set
+of natural density one. We give a level-raising argument
+for the genus-two factor using its cubic trace description.
+The remaining rank hypothesis is still open. Its failure
+on a surface without points would require the same two
+rational curves, taken together, to have many parity
+exceptions simultaneous at all the indicated primes.
+\end{abstract}
+
+\section{A parity lemma for pure cubic fields}
+
+Put \(R_p(C/L)=\rk C(L)+q_p(C/L)\), with \(q_p\) the
+\(\Z_p\)-corank of \(\Sha(C/L)[p^\infty]\).
+For an elliptic curve \(C\) write \(w(C/L)\) for its
+global root number. All sets of primes in this note are
+sets of rational primes. The symbol \(p\) always denotes
+the Selmer prime in the following lemma.
+
+\begin{lemma}\label{cubic}
+Let \(C/\Q\) be a non-CM elliptic curve and fix a positive
+integer \(d_0\). Let \(B\) be totally real of odd degree
+at most \(d_0\), with solvable normal closure, and
+\(M=B(\sqrt[3]{x})\) for a noncube \(x\in B^\times\).
+For every sufficiently large good ordinary prime \(p\)
+of \(C\) one has
+\begin{equation}\label{sign}
+ (-1)^{R_p(C/M)-R_p(C/B)}= w(C/M)/w(C/B).
+\end{equation}
+The finite exclusion from the good ordinary primes
+depends only on \(C,d_0\).
+\end{lemma}
+
+The odd degree in this argument controls the number
+of times a single rational level-raising prime changes
+the sign. It is important here that \(M\) itself need
+not be totally real.
+
+\subsection{Choice of primes and forms}
+
+Write \(N\) for the conductor of \(C\). Take a good
+ordinary prime \(p>3\) such that \(C[p]\) is absolutely
+irreducible and such that
+\begin{equation}\label{old}
+ C(L)[p]=0\qquad
+ (v\mid N,\ L/\Q_v\text{ of degree at most }3d_0).
+\end{equation}
+This excludes only finitely many good ordinary primes.
+Indeed Serre's open image theorem gives absolute
+irreducibility for large \(p\). At each fixed \(v\)
+there are finitely many such local extensions up to
+isomorphism and \(C(L)\) has finite torsion by the
+formal group.
+
+By modularity take the weight-two newform \(f\) of \(C\)
+on \(\Gamma_0(N)\). Use Chebotarev to choose a prime
+\(q\nmid 6pN\) unramified in all fields in question,
+avoiding the support of \(x\), with Frobenius conjugate
+to complex conjugation on the compositum of
+\[
+ B^{\rm nor},\qquad \Q(\zeta_3),\qquad \Q(C[p]).
+\]
+Thus \(q\) splits completely in \(B\), is inert in
+\(\Q(\zeta_3)\), and
+\(a_q(f)\equiv0\equiv q+1\pmod p\).
+Ribet's Theorem 1 in [Ri] gives a weight-two form
+of trivial character at level \(Nq\), new at \(q\)
+and congruent to \(f\). More precisely the construction
+in [Ri, \S3, Lemma 1] preserves \(T_m\) for \(q\nmid m\),
+including \(T_p\). Lift the resulting maximal ideal
+in the \(q\)-new Hecke algebra to characteristic zero
+and take the underlying normalized newform \(f'\).
+This lift exists since the algebra is finite and
+torsion-free over \(\Z\). The level of \(f'\) divides
+\(Nq\) and contains \(q\) exactly once. Its coefficient
+field \(L\) is totally real, and for the chosen prime
+\(\lambda\mid p\) of \(L\),
+\[
+        a_p(f')\equiv a_p(f)\not\equiv0\pmod\lambda .
+\]
+In particular both forms are ordinary. The local
+representation of \(f'\) at \(q\) is Steinberg twisted
+by an unramified character of order dividing two.
+
+For \(g=f,f'\), use the two-dimensional Tate realization
+\(V_g\) with cyclotomic determinant, extending coefficients
+to \(L_\lambda\). Thus \(V_f=V_p(C)\otimes L_\lambda\).
+Write \(s_g(P)=\dim H^1_f(P,V_g)\) for its Bloch--Kato
+Selmer dimension over the coefficient field. The subscript
+on \(H^1_f\) means the finite local conditions.
+Let \(w_g(P)\) be its global sign over \(P\), for
+one coefficient embedding, as in [Lo, \S4.9].
+Then \(s_f(P)=R_p(C/P)\) and \(w_f(P)=w(C/P)\).
+
+\subsection{The odd sign}
+
+We explain why either form satisfies
+\begin{equation}\label{odd}
+ w_g(M)/w_g(B)=-1
+       \quad\Longrightarrow\quad
+ s_g(M)-s_g(B)\equiv1\pmod2 .
+\end{equation}
+Both forms give cuspidal Hilbert modular forms \(g_B\)
+of parallel weight two and trivial character over \(B\),
+with Tate realization \(V_g|_{G_B}\). Indeed apply
+[BC, Lemma 2.2.2] first up to the totally real solvable
+normal closure and then down to \(B\). The representations
+are polarized by their determinants and remain absolutely
+irreducible on every subgroup of finite index. For \(f\)
+this follows from the open image theorem. For \(f'\)
+there is a nontrivial unipotent inertia subgroup at
+\(q\), still nontrivial on every open subgroup. On
+restriction of the irreducible representation to an open
+normal subgroup the representation is semisimple by
+Clifford theory. Reducibility would therefore give a
+sum of two characters there, contrary to this unipotent
+action. Passing to the normal core gives the general
+case. This argument also excludes complex multiplication
+over \(B\). The determinant and weights identify the
+character and weight of the descended form. At \(p\)
+the unramified Satake parameters are raised to the
+residue degrees, so ordinarity persists. Here one can
+also identify the local parameters at \(p\) using an
+auxiliary Tate prime via local-global compatibility
+for Hilbert forms, as recalled in [LR, \S0.4].
+
+Set \(H=B(\zeta_3)\). The splitting field \(MH/B\)
+has group \(S_3\). A faithful character \(\chi\) of
+\(\Gal(MH/H)\) is inverted by the nontrivial automorphism
+of \(H/B\). Its associated finite idele character is
+trivial on the ideles of \(B\), since there it has
+order dividing both two and three. Enlarge coefficients
+to contain the values of \(\chi\). The permutation
+representation on the three embeddings of \(M\) over
+\(B\) is \(1\oplus\operatorname{Ind}_{H}^{B}\chi\).
+Consequently
+\[
+ s_g(M)-s_g(B)=\dim H^1_f(H,V_g\otimes\chi),\qquad
+ w_g(M)/w_g(B)=\varepsilon(\pi(g_B)\times\chi,1/2).
+\]
+The first assertion is Shapiro with the finite local
+conditions, or follows by taking the two conjugate
+eigenspaces over \(MH\) as in [Gr, \S0.2].
+The second uses induction of global epsilon factors
+and local-global compatibility, including the
+archimedean factors. Equivalently use the compatible
+system in [LR, \S\S0.4--0.5] and the displayed
+permutation identity. The auxiliary Tate prime for a
+local calculation can always be chosen different
+from the residue characteristic.
+The sign on the right is the parity sign for the
+analytic order in [Gr, \S0.3]. Since \(H/B\) is CM
+and \(g_B\) is ordinary and non-CM, [Gr, Theorem 0.4(1)]
+proves \eqref{odd}.
+
+\subsection{Comparison and reversal of the sign}
+
+We use [Lo, Theorems 2.17 and 4.12]. For clarity,
+the setup is the one used in the proof of [Lo,
+Theorem 5.10] after its level-raising step, now with
+\(C\) as the starting elliptic curve. Over \(\Q\)
+take \(C\otimes_{\mathbb Z}\mathcal O_L\) and the modular
+abelian variety of \(f'\) with full \(\mathcal O_L\)
+action up to isogeny. Both have dimension
+\([L:\Q]\), real multiplication, and good reduction
+at \(p\). At \(\lambda\) the Tate lattices have
+isomorphic absolutely irreducible reductions by
+the Hecke congruence and Chebotarev. The
+\(\mathcal O_L\)-linear polarizations may be taken
+perfect at \(\lambda\) and their reduced pairings
+matched, as in that proof. Explicitly, the alternating
+forms in rank two differ locally by scalars. One can
+make each form unimodular, then adjust by a unit to
+match the two residual forms. The required scalars
+can be realized by totally positive elements of \(L\)
+by weak approximation, clearing any remaining
+denominators away from \(\lambda\) by factors
+congruent to one there. This uses the local trivialization
+of the inverse different as in [Lo, \S4.8].
+The ramification index at \(p\) of the ground field
+\(\Q\) is \(1<p-1\).
+Thus [Lo, Theorem 4.12], with trivial twisting
+character, gives
+\begin{equation}\label{compare}
+         \frac{(-1)^{s_f(P)}}{w_f(P)}
+       = \frac{(-1)^{s_{f'}(P)}}{w_{f'}(P)}
+                 \qquad (P=B,M).
+\end{equation}
+That theorem permits arbitrary finite extensions of
+the ground field. It does not require small ramification
+at \(p\) in \(P\).
+
+At every place \(u\) of either \(P\) above \(N\),
+the common residual local \(H^1\) is zero by
+\eqref{old}, local duality and the local Euler
+characteristic away from \(p\). Thus the two local
+conditions have relative dimension zero, and
+[Lo, Theorem 2.17] makes the local signs equal.
+At good places of both forms the signs are one,
+and at archimedean places they are equal by the
+weights.
+
+At each of the \([B:\Q]\) places above \(q\)
+the cubic algebra of \(M\) is the product of
+\(\Q_q\) and its unramified quadratic extension.
+Indeed every unit of \(\Q_q\) is a cube since
+\(q\equiv2\bmod3\), and the other two roots are
+obtained by adjoining \(\zeta_3\). For \(f'\)
+the first component cancels the factor over \(B\).
+On the quadratic component the unramified quadratic
+twist disappears, leaving Steinberg with sign
+\(-1\). This also follows from the epsilon factor
+of a two-dimensional special representation, whose
+sign is minus the value of its unramified unitary
+twist on a uniformizer. For \(f\) all these places
+have good reduction. Hence
+\[
+ \frac{w_{f'}(M)}{w_{f'}(B)}
+       =(-1)^{[B:\mathbb Q]}\frac{w_f(M)}{w_f(B)}
+       =-\frac{w_f(M)}{w_f(B)} .
+\]
+One of the two ratios has odd sign. Apply
+\eqref{odd} there and divide the two instances of
+\eqref{compare}. This proves Lemma~\ref{cubic}.
+\hfill\(\square\)
+
+\section{Application to the two rational curves}
+
+Use the following four notes and the source references
+of the first of them.
+\begin{itemize}
+\item B, \emph{Fixed degrees for the two-curve parity
+criterion} (\texttt{bounded.tex}).
+\item P, \emph{Counting the rank-parity exceptions required
+by a Hesse surface without rational points}
+(\texttt{exceptions.tex}).
+\item S, \emph{The simple factors over the rationals in the
+additive Hesse rank criterion} (\texttt{simple.tex}).
+\item T, \emph{A single totally real cubic extension for
+the additive Hesse rank criterion} (\texttt{real.tex}).
+\end{itemize}
+Let \(X/\Q\) satisfy B's smoothness, local solubility
+and rational additive Hesse hypotheses. We use the
+totally real choice \(K\) in B, \([K:\Q]=625\), and
+its totally imaginary quadratic extension \(k/K\).
+For B's parameter \(a\) and fixed preliminary choice
+\(b\in\Q^\times\), set
+\[
+\begin{split}
+ E(u)&\colon Y(Y+u)=X_0^3,\qquad C_b=E(1/b),\\
+ C_a&\colon v^2=u^3+(c-3u)^2,\qquad
+ c=\frac{4(1-a/3)^3}{(1+a/3)^3-(1-a/3)^3}.
+\end{split}
+\]
+Here subscripts \(a,b\) label the two types of curve.
+The non-CM assertion for \(C_a\) is proved in S, \S1.
+Use \(d_0=1875\) in Lemma~\ref{cubic}. Define the set
+\(\mathcal P\) to consist of three and the good ordinary primes
+\(p>3\) of \(C_a\) satisfying the irreducibility and
+local conditions in the proof of that lemma.
+
+This set has natural density one. For a good
+\(p>3\), supersingularity implies \(a_p(C_a)=0\) by
+the Hasse bound. For arbitrarily large auxiliary
+primes \(l\) the mod-\(l\) image is all of
+\(\mathrm{GL}_2(\mathbb F_l)\) by the open image
+theorem. The proportion with trace zero in that group
+is \(O(1/l)\), so Chebotarev gives density zero for
+the excluded supersingular primes. Also, every
+sufficiently large \(p\equiv1\bmod3\) lies in
+\(\mathcal P\), since rational three-torsion gives
+\(a_p(C_a)\equiv p+1\bmod3\).
+
+For either curve \(C=C_a,C_b\), call a field \(L\)
+an exception if
+\begin{equation}\label{all}
+        q_p(C/L)\text{ is odd for all }p\in\mathcal P .
+\end{equation}
+For \(C_b\) strengthen this definition to require every
+prime. Count fields up to \(\Q\)-isomorphism.
+
+\begin{theorem}\label{count}
+If \(X(\Q)=\varnothing\), take the two fixed curves
+above from B. Let \(N(\mathcal B,Z)\) be the sum of
+their numbers of exceptions of absolute discriminant
+at most \(Z\) in class \(\mathcal B\) of B.
+For every sufficiently large \(Z\) one has
+\[
+\begin{array}{c|r|c|l}
+\mathcal B &[L:\Q]&r_1(L)&N(\mathcal B,Z)\\ \hline
+\mathrm I&3750&0&\gg Z^{1/3}/(\log Z)^2\\
+\mathrm{III}&5625&1875\text{ or }5625&
+                              \gg Z^{1/9}/(\log Z)^2
+\end{array}
+\]
+Both classes require disjointness from the line and sign
+field of \(X\) and a normal closure of derived length at
+most five and exponent dividing \(180\).
+\end{theorem}
+
+\begin{proof}
+It suffices to check the parity independence of
+\(q_p\) on the fields occurring in P's proof for
+these classes, first for \(p\in\mathcal P\) and
+for \(C_b\) at every prime. Indeed P obtains the
+stated counts for odd \(q_3\). We check each field
+before invoking either estimate.
+
+For one terminal scalar \(T\) set \(D=2a(a^2+27)\).
+Use the three rows of P,
+\[
+ (C,z)=(C_a,T/D),\qquad (C_b,bT/D),\qquad (C_b,bT),
+\]
+with the last row only when required in B. Write
+\(\sigma\) for the nonidentity element of
+\(\Gal(k/K)\) and put
+\[
+ x=z\,\sigma z,\quad M_z=k(\sqrt[3]z),\qquad
+ P_3^+=K(\sqrt[3]x),\quad
+ P_3^-=R=K(t+t^{-1}),\quad t^3=z/\sigma z,\qquad
+ P_9=P_3^+ R .
+\]
+Here \(t^3=T/\sigma T\) in every row. These are the
+fields of T, \S\S2 and 4, with \(z\) as radical.
+The same independence of the two conjugate classes
+follows from the fresh primes, which avoid \(b,D\).
+In particular \(x\) is a noncube over both \(K\)
+and \(R\). The field \(R\) is totally real of
+degree \(1875\).
+
+For either curve the parity of \(R_p\) is independent
+of \(p\) over \(K\) and \(R\) by [Pa, Theorem A],
+since both are totally real of odd degree. The same
+holds over \(k\) by taking the sum over \(K\) for the
+curve and its quadratic twist by \(k/K\).
+For \(C_a\), apply Lemma~\ref{cubic} to the increases
+over \(K\) and \(R\) upon adjoining \(\sqrt[3]x\).
+The signs in that lemma agree with the corresponding
+three-primary parities by [DD, Theorem 1.8], since
+\(C_a\) has a rational three-isogeny. Thus the
+parities of \(R_p\) on \(P_3^+,P_9\) are independent
+of the prime in \(\mathcal P\).
+For \(C_b\), the cubic trace factors over either
+\(B=K,R\) are
+\[
+ \Res_{B(\sqrt[3]x)/B} E(1/b)
+      \sim_B E(1/b)\times E(x/b)\times E(1/(bx)).
+\]
+This is the cube-scaling isogeny used in T, \S3.
+Apply [Pa, Theorem A] to each factor over \(B\).
+This proves the corresponding assertion for \(C_b\)
+at every prime.
+
+Subtracting the ranks gives the same assertions
+for \(q_p\). The identity in T, \S4,
+\[
+ q_p(C/M_z)-q_p(C/k)=
+ q_p(C/P_9)-q_p(C/P_3^+)-q_p(C/R)+q_p(C/K)
+\]
+gives parity independence on \(M_z\) as well.
+Finally the cyclic degree-three extensions used
+in P preserve parity at every \(p\). Indeed by
+[DD, Theorem 6.5] the rationalized dual of the
+\(p^\infty\)-Selmer group is self-dual. After
+extending coefficients the two nontrivial characters
+of the cyclic group occur with equal multiplicities,
+so the increase is even by restriction and
+corestriction. The same holds for rational points
+tensored with \(\Q_p\), hence for \(q_p\). This
+also covers the two successive cyclic changes over
+\(K\) in P. All of P's counted parity failures in
+these classes therefore satisfy \eqref{all}, with
+the claimed strengthening for \(C_b\).
+\end{proof}
+
+\begin{corollary}
+For a rational point on \(X\), it suffices in either
+one of the two classes in Theorem~\ref{count} to know
+that, over each field of the class, each of the
+two curves has even \(p\)-primary Tate--Shafarevich
+corank at some prime in its indicated set. The prime
+may depend on both the field and the curve.
+Finiteness of the primary part at that prime suffices.
+\end{corollary}
+
+\section{A version without the auxiliary curve parameter}
+
+There is also a finiteness criterion using
+\(C_a\) and the single fixed curve \(E(1)\) in place
+of \(C_b\). It asks for the absence of a positive
+corank, irrespective of parity. For clarity we give
+its quantitative form.
+
+\begin{corollary}
+Suppose \(X(\Q)=\varnothing\). The same lower bounds
+as in Theorem~\ref{count} hold on replacing \(C_b\)
+by \(E(1)\) and replacing odd corank by positive
+corank in the definition of exception for both curves.
+For \(E(1)\) positivity still holds at all primes.
+\end{corollary}
+
+\begin{proof}
+For each terminal choice in P, failure of the rank
+criterion in T forces a lower bound in its table
+to be exact. In an elliptic row, write \(U=T/D\)
+or \(T\) as appropriate. Then \(q_p(E(U)/k)\)
+is positive at every prime by T. The cube-scaling
+isogeny over \(k\) with \(b=1\) gives
+\[
+ q_p(E(1)/k(\sqrt[3]U))-q_p(E(1)/k)
+   =q_p(E(U)/k)+q_p(E(1/U)/k)>0 .
+\]
+For a failure in the genus-two row the analogous
+difference for \(C_a\) and \(U=T/D\) is one at
+three by T and is odd on \(\mathcal P\) by the
+proof of Theorem~\ref{count}. It is nonnegative
+by restriction and corestriction. Thus in either
+case a field of class I has positive corank at all
+the indicated primes. For class III use \(P_9\)
+with \(z=U\). The four-term identity above and
+monotonicity of corank on extension imply
+\(q_p(C/P_9)\ge q_p(C/k(\sqrt[3]U))-q_p(C/k)\)
+for the relevant curve. The disjointness and
+discriminant computations of P use only the
+independent fresh valuations and fixed support
+elsewhere, hence still apply with \(b=1\).
+P's estimate for the number of prime pairs proves
+both claims.
+\end{proof}
+
+In particular this criterion asks only for finiteness
+at one suitable prime per curve and field, or for a
+sufficiently small exceptional set. The parity lemma
+does not prove that finiteness, and the rational-point
+conclusion for the entire pencil remains conditional.
+
+\section*{References}
+
+\begin{itemize}
+\item[BC] T.~Barnet-Lamb, T.~Gee, D.~Geraghty and
+R.~Taylor, \emph{Potential automorphy and change of
+weight}, arXiv:1010.2561, Lemma 2.2.2.
+\item[DD] T.~Dokchitser and V.~Dokchitser, \emph{Root
+numbers and parity of ranks of elliptic curves},
+arXiv:0906.1815, Theorems 1.8 and 6.5.
+\item[Gr] J.~Nekov\'a\v r, \emph{Growth of Selmer
+groups of Hilbert modular forms over ring class fields},
+DOI \texttt{10.24033/asens.2087}, Theorem 0.4.
+\item[Lo] J.~Nekov\'a\v r, \emph{Compatibility of
+arithmetic and algebraic local constants (the case
+\(\ell\ne p\))}, Theorems 2.17 and 4.12 and the
+proof of Theorem 5.10,
+\newline\texttt{webusers.imj-prg.fr/\string~jan.nekovar/pu/loc.pdf}.
+\item[LR] J.~Nekov\'a\v r, \emph{Level raising and
+anticyclotomic Selmer groups for Hilbert modular
+forms of weight two}, \S\S0.4--0.5,
+\newline\texttt{webusers.imj-prg.fr/\string~jan.nekovar/pu/level.pdf}.
+\item[Pa] J.~Nekov\'a\v r, \emph{Some consequences
+of a formula of Mazur and Rubin for arithmetic local
+constants}, DOI \texttt{10.2140/ant.2013.7.1101},
+Theorem A.
+\item[Ri] K.~Ribet, \emph{Raising the levels of modular
+representations}, Theorem 1 and \S3,
+\newline\texttt{math.berkeley.edu/\string~ribet/Articles/dpp.pdf}.
+\end{itemize}
+\end{document}

@@ -1,0 +1,6 @@
+Compact synthetic graph profiles 112
+Primary radical matrix checks 1600
+Signed multiplication, conjugacy and control tests 2160
+Both retention systems nonsingular for every correction
+Full symmetric transfer and fourth-pairing tests 243
+Full symmetric transfer and cube commutator checks 270

@@ -1,0 +1,20 @@
+Transcript of the compiled checks/signed-quartisections.c program, C11 -O3.
+exception 7  v=49/1  t=9/1  odd=3
+exception 7  v=49/1  t=22/1  odd=3
+field=7  candidates=131954082  fully tested coprime=403676  sections=110  exceptions=2
+field=7  candidates=217447230  fully tested coprime=400268  sections=2  exceptions=0
+field=49  candidates=98039984  fully tested coprime=460131  sections=2  exceptions=0
+exception 13  v=338/1  t=14/1  odd=3
+exception 13  v=338/1  t=29/1  odd=3
+exception 13  v=338/1  t=42/1  odd=3
+exception 13  v=338/1  t=61/1  odd=3
+exception 13  v=338/1  t=66/1  odd=3
+exception 13  v=338/1  t=87/1  odd=3
+exception 13  v=338/1  t=100/1  odd=3
+exception 13  v=338/1  t=105/1  odd=3
+exception 13  v=338/1  t=126/1  odd=3
+exception 13  v=338/1  t=133/1  odd=3
+exception 13  v=338/1  t=146/1  odd=3
+exception 13  v=338/1  t=157/1  odd=3
+field=13  candidates=5195736  fully tested coprime=0  sections=0  exceptions=12
+field=169  candidates=4855032  fully tested coprime=4826640  sections=6  exceptions=0

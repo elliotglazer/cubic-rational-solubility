@@ -1,0 +1,2 @@
+Laplacian and quadratic terms OK
+Counter({'inverse': 227772, 'phases': 198288, 'class tuples': 7344, 'adapted tuples': 864})

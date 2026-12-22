@@ -1,0 +1,8 @@
+rotation and scalar checks 334186
+quotient checks 215270
+good parameter checks 214336
+first-lattice checks 19683
+62cf00d717b72d73dcf995521098287efe23602aea0bf4cf0bf1baaa4eedb5d7 rotation.md
+8323cca3a46025c0d4c5ee7cb1d2a29accfc2c4170d59fb10e143a9b31912495 rotation.tex
+58a9431987e70a9acad32b2810d19ce5249e927610357d5c28ed90711aa61c1f rotation_checks.py
+PASS

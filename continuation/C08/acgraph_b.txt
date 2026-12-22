@@ -1,0 +1,18 @@
+C 1 0 +....+.+-...+----.--
+piv [26, 35, 44, 62, 77, 81]
+y 8 Zm ..+.. corr (2, 2, 2) 2 res 35 negative coordinates [0, 2, 1, 0, 1, 0, 2]
+piv [26, 35, 44, 62, 77, 81]
+y 8 Zm ..++. corr (2, 1, 2) 2 res 35 negative coordinates [0, 2, 2, 0, 1, 0, 0]
+diff [0, 0, 1, 0] U (5, 0, [0, 2, 0])
+C 1 1 +....+.+--..+-+.+.++
+piv [26, 35, 44, 62, 77, 81]
+y 8 Zm ..+.. corr (2, 2, 0) 2 res 35 negative coordinates [0, 2, 1, 0, 0, 0, 1]
+piv [26, 35, 44, 62, 77, 81]
+y 8 Zm ..++. corr (2, 1, 0) 2 res 35 negative coordinates [0, 2, 2, 0, 0, 2, 0]
+diff [0, 0, 1, 0] U (5, 0, [0, 2, 0])
+C 1 2 +....+.+-+..+-.-.-++
+piv [26, 35, 44, 62, 77, 81]
+y 8 Zm ..+.. corr (2, 2, 1) 2 res 35 negative coordinates [0, 2, 1, 0, 2, 0, 2]
+piv [26, 35, 44, 62, 77, 81]
+y 8 Zm ..++. corr (2, 1, 1) 2 res 35 negative coordinates [0, 2, 2, 0, 2, 2, 0]
+diff [0, 0, 1, 0] U (5, 0, [0, 2, 0])

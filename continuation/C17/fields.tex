@@ -1,0 +1,388 @@
+\section{The criterion over number fields}\label{sec:fields}
+
+\begin{theorem}\label{thm:field}
+Let \(k_0\) be a number field of degree \(n\) over \(\QQ\) with
+\(\zeta\notin k_0\). Theorem~\ref{thm:main} holds over \(k_0\)
+with all field, sign and local data taken over \(k_0\), assuming
+\begin{enumerate}
+\item finiteness of the three-primary Tate--Shafarevich group of
+each elliptic curve over \(k_0\), and
+\item ordinary simultaneous prime values over \(\ZZ\) for at most
+four irreducible univariate polynomials, with individual degrees
+at most \(9n\) and total degree at most \(18n\), under the positivity
+and admissibility conditions of \textup{(P\(_4\))}.
+\end{enumerate}
+In particular the simultaneous degrees used are those in the table
+of Section~\ref{sec:main}, multiplied by \(n\).
+\end{theorem}
+
+\begin{proof}
+Use \textup{[P]}, Section 11, with \(k_0\) as base field.
+The local spaces, Poitou--Tate, the two alternating forms, the
+affine descents and both lift calculations apply over \(k_0\).
+All restrictions through the sign fields have degree prime to
+three. The assumption on \(\zeta\) gives \(\chi\ne1\), so all the
+case distinctions and independence assertions of
+Sections~\ref{sec:binary}--\ref{sec:JD} remain as stated.
+In particular \(h=1\) implies \(\sgn J=\chi g\ne g\) in the
+four-row calculation. No descent from \(k_0\) is used.
+
+The rational parameter argument of \textup{[P]}, Section 11,
+applies to all the unfixed factors simultaneously. Include in the
+prescribed set all places above the rational primes already occurring
+and all primes at most \(18n\). At extra ordinary places use good
+parameters. For an irreducible form \(R_i\) of degree \(d_i\)
+over \(k_0\) use the rational polynomial
+\[
+            \nn_{k_0/\QQ}(R_i(v_0+Nv_1)),\qquad N\in\ZZ,
+\]
+where the norm is the product over embeddings with the same \(N\).
+Its generic degree in \(N\) is \(nd_i\). For a fixed initial vector
+\(v_0\) with all values nonzero, the geometric factors over the
+embeddings involve disjoint blocks after inverting \(N\) and taking
+\(v_0+Nv_1\) as variables in rational coordinates. Their transitive
+action proves generic irreducibility of each norm and distinctness of
+the different norms. Integral Hilbert irreducibility gives the
+direction with these properties. Impose unit product at \(N=1\)
+at every place above each outside rational prime dividing the product
+at \(N=0\). These congruences are possible by the bound \(18n\)
+and leave no fixed prime divisor after the prescribed rational prime
+powers are removed.
+
+For a sign adjustment, use the degree \(d_i\) over \(k_0\) and its
+root field. The odd-index argument, or the quadratic-field argument
+in Section~\ref{sec:binary}, gives a prime ideal with a simple root
+and the desired negative sign. It may have absolute residue degree
+one by Chebotarev since higher-degree primes have density zero. Avoid
+the rational discriminants and resultants so exactly one prime over
+the underlying rational prime is involved. A rational progression
+giving order one suffices. The predicted signs are determined by
+the old congruences and the stabilized signs at all real embeddings.
+The prime values of the rational norms then give one further prime
+ideal of absolute residue degree one and order one per factor.
+
+We record the additional details for Lemma~\ref{lem:freeze}.
+Use its finite \'etale torsor and Chebotarev over \(k_0\) to preserve
+irreducibility over that field at the chosen pair of coordinates.
+The required prime coordinates exist by the narrow ray class theorem.
+More explicitly, first choose \(a\in k_0^\times\) in the specified
+local balls with prescribed real signs and integral elsewhere.
+Write \(\mathfrak a\) for the outside part of its principal ideal.
+Use a narrow ray modulus supported at the prescribed places, with
+exponents sufficient to preserve all balls and conductor residues.
+Choose a large prime ideal \(\mathfrak l\) of absolute residue degree
+one in the ray class of \(\mathfrak a\). Then
+\(\mathfrak l\mathfrak a^{-1}=(z)\) with \(z\) totally positive
+and congruent to one modulo the finite part. The coordinate \(za\)
+has the required values. For a negative sign adjustment first choose
+a harmless auxiliary prime ideal of negative sign and divide
+the target ray class by its class. The product of these two prime
+ideals takes the place of \(\mathfrak l\). Make the choices for
+different coordinates over distinct rational primes.
+
+At every place above any of these rational primes choose the remaining
+coordinate to give unit values of all the other factors. This is
+possible by their fixed nonzero leading coefficients and the residue
+size, as in Lemma~\ref{lem:freeze}. After fixing \(U_0,U_1\), each
+remaining polynomial \(R_i(U_0,U_1,Z)\) in one variable is irreducible
+over \(k_0\). Use a new line \(Z=z_0+Nz_1\), with \(z_0,z_1\in k_0\)
+and \(N\in\ZZ\), for their norms. The preceding generic argument
+applies in this one-variable case too. In particular it separates
+the conjugates even of a remaining linear factor. All previous
+reciprocity arguments use the individual prime ideals, including the
+fixed ones, and apply without change.
+\end{proof}
+
+Together with \textup{[P]}, Section 11, this gives the same
+criterion for smooth norm--trace surfaces over any number field
+without a primitive cube root of unity, whether or not the original
+cubic \(H\) is irreducible. The cases of a rational factor of \(D\)
+or reducibility of \(G\) or \(J\) use the elementary arguments of
+Section~\ref{sec:scope} over the base field.
+
+
+\begin{proposition}\label{prop:zetafield}
+Suppose now \(\zeta\in k_0\). The assertion and arithmetic hypotheses
+of Theorem~\ref{thm:field} still apply, except possibly when
+\begin{equation}\label{eq:lastcase}
+         \delta=h=1,\qquad D\simeq J\simeq G .
+\end{equation}
+The new case \(J\simeq G\) with \(\delta=h=1,\ D\not\simeq G\)
+uses simultaneous degrees \(3n,3n,3n,9n\).
+\end{proposition}
+
+\begin{proof}
+When \(\chi=1=\delta\), the terminal contributions in both orientations
+are counted together, as in \textup{[P]}, Section 11. The \(H\)-changes
+supply \([a]\) on the dual side and the single \(G\)-terminal adds
+\([1-a]\) on the primary side. Their fresh valuations ensure the stated
+growth. If \(\delta\ne1\), both sign adjustments are available on odd
+degrees. The only uses of \(\sgn J=\chi g\ne g\) in the split \(H\)
+arguments were to apply part two of Lemma~\ref{lem:readings} for
+\(\delta=1\). Those arguments apply whenever \(J\not\simeq G\)
+regardless of equality of signs. The nonsplit quadratic-factor
+exception \(\delta=h\ne1,\ J\simeq G\) cannot occur since
+\(J\simeq G\) implies \(h=\chi\).
+Thus the only new configuration is \(\delta=h=1,\ J\simeq G\).
+In this proof assume \(D\not\simeq G\).
+
+Use the reversed plane of Section~\ref{sec:JG}. All three \(H\)-roots
+are now rational. The formulas for the line torsor, the scalar lift
+\eqref{eq:ys} over \(M=k_0\), and the local cancellations still hold.
+Use the same privately ramified twist \(k\). The \(G\)-form has
+degree nine and the \(H\)-form now has three irreducible cubic factors
+\[
+                         F_i=S-t_iT .
+\]
+In the case with an old soluble translation and retained \(b_G\), the
+detector of Lemma~\ref{lem:readings} still exists since \(D\not\simeq J\).
+It need not be zero at earlier places. It belongs there to the dual
+Kummer space, which suffices to preserve the old local points of
+the translated plane. In the case requiring the second functional
+reserve the following extra prime before choosing the further dual
+class \(z\), so that \(z\) is zero at it.
+
+At a new large prime split in \(F,G,k\) require \(w\) nonzero.
+This is possible since the private ramification of \(k\) excludes
+a relation involving it, and \(D\not\simeq G\). All nine base
+points on the reversed plane are rational locally by the affine
+descent, which is trivial under these splitting conditions.
+Take a good scalar parameter and a local plane point on its smooth
+fibre close to one base point. In integral plane coordinates \(T\)
+then has any prescribed positive order. Indeed its zero on the
+smooth fibre at the base point is simple, so \(T\) is a local
+parameter in a unit chart.
+
+The three totals \((w,F_i)_{\Sigma,k_0}\) are equal by the
+vertical condition and the norm of \(H(s)\). At this additional
+place all three \(s-t_i\) are units and \(w\) is nonzero unramified.
+Varying the order of \(T\) therefore makes all three totals zero.
+The scalar parameter has not changed. Include the resulting common
+contents of the plane forms among the prescribed ones before the
+line specialization. If the second functional is needed, its pairing
+against \(z\) here vanishes by the specified zero localization of
+\(z\), even though \(S,T\) have common content. At subsequent
+\(H\)-tests \(w=0\).
+
+Insert one private primary generator \(x\) at a \(G\)-prime splitting
+the fields \(D,G,k,F\) and the relaxed dual classes. On a component
+line of the split \(G\)-triangle at \(r\), the form \(T\) has three
+distinct simple zeros, so its unit cube class can be prescribed by
+the same residue argument as in Section~\ref{sec:control}. Choose
+the prime also split in all radicals of \(r-t_i\).
+Thus \(F_i=(r-t_i)T\) gives a nonzero all-equal row for \(x\).
+All three \(H\)-terminals split \(D\) by the vanishing totals.
+They remove \(x\) and add precisely two dual lines. These are
+\([a]\) and \(y(s)+j b_G+k\), omitting the middle term when
+\(g\ne1\). They are both Kummer and independent modulo older
+classes by the terminal valuation patterns \((1,1,1)\) and
+\(\pm(0,1,-1)\). The \(G\)-terminal adds \([1-a]\) without dual
+loss. The same nonzero pairs in Section~\ref{sec:JG} therefore
+give the same Sha dimension bounds and the conclusion follows
+by parity.
+\end{proof}
+
+
+\begin{proposition}\label{prop:lastfield}
+Theorem~\ref{thm:field} holds also in case \eqref{eq:lastcase}.
+Thus the restriction on \(\zeta\) can be dropped altogether.
+\end{proposition}
+
+\begin{proof}
+Here \(\chi=\delta=h=g=1\), the roots of \(H\) are rational over
+\(k_0\) and \(D,G,J\) have one common cyclic cubic splitting field.
+Choose orientations to write \(w=b_G\), allowing harmless overall
+signs for the isogeny pairings. Denote the original line class
+of Section~\ref{sec:JD} on \(A\) by \(\beta\). It maps to
+\(wQ'\) up to sign. Denote the reversed line class
+of Section~\ref{sec:JG} on \(A'\) by \(\beta'\), with translations
+\(\beta'_j=\beta'+jwQ'\). It has the scalar lift
+\begin{equation}\label{eq:lastscalar}
+          y(s)=\pm \kappa(C(s))+c_0,\qquad
+          C(s)=\frac{s-t_1}{s-t_2}.
+\end{equation}
+We use the same numbering of the rational \(H\)-roots in this
+formula and in Section~\ref{sec:JD}. This is possible by choosing
+the ordering of the split coordinates in the reversed calculation.
+Equivalently changing the omitted root replaces the displayed
+ratio modulo cubes by a signed power of itself times a power of
+\(a\) and a constant. The torsion boundary \([a]\) may be subtracted
+from a scalar lift without changing its image.
+
+Take the old conditions through~\eqref{eq:cuts}. Let \(L_v,L_v^*\)
+denote the two local Kummer spaces. At every added ordinary place
+the line class \(\beta'\) is locally trivial, as in
+Section~\ref{sec:JG}. In particular at a new \(G\)-prime
+\begin{equation}\label{eq:Gzero}
+                        w_v=0,\qquad y(s)_v=0 .
+\end{equation}
+Indeed a \(G\)-root splits the common field, so the defining cocycle
+of \(\beta'\) is zero, and the dual local condition there is zero.
+We now replace the missing commutator in part two of
+Lemma~\ref{lem:readings} by one of two constructions.
+
+\paragraph{First construction.}
+Suppose no \(\beta'_j\) is soluble at every old choice.
+There are \(x_v\in L_v\) with
+\begin{equation}\label{eq:additionalrow}
+       \sum_v \inv_v(x_v\cup w_v)=0,\qquad
+       \sum_v \inv_v(x_v\cup y(s_v))\ne0 .
+\end{equation}
+Indeed otherwise the second linear functional on \(\prod_v L_v\)
+would be a multiple of the first. Local duality would put
+\(y(s_v)+j w_v\) in every \(L_v^*\) for a common \(j\).
+At all subsequent prescribed controls set \(x_v=0\).
+
+When an additional primary generator is needed at a \(G\)-prime,
+use these \(x_v\) and introduce one nonzero ramification at a prime
+split in the common field. The first equality in
+\eqref{eq:additionalrow} gives the exact compatibility for
+Poitou--Tate. All current dual classes have zero total pairing
+with the \(x_v\), since the latter belong to the local primary
+spaces. Thus their readings at the new prime are zero, and the
+change adds just this \(x\) to \(U\).
+One can take order one on \(G\) at a primitive parameter, either on
+the binary line or on the plane of Section~\ref{sec:JD}, whose
+\(G\)-members are geometrically integral nodal cubics.
+By~\eqref{eq:Gzero} the new prime contributes zero to the pairing
+of \(x\) with \(y(s)\). The same holds at the \(G\)-terminal.
+All further nonterminal places give zero by the old prescriptions
+or unramifiedness. By reciprocity against the global class \(y(s)\)
+and~\eqref{eq:lastscalar}, the readings of \(x\) at the two
+terminals for \(S-t_1T,\ S-t_2T\) differ.
+Indeed the scalar has respective orders \(1,-1\) up to sign there,
+and order zero modulo three at all other new \(H\)-terminals.
+This is exactly the last independent row in the binary or plane
+count. In this construction we need not control the individual
+readings of \(x\) at the other terminals.
+
+\paragraph{Second construction.}
+Suppose instead \(\beta'_j\) is soluble at every old choice for
+some \(j\). Write \(y_j=y(s)+jw\). It belongs to the final dual
+space whenever the indicated choices are maintained, by local
+triviality of \(\beta'_j\) outside the old set. Its new valuation row
+is \(\pm(0,1,-1)\) on the three \(H\)-factors, with the first
+entry repeated if \(S-t_0T\) is split into three linear factors.
+This gives a second line independent of \([a]\) modulo all prior
+classes. We omit the last primary row of the first construction.
+
+The constant obstruction for the reversed lift of \(\beta'_j\)
+splits by Brauer--Hasse--Noether, using the old soluble choices
+and a good scalar parameter independently at every other place,
+as in \textup{[P]}, Section 8. The constants of its corrected
+radical are therefore available before any further prime selection.
+To pair this extra line, add a private dual generator \(z\)
+at an \(H\)-prime as in the second-functional argument of
+Section~\ref{sec:JG}. Take this prime after fixing the parameter
+space, either the binary line or the plane
+of Section~\ref{sec:JD}, and before inserting any primary
+generators at the final control \(G\)-primes. Require splitting
+of the common field, all relaxed primary classes, the fixed twist of
+the original plane if used, and the radicals of the constants
+\(d'(t-r_i)\) for the reversed lift of \(\beta'_j\).
+Take \(z\) zero at every earlier prescribed place.
+Choose a noncube unit \(T\) at this \(H\)-prime. On the binary
+line this is a free choice, since \(w=0\). On the original plane
+the chosen \(H\)-triangle is split and each component line contains
+three simple base zeros of \(T\), so the residue argument in
+Section~\ref{sec:control} applies on that line. In both cases take
+exact order one at the chosen \(H\)-root.
+
+At the final specialization the reversed functional for
+\(\beta'_j\) computes, up to a nonzero scalar,
+\begin{equation}\label{eq:lastpair}
+                         \BB^*(y_j,z)\ne0 .
+\end{equation}
+In fact \(\beta'_j\) is the image of the global dual scalar \(y_j\).
+The comparison with the alternating form in \textup{[P]}, Section 9,
+uses only that image and a lift through \(\phi\).
+Here the corrected radical has the prescribed noncube reading
+at the private prime of \(z\), since the defining line cocycle
+vanishes there. The earlier terms vanish by construction. At
+subsequent \(G\)-controls \(z\) is zero by splitting, and at
+the \(G\)-terminal it is zero by the torsion argument below.
+At all other new places the unramified calculation of
+\textup{[P]}, Section 8, applies to the primitive homogeneous
+pair, including at the new \(H\)-terminals where \(z\) is unramified.
+This proves~\eqref{eq:lastpair} with the same single parameter
+as used for the prime outputs.
+
+\paragraph{If the dual \(w\) was not retained.}
+Use the binary line of Section~\ref{sec:binary}. In both constructions
+make the three old \(w\)-sums zero there as before. Insert the first
+primary row with three equal nonzero entries, choosing the control
+prime split also in any preceding private classes. In the first
+construction insert the additional row of~\eqref{eq:additionalrow}.
+The three \(H\)-terminals remove the two rows and add only \([a]\)
+on the dual side. In the second construction there is one primary
+row, so they add precisely \([a]\) and \(y_j\), with the private
+\(z\) already present. In each case the \(G\)-terminal adds
+\([1-a]\) with no dual loss. Thus the dual Sha kernel has dimension
+zero or two by~\eqref{eq:lastpair}. The primary one has dimension
+at most one. This gives the desired conclusion.
+
+\paragraph{If the dual \(w\) was retained.}
+The original line class now admits old cancelling values
+\(k_v\in H^1(k_{0,v},V)\) as in Section~\ref{sec:k}.
+We next show that, unless a binary specialization already works,
+they may be chosen to satisfy
+\begin{equation}\label{eq:lastvanish}
+                   \sum_v\inv_v(k_v\cup y(s_v))=0 .
+\end{equation}
+The compatibility \eqref{eq:compat} against \(w=b_G\) follows from
+the preliminary binary comparison in Section~\ref{sec:k}.
+In that comparison only retention of the primary \(w\) is needed
+and follows from the separate old sums for the three \(H\)-factors.
+If \(\beta\) is soluble at every old choice take \(k_v=0\).
+Otherwise, in the first construction adjust the cancelling values
+by a common multiple of the \(x_v\) of~\eqref{eq:additionalrow}.
+This preserves their images on \(A\) and gives both vanishings.
+
+In the second construction we can take \(j=0\), since \(w\) is
+locally dual Kummer. If~\eqref{eq:lastvanish} fails, use the binary
+specialization with only the first all-equal primary row and without
+the private \(z\). The \(H\)-terminals add \([a]\) and \(y(s)\).
+The \(G\)-terminal adds \([1-a]\). By lifting \(\beta\) through
+\(A[3]\) as in Section~\ref{sec:k}, the nonzero sum in
+\eqref{eq:lastvanish} computes \(\BB^*(w,y(s))\) up to sign.
+Indeed all other local corrections can be taken zero since
+\(\beta\) is locally trivial there on the chosen parameters.
+Thus the dual Sha kernel has dimension exactly two, and parity
+settles this case by the binary argument. This proves the claimed
+alternative.
+
+Now use the original plane of \(\beta+kQ\) as in
+Section~\ref{sec:JD}, taking \(k=0\) if \(\beta\) is soluble at
+the old choices, and the privately ramified cancelling twist
+otherwise. For \(k=0\) the old line sums follow from
+\eqref{eq:lineold}. For the private twist the only new check
+concerns the step~\eqref{eq:ratioK}, since the commutator there is
+unavailable. At its private \(G\)-prime the local value of \(y(s)\)
+is zero by~\eqref{eq:Gzero}. At its later cutting \(H\)-prime
+\(k=0\) locally. The constant \(c_0\) in~\eqref{eq:lastscalar}
+has zero total pairing against \(k\) by reciprocity. All further
+coordinate exceptions can be taken with good scalar parameters.
+Consequently~\eqref{eq:lastvanish} gives \(K_1=K_2\)
+in the notation of Section~\ref{sec:k}. This suffices in place of
+\(K_1=K_0\), since \(K_i+iW_i=0\) and the three \(W_i\) are equal.
+They therefore vanish individually. The extra primary line introduced
+by the ramification of \(k\) can still be cut as in
+Section~\ref{sec:k}, by the failure of old solubility of \(\beta\).
+
+The remaining \(H\)-terminal count has either three factors for
+the private twist, or five for \(k=0\). Let the number be \(d\).
+Insert the first \(d-2\) primary rows described in
+Section~\ref{sec:JD}, all having equal entries on the last two
+factors. In the first construction insert the final independent row
+of~\eqref{eq:additionalrow}. In the second construction use the
+private pair~\eqref{eq:lastpair}, with \(z\) introduced before
+the \(d-2\) primary rows. All \(H\)-terminals retain \(w\),
+remove the inserted primary rows and add just \([a]\) in the first
+construction, or \([a],y(s)\) in the second. The single \(G\)-terminal
+adds the primary torsion line \([1-a]\) with no dual loss in both
+cases. The plane point makes \(w=b_G\) dual Kummer. Thus the dual
+Sha kernel has dimension zero or two and the primary one has
+dimension at most one, proving the assertion by parity.
+The terminal degrees are unchanged, including the two frozen
+coordinates when there are five \(H\)-factors.
+\end{proof}

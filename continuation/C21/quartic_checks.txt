@@ -1,0 +1,6 @@
+Quartic I = {'AB': 144, 'Ct': -648, 'tttt': 81}
+Quartic J = {'ABtt': 11664, 'Cttt': -29160, 'AAA': 1728, 'BBB': 1728, 'CC': 11664, 'tttttt': -1458}
+No Eckardt point for d = 2 B = (1, 1, 1) by rank 56 in degree 5 modulo 101
+Smoothness by rank 56 in degree 5 modulo 101
+No Eckardt point for d = 3 B = (1, 1, 0) by rank 56 in degree 5 modulo 101
+Smoothness by rank 56 in degree 5 modulo 101

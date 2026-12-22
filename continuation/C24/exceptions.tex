@@ -1,0 +1,510 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\F}{\mathbf F}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\Ind}{\operatorname{Ind}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\disc}{\operatorname{disc}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\allowdisplaybreaks
+\emergencystretch=2em
+\begin{document}
+\begin{center}
+{\Large\bfseries Counting the rank-parity exceptions required\\[2pt]
+ by a Hesse surface without rational points}\\[5pt]
+22 December 2026
+\end{center}
+\begin{abstract}
+The fixed-degree criterion for the additive Hesse pencil
+still works with a quantitative exceptional set.
+If a surface in that criterion has no rational point, then for
+two fixed rational elliptic curves the total number of failures
+of rank parity in its class of fields of degree \(3750\),
+up to absolute discriminant \(Z\), is
+\(\gg Z^{1/3}/(\log Z)^2\).
+There are also many relative failures with one-dimensional
+defect and a corresponding irreducible Artin representation.
+We give a consequence for the growth of the three-primary
+Tate--Shafarevich group. The needed upper bounds on failures
+or growth remain open.
+\end{abstract}
+
+\section{The exceptional set}
+
+Use B, \emph{Fixed degrees for the two-curve parity criterion}
+(\texttt{bounded.tex}), including its references,
+hypotheses on the smooth everywhere locally soluble surface
+\(X/\Q\), and notation for the line and sign field \(\mathcal L\).
+We use the construction through the calculation of Selmer
+ranks, before any rank-parity assumption. In particular this
+note depends on the two-prime argument of A, Appendix A.
+For an elliptic curve \(C/\Q\) put
+\[
+ q_C(P)=\operatorname{corank}_{\mathbb Z_3}\Sha(C/P)[3^\infty],
+ \qquad R_C(P)=\operatorname{corank}_{\mathbb Z_3}\Sel_{3^\infty}(C/P).
+\]
+Thus \(q_C(P)=R_C(P)-\operatorname{rank} C(P)\).
+A parity failure for \(C/P\) means \(q_C(P)\) is odd.
+For both curves below this is equivalent to a failure of
+the ordinary rank parity conjecture by the three-isogeny
+theorem cited in R.
+
+For a class \(\mathcal B\) in the table let \(N_C(\mathcal B,Z)\)
+count the isomorphism classes over \(\Q\) of fields \(P\)
+in that class, with \(|\disc P|\le Z\) and a parity failure
+for \(C/P\). In every class require that \(P\) be disjoint
+from \(\mathcal L\) and that its normal closure have derived
+length at most five and exponent dividing \(180\).
+\[
+\begin{array}{c|r|c|c}
+ \mathcal B &[P:\Q]& r_1(P)&\delta_{\mathcal B}\\\hline
+ \mathrm I&3750&0&1/3\\
+ \mathrm{II}&5625&3\text{ or }9&1/9\\
+ \mathrm{III}&5625&1875\text{ or }5625&1/9
+\end{array}
+\]
+
+\begin{theorem}\label{thm}
+Suppose \(X(\Q)=\varnothing\). For each of the three choices
+of \(\mathcal B\), fix the preliminary data in B, in particular
+the two rational elliptic curves
+\[
+ C_a\colon v^2=u^3+(c-3u)^2,\qquad
+ C_b\colon Y(Y+1/b)=X_0^3
+\]
+of B. For every sufficiently large \(Z\),
+\[
+ N_{C_a}(\mathcal B,Z)+N_{C_b}(\mathcal B,Z)
+             \gg Z^{\delta_{\mathcal B}}/(\log Z)^2 .
+\]
+The constants may depend on all preliminary data. Thus a
+little-oh upper bound on this scale, even along a common
+unbounded sequence of \(Z\), suffices for a rational point.
+\end{theorem}
+
+We first quantify the choices of the terminal scalar.
+The following estimates refer throughout to the same fixed
+field \(k\) and finite tests in B. The letter \(m=[k:\Q]=1250\)
+will avoid confusion with the character \(d\).
+
+\begin{lemma}\label{pairs}
+For every sufficiently large real \(Y\) there are
+\(\gg Y^{2/3}/(\log Y)^2\) distinct pairs of rational
+primes \(p>q\), with \(pq\asymp Y\), giving admissible
+terminal choices in B. For each choice the final scalar
+\(T\) has valuation one at a single degree-one place
+of \(k\) above each prime, and valuation zero at the
+other places above those primes. Outside these places
+its valuations are fixed. Any fixed finite set of rational
+primes can be avoided.
+\end{lemma}
+
+\begin{proof}
+Apply the two-variable proof in A, Appendix A, to the
+ordered norm step of V10 and A5. To distinguish the
+scale from the manuscript A, write
+\[
+ B_0\longrightarrow\infty,\qquad
+ H=(\log B_0)^{M_0},\qquad A_0=B_0^2/H,\qquad
+ Y=(A_0B_0)^{3m},
+\]
+with \(M_0\) as in that appendix. The last expression
+attains all sufficiently large real values.
+In the cubic field \(L_d=k(\sqrt[3]D)\) the trace-zero
+element has the form \(w=ab_0\) with
+\[
+                (a)=J_1\mathfrak P,\qquad
+                (b_0)=J_2\mathfrak Q .
+\]
+Here \(J_1,J_2\) are fixed fractional ideals,
+and the primes have absolute degree one.
+The compact archimedean patches for \(a/A_0,b_0/B_0\)
+are bounded away from zero at every embedding.
+Thus the two prime norms are
+\(p\asymp A_0^{3m}\) and \(q\asymp B_0^{3m}\), respectively.
+The closing estimate in A gives
+\(\gg A_0^{2m}B_0^{2m}=Y^{2/3}\) weighted pairs.
+By its one-variable weight lemma each weight is \(O(\log Y)\),
+hence this gives the stated lower bound for element pairs.
+
+Each rational pair contributes boundedly many times.
+There are at most \(3m\) primes above either rational
+prime. For each ideal a ratio of two generators is a
+unit with all embeddings bounded by a fixed constant,
+so has only boundedly many possibilities.
+Finally \(T=-N_{L_d/k}w\) by V10. Norms of the two
+degree-one prime ideals prove the valuation assertion.
+The neighborhoods and the classes used here were fixed
+before applying the estimate. All additional rational
+primes to be avoided may be included in that fixed set.
+\end{proof}
+
+Use the following list for each terminal choice,
+omitting the third row unless it occurs in B.
+Write \(M_X=k(\sqrt[3]X)\) in the table only,
+where \(X\) denotes the radical in that row.
+\[
+\begin{array}{c|c|c}
+ C& X & R_C(M_X)-R_C(k)\\\hline
+ C_a &T/D&1\\
+ C_b &bT/D&1\\
+ C_b &bT&2
+\end{array}
+\]
+The table follows from the ranks and isogenies in B.
+In the third row the rank increases by at least one
+by its explicit point. In each row
+\begin{equation}\label{defect}
+             q_C(M_X)-q_C(k)\ \in\ \{0,1\}.
+\end{equation}
+If all three differences, or all required ones, are zero,
+B's final comparison gives a rational point. Consequently
+under the assumption of Theorem~\ref{thm}, for \emph{every}
+pair of Lemma~\ref{pairs} at least one row has difference one.
+
+\section{Proof of the absolute count}
+
+We record a small device for the base fields. For a cyclic
+cubic extension \(P'/P\) one has \(q_C(P')\equiv q_C(P)\pmod2\).
+Indeed by restriction and corestriction the invariants on the
+rationalized dual have dimension \(q_C(P)\), and the nontrivial
+rational \(3\)-adic constituent has dimension two.
+
+\begin{lemma}\label{cyclic}
+For any fixed number field \(P\) and any finite Galois extension
+\(U/\Q\) containing \(P\), there are \(\gg x/\log x\)
+rational primes \(l\le x\), split completely in \(U\),
+at each of which there is a cyclic cubic extension of \(P\)
+ramified at just one degree-one place above \(l\) and
+unramified at every other finite place.
+\end{lemma}
+
+\begin{proof}
+Enlarge \(U\) to include the normal closure of the ray class
+field of \(P'=P(\zeta_3)\) of modulus \(27\mathcal O_{P'}\).
+Apply Chebotarev for complete splitting, omitting three.
+A chosen place above \(l\) in \(P'\) has a generator \(u\)
+congruent to one modulo \(27\), hence a cube at all places
+above three by Hensel's lemma. If \(P'=P\) adjoin its
+cube root. Otherwise let \(c\) generate \(\Gal(P'/P)\)
+and put \(v=u/c(u)\). In \(P'(\sqrt[3]v)\) lift \(c\) by
+inversion of the cube root. It commutes with the cubic group
+since it inverts \(\zeta_3\) as well. Its fixed field is
+cyclic cubic over \(P\). The two ramified places upstairs
+lie over the same place of \(P\), which splits in \(P'\).
+At every other place the Kummer extension upstairs
+is unramified. Unramifiedness descends for the cubic
+extension since the base change has degree at most two.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm}]
+For class I, suppose first \(q_C(k)\) is odd for either
+of the two curves. Apply Lemma~\ref{cyclic} with \(P=k\),
+including the line field in \(U\). The resulting fields
+are disjoint from \(\mathcal L\) by ramification.
+Their normal closures over the normal closure of \(k\)
+are elementary abelian of exponent dividing three,
+being obtained by adjoining conjugate cyclic extensions.
+Thus the bounds in B still hold. Their discriminants
+in absolute value are \(|\disc k|^3 l^2\) by tameness,
+so this already gives \(\gg Z^{1/2}/\log Z\) failures.
+
+Otherwise \eqref{defect} supplies an absolute parity
+failure on a field \(M_X\) of class I for every pair.
+At each of \(p,q\) the degree-three step is tamely
+totally ramified at just one degree-one place and
+unramified at the others. The contribution to the
+absolute discriminant is therefore \(p^2q^2\).
+Outside a fixed finite set the remaining places are
+unramified. At that finite set the discriminant factors
+are bounded since the local cube class groups are finite.
+Consequently \(|\disc M_X|\ll Y^2\).
+Take \(Y\) to be a sufficiently small fixed multiple
+of \(Z^{1/2}\). Distinct rational pairs give distinct
+ramification supports off the fixed set, hence
+nonisomorphic fields. Lemma~\ref{pairs} proves the bound.
+
+For classes II and III write \(K\) for the base of degree
+\(625\) and use the choice of \(r_1(K)\) in B. Fix a cyclic
+cubic extension \(C_0/\Q\) ramified at just one fresh prime.
+One may take the cubic subfield of the cyclotomic field at
+a single new prime congruent to one modulo three. Exclude
+that prime in Lemma~\ref{pairs}, so all radicals give
+unramified extensions there. If \(q_C(K)\) is odd, apply
+Lemma~\ref{cyclic} over \(K\), including \(C_0\) and
+\(\mathcal L\) in \(U\), and compose each extension with
+\(C_0\). Their new discriminant factor is \(l^6\).
+The fields have \(9r_1(K)\) real places, and the two
+cyclic changes preserve parity. This gives
+\(\gg Z^{1/6}/\log Z\) failures. Disjointness follows by
+ramification first at \(l\), then at the conductor of
+\(C_0\). The normal closure bounds hold as before.
+
+Suppose now \(q_C(K)\) is even for both curves. Use the
+identity of I5 as in B, with notation \(P_9,P_3^\pm\)
+for the three fields over \(K\). It gives
+\[
+ q_C(M_X)-q_C(k)=
+ q_C(P_9)-q_C(P_3^+)-q_C(P_3^-)+q_C(K).
+\]
+For every pair at least one of \(P_9,P_3^+C_0,P_3^-C_0\)
+then has an absolute parity failure. Their signatures,
+normal closures and disjointness are as in B.
+At the place of \(K\) below the selected place over
+\(p\), tame inertia in I5 acts by a nonzero coordinate
+translation on \(\F_3^2\), and hence by three
+three-cycles on the nine embeddings. Both quotients
+by the sum and difference characters have a single
+three-cycle. Composition with \(C_0\) repeats this
+permutation three times. No other place above \(p\)
+ramifies in these steps. The same applies at \(q\).
+Each of the three absolute discriminants thus has factor
+\(p^6q^6\) and bounded remaining factor. Apply
+Lemma~\ref{pairs} with \(Y\) a sufficiently small multiple
+of \(Z^{1/6}\), again using distinct ramification supports.
+\end{proof}
+
+\section{One irreducible representation per relative failure}
+
+This section identifies exactly the part of the arithmetic
+representation needed in a row of the table.
+Let \(F\) be the normal closure of \(k\) with \(\zeta_3\)
+adjoined, \(H=\Gal(F/\Q)\), and let \(\chi\) be the
+cyclotomic sign. For this section use \(x\) for a radical
+in the table and set
+\[
+ N_x=F\big(\sqrt[3]{\iota x}\ \big|\
+               \iota\in\operatorname{Hom}_{\mathbb Q}(k,F)\big).
+\]
+Require both fresh primes to avoid the ramification of \(F\).
+For \(M_x=k(\sqrt[3]x)\) let \(V_x\) be the kernel of
+the natural projection from the permutation module of
+embeddings of \(M_x\) to that of \(k\), over \(\Q_3\).
+
+\begin{proposition}\label{artin}
+We have
+\[
+ \Gal(N_x/\Q)=\F_3^{m}\rtimes H ,
+\]
+with the action of \(H\) on the normal subgroup given by
+permutation of the embeddings times \(\chi\).
+The representation \(V_x\) is faithful, absolutely irreducible
+and orthogonal of dimension \(2m=2500\), with trivial
+determinant. Over \(\overline{\Q}_3\) it is induced from a character of order three.
+In each row the multiplicities of \(V_x\) on the
+rationalized duals of the three-primary Tate--Shafarevich
+group and the full \(3^\infty\)-Selmer group of \(C/N_x\)
+are respectively
+\[
+             q_C(M_x)-q_C(k),\qquad R_C(M_x)-R_C(k).
+\]
+If \(X(\Q)=\varnothing\), the pairs in Lemma~\ref{pairs}
+therefore supply \(\gg Y^{2/3}/(\log Y)^2\) distinct
+irreducible representations with the first multiplicity
+one and the second either one or two, for the two fixed
+curves taken together.
+\end{proposition}
+
+\begin{proof}
+Let \(\mathfrak p\) be the selected degree-one place of
+\(k\) above \(p\). For each \(\iota\) choose a place
+\(\mathfrak P\) of \(F\) pulling back to \(\mathfrak p\).
+No other embedding gives this same pullback at
+\(\mathfrak P\). Indeed both would extend continuously
+to the unique inclusion
+\(\Q_p=k_{\mathfrak p}\to F_{\mathfrak P}\).
+Valuation there is one on \(\iota x\) and zero on
+all other conjugates. Thus the \(m\) classes are independent.
+Kummer theory gives the elementary kernel \(W=\F_3^m\),
+and lifting each \(h\in H\) by mere permutation of the
+chosen roots gives a complement. These prescriptions
+are consistent since the monomials with exponents
+\(0,1,2\) form a basis over \(F\). Conjugation gives
+the stated action on \(W\).
+
+Over \(\overline{\Q}_3\) the restriction of \(V_x\)
+to \(W\) has the \(2m\) distinct characters with
+exponents \(\pm e_\iota\), the signed coordinate
+functionals. They form one \(H\)-orbit, since the
+stabilizer of any one embedding of \(k\) still maps
+onto the sign by disjointness. This proves absolute
+irreducibility. The stabilizer in \(H\) of \(e_\iota\)
+fixes the three embeddings of \(M_x\) over that copy
+of \(k\), so acts trivially on the corresponding
+character space. This yields the induction description
+after extending coefficients. A kernel element must fix
+all the characters, hence act trivially on the embeddings
+of \(k\) and on the sign, so lies in \(W\). The characters
+span \(W^\vee\), proving faithfulness. The permutation
+pairing restricts nondegenerately. Interchanges of the
+two-dimensional blocks have determinant one and the
+within-block determinant on the complement is
+\(\chi^m=1\), as \(m\) is even. The normal subgroup
+also has determinant one.
+
+For either rationalized dual, restriction and corestriction
+compute the dimensions of invariants of the subgroups
+fixing \(M_x\) and \(k\). Frobenius reciprocity and splitting
+of the permutation projection give the displayed differences.
+The same assertions hold upon inflation to a larger normal
+extension. At a fresh prime a nontrivial inertia element
+rotates one block of three embeddings. Away from the
+fixed set and the two fresh primes the representation is
+unramified. Thus distinct pairs give distinct representations
+of the absolute Galois group, proving the last assertion
+by \eqref{defect}.
+\end{proof}
+
+\section{A growth consequence in a single tower}
+
+There is a version without the auxiliary curve depending on
+\(b\). Write \(E(h)\) for \(Y(Y+h)=X_0^3\).
+Use the three rational elliptic curves
+\[
+                  C_a,\qquad E(1),\qquad E(D).
+\]
+If the third row of the table is unnecessary, \(E(D)\)
+can be omitted. For a number field \(P\) let \(Q(P)\)
+be the sum of \(q_C(P)\) over this list.
+
+\begin{theorem}\label{tower}
+Fix the preliminary data as before, using one working field
+\(k\). There is a nested family \(P(z)/k\) of fields,
+disjoint over \(\Q\) from \(\mathcal L\), with
+\[
+ [P(z):k]=3^{r(z)},\qquad r(z)\ll z/\log z,
+\]
+such that their normal closures have derived length at
+most five and exponent dividing \(180\). For all large
+\(z\) they ramify only at rational primes at most \(z\).
+If \(X(\Q)=\varnothing\), then for every fixed \(A>0\)
+and all sufficiently large \(z\),
+\[
+                      Q(P(z))-Q(k)\gg_A z(\log z)^A .
+\]
+The same lower bound holds for the sum over \(C_a,E(1)\)
+alone in the tower obtained by dropping the disjointness
+requirement and using all radicals supported at primes
+at most \(z\).
+\end{theorem}
+
+\begin{proof}
+We specify the disjoint tower first. Fix an old finite set
+of places of \(k\) detecting the independence of \(T,D\)
+modulo cubes and at which the local classes of \(T\) are
+fixed. These exist before the last prime choices. In V8 use
+the two rational signs with nonzero \(d\). In A11 use a
+good ramified scalar place with \(d=0\) and an old place
+with \(d\ne0\), as in E3. The class of \(T/D\) thus has
+a fixed reading independent of that of \(D\).
+Choose a linear functional \(f\) on this finite product
+of local cube class groups satisfying
+\[
+                        f(T/D)=0,\qquad f(D)=1 .
+\]
+For each \(z\) let \(U(z)\) be the subgroup of
+\(k^\times/k^{\times3}\) whose valuations are zero
+modulo three above rational primes greater than \(z\).
+Its dimension is at most the number of places above primes
+at most \(z\) plus a fixed constant. Indeed the kernel
+of the full valuation map is an extension of a subgroup
+of the three-torsion in the ideal class group by the
+units modulo cubes. Thus \(\dim U(z)\ll z/\log z\).
+
+Take a nested basis of \(U(z)\cap\ker f\) by successively
+extending bases, and adjoin one cube root of a fixed
+representative of each basis vector to \(k\). This defines
+\(P(z)\). The basis stays independent over \(k(\zeta_3)\)
+by norm. There the Kummer degree is \(3^{r(z)}\) for the
+number \(r(z)\) of basis vectors. The same degree follows
+over \(k\) by the upper bound from adjoining the roots
+successively. Over \(k(\zeta_3)\) the radical subspace
+defining \(k\mathcal L\) has odd part the line of \(D\)
+and the other character is additive, as in E3.
+The rational radicals from \(k\) give only odd
+characters, and their span excludes \(D\) by \(f\).
+Consequently \(P(z)k(\zeta_3)\) intersects
+\(k\mathcal L\) in \(k(\zeta_3)\). Since \(P(z)/k\)
+has odd degree this gives disjointness as claimed.
+The normal closure is obtained inside an elementary abelian
+three-extension of \(F\), giving the stated group bounds.
+The ramification assertion follows from unit Kummer theory
+away from three.
+
+For each pair in Lemma~\ref{pairs} with \(p,q\le z\),
+the field \(P(z)\) contains a copy of \(k(\sqrt[3]{T/D})\)
+over \(k\) once \(z\) exceeds the fixed support. The
+corresponding difference for \(C_a\) is the first one
+of \eqref{defect}. For either \(h=1,D\) we have the
+isogeny over \(k\) of S1
+\[
+ \Res_{k(\sqrt[3]{T/D})/k}E(h)\sim
+                E(h)\times E(hT/D)\times E(hD/T).
+\]
+Thus the increase in \(q\) on \(E(1)\) dominates
+\(q(E(T/D)/k)\), and that on \(E(D)\) dominates
+\(q(E(T)/k)\). These two lower bounds are precisely
+the last two defects by the reciprocal auxiliary vanishing
+of B. At least one of the three increases is therefore
+positive if the surface has no rational point.
+
+These increases add for distinct prime pairs. Indeed let
+\(W=\Gal(P(z)k(\zeta_3)/k(\zeta_3))\).
+An involution inverting the roots of unity and fixing all
+the selected basis roots acts by inversion on \(W\).
+On the rationalized dual over the compositum, after
+extending the coefficients, each increase is the dimension
+of the invariant space of this involution on the two
+character spaces of \(W\) indexed by \(\pm[T/D]\).
+This follows by taking invariants for the subgroup fixing
+the corresponding cubic field and subtracting invariants
+over \(k\). These summands occur disjointly among the
+invariants giving \(q_C(P(z))-q_C(k)\), since the
+valuation supports outside the old set distinguish the
+lines. This argument needs no mutual linear independence
+of the entire collection of radicals.
+
+We now choose the scales of Lemma~\ref{pairs}. The last
+estimate of A, Appendix A, permits any sufficiently
+large fixed \(M_0\). There the requirements are a fixed
+lower bound on \(\delta M_0\) and choices of later
+logarithmic cutoffs depending on \(M_0\). Choose
+\(mM_0>A+2\) and set \(A_0^{3m}\) equal to a small
+positive constant times \(z\), so every \(p,q\) in
+the count is at most \(z\). Then \(\log B_0\asymp\log z\)
+and
+\[
+ Y^{2/3}=A_0^{2m}B_0^{2m}
+        = A_0^{3m} H^m\asymp z(\log z)^{mM_0}.
+\]
+The stated bound follows from the sum over distinct pairs.
+The tower itself was fixed independently of the choice
+of \(M_0\).
+
+Finally take the same basis construction with \(U(z)\)
+in place of \(U(z)\cap\ker f\). Both radicals \(T/D\)
+and \(T\) are available. The preceding isogeny with
+\(h=1\) now gives both required elliptic bounds using
+the corresponding cubic fields separately. For each
+prime pair choose one positive increase. Distinct
+pairs still have distinct valuation supports, so these
+increases again add. This proves the final assertion.
+\end{proof}
+
+\paragraph{Scope.}
+The calculation gives lower bounds conditional on the
+absence of points. No upper bound on parity exceptions
+or on the growth of the divisible part of the
+Tate--Shafarevich group is asserted. The counting
+argument uses only the quantitative estimate in A and
+the fixed local and arithmetic inputs of B. Its constants
+are neither effective nor uniform in \(X\).
+\end{document}

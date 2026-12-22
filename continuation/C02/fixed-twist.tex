@@ -1,0 +1,70 @@
+% Insert in finalpacket.tex after the proof of packet:main, or use
+% the proof below in place of its last paragraph. All fields are
+% working fields and all varieties in this statement use one fixed twist.
+\begin{lemma}[Persistence on one twist]\label{packet:persistence}
+Let $A_0=J_t$ and $A_1=J_t^\chi$ and write
+$\lambda_i:A_i\to A_{i+1}$, with indices modulo two. Assume
+$\lambda_{i+1}\lambda_i=[-3]$ and that under the two principal
+polarizations the dual of $\lambda_i$ is $-\lambda_{i+1}$.
+Let $H_i$ be the Selmer group of $\lambda_i$ and $H_i^{\rm tor}$
+the Kummer image of target torsion. Put
+\[
+ \bar H=\bigoplus_{i=0,1} H_i/H_i^{\rm tor}.
+\]
+Assume $\dim_{\F_3}\bar H$ is odd and at a single finite length
+the two residual Selmer images in $\bar H$ are together contained
+in the line of a class $\eta\in H_0$. Then the image of $\eta$
+in $\Sha(A_0)$ belongs to its maximal divisible subgroup, and
+\[
+ \operatorname{rank} A_0(k)
+  +\operatorname{corank}_{\Z_3}\Sha(A_0)[3^\infty]=1.
+\]
+In particular if $\Sha(A_0)[3^\infty]$ is finite then $A_0(k)$
+has rank one and $\eta$ is Kummer.
+\end{lemma}
+
+\begin{proof}
+Write $S_i=\Sha(A_i)[3^\infty]$, $D_i$ for its maximal divisible
+subgroup, $C_i=S_i/D_i$. Finiteness of $S_i[3]$ follows from
+ordinary Selmer finiteness. The Pontryagin dual is a finitely
+generated $\Z_3$-module by compact Nakayama, so $C_i$ is finite.
+On $C_i$ the principal Cassels--Tate pairing is perfect and
+alternating. Indeed its kernels before quotienting are the divisible
+groups, and antisymmetry suffices at three. See
+\href{https://www.jmilne.org/math/Books/ADTnot.pdf#page=87}{Milne,
+\emph{Arithmetic Duality Theorems}, I.6.10(a) and I.6.13(a)}
+and \href{https://arxiv.org/pdf/math/9911267#page=13}{Poonen--Stoll,
+Corollary 6}. Functoriality and the dual-isogeny assumption give
+$|\lambda_0 C_0|=|\lambda_1 C_1|$. Each $|C_i|$ is a square,
+so $\sum_i\dim_{\F_3} C_i[\lambda_i]$ is even.
+
+The maps $D_i\to D_{i+1}$ are surjective since the two composites
+are multiplication by $-3$. Thus the map
+\[
+ \bar H\longrightarrow\bigoplus_i C_i[\lambda_i]
+\]
+is onto by the Selmer exact sequences. Indeed one adjusts any lift
+of a class in $C_i[\lambda_i]$ by an element of $D_i$ to kill its
+image under $\lambda_i$. The kernel $U$ therefore has odd dimension.
+Writing $F_i=A_i(k)/A_i(k)_{\rm tor}$, one has
+\[
+ 0\longrightarrow\bigoplus_i F_{i+1}/\lambda_i F_i
+ \longrightarrow U\longrightarrow\bigoplus_i D_i[\lambda_i]
+ \longrightarrow 0 .
+\]
+The two free-group indices multiply to $[F_0:3F_0]$, and the two
+orders of the divisible-group kernels multiply to $|D_0[3]|$,
+by surjectivity and the composite identity. This computes $\dim U$
+as the sum in the lemma.
+
+Every element of $U$ survives at every length on the given twist.
+For a representative in $H_i$ with image $\alpha\in D_i[\lambda_i]$,
+take $\alpha_n\in D_i$ with $(-3)^n\alpha_n=\alpha$.
+It is killed by $\lambda^{2n+1}:A_i\to A_{i+1}$, so the Selmer
+exact sequence supplies a length-$2n+1$ lift of $\alpha_n$.
+Its reduction maps to $\alpha$ and differs from the desired
+representative by a global Kummer class. That difference lifts by
+using the same target point. Projection gives every shorter length.
+Thus $U$ lies in the postulated line, forcing equality and dimension
+one. Its definition gives the assertion for $\eta$.
+\end{proof}

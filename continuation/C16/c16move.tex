@@ -1,0 +1,478 @@
+\section{Changing the scalar images with the two-layer class fixed above}
+\label{wild:movesection}
+
+We retain the first representative and the projected character \(s\)
+of the lift in \ref{wild:first}.  The other lower entries may change.
+Write \(K=k(\mu_3)\), with involution \(c\), and call
+\(\F_3,\mu_3\) the additive and odd coefficient modules respectively.
+All scalar spaces in this section have exponent three.  Computations
+of signed cochains on \(G_K\) use representatives equivariant under
+\(c\), which we may choose by averaging.  Restriction detects the
+required classes since the index is two.  In the finite quotients
+used below the positive subgroup is a three-group, and an involution
+lifting \(c\) exists.  Write \(N\) for the kernel on \(G_K\) of
+\(d,\theta\).  Thus \(N\) is the kernel of the sign and line action.
+
+Let \(S\) contain the bad places, the archimedean places, all places
+over \(2,3\), and the initial ramification.  Enlarge it by good places
+to kill modulo three the class groups outside \(S\) of \(k,K\) and
+the line field, and to include Frobenius representatives detecting
+every cyclic subgroup of the line and sign quotient.  These are finite
+requirements by class field theory and Chebotarev.  Let \(\Sigma\)
+be \(S\) together with any previous auxiliary places.  At those places
+impose the common scalar graphs of the current scalar \(\tau\).
+Put
+\[
+ U=\bigoplus_{v\in S}H^1(k_v,\F_3),\qquad
+ U^*=\bigoplus_{v\in S}H^1(k_v,\mu_3).
+\]
+We use the sum of the local Tate pairings.  The relaxed groups have
+no condition at \(S\), the indicated graphs at \(\Sigma\setminus S\),
+and the unramified condition elsewhere.  Their images are exact
+annihilators \(H,H^\perp\) by Poitou--Tate.  We assume both localization
+maps injective.  Initially this follows from the class group condition
+over \(K\).  We verify persistence below.
+
+At an old place put
+\[
+ K_z=K_1^++K_2^++K_{F,e,\mathrm{pure}}^+,\qquad
+ U_z=\{D\in H^1(k,\mu_3):D_v\in K_{z,v}^\perp\ \text{for all }v\}.
+\]
+Here \(K_i^+\) are the additive first elliptic conditions and the third
+summand uses classes supported on \(e\) in the additive first surface
+condition.  At good unused places use the unramified condition.
+Each summand gives a first Kummer on \(z\) in the opposite system,
+by \(w_1,w_2,\lambda F\) respectively.  The product of characters
+without a cup symbol denotes pointwise multiplication.
+
+\begin{proposition}\label{wild:move}
+Assume the lattice and scalar data of \ref{wild:lattice}, a global
+two-layer Selmer lift \(X_2=\eta+\lambda\xi\), and \(s=\xi_h\)
+independent of \(\theta\).  Suppose that
+\[
+ \tau\notin U_z+\langle d,L\rangle,\qquad
+ \theta_v\in K_{z,v},\qquad [d_v\cup\tau_v]=0
+ \quad\text{at every old place for the two local conditions}.
+\]
+At split old places with \(d=0\) suppose also that \(\theta y\) is an
+opposite first Kummer.  At any old auxiliary place used for a common
+graph take \(d=\theta=L=0\).
+Put \(M=\bigoplus_{v\in S}K_{z,v}\subset U\).
+Let \(\Phi\) be a functional on \(H\) killing \(s,\theta\) with
+\(\Phi|_{H\cap M}\ne0\), and let
+\(w\in U\setminus H\) annihilating \(\tau,d,L\) in the summed pairing.
+Then two new good split primes suffice to replace \(H\) by
+\[
+                   \ker\Phi+\langle w\rangle
+\]
+and \(H^\perp\) by its annihilator, preserving injectivity.  The new
+scalar is locally unchanged at every old place.  There is a new
+two-layer Selmer lift with the same literal first representative
+\(\eta\) and the same global projection \(s\).  There is no local
+orthogonality requirement between \(w\) and \(\theta\).
+\end{proposition}
+
+\begin{proof}
+We detail the cochain equations, then the simultaneous choice of the
+two primes.
+
+\smallskip
+\noindent\textit{Local prescriptions.}
+Write \(u=b+b^*,\ z'=-z\).  On adjoining \(r\) with
+\(\sigma r=r+\eta_\sigma\), the subspace on \(r,u,y,z'\) has positive
+action
+\[
+ \begin{split}
+ \sigma r&=r+d_\sigma u+\theta_\sigma y+d_\sigma\theta_\sigma z',\\
+ \sigma u&=u+\theta_\sigma z',\qquad
+ \sigma y=y+d_\sigma z',\qquad \sigma z'=z'.
+ \end{split}
+\]
+Twist by \(\chi\), and denote the resulting module by \(\mathcal T\).
+It is the tensor of the module \(A\) on \(r,u\) of signs odd, additive,
+with digit \(d\), and the additive Jordan block with digit \(\theta\).
+In the two copies of \(A\) the action is
+\[
+              \sigma(C,Q)=(\sigma C,\sigma Q+\theta_\sigma\sigma C).
+\]
+Use \(C=(\psi,p)\) and \(Q=(q,l)\) for the two coordinate pairs of
+a cocycle in \(\mathcal T\).  The letter \(Q\) here is a cochain,
+distinct from the lattice vector \(e_1+e_2+e\).
+The equations on positive elements and the induced switched lift are
+\begin{equation}\label{wild:tensor}
+ \begin{split}
+ \partial p&=-d\cup\psi,\qquad
+ \partial Q=-\theta\cup C,\qquad \partial q=-\theta\cup\psi,\\
+ \tau'&=\tau+\psi,\qquad
+ X'_2=X_2+\lambda(\psi\eta-pu-qy-lz').
+ \end{split}
+\end{equation}
+Indeed taking the differential of the pointwise product gives the
+two terms for the scalar change and the translation of \(r\).
+All terms have their required signs.  The \(h\) displacement is zero.
+
+Require \(C\) locally a coboundary at old places, and subtract the
+coboundary of the same zero-cochain in \(\mathcal T\) before prescribing
+\(Q\).  Allow the remaining \(Q\) to be zero modulo the indicated
+\(z\) shifts and the split \(d=0\) shifts by \(\theta y\).
+These prescriptions are locally Kummer.  In fact on the positive
+local group \(\psi=0\), and a scalar frame \(c_v\) gives \(p=c_v d\)
+and the multiplier \(1-\lambda c_v\) on \(X_2\), up to a lower
+coboundary.  The other changes are lower Kummers.  In particular
+\(q\) restricts to a multiple of \(\theta\) on each old positive group.
+
+At a fresh prime \(i\) split on the lines and sign let \(F_i,I_i\)
+denote arithmetic Frobenius and tame inertia, normalized with
+\(\psi(I_i)=1\).  Put \(t_i=\tau'(F_i)\) and assume \(L(F_i)=0\).
+For \(\sigma\in N\) let \(M_\sigma\) be the first matrix digit on
+\(J\) after subtracting \(\tau(\sigma)I\).  When \(L(\sigma)=0\),
+\[
+ M_\sigma z=M_\sigma y=0,\qquad M_\sigma u\in\langle z'\rangle .
+\]
+For \(z,b\) use the true axes, and for \(b^*\) use the first-neighbor
+digit in \ref{wild:lattice}, since the discarded residual coordinate
+is \(z\).  To check \(y\), the integral operator
+\((w_1w_1^\dagger-w_2w_2^\dagger)/\lambda\) commutes with the positive
+action and reduces to \(N_d\), which sends \(h\) to \(y\) and \(y\)
+to \(-z\).  The operator \(M_\sigma\) is self-adjoint and
+\(N_d\) is skew-adjoint.  Thus \(M_\sigma y=N_dM_\sigma h\)
+has no \(y\) coefficient by \(M_\sigma z=0\), and its pairing against
+\(h\) equals its own negative.  This proves the assertion.
+
+Impose \(s(F_i)=(\xi_b-\xi_{b^*})(F_i)=0\).  For
+\(P_0=pu+qy+lz'\) the local requirement is
+\begin{equation}\label{wild:movegraph}
+ P_0(F_i)-t_iP_0(I_i)=\xi(F_i)+M_{F_i}P_0(I_i).
+\end{equation}
+Indeed the upper representative is zero there.  The lower inertia
+value is \(-P_0(I_i)\), and the first Kummer graph applies the
+Frobenius digit \(t_i I+M_{F_i}\) to it.  This graph also follows by
+taking the coboundaries of all residual torsion points.  The scalar
+inertia digit is the identity, so they give independent inertia values
+of full first Kummer dimension.  The \(b,b^*\) equations coincide,
+and in particular
+\begin{equation}\label{wild:qreading}
+                 q(F_i)-t_iq(I_i)=\xi_y(F_i).
+\end{equation}
+The remaining \(z'\) equation depends on the old data and \(p(I_i)\).
+There is no further constraint on the two residues of \(Q\).
+
+\smallskip
+\noindent\textit{The scalar choices.}
+Extend \(\Phi\) to the full space of additive characters unramified
+outside \(\Sigma\).  Take evaluations \(\Phi,-\Phi\) there at the two
+primes.  On the full old odd space take evaluations \(v_1,v_2\) with
+\[
+ \begin{split}
+ v_1(\tau)&=1,\qquad v_1(U_z)=v_1(d)=v_1(L)=0,\\
+ v_2(a)&=\sum_{v\in S}\inv_v(w_v\cup a_v).
+ \end{split}
+\]
+Take the local orientation at both new primes so the pairing of
+Frobenius and inertia coordinates is \(um'-mu'\).
+Then \(v_2(\tau)=v_2(d)=v_2(L)=0\).
+The hypotheses give \(v_1\).  On \(G_K\) the additive and odd
+characters are in distinct eigenspaces, and restriction to \(N\)
+loses only \(\theta,d\) respectively.  This gives the prescribed
+ordinary readings on \(N\).  We may also insist that on any finite
+list of additive characters of \(N\), meaning invariant under the
+involution, the two readings be opposite.  Indeed choose \(F_2\)
+first and start \(F_1\) with its inverse, adjusting the odd evaluations
+in the odd part of the elementary abelianization of \(N\).
+These finite lists include all old primitives and all old kernel
+cocycles used below.  On \(N\) the coordinates of the latter are
+characters, and we impose opposite readings only on the additive ones.
+
+The difference \(\xi_b-\xi_{b^*}\) restricts to an additive character
+of \(N\).  We may set its second reading to zero.  Take a positive
+\(\sigma_\theta\) with \(\theta(\sigma_\theta)=1,\ d(\sigma_\theta)=0\)
+and \(\rho\in N\) with \(s(\rho)\ne0,\ \tau(\rho)=L(\rho)=0\).
+These exist by the independence assumptions and the signs.
+On \([\sigma_\theta,\rho]\) the lower difference is
+\(-s(\rho)\) up to the commutator orientation.  In fact the term
+from \((\sigma_\theta-1)\xi(\rho)\) is \(-s(\rho)\), while the
+other first-digit term on the upper mark \(y\) vanishes by
+\(M_\rho y=0\).  Such a commutator changes no ordinary character.
+Its additive projection has the same effect on the difference.
+The first reading then vanishes by the opposite prescription.
+Before choosing site 2 one may further multiply its Frobenius by
+any odd element of the elementary abelianization of \(N\) preserving
+the ordinary readings.  This leaves the additive readings, including
+the lower difference, unchanged.  The proof below works with each
+such choice.
+
+By Chebotarev choose site 2.  Choose an additive character \(X\)
+with residue one there, localization \(w\) at \(S\), zero localization
+on \(\Sigma\setminus S\), and no other new ramification.
+Poitou--Tate gives this character because the unramified coordinate
+at site 2 is free and the tests on all old odd characters are exactly
+the formula for \(v_2\).  Require \(X(F_1)=0\), attainable by the
+inertia at site 2.  The remaining changes to \(F_1\) below preserve
+this equality and all old readings.  For each resulting choice the
+switch \(\psi\), with residue one at each new site and zero class
+at \(\Sigma\), exists by Poitou--Tate since the two additive readings
+are opposite on the entire old space.  No further ramification is used.
+Reciprocity against \(X\) gives
+\[
+                         t_2=X(F_2),
+\]
+since \(\tau(F_2)=0\).  In particular \(t_2\) is known already.
+
+If a new relaxed additive class has residues \(m_1,m_2\), its pairing
+with \(\psi\) gives \(m_1\tau(F_1)+m_2\tau(F_2)=0\), so \(m_1=0\).
+Subtract \(m_2X\) to get an old class in \(\ker\Phi\).
+Conversely these classes and \(X\) satisfy both new graphs.
+This proves the additive image assertion and injectivity since
+\(w\notin H\).  A new odd class zero at \(S\) has equal residues
+by pairing against an old relaxed additive class detected by \(\Phi\).
+The old terms vanish, by the zero localization at \(S\) and the
+mutually annihilating graphs elsewhere.  Subtracting the common
+multiple of \(\psi\) gives the zero class by old injectivity.
+The switch \(\psi\) itself fails the first new graph because
+\(\tau(F_1)=1\), proving odd injectivity.  Duality gives the asserted
+odd image.  The characters \(s,\theta,d,L\) are retained literally,
+and the localization of \(\tau'\) on \(\Sigma\) equals that of
+\(\tau\).
+
+\smallskip
+\noindent\textit{Absolute equations and a provisional pair.}
+We recall the degree-two injections needed for restricted
+ramification.  For either scalar sign, a strict first cohomology
+class on the dual is zero by the class group condition over \(K\).
+For the three-dimensional kernel
+\[
+       \mathcal R=\langle u,y,z'\rangle\otimes\chi
+                        \ \subset\ \mathcal T
+\]
+the dual \(\mathcal R^*=\Hom(\mathcal R,\mu_3)\) has coordinates
+\((P,Q_*,D)\) of signs odd, additive, odd.  On the positive group
+its cocycle equations are
+\[
+       \partial P=\theta\cup D,\qquad
+       \partial Q_*=d\cup D,\qquad \partial D=0 .
+\]
+A strict first class on this dual restricts to an unramified character
+over the line field trivial above the entire allowed set.
+It is zero there by the class group condition.  The inflated
+class is trivial on each cyclic subgroup by the chosen old places.
+On the positive elementary quotient this forces \(D=0\).
+The two remaining slots are a linear function of \((\theta,d)\)
+taking each vector into its own span.  Such a map is scalar and
+gives the coboundary of a top coordinate.  Restriction to the
+positive subgroup detects the class.  Thus Poitou--Tate gives
+the required degree-two injections for the scalars and \(\mathcal R\)
+also after enlarging the allowed set.
+
+Fix \(\psi\) provisionally.  We first solve
+\(\partial p=-d\cup\psi\) with \(C=(\psi,p)\) a coboundary at
+\(\Sigma\), imposing \emph{no} local condition on \(p\) at the two
+new primes.  At unused places use the unramified condition.
+Local solubility and the scalar degree-two injection give an
+absolute solution.  The tests on its local discrepancies are odd
+characters \(a\) vanishing at both fresh places and locally
+annihilating the permitted frame changes at old places.
+They are old characters.  At split old places
+\([a\cup d]=0\) because the change by a multiple of \(d\) is free.
+At nonsplit places the same statement follows from
+\(H^2(k_v,\F_3)=0\).  Hence there is an old primitive
+\(\partial Z_a=a\cup d\) by the scalar injection.  Include primitives
+for all such old characters in the initial list.  Their restrictions
+to \(N\) are additive characters there.  For any absolute solution
+the cochain
+\[
+                         a\cup p-Z_a\cup\psi
+\]
+is closed.  At old places the second term vanishes and a prescribed
+local \(p\) pairs trivially with \(a\).  At the two new sites \(a=0\)
+and the evaluations of \(Z_a\) cancel by the opposite additive
+readings.  The unramified terms elsewhere vanish.  Reciprocity
+therefore gives every discrepancy test, proving the existence of
+the provisional \(C\).  We will use it only in a duality calculation.
+The final \(p\) is allowed to vary.
+
+\smallskip
+\noindent\textit{The three simultaneous coordinates.}
+We seek a lift of \(\psi\) to \(\mathcal T\) satisfying all local
+prescriptions.  The absolute lift exists since local lifts exist
+and the degree-two injection holds for \(\mathcal R\).
+The remaining Poitou--Tate tests are classes
+\(B_0=(P,Q_*,D)\) on \(\mathcal R^*\) annihilating the allowed
+homogeneous changes.  At old sites \(D\) satisfies \(K_z^\perp\).
+At split old sites the full test annihilates the scalar frame
+\(\sigma r-r\) as an \(\mathcal R\)-valued cocycle.  For \(d=0\)
+this includes the \(\theta y\) condition.  At a new site use the
+annihilator of the homogeneous graph in \eqref{wild:movegraph}.
+As \(M_{F_i}\) kills \(y,z'\) and maps \(u\) into \(\langle z'\rangle\),
+the last coordinate \(D\) satisfies the scalar graph.  When \(D=0\)
+locally, the two other coordinates also satisfy the scalar graphs.
+
+Choose an old additive class \(a\) with localization in \(H\cap M\)
+and \(\Phi(a)\ne0\).  In reciprocity of \(a\) against \(D\)
+all old terms vanish by this very choice and the conditions at earlier
+graph sites.  Thus the two new residues of \(D\) coincide, say with
+value \(n\).  The old character \(D-n\psi\) belongs to \(U_z\).
+Its first reading equals \(n\tau(F_1)=n\), while \(v_1\) annihilates
+\(U_z\).  Thus \(n=0\) and \(D\) is locally zero at both new places.
+This is where the restriction on \(\Phi\) is used.
+
+Pair the \(A^*\)-cocycle \((Q_*,D)\) with the provisional
+\(C=(\psi,p)\).  At old places \(C\) is a coboundary.
+At new places \(D=0\), so even though the provisional \(p\) is
+unrestricted there, the contributions are, up to a common sign,
+the residues of \(Q_*\) times \(\tau(F_i)\).  Consequently the
+first residue of \(Q_*\) is zero, and \(Q_*\) vanishes at site 1.
+
+We may subtract a multiple of
+\[
+                            (\tau',0,0)
+\]
+to kill the first residue of \(P\).  This is an allowed test by
+the old \(d\cup\tau\) hypothesis and the new graphs.  Its obstruction
+vanishes independently of the provisional pair.  Indeed if the old
+two-layer elliptic projection \(B^\dagger X_2\) is \((d,u_1)\),
+the absolute projected lift for any absolute tensor solution has
+lower cochain \(u_1+\psi d-p\).  Pair this global two-layer lift
+with the global two-layer Kummer of the first-kernel elliptic torsion
+point with first class \(\tau'\), using the two-layer Weil cup.
+At each place subtract the prescribed local projected lift, which
+is Kummer, so its pairing with that torsion Kummer has invariant zero.
+The upper representatives of the two lifts of \(d\) agree, and the
+remaining expression is precisely the lower discrepancy paired with
+\(\tau'\), up to a common unit.  Reciprocity proves the assertion.
+We do not need equality of the two residues of \(P\).
+
+After this normalization the tests vanish at site 1.
+At site 2 their residues have the form
+\[
+                      (n_P,n_Q,0).
+\]
+Here is the precise finite choice of the first Frobenius.
+After choosing site 2, list all dual kernel cocycles unramified
+outside \(\Sigma\) and site 2 with \(D\) old and zero at site 2.
+Use sign-normalized representatives throughout.  The required
+old local tests and the second graph are conditions on finite
+data already fixed, since \(t_2=X(F_2)\).  Choose a provisional
+first Frobenius on this larger finite quotient, with the old
+prescriptions and \(X(F_1)=0\).  Among the listed tests retain
+precisely those with zero readings there.  These are the normalized tests
+for any choice with the same readings.  In particular there is
+no condition involving \(t_1\), since the first residues are all zero.
+The value of a cocycle on \(N\) is unaltered by a change of
+representative by a coboundary.
+
+\smallskip
+\noindent\textit{Extending the dual tests.}
+Every such test extends to a cocycle \((Z,B_0)\) in
+\(\mathcal T^*=\Hom(\mathcal T,\mu_3)\).  Indeed the only obstruction
+is in the degree-two group with additive coefficients, given locally
+by contracting the translation of \(r\) with the transported test.
+It vanishes by the frame condition at split old places and by
+\(H^2(k_v,\F_3)=0\) at nonsplit places.  The translation is trivial
+at site 2 and all other terms are unramified.  The scalar injection
+gives the extension with ramification allowed at \(\Sigma\) and
+site 2 only.  By subtracting a multiple of \(X\) from \(Z\) we may
+give the first coordinate residue zero at site 2.  When both
+\(n_P,n_Q\) vanish, take an old extension unramified outside
+\(\Sigma\).  We include such extensions for all possible old tests
+before either new prime is chosen.  Their first coordinates
+on \(N\) are additive under the involution, and have opposite
+readings at the new sites.
+
+To compute the obstruction, pair the prescribed local full tensor
+solutions with this full dual cocycle and sum the local invariants.
+Indeed subtracting an absolute global tensor solution contributes
+zero by reciprocity and leaves precisely the discrepancy pairing
+on \(\mathcal R\).  All old terms vanish, since the prescribed
+solutions are full coboundaries modulo the allowed homogeneous
+changes.  With the chosen local orientation, the negative of the
+remaining sum is
+\begin{equation}\label{wild:dualtest}
+ Z(F_1)+Z(F_2)-n_P\,\xi_{b^*}(F_2)-n_Q\,\xi_y(F_2).
+\end{equation}
+This follows from \eqref{wild:movegraph}, since \(D=0\) at both
+places.  In particular the tests with both residues zero have zero
+obstruction.  The obstruction descends to a linear functional on the
+subspace of pairs \((n_P,n_Q)\) that occur.  No separate old frame
+condition is imposed on a summand of a test.
+
+Choose positive \(\sigma_d,\sigma_\theta\) with
+\((d,\theta)\) readings \((1,0),(0,1)\), and inertia \(I_2\)
+normalized by \(X(I_2)=1\).  Multiply the provisional \(F_1\) by
+powers of
+\[
+                  [\sigma_d,I_2],\qquad [\sigma_\theta,I_2].
+\]
+All old readings and \(X(F_1)\) are preserved.  On an extended test
+the inertia value is \((0,n_P,n_Q,0)\), ordered by \(r,u,y,z'\).
+Since inertia acts trivially on the module, the commutator value is
+the translate of this vector minus itself.  On the kernel test
+it is zero, as the last coordinate is zero.  On the first coordinate
+it is \(-n_P\) and \(-n_Q\), respectively.  Thus the space of
+normalized tests does not change and any functional on its residue
+image can be cancelled in \eqref{wild:dualtest}.  This proof uses
+only the fixed second graph and never a prescribed mutual symbol.
+
+Finally apply Chebotarev to the finite quotient including these dual
+extensions, take the actual first site, and obtain the actual switch
+\(\psi\) as above.  All normalized tests and the subtracted torsion
+test now vanish.  Poitou--Tate gives the simultaneous tensor
+solution.  Equation \eqref{wild:tensor} proves the assertion.
+\end{proof}
+
+For later use suppose \(\theta\) has a two-layer absolute elliptic
+lift with lower cochain \(k_2\) on the second elliptic, so that
+\(\partial k_2=-(\tau-d)\cup\theta\) on the positive group.
+The switched lower cochain is
+\begin{equation}\label{wild:k2switch}
+                  k'_2=k_2+\psi\theta-q.
+\end{equation}
+Indeed \(\partial(\psi\theta)=-\psi\cup\theta-\theta\cup\psi\).
+At old places \(q\) restricts to a multiple of \(\theta\) and at
+the second new site it satisfies \eqref{wild:qreading}.  These facts
+hold also when the second Frobenius is changed by an odd projection
+of a commutator as permitted in the proof.
+
+\begin{corollary}\label{wild:pivot}
+Suppose the hypotheses on the old local profile in \ref{wild:move}
+persist at every step.  Set
+\[
+ A_0=\langle s,\theta\rangle,\qquad
+ V=\langle\tau,d,L\rangle^\perp\subset U .
+\]
+Suppose \(A_0\subset H\subset V\), \(A_0\subset M\), and
+\(\dim H+\dim M-\dim U>\dim A_0\).
+Every target \(H_*\) with
+\[
+ A_0\subset H_*\subset V,\qquad \dim H_*=\dim H,\qquad
+ H_*+M=U
+\]
+can be reached by successive applications of \ref{wild:move}.
+\end{corollary}
+
+\begin{proof}
+The inclusions \(A_0\subset H\subset V\) hold for the initial
+relaxed images by the scalar conditions and duality.
+They persist at each step.  In fact \(s,\theta\) are retained,
+\(d,L\) vanish at the new sites, and \(\tau'\) satisfies every
+new graph with unchanged localization at \(S\).  Thus \(V\)
+is the same subspace throughout.
+If \(H\cap M\) is not contained in \(H_*\), choose a hyperplane in
+\(H\) containing \(H\cap H_*\) and omitting a vector of \(H\cap M\).
+Insert any vector of \(H_*\setminus H\).  The result increases
+the dimension of the intersection with \(H_*\).
+Otherwise dimension forces
+\[
+ I=H\cap M=H_*\cap M,\qquad H+M=U.
+\]
+If \(H\ne H_*\), take a hyperplane \(H_0\subset H\) containing
+\(H\cap H_*\) and \(x\in H\setminus H_0\).  There is
+\(x_*\in H_*\) with \(\delta=x_*-x\in M\).  Since \(\delta\)
+cannot lie in \(I\), it lies outside \(H\).  Choose \(i\in I\)
+outside \(A_0\) and a complement \(C\) of its span in \(H_0\)
+containing \(A_0\).  Replace \(i\) by \(\delta\) in
+\(C+\langle i,x\rangle\), then cut \(\delta\) by the hyperplane
+\(C+\langle x_*\rangle\) and insert \(i\).  Both cuts are nonzero
+on the respective intersections with \(M\), and all inserted
+vectors lie in \(V\).  The result \(H_0+\langle x_*\rangle\) again
+increases the intersection dimension.  Iteration proves the claim.
+\end{proof}

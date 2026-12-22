@@ -1,0 +1,10 @@
+Prime 2 denominator exponent 1 root valuation -4/7
+Prime 3 denominator exponent 1 root valuation -15/7
+Prime 7 denominator exponent 5 root valuation -10/7
+Prime 13 denominator exponent 5 root valuation -10/7
+Prime 103 denominator exponent 2 root valuation -10/7
+Degree-seven example f 127/397221421641954 fresh prime 67 root mod p^2 3635
+Checked 138 split residue roots and 42 with D a cube
+Prime 7 verified the toric weights on 1950 rational samples
+Prime 13 verified the toric weights on 2076 rational samples
+Verified exact dyadic identities and the triple-root reductions at both signs of 103

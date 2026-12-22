@@ -1,0 +1,22 @@
+f,m,sig 1 0 0 count 7
+f,m,sig 1 1 0 count 7
+f,m,sig 1 -1 0 count 7
+f,m,sig 2 0 1 count 1
+f,m,sig 2 0 -1 count 3
+f,m,sig 2 1 1 count 1
+f,m,sig 2 1 -1 count 3
+f,m,sig 2 -1 1 count 1
+f,m,sig 2 -1 -1 count 3
+z,N,A_i (0, 2, 0, 2, 0, 0) (0, 0, 0, 0, 0, 1) (0, 0, 1, 2, 0, 0)
+d 3 first digits in intersection 9 all fixed by Fr^3
+d 4 first digits in intersection 3 all fixed by Fr^3
+d 9 first digits in intersection 9 all fixed by Fr^3
+t,J,N 1 32114709110 225478724598000001 97 s=5; tame [(11, 'pole'), (61, 13), (157, 141), (30103, 2801)]
+t,J,N 4 9845205446 225478799757574867 97 s=5; tame [(11, 'pole'), (61, 11), (157, 138), (30103, 17005)]
+t,J,N 7 62735276648 225478724598000001 97 s=5; tame [(11, 'pole'), (61, 37), (157, 55), (30103, 21132)]
+t,J,N 3 17268373334 225478724598000001 97 s=5; tame [(11, 'pole'), (61, 6), (157, 40), (30103, 21552)]
+p,r,Y,s,x,y,d 97 83 47 5 38 10 79
+traces 12 -24 -777
+Frobenius polynomial, descending (1, -12, 84, -173, 8148, -112908, 912673)
+irreducible mod 53
+no eigenvalue ratios of torsion, certified mod 53

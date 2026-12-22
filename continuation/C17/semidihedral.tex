@@ -1,0 +1,322 @@
+\section{The geometric six-dimensional contribution}
+
+We use the geometric blowup lattice of the cubic surface with
+basis \(h,e_1,\ldots,e_6\), intersection form
+\(\operatorname{diag}(1,-1,\ldots,-1)\) and hyperplane class
+\(H=3h-\sum e_i\). The lattice \(V=H^\perp\) is the root
+lattice of type \(E_6\) with negative sign. We write
+\[
+ d_{ij}=e_i-e_j,\qquad u_{ijk}=h-e_i-e_j-e_k,\qquad
+ s_\alpha(v)=v+(v\cdot\alpha)\alpha .
+\]
+The simple reflections \(s_1,\ldots,s_6\) are those in
+\(d_{12},d_{23},d_{34},d_{45},d_{56},u_{123}\), respectively.
+We use the classical description of the group of the 27 lines
+as the Weyl group acting on this lattice. For the configuration
+and its markings see for example
+\href{https://www.math.uchicago.edu/~farb/papers/RD.pdf}{B.~Farb
+and J.~Wolfson, \emph{Resolvent degree, Hilbert's 13th problem
+and geometry}}.
+
+We recall a small representation argument.
+The following three pairs span mutually orthogonal \(A_2\)
+root systems:
+\[
+        (d_{12},d_{23}),\qquad(d_{45},d_{56}),\qquad
+        (u_{123},u_{456}).
+\]
+The products of the two reflections in each pair generate
+\(N\simeq(\ZZ/3)^3\). A reflection in a single pair inverts
+just the corresponding generator. The generators are conjugate
+up to inversion, as seen for the last pair by reflecting in
+\(u_{124}\) and then in \(u_{156}\), obtaining
+\(d_{43},d_{14}\).
+If a representation of \(G\) has nontrivial kernel on \(N\),
+the kernel is stable under the three separate inversions and
+so contains one generator, hence all three. Then the permutations
+on the six \(e_i\) act through sign. The reflection in \(u_{123}\)
+also acts as the transposition \((3,4)\), because their product
+is conjugate to a three-cycle by reflection in \(u_{125}\).
+Thus the whole representation factors through the reflection sign.
+
+It follows that a characteristic-zero representation over
+\(\QQ\) or \(\QQ_3\) with fewer than six noninvariant dimensions
+factors through sign. Indeed a faithful action of \(N\) requires
+at least three independent characters over a field containing
+\(\zeta_3\), each accompanied by its inverse over the given field.
+
+For every prime \(p\) the action on \(E(L)[p]\) also factors
+through sign. For \(p\ne3\) the commuting diagonalizable action
+in dimension at most two cannot be faithful on \(N\), and for
+\(p=3\) the order of \(\mathrm{GL}_2(\FF_3)\) rules it out.
+The kernel of reduction to the \(p\)-torsion on the automorphisms
+of a finite abelian \(p\)-group is a \(p\)-group, by filtering
+by the successive torsion levels. Hence the alternating group
+on the \(e_i\) acts trivially on \(E(L)_{\rm tors}\), by its
+perfectness.
+
+Restriction to \(C\) gives a \(G\)-map \(V\to E(L)\), since
+line classes are defined over \(L\). The image cannot be torsion.
+Otherwise all the \(d_{ij}\), \(i\ne j\), have the same image by
+transitivity of the alternating group on ordered pairs.
+The relation \(d_{12}+d_{23}=d_{13}\) forces that image to vanish.
+But the disjoint exceptional lines \(e_1,e_2\) meet \(C\) in
+distinct points and thus give a nonzero difference in its Jacobian.
+The rational reflection representation \(V_\QQ\) is irreducible:
+a nonzero invariant subspace contains a root by applying a
+reflection difference, and the roots are conjugate and span.
+Therefore \(V_\QQ\) embeds in \(E(L)\otimes\QQ\), and
+\(V_\QQ^G=0\) proves \(r\ge6\).
+
+\section{The semidihedral group}
+
+We now prove Theorem~\ref{thm:oddmultiple}, which gives the
+remaining assertions of Theorem~\ref{thm:semidihedral} by
+taking \(m=1\). Suppose toward a contradiction that
+\begin{equation}\label{eq:low}
+               r<6(m+1),\qquad \dim M_L-\dim M_L^G<6 .
+\end{equation}
+By the preceding argument, the rational representation on
+\(E(L)\) modulo \(V_\QQ^{\,m}\) factors through sign, as does \(M_L\).
+Use the elements
+\[
+\begin{aligned}
+ g&=(s_{d_{12}}s_{d_{23}})(s_{d_{45}}s_{d_{56}})
+                 (s_{u_{123}}s_{u_{456}}),\\
+ b&=s_{d_{12}}s_{d_{45}}s_{u_{123}},\\
+ t&=s_4s_3s_6s_2s_3s_4s_3s_1s_2,\\
+ u&=t^2,\qquad a=t^4
+    =s_{d_{12}}s_{d_{35}}s_{u_{124}}s_{u_{345}} .
+\end{aligned}
+\]
+The rightmost reflection acts first.
+Direct multiplication using the displayed reflection formula
+gives
+\[
+ g^3=b^2=t^8=1,\quad btb=t^3,\qquad
+ bgb=g^{-1},\quad tgt^{-1}=g^{-1}.
+\]
+For example \(t\) takes the ordered blowup basis to
+\[
+ \big(2h-e_1-e_2-e_5,\ h-e_1-e_2,\ e_4,\ h-e_2-e_5,\
+                e_3,\ h-e_1-e_5,\ e_6\big).
+\]
+The accompanying \texttt{normalizer\_checks.py} verifies these
+relations. The four roots defining \(a\) are mutually orthogonal.
+Thus \(a\) has a negative eigenspace of dimension four on \(V\),
+and it has positive reflection sign. The element \(g\) has
+no invariant direction on \(V\), being the product of the three
+orthogonal rotations.
+Put
+\[
+    J=\langle g\rangle,\quad K=L^J,\quad
+    P=\langle t,b\rangle,\quad R=J\rtimes P .
+\]
+Here \(P\) is semidihedral of order 16 and \(R\) has order 48.
+In particular \(P\) acts faithfully on \(K\).
+The involution \(a\) is central in \(R\), \(u\) commutes with
+\(g\), and \(bub=u^{-1}=a u\).
+
+For any three-primary group with the relevant action let the
+superscript \(-\) denote the \(a=-1\) part, and let the
+superscript \(*\) denote the simultaneous \(a=-1,b=+1\) part.
+These functors are exact by the idempotents of the involutions.
+We apply the same notation to lattices over \(\ZZ_3\).
+
+\begin{lemma}\label{lem:odd}
+We have
+\[
+             \# H^1(J,E(L))^*=3^m,\qquad H^2(J,E(L))^-=0 .
+\]
+Moreover the three-adic completion of \(E(K)\) has zero negative
+part for \(a\).
+\end{lemma}
+
+\begin{proof}
+The lattice \(B=(E(L)\otimes\ZZ_3)^-\) is free, as \(a\)
+acts trivially on \(E(L)[3]\) and hence on all three-primary
+torsion by its order two. By \eqref{eq:low} its rank is \(4m\)
+and \(g\) has no invariants on \(B\). Thus \(B^J=0\), proving
+the last assertion and the assertion on second cohomology by
+the cyclic formula. The negative part of first cohomology is
+\[
+                B/(g-1)B ,
+\]
+of order \(3^{2m}\) since the characteristic polynomial of \(g\) on
+\(B\) is \((X^2+X+1)^{2m}\). Here extension of scalars to
+\(\ZZ_3\) does not change the positive-degree cohomology of
+\(J\), which is killed by three. The actions of \(b,u\) on
+cohomology satisfy \(bub=a u\), so \(u\) interchanges the
+two \(b\)-eigenspaces on this negative part. Each has order \(3^m\).
+\end{proof}
+
+\section{Two counts of a finite group}
+
+Write \(T=\Sha(E/L)[3^\infty]\).
+By \eqref{eq:low} the group \(T^-\) is finite. Indeed \(a\)
+acts trivially on \(M_L\), hence on \(D_L\), and the quotient
+of \(T\) by its divisible part is finite by finiteness of its
+three-torsion. The Cassels--Tate pairing gives a perfect
+alternating pairing on \(T^-\). Its radical on \(T\) is \(D_L\)
+by the kernel theorem (see
+\href{https://math.mit.edu/~poonen/papers/sha.pdf}{B.~Poonen
+and M.~Stoll, \emph{The Cassels--Tate pairing on polarized abelian
+varieties}}), and the two \(a\)-eigenspaces are orthogonal by
+invariance under field automorphisms. The same orthogonality
+for \(b\) gives a perfect alternating pairing on \(T^*\).
+
+\begin{lemma}\label{lem:square}
+The order of \((T^J)^*\) is a square.
+\end{lemma}
+
+\begin{proof}
+The endomorphism
+\[
+                         U=u(g-g^{-1})
+\]
+on \(T^-\) commutes with \(b\), since \(b\) negates both factors
+by conjugation. Each factor is skew-adjoint for the pairing,
+the first because \(u^{-1}=a u=-u\) on this summand.
+The factors commute, so \(U\) is self-adjoint.
+On \(T^*\) the form \((x,y)\mapsto\langle Ux,y\rangle\)
+is therefore alternating, using odd order. Its radical is
+\(\ker U=(T^J)^*\), because \(g-g^{-1}=g(1-g)\).
+Both \(T^*\) and its quotient by this radical have square order,
+by their respective perfect alternating pairings.
+\end{proof}
+
+Let \(Y\) be the preimage of \(T\) in \(H^1(K,E)[3^\infty]\).
+Inflation--restriction, Lemma~\ref{lem:odd} and exactness on
+the selected eigenspaces give
+\[
+      0\longrightarrow H^1(J,E(L))^*\longrightarrow Y^*
+                \longrightarrow (T^J)^*\longrightarrow0 .
+\]
+In particular \(Y^*\) has order three times a square since \(m\)
+is odd.
+The same argument on the negative \(a\)-part shows that \(Y^-\)
+is finite. Thus \(\Sha(E/K)[3^\infty]^-\) is finite as well.
+
+For each place \(w\) of \(K\) let \(\tilde w\) be a place of
+\(L\) above it, and put
+\[
+ {\cal B}=\bigoplus_w {\cal B}_w,\qquad
+ {\cal B}_w=\ker\big(H^1(K_w,E)[3^\infty]\longrightarrow
+                                  H^1(L_{\tilde w},E)\big).
+\]
+We claim the sequence
+\begin{equation}\label{eq:local}
+ 0\longrightarrow\Sha(E/K)[3^\infty]^*
+       \longrightarrow Y^*\longrightarrow {\cal B}^*
+       \longrightarrow0
+\end{equation}
+is exact. Indeed the generalized Cassels--Tate dual exact
+sequence identifies the dual of the cokernel of localization on
+three-primary Weil--Ch\^atelet classes over \(K\) with
+\(\varprojlim_n\Sel_{3^n}(E/K)\).
+See \href{https://arxiv.org/pdf/math/0608587\#page=2}{C.~D.
+Gonz\'alez-Avil\'es and K.-S.~Tan, \emph{A generalization of the
+Cassels--Tate dual exact sequence}}, Main Theorem and equation~(6),
+using elliptic self-duality and local duality.
+The inverse limit is an extension of the Tate module of
+\(\Sha(E/K)\) by the three-adic completion of \(E(K)\).
+Its negative \(a\)-part vanishes by finiteness above and
+Lemma~\ref{lem:odd}. Thus localization is surjective on our
+eigenspace. A class with localizations in \({\cal B}\) is
+precisely a class whose restriction to \(L\) is everywhere locally
+trivial, proving \eqref{eq:local}.
+
+The first group in \eqref{eq:local} has square order, again by
+orthogonality for the commuting involutions and the
+Cassels--Tate pairing. The remaining local calculation will
+show that the last group has square order too, contradicting
+the count of \(Y^*\).
+
+\section{The local count}
+
+\begin{lemma}\label{lem:localsquare}
+Under the local assumptions of Theorem~\ref{thm:semidihedral},
+\(\#{\cal B}^*\) is a square.
+\end{lemma}
+
+\begin{proof}
+The groups \({\cal B}_w\) are \(\FF_3\)-spaces, by local
+restriction and corestriction. Only finitely many contribute,
+as also follows on the negative part from the surjectivity
+argument of \eqref{eq:local}. To see finiteness directly, outside
+finitely many places \(L/K\) is unramified, \(E\) has good
+reduction and the residue characteristic is not three. In that
+case the first cohomology for the extension vanishes on the
+formal group by invertibility of multiplication by three.
+It also vanishes on reduction: if \((1+F+F^2)x=0\) for residue
+Frobenius \(F\), solve \((F-1)y=x\) on the geometric elliptic
+curve by surjectivity of the nonconstant endomorphism \(F-1\).
+Then \(F^3y=y\), as required.
+
+The group \(P\) permutes the places of \(K\) and acts on the
+direct sum \({\cal B}\). On each orbit the negative \(a\)-part
+has its two \(b\)-eigenspaces interchanged by \(u\).
+It suffices to prove its dimension divisible by four. Fix a
+place \(w\) in the orbit and write \(P_w\le P\) for its stabilizer.
+We may assume \({\cal B}_w\ne0\), so \(\tilde w\) is unique
+over \(w\). In particular \(J\rtimes P_w\) is contained in the
+decomposition group at \(\tilde w\) over \(k\).
+
+If \(a\notin P_w\), then \(|P_w|\le2\).
+Indeed all order-four elements of \(P\) square to \(a\), and
+any two distinct involutions generate a subgroup containing
+\(a\). These statements follow at once by writing the elements
+as \(t^i\) and \(t^i b\). The orbit has size divisible by
+eight and \(a\) permutes its places in pairs. The negative part
+therefore has dimension divisible by four.
+
+If \(a\in P_w\), the dimension in question is
+\[
+                   [P:P_w]\dim_{\FF_3}{\cal B}_w^- .
+\]
+For \(|P_w|\le4\) this suffices. If \(|P_w|=8\), the stabilizer
+contains an element squaring to \(a\), for instance in its
+intersection with \(\langle t\rangle\). Its square on
+\({\cal B}_w^-\) is minus the identity, forcing even dimension
+since \(-1\) is not a square in \(\FF_3\).
+
+It remains to consider \(P_w=P\).
+This cannot happen at a finite place of residue characteristic
+greater than three. In that case \(R\) would have order prime to
+the residue characteristic, and hence have a cyclic normal
+subgroup with cyclic quotient, by tame inertia and the cyclic
+residue field action. However any such subgroup must contain
+the commutators generating \(J\) and \(\langle t^2\rangle\).
+Their common centralizer in \(R\) is just
+\(J\times\langle t^2\rangle\), by the relations above, and the
+quotient by this group is \((\ZZ/2)^2\).
+
+At infinite places the local kernel vanishes. At the remaining
+places, the hypothesis now gives \(v(j(E))<0\), where \(v\)
+is below \(w\). In this case \(\dim_{\FF_3}{\cal B}_w\le1\).
+Indeed pass to a field \(F/K_w\) of degree at most two where
+\(E\) is a Tate curve. This passage is injective on three-primary
+cohomology. Write \(F'=FL_{\tilde w}\), so
+\(\Gal(F'/F)=J\). By Tate uniformization
+(see J.~H.~Silverman, \emph{The Arithmetic of Elliptic Curves},
+Appendix C, Theorem 14.1) and Hilbert 90,
+\[
+          {\cal B}_w\hookrightarrow H^1(J,E(F'))
+               \hookrightarrow H^2(J,\ZZ)\simeq\ZZ/3 ,
+\]
+using the lattice generated by the Tate parameter.
+But \(a\) is a square in \(P\) and acts trivially on any
+one-dimensional \(\FF_3\)-representation. This completes the
+local count.
+\end{proof}
+
+\begin{proof}[Conclusion of the two theorems]
+By \eqref{eq:local} the order of \(Y^*\) is a square, whereas
+Lemmas~\ref{lem:odd} and~\ref{lem:square} make it three times
+a square. This contradiction rules out \eqref{eq:low}.
+Finally restriction embeds \(M_k\) into \(M_L^G\), since
+corestriction composed with restriction is multiplication by
+\([L:k]\) and we have tensored with \(\QQ_3\).
+Together with \(r\ge6m\) from the embedded copies of \(V_\QQ\),
+the alternatives give the corank bound.
+\end{proof}

@@ -1,0 +1,6 @@
+degree 5 tested 183 ramification counts {0: 14, 2: 1, 4: 1, 6: 13, 8: 154}
+pairs after quadratic test {(0, 6): 14, (2, 12): 1, (4, 15): 1}
+survivors 0
+degree 7 tested 2380 ramification counts {0: 3, 2: 16, 4: 48, 6: 320, 8: 244, 10: 1749}
+pairs after quadratic test {(0, 6): 3, (2, 12): 16, (4, 8): 28, (4, 11): 2, (4, 12): 18}
+survivors 0

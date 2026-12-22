@@ -1,0 +1,11 @@
+q= 7 r=2 nu=0   split per reading=24696   inert=175616
+q= 7 r=2 nu=1   split per reading=172872   inert=1229312
+q= 7 r=3 nu=0   split per reading=8470728   inert=60236288
+q= 7 r=3 nu=1   split per reading=59295096   inert=421654016
+q= 7 r=3 nu=2   split per reading=415065672   inert=2951578112
+q=13 r=2 nu=0   split per reading=1265472   inert=6028568
+q=13 r=2 nu=1   split per reading=16451136   inert=78371384
+q=19 r=2 nu=0   split per reading=13333896   inert=54872000
+q=19 r=2 nu=1   split per reading=253344024   inert=1042568000
+q=31 r=2 nu=0   split per reading=268119000   inert=976191488
+q=31 r=2 nu=1   split per reading=8311689000   inert=30261936128

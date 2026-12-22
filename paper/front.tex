@@ -1,0 +1,141 @@
+\hypersetup{pdftitle={Rational points on cubic hypersurfaces — a proposed reduction by marked sections},pdfauthor={Computational research draft}}
+\thispagestyle{plain}
+\noindent{\small\sffamily\bfseries\color{vermilion}ARITHMETIC GEOMETRY\hfill PROOF UNDER REVIEW\quad 21 DECEMBER 2026}\par
+\vspace{10mm}
+{\fontsize{20.74}{26}\selectfont\color{deep}\bfseries\noindent Rational points on cubic hypersurfaces\par}
+\vspace{1mm}
+{\Large\color{sea}\noindent A proposed reduction by marked plane sections\par}
+\vspace{5mm}
+\noindent\rule{\linewidth}{.5pt}
+
+\paragraph{Status.}
+This is a working argument for independent verification. The main
+unverified assertion is the surface implication below. Its proof
+combines new geometric and arithmetic constructions, in particular
+two simultaneous Selmer comparisons and a lifting argument on a
+varying Prym. Each requires scrutiny. No conclusion of this draft
+should be used as a certificate of insolubility for an input cubic
+until the relevant arguments have been verified. The general
+decision problem remains open in this draft.
+
+\paragraph{Question.}
+Can one decide, for a single polynomial of degree at most three with
+rational coefficients and any finite number of variables, whether it
+has a rational zero? Even for a smooth projective cubic surface, a
+search for points gives no stopping rule when the surface has points
+everywhere locally but no rational point. A way to advance the problem
+is to isolate a class of surfaces broad enough to include sections of
+\emph{every} smooth cubic threefold.
+
+\begin{mainclaim}[Proposed surface implication]\label{front:surface}
+Assume finiteness of the $3$-primary Tate--Shafarevich groups of
+abelian varieties over number fields and the integer $abc$ conjecture.
+Let $K$ be a number field not containing a primitive cube root of
+unity. Let $X/K$ be a smooth cubic surface on whose $27$ geometric
+lines the Galois group acts as the full Weyl group $W(E_6)$. Then
+\[
+                   X(\A_K)\ne\varnothing\quad\Longrightarrow\quad
+                   X(K)\ne\varnothing .
+\]
+\end{mainclaim}
+
+\paragraph{What would follow.}
+Lemma~\ref{conclusion:sections} reduces all higher-dimensional
+smooth cubic hypersurfaces over $K$ to this precise surface
+implication. Section~\ref{sec:affine} treats the exceptional cases in
+passing to affine equations over $\Q$, including cones, a missing
+finite set on a genus-one curve, and singular threefolds. Under
+the indicated inputs, what would remain is a decision procedure
+for smooth cubic surfaces with smaller line group. There is no
+assertion here that local solubility alone suffices for these surfaces.
+
+\paragraph{How to use this file.}
+For the reduction alone, start at Lemma~\ref{conclusion:sections} and
+read Section~\ref{sec:affine}. For the proposed new arithmetic,
+compare Proposition~\ref{image:reduction} with
+Theorem~\ref{wholejet:lift}. Both must deliver their conclusions
+on one twist. The proof of Theorem~\ref{front:surface} in
+Section~\ref{sec:conclusion} explains why that compatibility is
+enough.
+\newpage
+
+\setcounter{tocdepth}{1}
+\tableofcontents
+\medskip
+\section{Outline and inputs}\label{sec:front}
+
+For a smooth cubic surface a closed point of degree prime to three
+is enough, by the theorem of Alexeev and Schreieder used in
+Section~\ref{sec:conclusion}. The point can therefore be sought after
+a field extension of such degree. Even over that field it suffices
+to construct a curve mapping to the surface and a divisor of degree
+one on the curve. This flexibility motivates the choice of sections.
+
+\subsection{The two curves}
+
+After a first specialization one has a binary cubic $g$ and a plane
+cubic $\mathcal E_{t_0}$ with local points everywhere. As $t$ varies,
+we seek simultaneously a rational point on
+$\mathcal E_t=\{t x^3+g(y,z)=0\}$ and a degree-one divisor on
+$C_t=\{u^3=\alpha/t\}$ over an auxiliary curve $D$. Here $D$ maps
+to the parameter space of plane sections with the same binary data,
+and $\alpha$ is a function determined up to cubes. A point on
+$\mathcal E_t$ then gives a map $C_t\to X$. The curve $D$ has a
+marked point $b_0$. We ask the divisor class on $C_t$ to have norm
+$b_0$ so that the torsor concerned is under a Prym $P$.
+
+This is inspired by the simultaneous twisting method of
+\href{https://www.numdam.org/item/10.1016/s0012-9593(01)01080-1.pdf}
+{Swinnerton-Dyer for diagonal cubic surfaces}. Here the second curve
+has large genus. The fixed part of its Prym contains a sixfold $A$
+arising from the restriction of divisor classes of $X$. The
+polarization on this sixfold is a multiple $N$ of a principal
+polarization, with $e=v_3(N)>0$. As a result, solving separately
+on $A$ and on the quotient $P/A$ would leave an uncontrolled
+isogeny obstruction.
+
+
+\subsection{Order of the descent}
+
+\begin{enumerate}[label=\arabic*.]
+\item Section~\ref{sec:prym} specifies a marked class $\tau$ on
+the first layer of an isogeny $\lambda$ satisfying $\lambda^2=-3$
+with a quadratic twist at each step. A Selmer lift by $2a$ more
+steps suffices if $3^a$ kills the primary part of $\Sha(P)$
+\emph{on that twist}.
+\item Sections~\ref{sec:geometry} and~\ref{sec:specialization}
+construct the geometric family, determine its monodromy and impose
+the local conditions. The preliminary marking is chosen before the
+elliptic twists in Section~\ref{sec:elliptic}. The final curve $D$
+is chosen afterwards. One needs the freedom to prescribe different
+Frobenius actions inside the fibres over individual branch labels.
+\item Proposition~\ref{elliptic:base} treats the companion and
+a nearby lattice for the fixed factor. Section~\ref{sec:jet}
+develops a cochain construction to preserve or extend specified
+divisions during changes of twist. Only finite lengths are used.
+\item Section~\ref{sec:image} studies the images of the
+Tate--Shafarevich groups of the orthogonal complements under
+their maps to the quotients. This gives an exponent bound
+$3^{2e+1}$ on the original Prym if four small projected Selmer
+conditions hold. The comparison of these conditions between twists
+requires prescribed divisions on $A$ at the old places.
+\item Theorem~\ref{wholejet:lift} in Section~\ref{sec:wholejet}
+aims to realize the required Selmer lift on $P$ with the divisions
+on $A$ matched at the same time. It uses the geometric and local
+inputs, independently of the projected group dimensions and the
+exponent bound. This order is essential because
+Proposition~\ref{image:reduction} invokes the lift in its last
+comparison. Section~\ref{sec:conclusion} combines the results.
+\end{enumerate}
+
+\paragraph{External inputs.}
+Finiteness is used for Cassels--Tate duality without a divisible
+kernel and to deduce rank and exponent assertions. The $abc$
+input occurs in the specialization sieve. We keep both as hypotheses
+to isolate the argument from the status of recent claimed proofs.
+There is no use of an effective Mordell conjecture or a bound on
+heights from the rank part of Birch and Swinnerton-Dyer. The draft
+was produced by OpenAI research agents. Cross-checks within that
+process do not constitute independent external review.
+\clearpage
+

@@ -1,0 +1,188 @@
+\section{A Selmer bound without a hypothesis on the section class}
+
+Here is a second argument that applies even when the section has
+a rational point, or the rational three-primary Tate--Shafarevich
+group is divisible. Retain \(k,L,G,A,S,T,D,M\) from the preceding
+section. Write
+\[
+ d=\dim M-\dim M^G,\qquad
+ f=\dim_{\FF_3}\overline T[3]-\dim_{\FF_3}\overline T[3]^A,\qquad
+ r=\rk E(L)-\rk E(k).
+\]
+
+\subsection{A cyclic subgroup and two involutions}
+
+Use \(d_{ij}=e_i-e_j\), \(u_{ijk}=h-e_i-e_j-e_k\) in the
+blowup lattice. Write \(s_\alpha\) for reflection in \(\alpha\).
+Products below act on the rightmost vector first. Set
+\[
+\begin{aligned}
+ g&=(s_{d_{12}}s_{d_{23}})(s_{d_{45}}s_{d_{56}})
+                (s_{u_{123}}s_{u_{456}}),\\
+ a&=s_{d_{12}}s_{d_{35}}s_{u_{124}}s_{u_{345}},\\
+ b&=s_{d_{12}}s_{d_{45}}s_{u_{123}},\qquad
+ J=\langle g\rangle,\qquad K=L^J .
+\end{aligned}
+\]
+The three rotations in \(g\) are those of
+Theorem~\ref{thm:extra}. Thus \(g\) has order three and no
+fixed direction on \(V\). The involutions \(a,b\) commute,
+\(a\) centralizes \(g\), and \(bgb=g^{-1}\).
+In particular \(a,b\) act on \(K\) over \(k\), and \(a\) has
+positive reflection sign.
+
+The script \texttt{normalizer\_checks.py} checks these identities.
+Using \(s_\alpha(x)=x+(x\cdot\alpha)\alpha\) gives the relations
+above and
+\[
+   H^1(J,V)=V/(g-1)V\simeq\FF_3^3.
+\]
+Indeed \(1+g+g^2=0\), and \(\det(1-g)=3^3\).
+In the simple-root basis \(d_{12},d_{23},d_{34},d_{45},d_{56},u_{123}\)
+the rows of the images under \(g-1\) modulo three are
+\[
+ \begin{pmatrix}
+ -1&1&0&0&0&0\\
+ -1&1&0&0&0&0\\
+ 0&-1&0&-1&-1&-1\\
+ 0&0&0&-1&1&0\\
+ 0&0&0&-1&1&0\\
+ 1&-1&0&-1&1&0
+ \end{pmatrix}.
+\]
+Consequently \(x=d_{12},y=d_{34},z=d_{45}\) give a basis in
+the quotient. A normalizing element acts on a cocycle evaluated
+at \(g\) by its ordinary linear action, with an extra minus sign
+when it inverts \(g\). The resulting actions on cohomology are
+\[
+ \begin{array}{c|ccc}
+        &x& y& z\\ \hline
+ a& -x&x-y+z&-x+z\\
+ b& x&x-y+z&z .
+ \end{array}
+\]
+The three vectors \(x,\ x+y+z,\ x+z\) thus have simultaneous
+eigenvalues \((-,+),(-,-),(+,+)\), respectively.
+
+\begin{lemma}\label{lem:normalizer}
+Suppose there is a \(G\)-equivariant injection \(V\to E(L)\)
+and \(a\) acts trivially on \((E(L)/V)[3]\). Suppose the natural map
+\begin{equation}\label{eq:cyclicimage}
+ H^1(J,V)\longrightarrow H^1(J,E(L))
+             \longrightarrow H^1(K,E)
+\end{equation}
+has everywhere locally trivial image.
+Then
+\[
+                     r\ge12,\qquad d\ge6,\qquad f\ge10
+\]
+are alternatives, at least one of which holds. In particular
+\[
+ \dim_{\FF_3}\operatorname{Sel}_3(E/L)
+                   \ge \rk E(k)+\dim_{\FF_3} E(k)[3]+12 .
+\]
+\end{lemma}
+
+\begin{proof}
+Suppose \(r<12\), so the free quotient of \(E(L)/V\) has
+action through sign by Theorem~\ref{thm:extra}'s representation
+argument. The negative \(a\)-eigenspace of the whole quotient
+localized at three must then be torsion, and the assumption on
+three-torsion forces that eigenspace to vanish. As \(a\) centralizes
+\(J\), the same holds on its \(J\)-cohomology.
+Taking the negative \(a\)-eigenspace, exact at three, gives
+\[
+        H^1(J,V)^{a=-1}\simeq H^1(J,E(L))^{a=-1}.
+\]
+Both \(b\)-eigenspaces here have dimension one over \(\FF_3\).
+
+If \(A\) acted trivially on \(T\), the action on \(T\) would
+factor through sign, so \(a\) would act trivially.
+Then inflation--restriction and \eqref{eq:cyclicimage} would give
+\[
+       \Sha(E/K)[3^\infty]^{a=-1,b=1}
+                  \simeq H^1(J,V)^{a=-1,b=1}
+                  \simeq\ZZ/3 .
+\]
+Indeed its restriction to \(T\) would vanish, and all elements
+on the right are locally trivial by hypothesis. This is impossible.
+The simultaneous eigenspaces for the two commuting involutions
+are orthogonal for the Cassels--Tate pairing, since both involutions
+act over \(k\) and \(E\) is defined over \(k\).
+The displayed finite direct summand meets the divisible radical
+trivially, since the projection of any divisible group onto a
+finite group vanishes. It must therefore carry a nondegenerate
+alternating pairing.
+
+Thus \(A\) acts nontrivially on \(T\). It acts nontrivially on
+\(D\) or \(\overline T\) by its eigenspace decomposition.
+As in Lemma~\ref{lem:strong}, the first possibility gives
+\(d\ge6\), and the second gives \(f\ge10\).
+Finally \(r\ge6\) by the embedded lattice, and the Kummer
+sequence gives the asserted Selmer bound since \(r+d+f\ge12\).
+\end{proof}
+
+\subsection{Making the cyclic classes locally trivial}
+
+\begin{theorem}\label{thm:uniform}
+Let \(X/\QQ\) be any smooth cubic surface with points everywhere
+locally and full group \(W(E_6)\) on the lines. For
+\(\gg_X B^4\) hyperplanes from Theorem~\ref{thm:main} of height
+at most \(B\), the conclusions of Lemma~\ref{lem:normalizer}
+hold for the section Jacobian \(E=E_H\). In particular
+\[
+       \dim_{\FF_3}\operatorname{Sel}_3(E/L)\ge\rk E(\QQ)+12 .
+\]
+There is no condition on \(C_H(\QQ)\). The choices remain
+compatible with any fixed finite list of nonempty local opens
+on \(X\), with the implied constant allowed to depend on them.
+\end{theorem}
+
+\begin{proof}
+Use Lemma~\ref{lem:sat} for the torsion and lattice conditions,
+with the lift given by restriction of divisor classes. It suffices
+to arrange local triviality in \eqref{eq:cyclicimage}.
+
+For each element of \(H^1(J,V)\) choose a three-primary class
+in \(\Br(X_K)\) representing its image in
+\(H^1(K,\Pic\overline X)\) via the degree-zero lattice.
+This is possible by Hochschild--Serre and projection to the
+three-primary part. All these classes have constant evaluation
+on \(X(K_w)\) outside a finite set of places of \(K\), by spreading
+out on a proper integral model and the vanishing of the Brauer
+group of a finite residue field.
+
+For each rational place \(v\) under this finite set choose a
+point \(P\in X(\QQ_v)\) in the desired open, off the lines and
+the Hessian. Its tangent plane cuts an irreducible nodal cubic
+\(C_0\) with node \(P\). For all \(w\mid v\) every chosen
+class has constant evaluation on \(C_0(K_w)\). Indeed the
+normalization is a projective line by projection from the node,
+so evaluation is constant on the image of its rational points.
+The same value holds at the node because a branch above it is
+rational over an extension of degree at most two, and restriction
+to this extension is injective on the three-primary Brauer group.
+
+By local constancy and compactness of \(X(K_w)\), all sufficiently
+nearby hyperplanes have the same constancy property on their local
+sections. Explicitly the complement of the open set of points
+with the required evaluation is compact. The hyperplanes through
+any of those points form a compact image under the incidence
+projection, missing the prescribed tangent plane. This works
+simultaneously for the finitely many classes and places above \(v\).
+As in Corollary~\ref{cor:localdegree}, take a nearby smooth
+section through \(P\) and a ball around that hyperplane retaining
+a point in the prescribed open. Include three in the finite set
+to retain the conclusion on \(j\) there as well.
+
+Apply Lemma~\ref{lem:many} with these balls and the additional
+conditions of Lemma~\ref{lem:sat}. For any resulting section
+\(C\) each chosen class has constant evaluation on every
+\(C(K_w)\). Its image in
+\(H^1(K,\Pic\overline C)=H^1(K,E)/\langle[C_K]\rangle\)
+is that of the corresponding class of \eqref{eq:cyclicimage}
+by functoriality, as in Theorem~\ref{thm:extra}.
+Since \(C(K_w)\ne\varnothing\), the local ambiguity vanishes.
+Local duality as in Lemma~\ref{lem:pair} now proves local
+triviality of \eqref{eq:cyclicimage}. Apply Lemma~\ref{lem:normalizer}.
+\end{proof}

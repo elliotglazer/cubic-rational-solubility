@@ -1,0 +1,8 @@
+All three doubled quotient formulas verified.
+1 signed expression deviation (0, 0, 1, 0, 0, 0, 0, 0, 0, 0)
+13 signed expression deviation (0, 0, 1, 0, 0, 0, 0, 0, 0, 0)
+43 signed expression deviation (0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+57 signed expression deviation (0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+95 signed expression deviation (-1, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+107 signed expression deviation (-1, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+Simple branches in all allowed characteristics.

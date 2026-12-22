@@ -1,0 +1,12 @@
+translation |G| 54 m 3 Z^1 13 hub annihilator 9 joint annihilator 8 signed B^1 8
+translation |G| 54 m 4 Z^1 6 hub annihilator 6 joint annihilator 4 signed B^1 4
+translation m 2 alternating annihilator 4
+permutation |G| 6 m 3 Z^1 11 hub annihilator 11 joint annihilator 11 signed B^1 11
+permutation |G| 6 m 4 Z^1 7 hub annihilator 7 joint annihilator 7 signed B^1 7
+permutation m 2 alternating annihilator 7
+{'simplex m=2': 150, 'simplex m=3': 150, 'cube': 840, 'simplex m=4': 150, 'simplex m=5': 150, 'simplex m=6': 150, 'simplex m=7': 150, 'simplex m=8': 150, 'simplex m=9': 150}
+two rows, q 1 counts for residual ranks 0,1,2 [9, 3, 1]
+two rows, q 2 counts for residual ranks 0,1,2 [9, 3, 1]
+two rows, q 3 counts for residual ranks 0,1,2 [9, 3, 1]
+two rows, q 4 counts for residual ranks 0,1,2 [9, 3, 1]
+two rows, q 5 counts for residual ranks 0,1,2 [9, 3, 1]

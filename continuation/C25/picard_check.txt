@@ -1,0 +1,4 @@
+Normalized four-tuples passing root-choice and skew checks: 85
+family 1 total, split D, nonzero probe: [51624, 3834, 3456]
+family 2 total, split D, nonzero probe: [20268, 1404, 1278]
+Samples {0: (73, 1, 26, (14, 59, 18, 54), (2, 1, 0)), 1: (73, 2, 4, (55, 19, 14, 59), (0, 1, 2))}

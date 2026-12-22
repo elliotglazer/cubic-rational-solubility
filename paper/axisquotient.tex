@@ -1,0 +1,173 @@
+\section{Intersecting two elliptic fibres on a quotient}
+\label{sec:axisquotient}
+
+We give a geometric argument for two elliptic directions projecting
+the mark to zero. The intersection on the Fano surface itself has
+degree divisible by three. Dividing by the deck action also brings
+in a contribution from the fixed points. We will use its precise
+multiplicity.
+
+Work over a finite extension $K/k$ of degree prime to three containing
+the cube roots of unity. Retain $S=S_1$, $J=J_1$ and the conventions
+$\sigma:z\mapsto\zeta^{-1}z$, $\lambda=\sigma^2-\sigma$ of
+Section~\ref{fano:class}. Use the identification $M=J[\lambda]$
+of Lemma~\ref{fano:residual} and the symmetric form $\beta$ there.
+
+\begin{proposition}\label{axis:quotient}
+Suppose there are elliptic curves $E_i/K$, automorphisms $\sigma_i$
+of order three fixing their origins, and nonzero $K$-homomorphisms
+\[
+  u_i:E_i\longrightarrow J,\qquad
+  u_i\sigma_i=\sigma u_i,\qquad i=1,2 .
+\]
+Put $\lambda_i=\sigma_i^2-\sigma_i$ and take adjoints
+$r_i=u_i^\dagger$ for the elliptic principal polarizations and the
+canonical principal polarization of $J$. Suppose that
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $u_1(E_1[\lambda_1])$ and $u_2(E_2[\lambda_2])$ span a totally
+isotropic plane $D$ in $M$,
+\item $r_i\eta=0$ in $H^1(K,E_i[\lambda_i])$ for $i=1,2$.
+\end{enumerate}
+Then $X(k)\ne\varnothing$.
+\end{proposition}
+
+\begin{proof}
+The map $r=(r_1,r_2)$ on $M$ is the projection with kernel
+$D^\perp$, up to choice of coordinates. In fact each $r_i$
+intertwines the deck actions by adjunction, and the isogeny
+pairings are functorial, by applying the Weil pairing to lifts
+under $\lambda$.
+
+\paragraph{Fixed-point count.}
+For any geometric line $L_0$ on $X$, the 27 labels $r(L-L_0)$
+take each of their nine possible values three times. To see this,
+it suffices by Fourier inversion on $\F_3^2$ to show that for
+each nonzero $d\in D$ the values $(L-L_0)\cdot d$ occur nine
+times each. The dot denotes intersection, proportional to $\beta$.
+
+Here is a direct check for every nonzero isotropic $d$ in $M$.
+In the plane marking of Section~\ref{fano:class}, write $d$ modulo
+three as $a h+\sum b_i e_i$. Then
+$\sum b_i=0$ and $\sum b_i^2=a^2$. We can add the same scalar to
+all $b_i$, since $3p(e_1)=3e_1-H$ reduces to $\sum e_i$.
+If $a\ne0$, normalize it to one. Exactly four $b_i$ are nonzero,
+two of each sign. Reflect in $h-e_i-e_j-e_l$ using a coefficient
+one and both zeros. This makes $a$ zero and permutes the lines.
+Now the number of nonzero coefficients is three or six. With three
+they have the same sign, and a common shift gives three of each
+sign. With six, either three have each sign or the class is zero.
+After permuting the $e_i$ we are reduced to
+\[
+                 d=e_1+e_2+e_3-e_4-e_5-e_6 .
+\]
+Each of the sets of lines $e_i$ and $2h-\sum_{j\ne i}e_j$ has
+three of each nonzero intersection value. The $h-e_i-e_j$ give
+nine zeros and three of each nonzero value. Subtracting $L_0$
+merely translates the values, proving the count.
+
+\paragraph{Elliptic fibres.}
+Writing $a_0(s)=a(s)-a(L_0)$, let
+\[
+                 p_i(s)=r_i a_0(s)+t_i,\qquad
+                 t_i\in E_i[\lambda_i] .
+\]
+By (ii), choose $t_i$ with $g t_i-t_i=r_i\eta(g)$, taking the
+cocycle based at $L_0$. Since $g\cdot a_0=a_0-\eta(g)$, the maps
+$p_i$ are defined over $K$. They are deck equivariant since $L_0$
+and the $t_i$ are fixed by their respective deck actions. They
+are nonconstant by the Albanese property. Hence $C_i=p_i^*(0)$
+are invariant Cartier divisors. Exactly three fixed lines lie on both.
+
+Put $h_{ij}=r_i u_j$. Geometrically the $E_i$ are isomorphic
+elliptic curves with endomorphism ring $\Z[\zeta]$. Use such
+identifications, so $h_{ii}\in\Z$ and $h_{21}=\ol h_{12}$.
+The intersection degree on $S$ is
+\begin{equation}\label{axisquotient:gram}
+               C_1 C_2=h_{11}h_{22}-h_{12}h_{21}.
+\end{equation}
+Indeed $[a_0(S)]=\Theta^3/3!$ by the
+\href{https://publications.ias.edu/sites/default/files/intermediatejacobian.pdf}{Clemens--Griffiths
+formula} recalled in Section~\ref{fano:class}. Thus the degree is
+the coefficient of $xy$ in
+\[
+               \frac{(\Theta+x r_1^*(0)+y r_2^*(0))^5}{5!}.
+\]
+On complex tangent spaces with orthonormal bases for the
+polarizations this top degree equals
+$\det(1+x u_1u_1^\dagger+y u_2u_2^\dagger)$, with differentials
+understood. This follows by taking the fifth exterior power of
+the invariant forms and using $\Theta^5/5!=1$. The coefficient
+is the indicated Gram determinant.
+
+Each $h_{ij}$ kills $E_j[\lambda_j]$ by (i), so
+$3\mid h_{ii}$ and $1-\zeta\mid h_{12}$. If the deck eigenvalues
+on the two elliptic tangent lines differ then $h_{12}=0$ by
+equivariance. Otherwise $\Nm(h_{12})/3$ is an Eisenstein norm,
+hence zero or one modulo three. It follows that
+\[
+         C_1 C_2/3\equiv 0\ \text{or}\ -1\pmod3 ,
+\]
+with only zero possible for different eigenvalues.
+
+\paragraph{The quotient.}
+The fixed points of $S$ are exactly the 27 lines on $X$. A fixed
+line outside the hyperplane would contain the opposite eigenpoint,
+which lies off $Y_1$. At any fixed line $L$ the tangent space of $S$
+is acted on by $\zeta^{-1}$ in both coordinates. Indeed the normal
+sequence gives
+\[
+ H^0(L,N_{L/Y_1})\simeq H^0(L,N_{X/Y_1}|_L)
+    = H^0(L,\OO_L(1)),
+\]
+with the transverse character on the right, since
+$N_{L/X}=\OO_L(-1)$. Blow up these points by $\pi:B\to S$ with
+exceptional curves $B_L$. The quotient $b:B\to Q=B/\langle\sigma\rangle$
+is smooth on the target and ramified with index three precisely
+along the $B_L$.
+Indeed diagonalizing formal parameters by averaging
+and taking a blowup chart gives $(x,y)\mapsto (x^3,y)$, with
+$x=0$ the exceptional curve. Elsewhere the action is free.
+
+Let $\zeta^{-m_i}$ with $m_i\in\{1,-1\}$ be the eigenvalue of
+$\sigma_i$ on its elliptic tangent line. Then
+\[
+              \pi^* C_i-m_i\sum_{L:p_i(L)=0} B_L=b^* C'_i
+\]
+for a Cartier divisor $C'_i$ on $Q$ over $K$. In fact, at a fixed
+point mapping to zero the multiplicity of $C_i$ is $m_i$ modulo
+three. Pull back an eigenparameter at the origin of $E_i$ and
+compare the first nonzero homogeneous term in eigenparameters on
+$S$. Every term of degree $d$ has character $\zeta^{-d}$. Thus
+the corrected invariant divisor has coefficients divisible by
+the ramification indices. Descent of coefficients on prime divisors
+gives the asserted divisor on the smooth quotient.
+
+By the projection formula and the common fixed-point count,
+\[
+               C'_1 C'_2=(C_1 C_2-3m_1m_2)/3 .
+\]
+For $m_1=m_2$ this is $-1$ or $-2$ modulo three. For $m_1=-m_2$
+it is $1$ modulo three. Hence $Q$ has a closed point of degree
+prime to three. Away from the exceptional locus its geometric
+lifts give lines meeting $z=0$ in the same point, which therefore
+descends to the residue field. On the exceptional locus the point
+specifies a line on $X$ over that field. In both cases $X$ acquires
+a point over a field of degree prime to three over $k$. Descend
+as in Lemma~\ref{fano:point}.
+\end{proof}
+
+\begin{corollary}\label{axisquotient:scalar}
+In the notation of Corollary~\ref{definitepair:fixed}, row $I$
+with $D$ pointwise fixed gives $X(k_0)\ne\varnothing$ under its
+hypotheses.
+\end{corollary}
+
+\begin{proof}
+Only the plane $D=Z+\langle u\rangle$ remains. Take the field
+with image $U$ and the two elliptic directions described after
+Corollary~\ref{definitepair:fixed}. By
+Lemma~\ref{definitepair:model}, for $v=(a,a,a)$ the mark is
+$(-a,a,0)$ modulo $Z$, orthogonal to $D$. Its two adjoint
+projections vanish even as cocycles. Proposition~\ref{axis:quotient}
+applies.
+\end{proof}

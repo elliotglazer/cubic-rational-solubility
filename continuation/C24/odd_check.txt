@@ -1,0 +1,2 @@
+Verified Gal order 36 permutation identity on each element; relative degrees (6, 2, 9, 3, 3) residual irreducible of degree 4
+Verified 484 inverse-profile adjustments for i=0,2, r=0,1, inert costs through 120.

@@ -1,0 +1,7 @@
+Q3(i) unit classes mod 9: 9 tested, rank-one digits 0,1,-1±i
+Q3(cube root 3) mod pi^5 ranks U=1,2,4: [2, 1, 1]
+Opposite-root quotient identities: 570 rational samples
+Wild index arithmetic and padding for bounded corrections: 671 cases
+Conservative avoidance bounds r=0,1,2: [0.66668, 0.54168, 0.51284]
+Nonscalar invertible two-row transforms covered: 46
+Two varying diagonals with elliptic row: 243 affine systems

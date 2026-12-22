@@ -1,0 +1,2 @@
+Valid type subsets of sizes 4..9: [72, 114, 84, 36, 9, 1]
+Checked graphs: 19 nonzero corrections: 16

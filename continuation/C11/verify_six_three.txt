@@ -1,0 +1,16 @@
+conjugate pairs Counter({12: 456, 10: 20, 6: 4})
+H roots 4 64 75
+d=1 k=0 tested 1 kept 1
+d=1 k=1 tested 24 kept 0
+d=1 k=2 tested 3936 kept 0
+d=1 k=3 tested 475224 kept 0
+d=2 k=0 tested 0 kept 0
+d=2 k=1 tested 0 kept 0
+d=2 k=2 tested 3672 kept 0
+d=2 k=3 tested 422496 kept 0
+d=3 k=0 tested 0 kept 0
+d=3 k=1 tested 0 kept 0
+d=3 k=2 tested 1176 kept 0
+d=3 k=3 tested 123264 kept 0
+survivor 1 0 1 2 0 1 0 0 1 0 0 0 4 0 0 0 1 0 0 0
+residual trigonal test complete

@@ -1,0 +1,3 @@
+27 line pairing, unimodular basis and 216 integral actions verified
+Sign and rotation groups by H case and three-rank [(('irreducible H', 0), 41), (('irreducible H', 1), 21), (('reducible H', 0), 15), (('reducible H', 1), 9), (('reducible H', 2), 2)]
+Generator, mixed divisor relation and classification checks passed

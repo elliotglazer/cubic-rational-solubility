@@ -1,0 +1,4 @@
+Residue degree 1. Tested 162 units modulo pi^5, 6 cubes, 9 first classes, dimension 2.
+Residue degree 2. Tested 52488 units modulo pi^5, 72 cubes, 27 first classes, dimension 3.
+Checked 603 quadratic-tower degree, signature, capacity and index calculations.
+Checked bounded inert costs and odd padding for 5,440 combinations.

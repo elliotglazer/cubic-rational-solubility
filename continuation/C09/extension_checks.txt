@@ -1,0 +1,8 @@
+Verified the absolute third-letter difference on 243 tuples.
+Verified the moving second moment and the dual sign on 2187 tuples.
+Verified the local frame cancellation.
+Verified the centered carry in the twisted comparison.
+Verified the two-dimensional scalar comparison on 19683 tuples.
+Verified the twisted first-order primitive on 59049 tuples.
+Verified the wild six-term cancellation on 729 tuples.
+Verified all nine pairs of second moments with fixed lower symbols.

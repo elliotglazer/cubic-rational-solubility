@@ -1,0 +1,136 @@
+\section{The norm fibre and its four isogenies}\label{sec:prym}
+
+The arithmetic reason for using curves is that a rational point on the curve is more than we need. A divisor of degree one suffices. We will ask that its norm be a specified point of the base. This costs a local condition and gives a distinguished class supported on one part of the Jacobian.
+
+Work over a number field $k$ with cyclotomic sign $\chi$ modulo three. If $L$ is a Galois module or an abelian variety, put $L_i=L\otimes\chi^i$, with $i$ read modulo two. Use arithmetic Frobenius and additive notation for cochains. The dual of a finite module in local or global duality means its Cartier dual, written $L^*$. All primary groups below are at three. We write simply $\Sha(H)$ for the $3$-primary part when this convention is in force. We use the following finiteness input.
+
+\begin{hypothesis}\label{prym:finite}
+The $3$-primary Tate--Shafarevich group of each abelian variety over a number field occurring below is finite.
+\end{hypothesis}
+
+Let $D$ be a smooth projective geometrically integral curve with a point $b_0\in D(k)$. Fix $\alpha\in k(D)^\times$ of nonzero divisor modulo three and let
+\[
+ \pi:C_t\longrightarrow D,\qquad u^3=\alpha/t,\qquad t\in k^\times/k^{\times3},
+\]
+denote the associated smooth cover. Here and below such equations specify normalizations. Denote the branch set by $\Omega$. For the moment assume $\operatorname{ord}_x\alpha\equiv1\bmod 3$ at every $x\in\Omega$, after inverting both sides if necessary. Put $J_0=J_D$ and $J=J_{C_t}$ in this section only. Write
+\[
+ P=\ker(\Nm:J\longrightarrow J_0),\qquad Q=J/\pi^*J_0.
+\]
+A nonzero element of $\ker\pi^*$ would be killed by three. The associated cyclic \'etale triple cover of $D_{\bar k}$ would then split on $C_{t,\bar k}$. This is impossible by ramification. Duality therefore gives connectedness of $P$ and identifies $Q=P^\vee$. For a chosen primitive cube root $\zeta$, let $\sigma$ be the action on divisors of the deck transformation $u\mapsto\zeta u$. The operator $\lambda=\sigma-\sigma^2$ factors from $Q$ to $P_1$ over $k$. We use
+\begin{equation}\label{prym:square}
+ P_i\xrightarrow{j_i}Q_i\xrightarrow{d_i}P_{i+1}
+ \xrightarrow{j_{i+1}}Q_{i+1}\xrightarrow{d_{i+1}}P_i .
+\end{equation}
+Here $j$ is induced by the inclusion into $J$ and $d$ by $\lambda$. Thus $j_i^\vee=j_i$, $d_i^\vee=-d_{i+1}$ and each two successive arrows have composite $\lambda$ on the corresponding variety. The full composite is $-3$. We often omit subscripts of grade zero.
+
+\begin{lemma}\label{prym:modules}
+Write $T=J_0[3]$, $U=\F_3[\Omega]^0/\F_3\mathbf1$ with the superscript denoting augmentation zero, $W=P[\lambda]$ and $W'=Q[\lambda]$. There are natural identifications $\ker j=T$, $\ker d=U$ and exact sequences
+\begin{equation}\label{prym:exact}
+ 0\to T\to W\xrightarrow{j}U\to0,\qquad
+ 0\to U\to W'\xrightarrow{d}T_1\to0.
+\end{equation}
+These sequences are independent of $t$. They are dual as ordinary linear representations. On $T$ the pairing for $j$ is the inverse of the Weil pairing for $J_0[3]$. On $U$ the pairing for $d$, with its character twists suppressed, is a nonzero scalar times the dot product.
+\end{lemma}
+\begin{proof}
+The kernel of $j$ is $\pi^*J_0[3]$. Send a degree-zero sum of letters to the corresponding sum of ramification points modulo pullbacks. Multiples of three and the all-ones vector vanish, the latter by the divisor of $u$. These are the only relations. Indeed a rational function on $C_{t,\bar k}$ with $\sigma$-invariant divisor is an eigenfunction, hence $u^a$ times a pullback. Each sum can be lifted to $P[\lambda]$ by subtracting the pullback of a third of its norm. The Riemann--Hurwitz formula gives
+\[
+ \dim P=2g(D)+|\Omega|-2.
+\]
+Since $\lambda^2=-3$ on $P$, the order of $W$ is $3^{\dim P}$. Thus the displayed classes exhaust the kernel of $d$, and twisting or taking a further preimage gives the two sequences. Changing the chosen cube root defining the twisting isomorphism acts by $\sigma$, which is trivial on both uniformizer kernels. The dual of the first sequence follows by dualizing the isogenies and twisting by $\chi$.
+
+The sum of the inclusions $J_0\times P\to J$ pulls the principal polarization back to $[3]\oplus j$. The kernel is the graph of $-\pi^*$ on $J_0[3]$ and is isotropic. This gives the assertion on $T$. To see the assertion on $U$, work over $\C$ and use the integral homology lattices of the Jacobians. A half twist on a disc containing just two branch points preserves the character defining the cover, since the two local monodromies are the same. It lifts to an orientation-preserving homeomorphism commuting with the deck generator. It therefore respects the intersection forms and the isogeny pairings, and on $U$ it induces the transposition. Any two points can be joined by such a disc. Equivalently, move the two branch points along this braid in the Hurwitz space of the cover. The pairings are locally constant under transport. The dot product is perfect on $U$. Any endomorphism commuting with all transpositions acts by a scalar on each of their minus lines $\F_3(e_a-e_b)$, with the same scalar by conjugacy. Those lines span, proving the claim by perfectness.
+\end{proof}
+
+
+\subsection{A distinguished cohomology class}
+Choose $x\in\Omega$, write $R_x$ for its ramification point and choose $h_x\in J_0(\bar k)$ with $3h_x=x-b_0$. Set
+\[
+ \mathcal P_x=R_x-\pi^*h_x\in\Pic^1(C_{t,\bar k}),\qquad
+ \tau(\gamma)=\gamma\mathcal P_x-\mathcal P_x .
+\]
+The norm of $\mathcal P_x$ is $b_0$, and $\mathcal P_x$ is fixed by the deck group. Consequently $\tau$ is a cocycle in $W$ independent of $t$, up to the same identification as in Lemma~\ref{prym:modules}. Changing choices adds a $W$-coboundary. Its image in $U$ is the branch cocycle
+\begin{equation}\label{prym:branch}
+ \eta(\gamma)=e_{\gamma x}-e_x\bmod\F_3\mathbf1.
+\end{equation}
+Its image in $H^1(k,P)$ is the norm fibre of $b_0$ in degree one.
+
+\begin{lemma}\label{prym:final}
+Suppose the norm fibre has a rational point at every completion and $C_t$ has local index one everywhere. If $3^a\Sha(P)=0$, and $\tau$ lifts to a class in $\Sel_{\lambda^{2a+1}}(P)$ under the map on kernels induced by $\lambda^{2a}$, then $C_t$ has a divisor of degree one over $k$.
+\end{lemma}
+\begin{proof}
+We write $\Sel_\phi(H)$ for the usual isogeny Selmer group for an isogeny $\phi$ with source $H$. The image of the lift in $H^1(k,P)$ belongs to $\Sha(P)$, and $(-3)^a$ kills it. Hence the norm fibre has a rational point. The obstruction in $\Br(k)$ to representing this degree-one class by a divisor vanishes at each place. Indeed its restriction vanishes over the residue field of any local closed point, so local index one suffices by corestriction. Brauer--Hasse--Noether finishes the proof.
+\end{proof}
+
+\subsection{Local calculations}\label{prym:local}
+Write $L_\phi$ for the local Kummer image, using the composite map to the cohomology of the kernel. A useful identity valid over any completion $K$ is
+\[
+ L_j\cap\partial_3 J_0(K)=\partial_3\Nm J(K).
+\]
+In fact $\partial_3 x$ maps in $H^1(K,P)$ to the norm connecting class of $x$, by taking the lift $\pi^*(x/3)$.
+
+At a good finite place away from three assume good reduction of the base, the untwisted cover and its branch divisor. Denote arithmetic Frobenius by $s$. For an unramified module $M$, write $M^s$ for invariants and $M_s$ for coinvariants. Put
+\[
+ \ell=\dim T^s=\dim T_1^s,\quad u_i=\dim U_i^s,\quad
+ r_i=\rank(U_i^s\longrightarrow (T_i)_s).
+\]
+The arrow is the connecting map for $W_i$ at $s$. The equality for $\ell$ follows by Weil duality. By duality of \eqref{prym:exact} the connecting map from $T_{i+1}^s$ to $(U_i)_s$ has rank $r_i$.
+
+\begin{lemma}\label{prym:width}
+For a unit twist the four Kummer images are unramified. On replacing the parameter by one of valuation prime to three, their dimensions and intersections are given by
+\[
+\begin{array}{c|ccc}
+ &\text{old}&\text{common}&\text{new}\\\hline
+ j_i&\ell&r_i&\ell\\
+ d_i&u_i&r_i&u_{i+1}-r_{i+1}+r_i .
+\end{array}
+\]
+\end{lemma}
+\begin{proof}
+For a unit the good reduction Kummer calculation applies. For the ramified twist the inertia-invariant primary torsion consists exactly of $W_i$ and $W'_i$, since inertia acts through a nontrivial deck transformation. Local Kummer images can be computed on primary torsion because the remaining parts are uniquely three-divisible. The image of a primary torsion point is unramified precisely when an isogeny preimage can be taken on inertia invariants. For $j_i$ the intersection is therefore $U_i^s/j_iW_i^s$ and for $d_i$ it is $T_{i+1}^s/d_i(W'_i)^s$. Counting the source, kernel and target on local rational primary torsion proves the last column.
+\end{proof}
+
+
+\begin{lemma}\label{prym:collision}
+Suppose two simple branch points of the same exponent come together at a rational residue point in a transverse double collision. Assume residue characteristic greater than three and a unit model locally of the form $y^3=z^2-\pi_v$ over the strict henselian completion, with $\pi_v$ a uniformizer. Elsewhere the same good reduction hypotheses hold. In Lemma~\ref{prym:width} take the invariants under the transposition of the colliding points before computing Frobenius dimensions and connecting ranks. The resulting table still holds.
+\end{lemma}
+\begin{proof}
+Over the maximal unramified field, allowing completion, adjoin $\rho$ with $\rho^6=\pi_v$. Separate the two points on a tail with coordinates $t'=z/\rho^3$, $w=y/\rho^2$, so $w^3=(t')^2-1$. At the node put $zs'=\rho^3$. The equation of the cover is $y^3=z^2(1-(s')^2)$, hence, absorbing a unit cube, the normalized node has coordinates $z=a^3,\ s'=b^3,\ ab=\rho$. It is separating. The main component is the cyclic cover with one merged branch point of exponent two. Its genus drops by one and the tail is elliptic. For this compact type model, the relative identity component of the Picard scheme is an abelian scheme with special fibre the product of the two Jacobians. This identifies the prime-to-residue-characteristic Tate modules with the corresponding product and respects the deck group.
+
+For a tame generator the action on the tail is $(t',w)\mapsto(-t',\zeta^{\pm1}w)$. Its cube induces negation, even after the extra cubic twist, so the tail contributes no inertia invariants at three. On the main component the unit model has trivial inertia and the ramified twist has nontrivial cubic inertia. On $W,W'$ the untwisted inertia action has order at most two, since branch-point lifts use only division by three on the good Jacobian $J_0$. The anti-invariant summands have zero local $H^1$ by duality and the local Euler characteristic formula. Thus the calculation of Lemma~\ref{prym:width} takes place entirely on the indicated invariants.
+\end{proof}
+
+
+\subsection{Parity and comparison of Selmer conditions}
+We recall the few consequences of duality used in making local changes. For local conditions $L$ on a finite module $M$, unramified at almost all places, let $L^\perp$ be the dual conditions on $M^*$. If $L\subset L'$, the localization map from the relaxed global Selmer group to $\bigoplus_v L'_v/L_v$ has image the annihilator of localization of the dual group for $L^\perp$ in $\bigoplus_v L_v^\perp/(L'_v)^\perp$. Its kernel is the group for $L$. This is the change-of-conditions sequence of Poitou--Tate. In particular, for arbitrary changes at finitely many places,
+\begin{equation}\label{prym:PT}
+ \Delta\big(\dim\Sel_L(M)-\dim\Sel_{L^\perp}(M^*)\big)
+ =\sum_v\Delta\dim L_v .
+\end{equation}
+For isogenies the dual condition is the Kummer image for the dual isogeny, by local Tate duality. We also use this sequence for finite modules of higher exponent with logarithms of orders.
+
+For a perfect alternating pairing on $M$ of exponent three, with values in $\mu_3$, the local cup form on $H^1$ is symmetric and split when a self-annihilating condition is specified. If both local conditions are self-annihilating then
+\begin{equation}\label{prym:parswitch}
+ \Delta\dim\Sel_L(M)\equiv\sum_v\dim L_v/(L_v\cap L'_v)\pmod 2.
+\end{equation}
+Indeed the global image with conditions omitted at the changed places is itself maximal isotropic by reciprocity and the same sequence. The sum of the three pairwise codimensions of intersection for three maximal isotropic spaces in a split symmetric space is even. To see this choose a hyperbolic basis adapted to two of them. An isometry interchanging them has determinant $(-1)$ to the codimension of their intersection, by swapping the corresponding hyperbolic pairs. The determinant is independent of the isometry sending one space to the other since the stabilizer has determinant one. Multiplicativity proves the identity. See also \href{https://arxiv.org/abs/1111.2321}{Klagsbrun--Mazur--Rubin, Theorem~3.9}.
+
+
+\begin{lemma}\label{prym:parity}
+Assume Hypothesis~\ref{prym:finite}. Compare two twists whose local Kummer conditions differ only at good places and transverse double collisions as above. Suppose at each change one parameter is a unit and the other has valuation prime to three. The difference of the Mordell--Weil ranks of $P$ is congruent modulo two to the sum of $u_0-u_1$ at these places, with invariants taken as in Lemma~\ref{prym:collision} where appropriate.
+
+If $|\Omega|$ is even and at each ordinary change Frobenius has an orbit of size prime to three, each ordinary change contributes zero modulo two and each transverse double collision contributes one.
+\end{lemma}
+\begin{proof}
+Write $s_\phi=\dim\Sel_\phi$ for each arrow, and $a_i=\log_3|\Sha(P_i)|=\log_3|\Sha(Q_i)|$ by Cassels--Tate duality. By functoriality and skew symmetry for a polarization, $\dim\Sha(P_i)[j_i]\equiv a_i\bmod 2$. Indeed the pairing modulo its radical is alternating at three. Also $\dim\Sha(Q_0)[d_0]-\dim\Sha(Q_1)[d_1]=a_0-a_1$ by adjunction. Hence the sum of the four kernel dimensions on these finite groups is even. The product of the four Mordell--Weil cokernel-to-kernel ratios is $3^{\rank P(k)}$ by composition. Thus
+\[
+ \sum_{i=0,1}(s_{j_i}+s_{d_i})
+ \equiv \rank P(k)+\sum_{i=0,1}(\dim T_i(k)+\dim U_i(k))\pmod 2 .
+\]
+The kernel terms on the right are unchanged by twisting. Apply \eqref{prym:parswitch} to $j_i$ using the common alternating form on $T_i$, and \eqref{prym:PT} to $d_0$ and its dual. The combined change at such a place is
+\[
+ 2\ell-r_0-r_1+u_1-r_1+r_0-u_0\equiv u_0-u_1\pmod 2 .
+\]
+
+Before taking the augmentation quotient, the difference in dimensions of the plus and minus eigenspaces is the number of odd Frobenius cycles. An orbit sum of degree prime to three and the all-ones vector span a nondegenerate fixed plane. Removing this plane subtracts two from the difference, since its orthogonal complement identifies with the augmentation quotient. In the collision case first take invariants of the transposition. The merged letter has weight two and is fixed, so the same argument applies, now to an odd number of letters. This proves both parity assertions.
+\end{proof}
+

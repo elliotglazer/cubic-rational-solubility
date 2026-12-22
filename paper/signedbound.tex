@@ -1,0 +1,361 @@
+\section{An explicit total degree bound on the signed surface}
+\label{sec:signedbound}
+
+The following estimate bounds the size of the remaining geometric
+classification problem. It uses specific Witt vector estimates in two
+December 2026 preprints. We include the numerical argument because a
+proper exceptional subset without a degree bound would give no stopping
+criterion for a search by degree.
+
+\begin{theorem}\label{signedbound:main}
+Use the Witt symbol, pole and one-variable index estimates identified
+below. On the surface \eqref{signedmodel:S} over $\C$, take the
+distinct irreducible curve images with nonconstant $s$, generically
+$Z\ne0$, whose smooth projective normalizations have genus zero or
+one. On each normalization put $d=\deg s$, counting a constant
+function as degree zero. Then
+\[
+  \sum_{\rm images}\left(d+\deg Z+\deg Y\right)
+           \ <\ 10^{20\cdot 2^{1024}}.
+\]
+In particular this bounds the sum of the degrees in the Segre
+embedding of the closures in $(\Pj^1)^3$. Covers of an image are
+counted once, with degrees on that image.
+\end{theorem}
+
+This does not establish that the images of interest have small degree.
+For example it leaves a large interval above the quartisections.
+The degenerate locus $Z=0$ consists of the two graphs $Y=0$ and
+$Y=-(1-s^2)^3$.
+
+\paragraph{Surface and projection.}
+Write $S$ for the minimal resolution of the quotient of the double
+Fermat surface by cyclic permutation in Section~\ref{signedmodel:s6}.
+Write $K$ for its canonical class. The formulas there identify every
+image in the theorem birationally with a curve on $S$, since generically
+$sZ(s^2-1)\ne0$ and the three choices of $U$ are exactly the cyclic
+orbit. The crepant resolution gives $K^2=2$, with $K$ nef and big.
+The irregularity is zero. Indeed the direct image for the double
+cover is $\mathcal O\oplus\mathcal O(-2)$ on the cubic, with no first
+cohomology, and the quotient and resolution preserve the vanishing.
+The canonical forms upstairs are the linear forms in $w,r_0,r_1,r_2$.
+The cyclic action permutes these as written since it has determinant
+one and fixes the double-cover coordinate. Its invariants have
+dimension two. Consequently
+\[
+   \chi(\mathcal O_S)=3,\qquad c_2(S)=34 .
+\]
+Put $H=3K$. Invariant cubics, including orbit products of three
+linear forms, give a base point free system on the canonical model.
+Indeed one can choose the first linear form nonvanishing on a prescribed
+orbit and take its orbit product. The associated morphism
+is finite there by ampleness. Three general sections give a morphism
+$h:S\to\Pj^2$ of degree $e=18$, finite flat away from finitely many
+target points. Its Jacobian determinant cuts out
+\[
+                  R\sim K+3H=10K,\qquad H\cdot R=60.
+\]
+We choose $h$ once. Its target coordinates may vary. In characteristic
+zero a general member of the indicated system on $S$ is smooth and
+irreducible, by Bertini and the two-dimensional image.
+
+The quotient formulas give the following inequalities on each image $C$,
+with $k_C=K\cdot C$.
+\begin{align*}
+  2d&\le 3k_C, &
+  \deg Z&\le 2d+k_C, &
+  \deg Y&\le 3d+3\deg Z+3k_C .
+\end{align*}
+Indeed $s^2=w^3/(r_0r_1r_2)$ and
+$Z=3(s^2-1)w/(\gamma s\sum r_i)$. Fourier inversion writes
+$U/(sZ)$ as a constant times a linear form in $r_i/w$ whose cube
+is invariant. These ratios have generically nonzero denominators on
+the images under consideration. The sum of the three degrees is thus
+at most $25k_C$.
+
+We need a flag in the cotangent bundle. Let $A$ be the saturated
+line of the differential of $w/(\sum r_i)$, and $B=K-A$ the class
+of its quotient off a finite set. Then
+\[
+                   K\cdot A=-3,\qquad K\cdot B=5.
+\]
+To see this, multiply the differential by the square of the denominator
+to get a section of $\Omega^1_S(2K)$. Its divisorial zeros away from the
+exceptional curves come from the multiple components of the pencil.
+On the cubic no member has a multiple component, since the Gauss map
+is finite, given by the coordinate squares. The pencil has no fixed
+component, and the only branch component contained in a member is
+$w=0$. Thus the reduced inverse image of that member contributes
+once to the zeros. Its $K$-degree is one since the full inverse
+image represents $K$ and has multiplicity two. All exceptional
+components have $K$-degree zero.
+
+\paragraph{Witt functions.}
+We use OpenAI,
+\href{https://github.com/openai/math/blob/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf}{\emph{Vojta's conjecture and strong Bombieri--Lang}}
+(December 11, 2026), the lemma on symbols of Witt functions
+and the pole lemma in Section~14, and OpenAI,
+\href{https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf}{\emph{The $abc$ conjecture}}
+(same date), Lemma~3.4. We use only the empty-boundary versions.
+Here is our setup and the precise part of each result used.
+
+Fix any finite collection of the images in the theorem. Spread out
+the smooth surface, projection, line bundles, cotangent flag off a
+finite set, a smooth irreducible member of $|H|$, the curves and
+their normalizations with the morphisms to the surface. All are
+defined over a finitely generated subring of $\C$. After shrinking
+the base we may take it smooth over an open of $\operatorname{Spec}\mathbf Z$
+and preserve the intersection numbers, nefness of $K$ by base point
+freeness of $3K$, generic separability of $h$, distinct images and
+the given genera. We can also preserve finiteness and flatness off
+the finite exceptional images, and the generically isomorphic
+normalization maps by spreading the open sets where they are
+isomorphisms. For arbitrarily large primes $p$ we have geometric
+fibres over $\overline{\mathbf F}_p$ and simultaneous lifts to any
+fixed length of Witt vectors by smoothness of the base. From now on
+work on such a fibre, retaining the notation.
+
+Put
+\[
+  m=1024,\qquad P=p^m,\qquad \tau=10^{12},\qquad T=\tau P .
+\]
+A function on jets of length $m+1$ is a polynomial in the positive
+Witt slots of lifted local \'etale coordinates, with coefficients on
+the special fibre. Assign to a variable of slot $j$ the weight $p^j$
+and energy $jp^j$. The symbol lemma gives a vector bundle $\mathcal J_T$
+of functions of energy at most $T$, functorial by pullback along
+morphisms of lifts. Its successive quotients are
+\[
+ \bigotimes_{j=1}^m
+       \operatorname{Sym}^{u_j}\!\big((F^j)^*\Omega^1_S\big),
+ \qquad u_j\ge0,\qquad \sum_{j=1}^m jp^j u_j\le T ,
+\]
+where $F$ is absolute Frobenius. For curves use the same assertion
+with their own cotangent bundle.
+
+\paragraph{An explicit negative twist.}
+We claim that for large $p$ there is a nonzero section
+\begin{equation}\label{signedbound:section}
+       \sigma\in H^0(S,\mathcal J_T(-PH)).
+\end{equation}
+Let $L=3P$. Take the uniform probability measure on nonnegative
+integer arrays $e_{ij}$, $1\le i\le2$, $1\le j\le m$, satisfying
+$\sum_{ij}jp^j e_{ij}\le T$. Write
+\[
+     w_i=\sum_jp^j e_{ij},\qquad
+     \alpha=(w_1+w_2)/2,\qquad z=(w_1-w_2)/2 .
+\]
+The arrays count the Chern weights of the symbol filtration with
+multiplicity, putting $u_j=e_{1j}+e_{2j}$. For formal cotangent
+roots $a_1,a_2$ we have $a_1+a_2=K$,
+$(a_1-a_2)^2=2-4\cdot34=-134$ and $K(a_1-a_2)$ cancels by symmetry.
+Thus surface Riemann--Roch, writing $r$ for the rank, gives
+\begin{equation}\label{signedbound:chi}
+ \frac{\chi(\mathcal J_T(-PH))}{r}
+ =3+\mathbf E\!\left[(\alpha-L)^2-(\alpha-L)-67z^2\right].
+\end{equation}
+
+Serre duality and the flag $A,B$ bound $h^2/r$ above by the mean of
+$h^0((L+1)K-w_1 A-w_2 B)$. Indeed the dual filtration off the finite
+set bounds sections there by the sum of the sections of its line
+quotients, which extend over that set by normality. For a divisor
+$D$ with $q=K\cdot D<0$ there are no sections. For $q\ge0$ restrict
+successively along the smooth member of $|3K|$. Using the elementary
+degree bound on a curve gives
+\[
+       h^0(D)\ \le\ \sum_{j=0}^{\lfloor q/6\rfloor}(3q-18j+1)
+                 \ \le\ q^2/4+3q+10 .
+\]
+For the above line quotients $q/2=L+1-\alpha+4z$. Put
+$a=\alpha/P$, $b=z/P$ and $x_+=\max(x,0)$. We obtain
+\begin{equation}\label{signedbound:h2}
+ \frac{h^2(\mathcal J_T(-PH))}{rP^2}
+       \le \mathbf E\big[(4+4b-a)_+^2\big]+O(T/P^2).
+\end{equation}
+
+Here are details of the numerical estimates. Let $n=2m+1$,
+$\mu=\tau/n$, $H_m=\sum_{j=1}^m 1/j$, so
+$7.509<H_m<7.510$ and $\sum_{j=1}^m j^{-2}<1.645$.
+These inequalities follow by finite summation, for instance rounding
+each summand down and up to multiples of $10^{-8}$. The lattice
+coordinates $v_{ij}=jp^j e_{ij}/P$ range in the simplex
+$\sum v_{ij}\le\tau$. Attach to each point its box in the positive
+coordinate directions with side lengths $jp^j/P$ in the respective
+coordinates. The boxes have equal volume and disjoint interiors.
+Their union contains the simplex and is contained in the simplex of
+radius $\tau'=\tau+4m$ by summing the side lengths.
+The ratio of the two simplex volumes is less than $1.00001$.
+On the boxes the variations of the linear forms
+\[
+ a=\sum_j(v_{1j}+v_{2j})/(2j),\qquad
+ b=\sum_j(v_{1j}-v_{2j})/(2j)
+\]
+are at most two each, and the variation of $\ell=4b-a$ is at most
+eight.
+
+For a continuous uniform simplex of radius $t$ use the $2m$ coordinates
+and the slack coordinate. For any linear form $D$ with coefficients
+$d_i$ of sum zero, its second and fourth moments are
+\[
+ \frac{t^2\sum d_i^2}{n(n+1)},\qquad
+ \frac{t^4\big(3(\sum d_i^2)^2+6\sum d_i^4\big)}
+ {n(n+1)(n+2)(n+3)} .
+\]
+This follows by integrating monomials, whose means for exponents
+$\nu_i$ of sum $l$ are $t^l (n-1)!\prod\nu_i!/(n+l-1)!$.
+The mean of $a$ on the smaller simplex is $\mu H_m$. For $b$
+on the larger one, $\sum d_i^2=\frac12\sum j^{-2}<0.8225$.
+By the volume ratio and the box errors, with $\mu'=\tau'/n$,
+\[
+ \mathbf E a\ge\mu H_m/1.00001-2>7.5\mu,\qquad
+ (\mathbf E b^2)^{1/2}\le
+      \sqrt{1.00001\cdot0.8225}\,\mu'+2<\sqrt{0.823}\,\mu .
+\]
+
+On the larger simplex the form $\ell+\mu'H_m$ is centred.
+Its coefficients come from $3/(2j),-5/(2j)$ and the slack
+coefficient zero by adding
+$H_m/n$ to all $n$ entries. Their squares sum to at most
+$(17/2)\sum j^{-2}<14$ and their fourth powers sum to less than $50$.
+For the latter bound one may use $H_m/n<0.004$,
+$\sum j^{-4}<1.083$ and $\sum j^{-3}<1.21$ by summing the first
+twenty terms and bounding the tail by an integral. For $c>0$,
+$(x-c)_+^2\le x^4/(16c^2)$. Hence the box estimate and the
+fourth moment give
+\[
+  \mathbf E\big[(4+\ell)_+^2\big]
+   \le\frac{1.00001\,(3\cdot14^2+6\cdot50)(\mu')^4}
+             {16(\mu'H_m-12)^2}
+   < 1.00\,\mu^2 .
+\]
+In contrast, \eqref{signedbound:chi} divided by $P^2$ is at least
+$(7.5\mu-3)^2-67\cdot0.823\,\mu^2-O(T/P^2)>1.10\,\mu^2$
+for large $p$. This and \eqref{signedbound:h2} prove
+\eqref{signedbound:section}.
+
+\paragraph{Differentiating and taking a norm.}
+Use affine target coordinates $x_1/x_0,x_2/x_0$. Translate the two
+projected Witt vectors by formal Witt vectors, with increments in
+all slots including slot zero. On the \'etale locus this motion
+lifts uniquely. The projective translation on the base identifies
+the fibres of $\mathcal O(1)$ and preserves $x_0$. Denote coefficient
+extraction in these increments, with the line transported back, by
+$D_\nu$ for a multi-index $\nu$, and put
+\[
+  \omega(\nu)=\sum_{j=0}^m p^j|\nu_j|,\qquad
+  c(\nu)=\sum_{j=0}^m(m+1-j)p^j|\nu_j|.
+\]
+Here $|\nu_j|$ counts both coordinates. The pole lemma quoted above
+gives two conclusions.
+\begin{enumerate}
+\item $D_\nu\sigma$ extends to a section of
+$\mathcal J_T(-PH+c(\nu)R)$.
+\item In the positive slots of the projected affine coordinates,
+$x_0^P\sigma$ is a polynomial of weight at most $T$ with coefficients
+in the surface function field having pole divisors at most $2TR$.
+\end{enumerate}
+Although the source in that application has a finite projection,
+the local calculation of the pole lemma applies also on the
+resolution. It is worth specifying why. At the generic point of
+any divisor take local \'etale coordinates in source and target,
+and let $u$ be the base determinant of the projection Jacobian.
+The determinant is nonzero in the fraction field. The argument
+in the pole lemma multiplies each increment of level $j$ by
+$u^{(m+1-j)p^j}$ to clear the formal inverse denominators, and
+uses $u^{(2j-1)p^j}$ to clear a single projected-to-source slot
+when the base stays fixed. Both calculations use just the lifted
+morphism, local coordinates and invertibility over the fraction
+field. They apply to a contracted divisor as well. The first gives
+the asserted divisor $c(\nu)R$ by coefficient extraction. The
+second gives $2TR$ by the energy bound. The estimate at infinity
+uses homogeneous Witt coordinates with first entry the
+Teichm\"uller lift of its base entry, as in the same lemma.
+Locally free sheaves on the smooth surface admit extension over
+the remaining finite set.
+
+If $\omega(\nu)<10^{-4}P$, then $10c(\nu)<3P$. On the normalization
+of every image in our collection the twist of $D_\nu\sigma$ has
+degree $(-3P+10c(\nu))k_C<0$. Pull back the section to jets of the
+normalization by its lifted morphism. All the symbols for the curve
+have nonpositive degree before twisting, because its genus is at most
+one. Therefore this pullback vanishes identically.
+
+Take $G$ cutting out $h_*R$ plus the line $x_0=0$, of degree
+$60+1=61$. Outside the finitely many exceptional target points we
+have $h^*G\ge R$. On this open take the norm along $h$, leaving
+positive slots fixed, of
+\[
+                 (h^*G)^{2T}x_0^P\sigma .
+\]
+The coefficients of the norm are global sections of
+$\mathcal O_{\Pj^2}(2\cdot61\cdot18T)$, since the determinant is
+taken on a rank $18$ locally free algebra there and the target
+is normal. The norm is nonzero by the function-field norm. After
+setting $x_0=1$ this is a polynomial $N$ in two Witt vectors of
+weighted degree at most
+\[
+             18(2\cdot61+1)T=2214T<10^{16}P .
+\]
+The degree count includes the base coordinates at weight one.
+Over $G\ne0$ away from the exceptional points the formal expansion
+of the norm under Witt translation factors into the expansions on
+the $18$ \'etale sheets. Consequently at every projected jet of a
+normalization there, its index, meaning the least weight of a
+nonzero translated coefficient, is at least $10^{-4}P$. In fact
+one sheet has all coefficients below this weight zero, by the
+preceding pullback argument.
+
+\paragraph{A one-variable slice.}
+Ignore for now the images contained in $h^*G$, of total $H$-degree
+at most $61\cdot18$. Choose target coordinates so that a general
+line $x_1/x_0=t$ meets all remaining curves transversely in their
+smooth open sets, away from each other, the exceptional images and
+$G=0$. This uses a general choice of the line at infinity as well.
+Equivalently one can make the coordinate choices before taking the
+norm. Generic separability here holds by spreading the finite
+collection or by taking $p$ larger than its individual degrees.
+The entire first Witt vector can now be fixed generically with
+base slot $t$, making $N$ a nonzero polynomial in the second vector.
+At each intersection point the first coordinate is \'etale on
+the normalization. Hence there is a lift realizing exactly the
+specified first vector. At the resulting second vector the univariate
+index is at least $10^{-4}P$, since restricting the expansion to
+zero first-vector increments preserves this lower bound.
+There are at most $18$ intersection points per distinct second
+base coordinate.
+
+Apply the one-variable part of the cited Lemma~3.4. Its hypotheses
+are a nonzero polynomial on $W_{m+1}$ of weight $\le A_{m+1}P$,
+an index threshold $\delta_{m+1}P$, and sufficiently large $p$ with
+all constants fixed. Take
+\[
+ A_{m+1}=10^{16},\qquad \delta_{m+1}=10^{-4},\qquad
+ A_{j-1}=\lceil4/\delta_j\rceil(1+\lfloor A_j\rfloor)A_j,\quad
+ \delta_{j-1}=1\quad(j=m+1,\ldots,2).
+\]
+The number of distinct base coordinates is at most $\lfloor A_1\rfloor$.
+We have $A_m<10^{37}$ and $A_{j-1}\le8A_j^2$ for $j\le m$.
+Thus $A_1<10^{38\cdot2^{1023}}$. Returning to the original curves,
+intersection degrees being preserved, we get
+\[
+      \sum_C 3k_C\le 61\cdot18+18 A_1 .
+\]
+Multiplying by $25/3$ proves the asserted bound for any finite
+collection. Each summand is positive, so it also proves finiteness
+and the same bound for the entire set.\hfill$\square$
+
+\paragraph{What is effective here.}
+No estimate for a good prime for a given collection is required.
+One can in principle list the geometric images by elimination over
+$\overline{\mathbf Q}$ using the bound above. For example, for degree
+$D$ in the Segre embedding, the arithmetic genus of an integral
+curve lies between zero and $(D-1)(D-2)/2$ by a general plane
+projection. This gives finitely many Hilbert polynomials. In the
+corresponding Hilbert schemes one imposes the equation on the dense
+chart, geometric integrality, nonconstant $s$, generically nonzero
+$Z$, and geometric genus at most one. These are constructible
+conditions, the last by normalizing over generic points and
+stratifying by spreading the normalizations and their genera.
+By the theorem these loci are finite. The size of the displayed
+bound alone makes a direct implementation impractical.
+

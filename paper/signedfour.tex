@@ -1,0 +1,823 @@
+\section{The signed character in degree four}
+\label{sec:signedfour}
+
+\begin{theorem}\label{signedfour:main}
+Under the hypotheses of Theorem~\ref{signeddegrees:main},
+if $d\le4$, then $Y$ is a cube in $E(\Gamma)$.
+\end{theorem}
+
+The remaining possibility in
+Corollary~\ref{signeddegrees:involution} is a geometrically
+connected unramified cubic cover of a genus-one quartisection.
+The proof uses two reductions. At seven we show that the pole
+divisor of $t$ is bounded by that of $v$. At thirteen we use
+that bound to compare the curve with specific sections at three
+points of double contact.
+
+\subsection{The quotient line}
+\label{signedfour:degrees}
+
+Suppose the assertion fails. As before, replace $\Gamma$ by
+the normalization of the image. By
+Theorem~\ref{signedbidegree:main} and
+Corollary~\ref{signeddegrees:involution}, $d=4$ and the
+involution $w\mapsto-w$ has a genus-zero quotient $G$.
+On $G$ the function $v$ has degree two. We use
+$v,R,t,F$ from Section~\ref{signedbidegree:graphs}, in particular
+\[
+ R=1+3v^2,\quad
+ F=t\big(t^3(t^3+6R-9)^2-4R^3\big),\quad
+ Z=-sR/t,\qquad X=D^3/(s^2t^3).
+\]
+The double cover given geometrically by $F$ has exactly four
+branch points. The parameter $t$ is nonconstant. Indeed for a
+rational constant other than $0,1$, the six branch points over
+$v$ in Section~\ref{signedbidegree:graphs} give at least eight
+on $G$ by Hurwitz for the degree-two map, and $t=1$ gives
+a square geometrically.
+
+Write $m=\deg_G(t)$ and let $h$ be the degree of the common
+part of the pole divisors of $v,t$. Let $k$ be the degree
+of the common part of the zero divisor of $t$ with either
+of the divisors $s=1$ and $s=-1$. The degrees agree by
+conjugacy over $\Q$, as $v,t$ are rational over $\Q$.
+All orders and degrees here count geometric multiplicities.
+We have
+\begin{equation}\label{signedfour:cut}
+                 3m-2k-2h\le10,\qquad m\le6.
+\end{equation}
+In the notation of Section~\ref{signeddegrees:s4} the component
+intersection $b'$ is $2(4-2k)$. Indeed at a point of $G$
+above either sign, with $e=\operatorname{ord}(D)$, the part
+on $V_s$ before pullback is
+$\min(e,\max(0,\operatorname{ord}(Z)))$, the order at the
+join being read from $Zr'=D$. Thus $I=m-2k$ by the
+divisor formula for $t$.
+At $s=0$ one has $e_0+h_O=4-2h$. To check this put
+$e=\operatorname{ord}_G(s)\in\{1,2\}$ there. If $t$ has
+a pole of order at least $e$, then $Z$ is regular and both
+intersections vanish. If $t$ has no pole, $Z$ has pole
+order at least $e$ and the specialization is on $H_O$ away
+from the join, by the exceptional chart at $O$. This
+contributes $2e$. For $e=2$ and a simple pole of $t$, $X$
+has a simple pole, so the double cover ramifies and the
+orders on $\Gamma$ of $s,Z$ are $4,-2$. With $r^3=s$
+the orders of $r$ and of the parameter $W/(rZ)^5$ are
+$4/3$ and $1/3$. The exceptional chart gives intersections
+one each with $H_O,E_0$, as claimed. Substituting in the
+bound $I_*\le10$ gives \eqref{signedfour:cut}.
+
+\subsection{Changes of coordinate for a quadratic map}
+\label{signedfour:tree}
+
+Here are the elementary facts on reduction we will use at
+$\ell=7,13$. All calculations are over an algebraic closure
+of $\Q_\ell$, working with finite extensions as needed.
+Choose a rational coordinate on $G$ after extending constants.
+A vertex means a choice of coordinate up to fractional linear
+changes integral with unit determinant. It gives the Gauss
+norm and its residue line. Directions at the vertex are indexed
+by the points of the geometric residue line. In a coordinate
+$x$ they are the open residue discs, including the disc
+$|x|>1$ for infinity. For a rational function $f$, write
+$\mathcal V(f)$ for the vertices where its reduction
+is nonconstant. Reduction here uses a jointly normalized
+homogeneous numerator and denominator and removes common factors.
+
+We recall the following justifications for elementary disc
+arguments. Vertices form a tree in the sense that any two are
+joined by a unique interval of scales. Indeed, fixing a point at
+infinity, the coordinate changes can be represented by discs
+$|x-a|\le r$ with $r\in\ell^\Q$, two giving the same vertex
+precisely when the discs coincide. This follows by sending the
+image of infinity to infinity by an integral fractional linear
+change. The path passes through the smallest common containing
+disc. Only finite trees spanned by specified vertices and
+points, with arbitrary changes of scale on their edges, are
+needed below.
+
+
+\paragraph{Bookkeeping.}
+At a vertex, divide $f$ by a constant of its norm and reduce.
+The order of this normalized reduction in any direction is
+the number of zeros minus the number of poles of $f$ in that
+direction, by factoring the homogeneous polynomials into
+normalized linear factors. The corresponding rule for any
+component obtained by deleting finitely many vertices is to
+sum these orders over its boundary vertices, in the directions
+pointing into the component. This follows by cancellation,
+since the total divisor has degree zero.
+
+The set $\mathcal V(f)$ is finite for nonconstant $f$.
+At such a vertex one sees three distinct directions above
+$0,1,\infty$, each containing an actual point of the indicated
+fibre, by reduction of the respective homogeneous polynomials.
+The common branch vertex of any three distinct points is unique.
+On a component away from $\mathcal V(f)$ the residual value of
+$f$ is constant, including at its ordinary points. To see this
+on an interval of discs, use the maximum formula for the norm.
+It can cross one only at a nonconstant reduction or through
+an interval of unit norm with the same constant reduction
+throughout. Apply this also to $f-b$ for unit $b$, or factor
+the numerator and denominator on each subinterval on which
+their dominant monomials are fixed. On a unit-norm interval
+the reduced constants then agree at a common endpoint unless
+there is nonconstant reduction there. The value on a direction
+out of $\mathcal V(f)$ is the value of its reduced map in that
+direction, as seen on a sufficiently short initial interval.
+
+It follows that
+\[
+            \sum_{\xi\in\mathcal V(f)}\deg(\widetilde f_\xi)
+                          =\deg(f).
+\]
+Indeed take a generic residue value, avoiding the values
+in directions joining any two of these vertices. Above it,
+the directions at the vertices are disjoint open discs,
+and reduction of the homogeneous equation counts the roots in
+each with the indicated multiplicities. A cancelled factor
+in a direction forces another vertex of $\mathcal V(f)$ in
+that direction, since there are both a zero and a pole there.
+The same count with a generic value may be restricted to a
+region cut out by a different finite set of vertices,
+omitting the vertices on its boundary and avoiding the
+directions to the boundary. We use the restricted count when
+the functions have constant reduction or a specified value
+in the boundary directions.
+
+There is therefore either one vertex in $\mathcal V(v)$,
+of residual degree two, or two of degree one. We call these
+the base vertices. In the second case, the component joining
+them has some value $a=\bar v$, the same on both sides.
+All ordinary points and other vertices have a definite
+residual value of $v$.
+
+\paragraph{Residue fields.}
+Fix a lift of arithmetic Frobenius acting on the geometric
+coordinates and tree. At a vertex stable under its $j$-th power,
+the residue line and all rational maps under consideration
+defined over the ground field descend to $\F_{\ell^j}$.
+Indeed the coordinate is defined after a finite extension,
+so the semilinear fractional linear descent datum for that
+power is defined at finite level. A form of the line over
+a finite field is a line, since a conic over a finite
+field has a point. In particular a single base vertex can
+use $\F_\ell$. Two use either $\F_\ell$ separately or
+$\F_{\ell^2}$ with the maps conjugate. This argument does
+not require the original genus-zero curve to have a chosen
+rational point.
+
+\paragraph{The genus test.}
+The proof of Section~\ref{signedbidegree:discs} on genus and
+the character works at both primes. At every vertex a nonzero
+reduction of the normalized square class has at most four
+geometric places of odd order. Four require the four branch
+points to be in different directions. This can happen at only
+one vertex, since already three of the points determine it.
+At such a vertex reduction on the genus-one double cover
+cannot make the normalized $Y$ a geometric cube.
+In particular two conjugate vertices separately have at most
+two residual places of odd order.
+
+\subsection{Vertical tests}
+\label{signedfour:vertical}
+
+\paragraph{No new variation of $t$ above finite $v$.}
+We claim that a vertex outside $\mathcal V(v)$ with finite
+$\bar v=a$ cannot belong to $\mathcal V(t)$.
+For $R(a)\ne0$ the proof for finite $v$ in
+Section~\ref{signedbidegree:discs} applies without change.
+The residual line with nonconstant $t$ would give a
+double cover mapping to a curve of genus four, or to one of
+genus one on which $Y$ is a cube. In the nodal case the
+cube-root construction there uses $b_1+b_2=-A/3$ with
+$A^3=27D^3$, and at $a=0$ it uses $Y/s^6$. All degrees
+of the residual maps here are at most six and both residue
+characteristics exceed six.
+
+Now let $R(a)=0$. If any such vertex belongs to
+$\mathcal V(t)$, choose one $\xi$ farthest from the
+subtree spanned by the base vertices, measuring distance by
+logarithmic scale. If the orbit under the chosen Frobenius
+has size at most two, the three targets
+$\eta^3=9$ are conjugate even over $\F_{\ell^2}$ at both
+primes. Above them the nonconstant $\widetilde t_\xi$
+therefore has at least three distinct geometric inverse
+images, each with orbit of length at least three under the
+power fixing $\xi$. None can point towards a base vertex or
+contain an actual root of $v-a_0$, where $a_0$ is the lift
+with $R(a_0)=0$, since each of these sets has size at most
+two and is stable. Nor can it contain a pole of $v$.
+There is no other vertex of $\mathcal V(t)$ in these
+directions by maximality.
+If the orbit of $\xi$ has size at least three, it lies off
+the base subtree, on which Frobenius squared fixes every
+vertex. Its conjugates have disjoint outward branches.
+In each there are at least two inverse-image directions
+pointing away from the subtree, since there are three
+targets. Neither a zero of $v-a_0$ nor a pole of $v$ can
+lie there by the orbit size, and again there is no further
+vertex of $\mathcal V(t)$ there.
+
+Thus in either case we have at least three disjoint open
+discs, each with unit $t$ reducing to a chosen $\eta$, with
+no cancelled factor of $t$ in that direction, and with $R$
+of constant nonzero size less than one and constant leading
+residue. On each disc the relevant factor is
+\[
+       H^2-4R^3/t^3,\qquad H=t^3+6R-9 .
+\]
+If the multiplicity above $\eta$ is $b\le6$, then $H$
+has reduced order $b$ in the disc coordinate. Divide $H$
+by an analytic square root of $R^3/t^3$ normalized to unit
+size. This means taking the square root after removing a
+constant square of the indicated norm. The root is a unit
+with constant reduction by the binomial series. The
+resulting analytic function has reduced order $b$ and
+the two target values are opposite nonzero constants of
+size $|R|^{3/2}$. Each target has $b$ inverse images with
+multiplicities and the derivative has $b-1$ zeros in the
+open disc. Indeed in the integral power series the first
+unit coefficient occurs in degree $b$, and in the derivative
+in degree $b-1$ since $b<\ell$. The counts follow directly
+from the Newton polygon. Even after losses at multiple
+roots there are at least $2b-2(b-1)=2$ roots of odd order.
+We have found at least six branch points, a contradiction.
+
+
+\paragraph{Two sources of a genus-one vertex.}
+In a component above $R=0$ any nonconstant reduction of
+$Z=-sR/t$ gives a genus-one vertex. The residual equation
+maps to
+\[
+                      (W/Z^3)^2=81s^2+4s^3 Z^3
+\]
+with $s=\pm1$ on reduction. The target is a smooth elliptic
+curve, and the pullback cannot split since the line does
+not map nontrivially to such a curve. In particular if
+$t/R$ has a pole at an actual root of $R$ in this component
+and its boundary reduction there is zero or a finite nonzero
+value, there must be such a vertex in the component. This
+uses the crossing rule above for $t/R$.
+
+Let $\mathcal U$ denote the region $|s|<1$, that is,
+$\bar v=\infty$. Any vertex of $\mathcal V(X)$ there also
+gives a genus-one vertex, this time mapping to
+$Y^2+(1-6X)Y=X^3$. The map on the double cover is étale.
+If the reduced function $X$ has degree $j$, this gives
+$3j$ places upstairs where its order is nonzero modulo
+three, by pullback of the three points in the divisor of
+$X$ on the elliptic target. But $X=sZ^3$, so after
+normalizing $s,Z$ by constants all these places lie above
+zeros and poles of the normalized reduction of $s$.
+The latter has degree at most two. Thus $3j\le8$, giving
+$j\le2$. If there is only one simple zero of $s$ in
+the component of $\mathcal U$ under consideration, and
+the component is an open disc, the normalized reduction
+of $s$ there has degree at most one. Indeed in any disc
+coordinate inside it the rational function has one or zero
+zeros and no poles in the finite directions. In that case
+$j\le1$.
+
+Consequently the number
+\[
+           N=\sum_{\xi\in\mathcal U\cap\mathcal V(X)}
+                   \deg(\widetilde X_\xi)
+\]
+is at most two. If it is positive there is only one
+summand and there can be no genus-one vertex at $R=0$.
+We will count $N$ by taking $X=c$ for generic unit
+residue $c$.
+
+\subsection{The two finite calculations}
+\label{signedfour:residues}
+
+The output we need is as follows.
+\begin{enumerate}
+\item At seven, at every base vertex the reduction of $t$
+is one of
+\begin{equation}\label{signedfour:list}
+           0,\qquad \infty,\qquad
+           \epsilon,\qquad
+           \epsilon(1\pm\lambda v),\qquad \epsilon^3=1 .
+\end{equation}
+\item At thirteen the same assertion holds provided that
+the pole divisor of $t$ on $G$ is bounded by that of $v$.
+\end{enumerate}
+Here $v$ on the right is the nonconstant reduced map.
+For a constant nonzero finite reduction the assertion
+follows already from the six branch points argument. Neither
+$4$ nor $9$ is a cube over $\F_{\ell^2}$ for $\ell=7,13$.
+
+Here are details of the enumeration for the nonconstant
+maps. Use the geometric residue line with parameter $x$ and
+write the reduced maps as $v=A/B,\ t=p/q$. The finite-field
+calculation is in \texttt{checks/signed-quartisections.c}.
+In each row we retain only tuples for which
+\[
+ q^{10}B^6F(p/q,A/B)
+\]
+vanishes identically or the total affine degree of the
+factors of odd multiplicity is at most four, lowered to two
+for conjugate vertices. This uses the genus test, and the
+even powers allow common factors in the tuples.
+
+\paragraph{Bounds at seven.}
+Use $\mu=\deg(\widetilde t)$, let $h'$ be the common pole
+degree of the reduced maps and let $k'$ be the smaller of
+the common zero degrees with $1+\lambda v$ and $1-\lambda v$.
+With a single base vertex, $k'+h'\ge k+h-(m-\mu)$.
+Indeed in homogeneous coordinates $A,B$ keep full degree
+without a common factor, while cancelling one common
+factor in $p,q$ loses at most one from the sum, since the
+two kinds of target are disjoint. With two vertices one
+may lose up to two more. To see this, first cancel common
+factors in the degree-two tuple of $v$, which loses at
+most one from each of $k,h$ since one factor is cancelled.
+These statements follow by reduction of the common divisor
+polynomials before cancellation. Thus \eqref{signedfour:cut}
+gives the following lower bounds for $k'+h'$.
+\[
+\begin{array}{c|rrrr}
+        &\mu\le3&4&5&6\\\hline
+ \deg(\widetilde v)=2&0&1&3&4\\
+ \deg(\widetilde v)=1&0&0&1&2
+\end{array}
+\]
+For conjugate vertices $\mu\le3$ by the degree sum.
+If $\mu=3$ then $m=6,\ k=h=2$ and in fact $k'=h'=1$.
+Indeed both vertices account for the whole degree, so
+$\mathcal V(t)$ consists of just these two. In each
+direction of a base vertex over a zero of $R$ there is
+an actual zero of $t$, since $k=2$. Over a pole of $v$
+there is an actual pole of $t$ since $h=2$. This holds also
+in the joining component. For example the roots of $R$
+in question are counted by applying the directional order
+rule to $v-a_0$, with any poles of $v$ excluded from
+that component by the finite value of $a_0$. The analogous
+argument uses $1/v$ at infinity. Since $t$ has a single
+residual value on each such component, the stated reduced
+zeros and poles follow.
+
+\paragraph{Enumeration at seven.}
+At a vertex of degree one for $v$ set $v=x$. For a
+degree-two vertex we use the following representatives up
+to source reparametrization and $v\mapsto-v$.
+\begin{itemize}
+\item With distinct rational poles use
+$v=(x^2+c x+d)/x$, $c=0,1,2,3$ and $d\ne0$, by putting the
+poles at zero and infinity and scaling. When $h'=1$ take the
+common pole at infinity by $x\mapsto d/x$.
+\item With a double pole use $v=x^2+c$, by completing
+the square and using that $-1$ is a nonsquare.
+\item With conjugate poles take $B=x^2+1$ and a numerator
+of degree at most two coprime to it. Keep the minimum
+base-seven encoding of $A$ under sign and the substitutions
+$x\mapsto (w x-u)/(u x+w)$ and $x\mapsto -x$,
+where $(w:u)$ ranges over the projective line. These
+preserve the poles and one renormalizes the denominator.
+\end{itemize}
+For each choice enumerate coprime $p,q$ of maximum degree
+$\mu$ obeying the indicated cut, with $q$ monic and leading
+coefficient of $p$ taken modulo cube roots of unity.
+This last reduction does not change the square class over
+the geometric field.
+
+At thirteen with one vertex the pole hypothesis permits
+$t=p/B$ with the same denominator as $v=A/B$, using
+homogeneous quadratics and allowing common factors.
+For split, double and conjugate poles of $v$, respectively,
+take
+\[
+ \frac{x^2+c x+d}{x}\ (d\ne0),\qquad
+ a x^2+c\ (a=1,2),\qquad
+ \frac{A}{x^2-2}\quad(\deg A\le2,\ \gcd(A,x^2-2)=1).
+\]
+Use all nonzero quadratic or lower numerators $p$.
+With two vertices, in the coordinate $x=v$ the denominator
+of $t$ before cancellation is linear or constant, since the
+quadratic tuple of $v$ has one common linear factor and
+remaining denominator one. Over $\F_{13}$ this is covered
+by Section~\ref{signedbidegree:residue}. For conjugate
+vertices take all fractional linear maps over $\F_{169}$
+since $\mu\le1$.
+
+\paragraph{Implementation and outputs.}
+Polynomial encoding is in increasing powers of the variable
+as digits of an integer in base the field size. For the
+quadratic field the digit $a+\ell b$ represents $a+b i$
+with $i^2=-1$ at seven and $i^2=2$ at thirteen.
+Use the repeated gcd procedure in
+Section~\ref{signeddegrees:s5} for odd degrees. Over a
+nonprime field the final stripping of exponents divisible
+by $\ell$ can leave the coefficients unchanged, since
+conjugating all coefficients preserves multiplicities.
+
+For speed at seven perform a preliminary character test at
+the $21$ points of $\F_{49}$ encoded by $7,\ldots,27$.
+A nonzero polynomial satisfying the test must have the same
+quadratic signs there as a constant times a monic polynomial
+of degree at most the bound, wherever both values are
+nonzero. Precompute all such sign strings, taking the zeros
+as wildcards. Allow both constant signs for coefficients
+over $\F_{49}$ and only the square sign for $\F_7$.
+A vanishing value of $B$ or a zero of the tested polynomial
+also gives a wildcard. Thus a tuple with no matching string
+can be discarded. The identically zero polynomial always
+passes this filter.
+
+
+For reproducibility, the counts of candidate pairs at seven
+before discarding noncoprime pairs and before the character
+filter, followed by the counts of coprime pairs left by
+the filter, are
+\[
+\begin{array}{c|r|r}
+ (\#\text{field},\deg\widetilde v)&\text{candidates}&
+ \text{tested in full}\\\hline
+ (7,2)&131954082&403676\\
+ (7,1)&217447230&400268\\
+ (49,1)&98039984&460131
+\end{array}
+\]
+The only survivors outside \eqref{signedfour:list} in either
+calculation have one base vertex, affine odd degree three
+and the following form.
+\[
+ \begin{array}{c|c|l}
+ \ell&v&\text{encodings of }t=b x+c\\\hline
+ 7&x^2&9,\ 22\\
+ 13&2x^2&14,\ 29,\ 42,\ 61,\ 66,\ 87,\ 100,\ 105,\
+                       126,\ 133,\ 146,\ 157
+ \end{array}
+\]
+They all give four residual branch points, including
+infinity. But each makes $Y$ a geometric cube on the
+residue double cover. Indeed for $v=a x^2$ the displayed
+pairs satisfy $c^3=1$ and $b^4=-3a^2 c$. Consequently
+$H=2b x-c$ satisfies
+\[
+          t(H^3+t^3+6R-9)-3R H=0 .
+\]
+Take $b_1+b_2=DH/t$ and $b_1b_2=-X$. Then
+$b_1^3,b_2^3$ are the two ordinates in
+\eqref{signedmodel:S}. As before the cube descends across
+the possible quadratic extension. This contradicts the genus
+test and proves both residue assertions.
+
+\subsection{Counting branches and poles}
+\label{signedfour:counts}
+
+At either prime, whenever \eqref{signedfour:list} holds,
+let $n_0,n_\infty,n_C,n_L$ denote the sums of residual
+degrees of $v$ over the vertices of the four displayed
+types in that order. Their sum is two. Put $z_f,p_f$
+for the numbers of zeros and poles of $t$ at finite
+reduction of $v$, and $Z_X,P_X$ for the numbers of zeros
+and poles of $X$ in $\mathcal U$, always with multiplicities.
+We claim
+\begin{equation}\label{signedfour:countsX}
+ \begin{aligned}
+ N &= P_X-2(n_0+n_C)+3(z_f-n_L),\\
+ N &= Z_X+2n_\infty-n_L+3p_f .
+ \end{aligned}
+\end{equation}
+
+Every component at finite reduction of $v$ has constant
+residual value of $t$, by Section~\ref{signedfour:vertical}.
+If one boundary is of type $\infty$ this value is infinite
+throughout and all boundaries are of this type, since the
+other three types are finite at every finite value of $v$.
+Such components contain no zeros. The others contain no poles.
+Thus $p_f$ counts only poles on the former components.
+At each base vertex use $T$ for $t$ after division by a
+constant giving norm one and subsequent reduction.
+The sums of its orders in all finite-$v$ directions are
+$-p_f$ for type $\infty$, zero for type $C$ and $n_L$ for
+type $L$. Consequently the type $0$ contribution is
+$z_f-n_L$ by the boundary rule.
+
+Count the zeros of $X-c$ in $\mathcal U$ with $c$ of generic
+unit residue. At the boundary directions into $\mathcal U$,
+the normalized reduction of $X-c$ contributes zero from
+types $\infty,L$, since there $X$ is small or reduces to
+zero in the direction. For type $C$ the order is minus twice
+the corresponding pole order of $v$, using $X=D^3/(s^2t^3)$.
+For type $0$ one must subtract also three times the order
+of $T$ in that direction. Summing proves the first identity.
+The second follows by
+$Z_X-P_X=-4+3(z_f-p_f)$, since $D$ is a unit throughout
+$\mathcal U$.
+
+We use a further consequence. If $N>0$, a finite direction
+above a root of $R$ having type $0$ or type $L$ with
+vanishing linear factor forces $t/R$ to have no pole anywhere
+in the corresponding component. Indeed a pole would give a
+second genus-one vertex by Section~\ref{signedfour:vertical}.
+In the linear case the reduced $t/R$ is a unit in that
+direction, and in type $0$ the initial value is zero.
+In particular all actual roots of $R$ in that component are
+zeros of $t$ with at least the same orders. Conversely a
+direction above that root with type $C$, type $\infty$ or
+nonvanishing type $L$ excludes actual zeros of $t$ in the
+component by its constant reduction. The same statements
+hold when the component joins two base vertices.
+
+\subsection{A perturbation at a simple direction}
+\label{signedfour:contact}
+
+We describe a test used at both primes. Suppose $t$ reduces
+at a base vertex to a section $t_0$ of type $C$ or $L$
+from \eqref{signedfour:list}, using the lifted cube roots
+of unity and $\lambda$. The double zeros at issue are
+\[
+ \begin{array}{c|l}
+  t_0/\epsilon &\text{coordinates of contacts}\\\hline
+  1&v=0,\ 1,\ -1\\
+  1+l,\quad l=\pm\lambda v &l=0,\quad l^2-3l+3=0 .
+ \end{array}
+\]
+These follow from the two identities for $F$ in
+Section~\ref{signedbidegree:exclusion}. In both cases the
+three contacts have distinct reductions. For the moment
+use a direction where $v$ has residual multiplicity one,
+which is not a direction to another base vertex, and with
+$t_0$ nonzero at the contact on reduction. We claim that
+if $t-t_0$ has neither zero nor pole in this direction,
+there are at least two branch points there.
+Indeed $v$ gives a coordinate on this open disc, by
+the simple inverse function rule, and the difference has
+constant nonzero size less than one with constant leading
+residue. At the nonzero contact the same argument with the
+square-root scale as in Section~\ref{signedbidegree:exclusion}
+gives two simple zeros, since the partial derivative in
+$t$ is a unit. This last assertion at thirteen was checked
+there. At seven we need only the linear section at $l=4$,
+where substitution gives a unit. At zero multiply $t,t_0$
+by $\epsilon^{-1}$ and put $b=t(0)-1$ as before. The
+quadratic term after scaling is
+$-27((1+t_0'(0)y)^2+4y^2)$, with distinct simple roots
+at both primes.
+
+At seven, where the remaining linear contact reduces to
+$l=-1$, we need a slight variant. Suppose in this direction
+$t$ has just one simple zero, at the exact zero of $t_0$,
+and no pole. Use $t/t_0$ in place of $t$, and use
+\[
+                  F/t^4=(t^3+6R-9)^2-4(R/t)^3.
+\]
+On the section this has a double zero at the lifted contact,
+and the partial derivative in $t/t_0$ is a unit there on
+reduction, since $R/t_0$ is a unit. Thus the same conclusion
+of two branch points follows if $t/t_0-1$ has no zero there.
+Equivalently, avoiding the two branch points costs a zero of
+$t-t_0$ in this direction \emph{in addition} to the one
+already at $t_0=0$.
+
+
+\subsection{The pole bound from seven}
+\label{signedfour:poles}
+
+Now work at seven. Each pole of $t$ contributes to $Z_X$
+at least three times its excess over the pole order of $v$
+if it lies in $\mathcal U$. Suppose the pole bound fails.
+If $p_f>0$, the second equality of
+\eqref{signedfour:countsX} gives $N\ge3+2n_\infty-n_L>2$
+since $n_\infty\ge1$. Therefore $p_f=0$.
+We have
+\[
+    3(m-h)\le Z_X=N+n_L-2n_\infty\le4 .
+\]
+It follows that $m-h=1$, $N>0$, $n_L\ge1$ and $n_\infty=0$.
+
+Take a linear vertex. The direction at its zero forces all
+actual roots of $R$ there to be matched, whereas its direction
+at the opposite root of $R$ forbids zeros there. Hence $k=1$.
+There must be a second base vertex, and it must have degree
+one like the first. To see the possibilities explicitly, the
+two directions in question contain actual preimages of the
+respective roots, counted by the residual degrees. A component
+joining two vertices over one of these roots contains both
+preimages. A second vertex of type $C$ cannot supply the
+opposite match. A second of type $0$ or of the same linear
+sign would force two matches at the first root, also impossible.
+Thus both vertices are linear, of opposite signs.
+
+The joining value $a$ must be infinity. Otherwise $\mathcal U$
+consists of two disjoint open discs, each with a simple pole
+of $v$. On either disc $Z_X-P_X$ counted locally is one
+by the order of the reduced $X$ in that direction, and
+the local count of $P_X$ equals that of $N$ because $X$
+reduces to zero in the direction. That local $N$ is at most
+one by Section~\ref{signedfour:vertical}. Thus no disc
+can supply the three zeros necessary for the excess pole.
+
+For $a=\infty$ all finite directions on either vertex are
+unobstructed by the other vertex. Fix one of them and its
+linear section $t_0$. The difference $t-t_0$ has total pole
+degree at most $m+2-h=3$ and is not identically zero, as
+the section would give a split double cover. Its zero at
+the matched root is compulsory, and in this direction $t$
+has only that one simple zero. Indeed there are no poles in
+the direction and its reduced order is one. Each of the three
+contacts in Section~\ref{signedfour:contact} now costs a further
+zero. Otherwise there are two branch points in a single
+direction away from the unique genus-one vertex in $\mathcal U$,
+contrary to the four distinct directions required there.
+This contradicts degree three and proves
+\begin{equation}\label{signedfour:pole}
+                       (t)_\infty\le(v)_\infty .
+\end{equation}
+
+\subsection{The final contacts at thirteen}
+\label{signedfour:finish}
+
+Use \eqref{signedfour:pole} back in characteristic zero, so
+$m\le2$. At thirteen the second residue assertion gives
+\eqref{signedfour:list}. The three contacts of each section
+are separate from the two roots of $R$. They are $0,\pm1$
+for a constant section, and $0,3,4$ or $0,-3,-4$ for a
+linear one, using $\lambda\equiv6\bmod13$.
+
+For an accessible contact, meaning a direction above it
+which does not contain the other base vertex, the rule of
+Section~\ref{signedfour:contact} now applies. The difference
+$t-t_0$ has pole degree at most two, at most $m$ for
+a constant section, and has no pole in such a direction.
+Unless it has a zero in the direction, we obtain at least
+two branch points there. In particular whenever there is
+a genus-one vertex over $s=0$ or $R=0$, each accessible
+contact direction costs a zero. Indeed that vertex is
+outside each such disc.
+
+We include the verification for a direction of residual
+multiplicity two. This can occur only with one base vertex.
+If the difference has no zero there, it has constant nonzero
+absolute value $|\rho|<1$ with unit normalized leading term.
+Take an integral open-disc coordinate $x$ in which
+$v=v_*+x^2$, with $v_*$ reducing to the contact. Such
+a coordinate exists since the residual ramification is
+simple. The simple derivative zero lifts by Hensel's
+lemma, and after centring there one absorbs the unit factor
+by a square root. At a nonzero contact $b$ the equation
+$F=0$ in this disc is equivalent to
+\[
+                    (v-b)^2=\rho U(x)
+\]
+with $U$ an analytic unit having constant nonzero reduction.
+This follows from the section identity and the nonzero
+partial derivative with respect to $t$.
+At the contact $b=0$, view $F$ as a polynomial in $v^2$
+and $t/\epsilon-1$. The derivative in $v^2$ is a unit and
+the quadratic term in Section~\ref{signedbidegree:exclusion}
+shows that the zero equation is
+\[
+                    v^2=(t/\epsilon-1)^2 U_0(t)
+\]
+with $U_0$ an analytic unit. Substituting
+$t/\epsilon-1=t_0'(0)v/\epsilon+\rho U_1(x)$, the two
+factors are equivalent to $v=\rho U_\pm(x)$, where
+$U_+,U_-$ are units with distinct constant reductions.
+Indeed the slopes of the node are different from the section
+slope, since $(t_0'(0)/\epsilon)^2+4$ is a unit.
+In either case, taking square roots where necessary, we have
+two equations
+\[
+            x^2+v_*-b=\rho' U_\pm(x),\qquad
+                           0<|\rho'|<1 ,
+\]
+with distinct unit reductions. The functions on the two
+sides have integral power series. For each sign the difference
+has two zeros counted with multiplicity. Its unique critical
+point in the disc has size at most $|\rho'|$, by the derivative
+equation. The two critical values differ by a unit times
+$\rho'$, since moving from zero to the critical point changes
+each value by at most $|\rho'|^2$. Thus at most one equation
+can have a double root. The roots for opposite signs do not
+coincide. This proves the rule.
+
+\paragraph{Removing types zero and infinity.}
+Two degrees of infinity give $N\ge4$.
+One degree of infinity gives $N>0$. Another vertex of
+linear type then requires a match at one root of $R$ and
+cannot have the opposite match. A zero-type second vertex
+requires matches at both roots and hence $z_f\ge2$, giving
+$N\ge4$ by the first formula of \eqref{signedfour:countsX}.
+A constant second vertex must join at infinity, as the finite
+directional values disagree. Its three accessible contacts
+then cost three zeros, impossible since $N>0$.
+
+Two degrees of type zero require $k=2$, since otherwise
+there would be a crossing at each root of $R$, giving two
+genus-one vertices. But then $z_f\ge4$, giving $N>2$.
+With one degree of type zero and one constant, the vertices
+again join at infinity. If $k=0$ there are two crossings,
+and if $k\ge1$ then $N\ge2$, contradicting the three
+accessible constant contacts. With one zero and one linear,
+$k=0$ would again give crossings at both roots using the
+zero vertex. For $k\ge1$ we have $N\ge1$ by
+\eqref{signedfour:countsX} since $z_f\ge2$.
+This case is impossible by the matching argument in
+Section~\ref{signedfour:poles}.
+
+\paragraph{Constant types.}
+With both constant and linear types the root opposite the
+linear zero has no match, so $k=0$. The linear zero forces
+a genus-one vertex over $R=0$ and $N=0$. There is just
+one finite zero of $t$ by the directional order count, and
+$P_X=2$ by \eqref{signedfour:countsX}. Thus $t$ has no
+zero in $\mathcal U$, since it would give a pole of $X$
+of order at least three. Hence $m=1$. At least two constant
+contacts are accessible, a contradiction.
+
+When both degrees are constant, $N=Z_X$ and all zeros and
+poles of $t$ lie in $\mathcal U$. If $N>0$, a single base
+vertex has at least four distinct directions over the three
+contacts, since $\deg(v)=2$ and the total ramification is
+two. For two vertices joined at infinity, either side has
+three accessible contacts. For two vertices joined at finite
+$a$, the constants must agree exactly by their equal residues
+in the joining directions. At least two directions remain
+accessible on each side, giving at least four distinct zeros
+of the same difference. All three alternatives are impossible.
+
+If $N=0$, every pole of $t$ must be at a double pole of
+$v$ and simple, since a pole of order $j$ contributes
+$\max(0,3j-2e)$ zeros of $X$, where $e$ is the pole order
+of $v$. Thus $m=1$. For one vertex the four or more directions
+over the three contacts cost at least six branch points after
+allowing one zero of the difference. For two vertices the
+joining value must be infinity because there is only one
+pole of $v$. The three accessible contacts on each side
+cost at least four branch points on each side. Again this
+is impossible.
+
+
+\paragraph{Two linear degrees.}
+If both have the same linear zero, including the case of
+a single degree-two vertex, there is no opposite match.
+Thus $k=0$ and a genus-one vertex occurs above that zero.
+With a single base vertex, at least four distinct contact
+directions cost zeros. With two, the joining value must be
+the linear zero, as two separate crossings are impossible.
+Thus all three contacts on either side are accessible.
+This excludes the same-zero case.
+
+It remains to consider two degree-one vertices with opposite
+linear zeros. If $k=0$, crossings occur at both roots
+of $R$, impossible. Thus $k=1$, so $m=2$ and the pole
+divisors of $v,t$ agree. For each vertex the difference
+from its linear section already has a zero at its matched
+root. Consequently if all three contacts at a vertex are
+accessible, at least two give two branch points each.
+The other vertex always has at least two accessible contacts
+and hence gives at least two more branch points. Since the
+contact sets $0,3,4$ and $0,-3,-4$ meet only at zero, the
+joining value must be zero. This also forces the constants
+$\epsilon$ to agree on the two sides.
+
+We finish at this joining value. The two distinct simple
+poles of $v$ give a coordinate $x$ on the line, sending
+the poles to infinity and zero, in which
+\[
+ v=\alpha+x+\delta/x,\qquad
+ t/\epsilon=1+\beta+c x+d'\delta/x,\qquad
+ |\alpha|,|\beta|<1,\quad 0<|\delta|<1,\quad
+ \widetilde c=\lambda,\quad\widetilde{d'}=-\lambda .
+\]
+Indeed scale $x$ to make its coefficient in $v$ one.
+Both base vertices separate the poles and hence are given
+by concentric radii. The norm of $v$ at radius $r$ is
+$\max(|\alpha|,r,|\delta|/r)$. The two vertices of
+nonconstant reduction have radii $1,|\delta|$ as claimed,
+and their joining value gives the reduction of $\alpha$.
+The formula for $t$ follows from the common pole divisor
+and the two reduced sections, taking the plus side first.
+
+Each side has two accessible contacts. On each side at
+least one produces two branch points. To avoid exceeding
+four, the other must give a zero of the difference there,
+in addition to the matched root. Thus
+\[
+       (c-\lambda)x^2+(\beta-\lambda\alpha)x
+                          +(d'-\lambda)\delta
+\]
+has two roots of unit size. Its coefficients all have
+size at most $|\delta|$ by factoring, since the constant
+coefficient has that size. The same argument with
+$x'=\delta/x$ and opposite sign gives
+\[
+       |\alpha|,\ |\beta|,\ |c-\lambda|,\ |d'+\lambda|
+                                      \le|\delta| .
+\]
+At $x=\sqrt\delta\,y$, divide $F$ by $-27\delta$.
+The reduced function is
+\[
+           \lambda^2(y-y^{-1})^2+4(y+y^{-1})^2
+                          = y^2+14+y^{-2}.
+\]
+This has four simple nonzero roots in residue characteristic
+thirteen. They give four additional branch points between
+the two base vertices, a final contradiction proving
+Theorem~\ref{signedfour:main}.\hfill$\square$
+

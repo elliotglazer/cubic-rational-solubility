@@ -1,0 +1,2 @@
+16 nonzero alternating and translation pairs
+12 eigenlines, 432 candidate bases, 27 symmetric forms

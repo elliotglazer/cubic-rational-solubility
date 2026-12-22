@@ -1,0 +1,4 @@
+epsilon -1 predicted and actual anti dimension 4
+epsilon 1 predicted and actual anti dimension 3
+Nested, with h = 0, z = 1 and excess -1.
+All 26 leading coefficients and all 13 predicted hyperplanes verified.

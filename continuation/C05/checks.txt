@@ -1,0 +1,5 @@
+Verified quotient at x = -1 target j = 54000
+Verified quotient at x = -4 target j = -12288000
+j = 54000 unique rational Hesse parameter 2 remaining cubic [27, -53298, 60588, -27000] irreducible mod 7
+j = -12288000 unique rational Hesse parameter 8/9 remaining cubic [27, 12288672, -25935552, 13824000] irreducible mod 7
+Sylow subgroup census 50 [('1', 1), ('A', 7), ('B3', 2), ('C9', 6), ('H3', 1), ('I', 4), ('P', 1), ('Rep', 6), ('V', 1), ('support1', 3), ('support2', 15), ('zero', 3)]

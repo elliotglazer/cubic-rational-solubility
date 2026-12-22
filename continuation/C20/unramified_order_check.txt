@@ -1,0 +1,14 @@
+a,R mod81,s mod81 173 31 26
+tame p,s 7 2
+tame p,s 20353 18691
+97 R,s 57 5
+a,R mod81,s mod81 233 28 8
+X^8 mod9 is 3 4
+tame p,s 13 7
+tame p,s 86113 19265
+97 R,s 60 5
+p,r,Y,s,x,y,d 97 83 47 5 38 10 79
+traces 12 -24 -777
+Frobenius polynomial, descending (1, -12, 84, -173, 8148, -112908, 912673)
+irreducible mod 53
+no eigenvalue ratios of torsion, certified mod 53

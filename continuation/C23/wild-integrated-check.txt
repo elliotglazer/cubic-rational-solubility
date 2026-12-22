@@ -1,0 +1,5 @@
+line action, mark, adjunction, skew alternating test on all 18 elements
+sum and moment on all 162 signed actions on vectors
+frozen scalar graph for 324 profiles, all auxiliary odd readings
+terminal local metric contraction on all 6561 profiles
+terminal closed cochain and associativity on 13824 signed basis triples

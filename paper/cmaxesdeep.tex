@@ -1,0 +1,349 @@
+\section{An approximation by the equianharmonic pair at three}
+\label{sec:cmaxesdeep}
+
+We use the normalized valuation $v(3)=1$ even on extensions.
+The parameter $t$ and the two signs are those of
+Section~\ref{sec:cmaxesnine}.
+
+\begin{proposition}\label{cmaxesdeep:main}
+The construction gives a point in the case
+\[
+         v(t)\le-2,\qquad \sigma|_{G_{\Q_3}}\ne\chi|_{G_{\Q_3}}
+\]
+of Proposition~\ref{cmaxesnine:thin}, up to the same finite
+exceptions.
+\end{proposition}
+
+We first explain a local comparison. For $b>0$ write
+$I_b=\{x:v(x)\ge b\}$ in the valuation ring under
+consideration. Write $U_b$ for the subgroup of points of
+a good model reducing to zero modulo $I_b$.
+
+\begin{lemma}\label{cmaxesdeep:comparison}
+Let $L/D$ be a finite Galois extension of three-adic fields,
+with $K=D(\zeta)$ quadratic over $D$ inside $L$.
+Suppose there exists an element of trace one for $L/K$
+of valuation $-\epsilon$ with $0\le\epsilon<1/12$.
+Let two abelian varieties over $D$ have the signed
+endomorphism $\lambda$ over $K$, with square $-3$.
+Assume both have good reduction over $L$, with good models
+identified modulo $I_{5/6}$ compatibly with $\lambda$
+and with the semilinear descent actions. Suppose the
+differential of $\lambda$ on either model is $\lambda$
+times an integral invertible matrix. Then the two local
+indices $d_D$ agree.
+\end{lemma}
+
+\begin{proof}
+On either model choose integral formal coordinates in which
+negation is linear, by taking half the difference with
+the negative. For $c>1/4$ the map $\lambda:U_c\to U_{c+1/2}$
+is bijective. Indeed the nonlinear terms have degree at
+least three, so applying the linear inverse gives a strict
+contraction for the correction on this ball.
+On the same ball the group logarithm identifies $U_c$
+with the additive tangent lattice at depth $c$, also
+equivariantly for the descent. To see this, take the limit of
+$A^{-n}\lambda^n$ in the coordinates, where $A$ is the
+differential. Consecutive differences on this ball have
+valuation at least $3c-1/2+n$, with a Lipschitz gain
+at least $2c-1/2+n$ on differences of arguments.
+This gives bijectivity by contraction, and the group
+law and functoriality follow by the same limit since the
+terms of degree at least two tend to zero after rescaling.
+
+Put $b=5/6$ and $c=b-\epsilon>3/4$.
+For a point over $K$ on one model, transport its truncation
+and lift on the other model over $L$ by smoothness. Its descent
+differences belong to $U_b$. They are a coboundary in $U_c$:
+in logarithm coordinates average the cocycle $z_g$ as
+$\sum_g g(a) z_g$ for the given trace-one element $a$ and
+$g\in\Gal(L/K)$. Subtraction of a conjugate of the sum
+gives the prescribed difference. Thus one can lift over $K$
+modulo $I_c$. This identifies the images of both groups
+of $K$-points in the truncation at $c$, compatibly with the
+sign action and $\lambda$. The quotients by $\lambda$ agree
+because points of $U_c$ over $K$ are divisible by $\lambda$
+there by the first assertion and uniqueness.
+
+The $\lambda$-kernels over $L$ also agree with their actions.
+They identify with the images modulo $I_{b-1/2}$ of the
+kernels modulo $I_b$, by smooth lifting and the same bijection
+on $U_{b-1/2}$. Taking the positive part of the point quotient
+and the negative part of the kernel gives the result.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{cmaxesdeep:main}]
+Use the global working field $k=\Q(D_1)$ of
+Proposition~\ref{cmaxesnine:parameter}. Thus all three
+axes are stable and $k(\zeta)=F$. If either $D_\pm$ is CM,
+there are only finitely many possible $j$-invariants by the
+bounded degree of $F$ and the CM class number bound.
+The resulting finite geometric list works as in
+Section~\ref{sec:cmaxesell}. Otherwise the algebra and lattice
+conditions are exactly those in
+Proposition~\ref{cmaxesnine:dyadic}.
+
+\paragraph{Choosing a cyclic local action.}
+Put $n=-v(t)\ge2$. Then
+\[
+          v(q)=3n-1,\quad v(D_1)=-v(q)/2,\quad
+          v(P+1)=v(q)/2>3/2 .
+\]
+In particular $\psi$ is trivial locally, but $q,2$ are
+independent cube classes locally on $F$, since they are
+already independent over $\Q_3$ by valuation and reduction
+modulo nine. Take the joint finite extension of
+Proposition~\ref{cmaxes:rotation}, including both cube roots.
+The hypothesis on the signs gives a negative involution $s$
+fixing $D_1$, by taking the two-part of an element with
+these signs. It acts by negation on both exponent characters.
+Thus we can choose $g$ of three-power order, inverted by $s$,
+with opposite nonzero readings on the two cube roots.
+ Indeed take the commutator with $s$ of a positive element
+fixing $D_1$ with suitable readings, as in
+Lemma~\ref{cmaxesnine:local}.
+Write $D_b$ for the field fixed by $\langle g,s\rangle$.
+Thus $[2]=-[q]\ne0$ in the local cube classes of $D_b$,
+by restriction to its cyclotomic quadratic extension.
+
+The action of $g$ satisfies Lemma~\ref{cmaxes:cyclic}(iii).
+As in Lemma~\ref{cmaxesnine:local}, the difference on
+the reduction of $(w_1+w_2+w_3)/\lambda$ is now a nonzero
+multiple of the reduction of $w_1$, because the readings
+on $w_2,w_3$ agree and differ from the reading on $w_1$.
+The same skew rank and adjoint calculation gives a radical
+line, here lifted by $w_1$.
+
+\paragraph{A field with small trace loss.}
+We enlarge $D_b$ to $D_0$ by an odd-degree extension, preserving
+the joint action and requiring that
+\begin{equation}\label{cmaxesdeep:depth}
+      q/x^3=1+w,\quad 11/8<v(w)<3/2
+                    \qquad(x\in D_0^\times).
+\end{equation}
+For details choose a representative $a$ for the class
+of $q$ in $D_b$ with
+$0<h=v(a-1)<3/2$ and integral depth prime to three.
+This is possible since $q$ represents $1/2$ up to cubes,
+by the unit calculation of Lemma~\ref{mixedpairthree:cube}.
+Pass to a totally ramified extension $D_c$ of large odd
+degree prime to three. The integral depth remains prime to
+three. Choose $d\in D_c$ such that
+\[
+      \max(h,11/8)<v(d)+h/3<3/2.
+\]
+Take a root $r$ of $r^3+d(r-1)=a$.
+Then $v(r-1)=h/3$ by the Newton polygon, so $D_0=D_c(r)$
+is totally ramified cubic over $D_c$. Now $a/r^3-1$
+has the desired valuation and its integral depth is still
+prime to three. Hence $q$ is not a cube, even over
+$D_0(\zeta)$. This retains the entire cyclic three-part
+of the joint action since the exponent character of
+$q$ detects its unique quotient of order three. The
+cyclotomic sign is retained by odd degree.
+
+Let $D/D_0$ be the quadratic extension chosen in
+Lemma~\ref{mixedpairthree:cube}, and put
+\[
+            K=D(\zeta),\qquad L=K(\sqrt[3]q,\sqrt[4]3).
+\]
+The field $K$ contains every quadratic extension of $D_0$,
+so it contains $\sqrt{-1}$. Thus $L/D$ is Galois and
+$[L:K]=3$ or $6$. It contains $\sqrt[3]2$.
+Use
+\[
+          a_*=\frac{(\sqrt[3]q/x-1)^2}{[L:K]} .
+\]
+Its trace to $K$ is one. Its valuation is
+$2v(w)/3-1>-1/12$ by~\eqref{cmaxesdeep:depth}.
+
+\paragraph{The nearby elliptic equations.}
+Normalize by the twist $\alpha/\xi_1$ as in
+Section~\ref{sec:cmaxesell}. Locally on $D_0(\zeta)$
+it is cubic, and the exponent is negated by the negative
+involution since the axes are individually stable.
+Thus this normalization is achieved by a cubic twist
+over $D_0$ by quadratic descent of the cube class.
+Allow a further common scalar twist $T$ with
+$[T]\in\langle[q]\rangle$ over $D_0$.
+Use the convention that on an ordinary majority curve
+$y^2+b y=x^3$ the coefficient becomes $bT$.
+
+Before the further scalar twist, use $W^\circ$.
+Over $D_0(\zeta)$ its two eigencurves have the equations
+\[
+       y^2+3(1+X)xy+qy=x^3,\qquad
+       y^2+3(1+1/X)xy+qy=x^3
+\]
+by scaling the tangent forms. A negative lift sends $X$
+to $1/X$ since $D_1$ is fixed. We may arrange that
+it exchanges the two eigencurves. Indeed conjugation sends
+$j$ to $-\zeta^i j$ since the two distinct $j$-invariants
+are exchanged, and replacing $j$ by $\zeta^a j$ with
+$2a=i\bmod3$ removes the scalar. This only conjugates
+the curves by a scalar automorphism. The exchange in the
+displayed coordinates acts up to a common sign: the
+automorphism groups are $\{\pm1\}$, and the square acts on
+the given equations by field action.
+
+In $L$ put $Y=(1+X)/\sqrt[3]q$, so $Y^3=1+X^3$. Then
+\[
+              v(Y)=n/2+1/3,\qquad
+              v(X+1)=(v(q)+1)/2 .
+\]
+Scale the two curves to
+\[
+                E(u):\quad y^2+3u xy+y=x^3
+                       \qquad (u=Y,\ Y/X).
+\]
+Compare each with $E(0)$. Take $c_0^3=1/4$ and
+$w_0^4=3$ in $L$. Good coordinates are
+\[
+      x=-c_0+w_0^2 x_0,\qquad
+      y+(3u x+1)/2=w_0^3 y_0 .
+\]
+Indeed for $u=0$ the right side after completing the square,
+translating and dividing by $w_0^6$ is
+$x_0^3-3c_0 x_0^2/w_0^2+c_0^2 x_0$, giving a smooth special
+fibre. The other terms have valuation at least
+$1+v(u)-3/2\ge5/6$.
+The identifications modulo $I_{5/6}$ respect the descent
+actions with the central pair of equations
+$y^2+qy=x^3$. In the scaled coordinates the descent
+arising from $\sqrt[3]q$ multiplies the abscissa by a
+cube root and preserves the completed ordinate up to
+sign, independently of $u$, including on exchanging
+the two equations. The change to good coordinates
+is the same on both completed equations.
+
+The map $\lambda$ between the two curves also reduces
+to that on the central pair, with the choice of sign
+specified below. Indeed on the first curve its kernel
+is generated by $(0,0)$, and the abscissa on the second
+curve is
+\[
+          x'=\frac{x+3Y/x+1/x^2+3Y^2}{-3X^2}.
+\]
+This follows by V\'elu's formula: the normalized quotient
+has abscissa $x+3Y/x+1/x^2$ and its $c_4,c_6$ are
+$(\lambda X)^4,(\lambda X)^6$ times those of $E(Y/X)$.
+Comparison of the coefficients of the quadratic term after
+completing the square gives the translation $3Y^2$.
+In particular the differential multiplier is $\pm\lambda X$.
+The multiplier of the reverse map is then $\pm\lambda/X$.
+
+Both maps extend to the good models over $L$. The displayed
+abscissa on the special fibre is the same in good coordinates
+as at $Y=0,X=-1$: at a generic point $x$ is a unit and
+the change in the good abscissa has positive valuation
+by $v(Y)>1/2$ and $v(X+1)>1/2$.
+At this central value the map is ordinary equianharmonic
+multiplication by $\pm\lambda$, from the abscissa formula
+or the differential. Choose its sign to agree on the
+special fibre, where two maps having the same abscissa
+agree up to sign. Use the negative dual for the other map,
+so the central operator is
+\[
+                  (P,Q)\longmapsto(\mu Q,\mu P),
+                         \qquad\mu=\pm\lambda .
+\]
+By rigidity the maps agree modulo $I_{5/6}$ under
+the identifications. For this use of rigidity, at each
+square-zero step the difference of two extensions of a
+fixed homomorphism is a section of the pulled-back tangent
+bundle tensored by the layer ideal. It is constant by
+properness and vanishes at zero.
+
+Pass now to the quotient of the product by the graph of
+the degree-three isogeny on the two-torsion.
+This gives $W^\circ$: the addition isogeny has degree
+four by its pullback polarization, and $(\lambda-1)/2$
+is integral there, so the graph maps to zero.
+The same quotient on the central pair carries the integral
+action of $(\lambda-1)/2$ as well. Indeed on the product
+the endomorphism $\lambda-1$ maps the two-torsion into
+the graph. For a lift $P$ with $2P$ in the graph use
+$(\lambda-1)^2=-2(\lambda+1)$ and write
+$2P=(\lambda-1)Q$ with $2Q=0$: then
+$(\lambda-1)P$ belongs to the graph since
+$(\lambda-1)(\lambda-1)P=-2(\lambda+1)P=0$ and
+$2(\lambda-1)P=0$.
+These finite \'etale quotients thus still agree with
+their endomorphisms and descent data modulo $I_{5/6}$.
+For the endomorphism obtained by dividing by two use
+uniqueness, since a map of connected abelian schemes
+killed by two vanishes. The differential condition of
+Lemma~\ref{cmaxesdeep:comparison} holds since the
+quotients are \'etale and $X$ is a unit.
+The agreement persists on twisting the descent by $T$,
+whose cube root is in $L$. Consequently the index on
+the twisted surface agrees with that on the central model.
+
+On the central product the diagonal and antidiagonal
+are preserved under descent and the deck. Up to
+isogenies of two-power degree the resulting elliptic
+factors descend from $y^2+qy=x^3$, each with a possible
+sign twist by $\chi$ from the exchange. The deck acts
+by opposite primitive roots on the two factors. After
+twisting by $T$ we therefore compute the local index
+on the pair with parameters
+\[
+                  qT/2,\quad q/(2T)
+\]
+in the model $y^2=x^3+b^2$. Switching the orientation of
+$\lambda$ by a minus sign does not affect the index.
+Each possible twist by $\chi$ leaves parity unchanged
+because the two indices add to $[D:\Q_3]$, which is even.
+The same holds for any sign trivial over $D_0(\zeta)$.
+
+\paragraph{Two parity choices.}
+For the three majority elliptic lines the last two
+indices agree in parity since $\psi$ is trivial locally.
+The first and second lines give the unordered pair
+of parameters
+\[
+                    qT/2,\quad T/(2q).
+\]
+Indeed the two normalized characters are inverse to
+one another and span the Kummer line of $q$, and their
+cubic twists are read with the same deck orientation.
+Any changes to the self-dual elliptic lattices by powers
+of $\lambda$ at most change the sign twist.
+
+Express $[T]$ as a multiple of $[q]$. For each choice,
+Lemma~\ref{mixedpairthree:cube} and $[2]=-[q]$ give
+the following table of parities. For two noncubes one
+adds the two comparisons with the same cube.
+\[
+\begin{array}{c|cc}
+  [T]/[q]&d_D(W^\circ_T)&d_D(E_{1,T})+d_D(E_{2,T})\\\hline
+      -1&1&0\\
+       0&0&1\\
+       1&1&1
+\end{array}
+\]
+Here $E_{i,T}$ denotes the corresponding majority axis,
+and $T$ is measured after normalization throughout.
+By Lemma~\ref{cmaxes:cyclic} at least two choices are
+admissible. Indeed the full scalars including the
+normalization have cyclic positive image on the joint
+second kernels and distinct readings, so at most one
+can fail over $D_0$. Admissibility persists over $D$.
+Thus a sum of admissible rows gives $(1,0)$.
+
+Complete each row used to a special local product at
+this place of $k$ by including the joint finite field
+after composition with $D_0$. The cyclotomic sign splits
+there, giving zero contribution to both entries and to
+all pair sums, and there is a line.
+Its degree relative to $D_0$ is twice an odd number,
+so the two factors together have degree divisible by
+four over the local ground field.
+Use the same repetitions, fillers and local division
+cocycles as in Proposition~\ref{cmaxes:rotation}.
+All the elliptic parities now agree and the surface
+parity is odd. The optional negative prime makes the
+elliptic parities odd as well. This gives the result
+as in Proposition~\ref{cmaxesnine:dyadic}.
+\end{proof}

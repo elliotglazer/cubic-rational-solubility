@@ -1,0 +1,347 @@
+\section{The terminal pairing on the fivefold}
+\label{wild:endsection}
+
+We use \ref{wild:row}, the ordered norm construction of
+\ref{wild:norm}, and the local third-layer comparison of
+\ref{wild:third}.  Write primes on the new scalar and its lifts.
+Thus \(X_2,X'_2\) have the same first representative \(\eta\)
+and the same \(s\).  The three-layer local continuations \(X_{3,w}\)
+on the old scalar are chosen as in \ref{wild:row}.  Use
+\[
+ D_2=B^\dagger X_2,\qquad D_{3,w}=B^\dagger X_{3,w},\qquad
+ D'_2=B^\dagger X'_2 .
+\]
+The ordered norm gives a genuine global continuation \(D'_3\)
+of \(D'_2\).  We specify below a finite addition to the Frobenius
+data, to be made before the norm primes are selected.
+
+\begin{theorem}\label{wild:end}
+With the indicated local profiles and finite Frobenius data, suppose
+the three-primary Shafarevich--Tate groups in both signs on the
+terminal twist are finite for \(J,E_1,E_2,F\).
+Then the mark \(\eta\) is a Kummer class on the terminal \(J\).
+\end{theorem}
+
+\begin{proof}
+\noindent\textit{The finite groups.}
+For a polarized system \(V\) let \(G_V\) be the direct sum of its
+two signed finite groups with their orthogonal alternating
+Cassels--Tate forms.  Since \(\lambda^\dagger=-\lambda\), the
+annihilator of \(\lambda^jG_V\) is \(G_V[\lambda^j]\).
+Consequently the pairing
+\((x,y)\mapsto\langle\lambda^j x,y\rangle\)
+on the quotient by this kernel is perfect.  For even \(j\) it is
+alternating.  For odd \(j\) it pairs the two signs perfectly and
+vanishes separately on each.  In either case
+\(\lvert\lambda^jG_V\rvert\) is a square.  The successive Kummer
+sequences identify the image of the joined primary radicals in
+\(G_V\) with
+\[
+                G_V[\lambda]\cap\lambda G_V .
+\]
+Indeed a class on the right has a preimage killed by \(\lambda^2\),
+and one may lift this preimage to the two-layer Selmer group.
+The first class is then determined up to Kummers, which themselves
+lift.  The displayed space has even dimension by taking the ratio
+of the orders of \(\lambda G_V\) and \(\lambda^2G_V\).
+
+On the final scalar the relevant spaces, including torsion, are
+\[
+\begin{array}{c|c|c}
+ &\text{odd first space}&\text{additive primary radical}\\ \hline
+ E_1 &\langle d,\tau'\rangle&\langle s\rangle\\
+ E_2 &\langle\tau'-d\rangle&\langle s-\theta\rangle\\
+ F &\langle dt,\tau't,(\tau'+d)e\rangle&0 .
+\end{array}
+\]
+The entire additive first space on \(F\) is zero.
+These assertions use \eqref{wild:firsttable}, \ref{wild:row} and
+preservation in \ref{wild:norm}.  On the odd side
+\(\tau',\tau'-d,\tau't,(\tau'+d)e\) are the first-kernel torsion
+Kummers.  The other odd entries lift, either by the projection of
+\(X'_2\) or by alternation on their one-dimensional quotients.
+The first elliptic also has the actual \(d\) point.  Thus on each
+system the image of the joined primary radicals has dimension at
+most one.  The preceding evenness gives zero, so all displayed
+classes are Kummers.  In particular \(\lambda G_Y=0\), since a
+nonzero image would have nonzero kernel under the nilpotent
+operator \(\lambda\).  All odd first classes of \(Y\) are genuine,
+so the entire odd finite group of \(Y\) vanishes.
+
+Write \(G^\circ,G^\chi\) for the original and opposite finite groups
+of \(J\).  The maps \(f,g\) of \ref{wild:projection} have
+\(gf=-3=\lambda^2\), and \(f\) maps \(G^\circ\) to the odd group
+of \(Y\).  Hence \(\lambda^2G^\circ=0\).
+It suffices to pair the image of \(X'_2\) in \(G^\chi\)
+trivially against the opposite primary radical.  Indeed its image
+is \(G^\chi[\lambda]\cap\lambda G^\circ\), whose perpendicular
+in \(G^\chi\) is
+\[
+                         G^\chi[\lambda]+\lambda G^\circ .
+\]
+Both summands are killed by \(\lambda\).  The image of \(X'_2\)
+under \(\lambda\) is the image of \(\eta\) in \(G^\circ\).
+
+\smallskip
+\noindent\textit{Reduction of an opposite primary test.}
+Let \(W\) be such a test, with a two-layer Selmer lift \(W_2\).
+The two elliptic adjoints send its \(h\) coordinate up to common
+scale into both additive primary radicals.  Their intersection is
+zero by independence of \(s,\theta\).  The \(b^*\) coordinate
+also vanishes since its multiple of \(t\) lies in the zero additive
+surface space by \(f\).  Both coordinates are additive characters,
+so these vanishings hold on representatives.  The middle is now
+\(ub+r y\) with \(r\) odd.  Applying \(f\) to the global \(W_2\)
+and shortening once gives the following global first classes,
+by the calculation of \ref{wild:projection}:
+\begin{equation}\label{wild:opposite}
+ a,\ p\in E_1^-,\qquad a-r\in E_2^-,\qquad
+                         pt+(a+r)e\in F^- .
+\end{equation}
+Here the superscripts denote the odd first spaces, and the
+\(\beta_1\) entry is \(-p\).  It follows that
+\(r\in\langle\tau',d\rangle\).
+
+An actual opposite Kummer with \(y\) reading \(\tau'\) is obtained
+by shortening
+\[
+                         w_1D'_2+\partial y .
+\]
+The first \(dz\) cancels.  To see the next coordinate use
+\(y=e-e_2\) and the digits in \ref{wild:lattice}.
+The first-digit term there is
+\(\tau' y+d(e+e_2)\).  The first elliptic supplies \(de_1\)
+after division, and \(d(e_1+e_2+e)=d\lambda h\) reduces to zero.
+The second-digit terms on the surface and elliptics contribute
+only on \(b,z\) after this shortening.  The construction uses a
+genuine \(D'_2\) and a coboundary, hence gives a Kummer class.
+Subtract a multiple of it and remove a remaining \(dy\) by the
+coboundary of \(h\), lifting these changes to \(W_2\).
+The primary test may therefore be taken to have the form
+\[
+                              W=vz+ub ,
+\]
+with \(v,u\) additive characters.  Now \eqref{wild:opposite}
+forces \(a=0\), since \(a\) lies on both distinct lines
+\(\langle\tau'-d\rangle,\langle\tau'+d\rangle\).
+The remaining lower \(b^*\) coordinate \(p\) lies in
+\(\langle\tau',d\rangle\).  Subtract last-layer original first
+classes with those readings.  The \(d\) class is \(\eta\).
+For the \(\tau'\) class take genuine two-layer continuations
+\(S_2,S'_2\) of \(s,s-\theta\) and shorten
+\begin{equation}\label{wild:torsioncorrection}
+                  w_1S_2-w_2S'_2+\partial b^* .
+\end{equation}
+The leading \(\theta z\) cancels, and the first digit on \(b^*\)
+in the neighbor gives precisely \(\tau'\) on \(b^*\) after division.
+The \(h\) coordinate is zero.  These subtractions use only Selmer
+classes and preserve \(W\).
+
+Use \(w_1,B\) as lifts of \(z,b\).  Since these are true scalar
+axes and the lower \(h,b^*\) entries are zero, the lower \(y\)
+entry \(q\) of the adjusted \(W_2\) is an additive character.
+Set
+\[
+   Q=e_1+e_2+e,\qquad R=t-\beta_1,\qquad
+   m_0=v e_1+u\beta_1+q(e-e_2).
+\]
+Then \(m_0\) is a global additive first cocycle on \(Y\) with
+\(gm_0=W\), using the opposite signs of the same maps.
+We do not assume \(m_0\) Selmer.  Locally for some \(a_w,p_w\)
+one has
+\begin{equation}\label{wild:projectedtest}
+                   m_0+a_wQ+p_wR\in K_Y^+(w).
+\end{equation}
+In fact lift \(W_2\) locally through length three, apply \(f\)
+and shorten twice.  Its numerator through length two on \(J\)
+is \(\lambda m_0\) modulo \(\lambda^2\Lambda_Y\), since the
+remaining lower \(z,b\) entries acquire an extra factor of
+\(\lambda\) in \(\Lambda_Y\).  The unknown last digit contributes
+exactly in the span of \(Q,R\).  Shortening uses the same local
+cobounding division point and therefore gives a first Kummer.
+
+At each new prime all scalar graphs are identical.
+In \eqref{wild:projectedtest} the entries
+\(a_w-q,a_w+q\) first give the graph on both \(a_w,q\).
+The remaining entries then give the graph on \(v,u\).
+By the frozen continuation of \ref{wild:norm}, \(v,q,u\) are
+old additive characters vanishing at all three new places.
+The same subtraction forces unramifiedness at any additional
+good places with common unramified conditions.
+
+\smallskip
+\noindent\textit{The finite list before choosing the norm primes.}
+For \(v,q\) as above put
+\[
+                           H=s\cup v-\theta\cup q.
+\]
+We have
+\begin{equation}\label{wild:localsupport}
+              [H]=0\quad\text{in }H^2(k_w,\F_3)
+                                \quad\text{whenever }d_w=0.
+\end{equation}
+At nonsplit places this cohomology group is zero.  At every
+initially prescribed split tame place with \(d=0\) the scalar
+is trivial and the elliptics are unramified.
+Equation \eqref{wild:projectedtest} implies that
+\(v+q=(v+a_w)-(a_w-q)\) is unramified.  There \(s=-\theta\)
+by \ref{wild:mark}, with \(\theta\) unramified, proving the claim.
+At additional old split tame sites with \(d=0\) use the unramified
+conditions or the common scalar graphs with
+\(\theta=0\).  At the common graphs both \(s\) and \(v\) lie on
+the same line.  All split wild copies have \(d\ne0\) and the
+marked wild fillers are nonsplit.  At the new places \(v,q\)
+vanish.  This proves \eqref{wild:localsupport}.
+
+As in \eqref{wild:rowprimitive}, restriction to the positive field
+and then the cyclic extension killing \(d\) makes \([H]\) zero.
+The cyclic relative Brauer group and sign projection give an odd
+character \(h_0'\) and an additive-coefficient cochain \(Z\) with
+\begin{equation}\label{wild:endprimitive}
+                   \partial Z=H-d\cup h_0' .
+\end{equation}
+The notation \(h_0'\) here denotes an auxiliary character only.
+For precision about the order of choices, take \emph{all} pairs
+\(v,q\) of old additive characters unramified outside the preceding
+recording set satisfying \eqref{wild:localsupport}.  This is a finite
+list.  Choose \eqref{wild:endprimitive} for each pair on it and
+enlarge the recording set by the supports of these choices, imposing
+the unramified conditions at added good places.  The frozen argument
+can use this enlarged set, with all its additive characters.  Every
+actual pair still belongs to the smaller list by the subtraction
+following \eqref{wild:projectedtest}.  Thus neither the list nor
+the primitives depend on the future norm primes.
+
+Include these cochains in the old Frobenius quotient in
+\ref{wild:norm}.  Their extra data have exponent three on the
+positive subgroup killing \(d\), since there their differentials
+are sums of cups of characters.  Explicitly the coordinates on
+a cube have a linear term with coefficient three and a bilinear
+term with coefficient \(\binom32\), both zero.  This preserves the
+elementary Artin calculation over the cubic field.
+Choose the odd element \(\delta\) of the norm construction by a
+commutator with \(c\) in the enlarged quotient, so
+\(c\delta c^{-1}=\delta^{-1}\).  The prescribed odd evaluations
+are unaffected by this construction up to the invertible factor
+\(-2\).  The old additive characters vanish on \(\delta\).
+On the subgroup generated by \(\delta\), the cochain \(Z\) is a
+character because \(s,\theta,d\) vanish there.  Taking \(Z\)
+equivariant under \(c\) gives \(Z(\delta)=0\).
+
+\smallskip
+\noindent\textit{Comparison through the third layer.}
+Use \(A_1,A_2,E\) for the third coefficients on \(e_1,e_2,e\)
+of the old \(f\widetilde X_3\) furnished by \ref{wild:row}.
+Take on the terminal scalar a genuine global three-layer continuation
+\(Y'_3\) of \(fX'_2\).  To justify its existence, the shortened
+entries \(s,s-\theta\) are genuine, the \(\beta_1\) component
+equals \(-D'_2\) and has the prescribed continuation \(-D'_3\),
+and the first \(dt\) on \(F\) is genuine.  On \(F\) two continuations
+through length two of this same first entry differ by a shortened
+additive first Selmer class.  The additive first space there is zero.
+Thus the actual \(F\) continuation agrees with the given two-layer
+class.  Representatives can be matched by lifting coboundaries.
+Use primes for the three coefficients of \(Y'_3\), and \(\Delta\)
+for new minus old.
+
+Write \(\psi=\tau'-\tau\) and put
+\[
+             P=\psi d-(D'_2-D_2)_{\mathrm{lower}} .
+\]
+The norm construction gives \(\partial P=-d\cup\psi\),
+\(P=c_wd\) in the old positive local frames, and \(d=P=0\)
+at the three new places.  The first coefficients on \(e_1,e_2,e\)
+are zero, and the second ones are \(s,s-\theta,s+\theta\).
+Consequently
+\[
+ \partial\Delta A_1=-\psi\cup s,\qquad
+ \partial(\Delta E-\Delta A_2)=\psi\cup\theta .
+\]
+For the second equation, the coupling into \(e\) from the first
+\(dt\) uses the second digit \(-\theta\) on \(t\), independent
+of the scalar by \ref{wild:lattice}.  The first-digit off-diagonal
+entry vanishes.  The scalar change therefore contributes
+\(-\psi\cup((s+\theta)-(s-\theta))=\psi\cup\theta\).
+Define
+\begin{equation}\label{wild:endclosed}
+ \begin{split}
+ T_0&=\Delta A_1\cup v+(\Delta E-\Delta A_2)\cup q,\\
+ \mathcal C&=T_0-\psi\cup Z+(P-\psi d)\cup h_0'.
+ \end{split}
+\end{equation}
+This is a globally closed cochain with coefficients in \(\mu_3\),
+since \(\partial T_0=-\psi\cup H\),
+\(\partial(P-\psi d)=\psi\cup d\), and
+\eqref{wild:endprimitive} holds.
+
+The desired Cassels--Tate value of \(X'_2\) against \(W\)
+is, up to a common sign, the sum of the invariants of
+\begin{equation}\label{wild:endct}
+       \left\langle (Y'_3-fX'_{3,w})/\lambda^2\ \cup\ m_0\right\rangle
+\end{equation}
+for any local Kummer continuations \(X'_{3,w}\) of \(X'_2\).
+To check this directly, take any global cochain lift
+\(\widetilde X'_3\) of \(X'_2\), and write
+\(e_0=\partial\widetilde X'_3/\lambda^2\).  The differential of
+\((Y'_3-f\widetilde X'_3)/\lambda^2\) is \(-fe_0\).
+Pairing with \(m_0\) gives a global primitive for the contraction
+of \(e_0\) with \(W\), by \(f^\dagger=-g\) and \(gm_0=W\).
+Subtract the corresponding local primitives given by
+\((\widetilde X'_3-X'_{3,w})/\lambda^2\) paired with \(W\).
+Adjunction gives exactly \eqref{wild:endct}.
+This cochain argument does not use a Kummer condition on \(m_0\).
+
+At an old place choose a continuation from \(X_{3,w}\) by the
+ordered scalar frame \(1-\lambda c_w+O(\lambda^2)\) of
+\ref{wild:third}, and add the permitted lower local corrections.
+We verify the possible contributions individually.
+A \(z\) correction through \(w_1,w_2,\lambda F\) gives zero through
+this precision under \(f\), because the compositions are divisible
+by \(\lambda^2\).  At a split \(d=0\) place the \(\theta y\) correction
+via \(e_2-e_1\) pairs by a multiple of \(\theta\cup(v+q)\).
+This is zero by the unramified or zero conditions used in
+\eqref{wild:localsupport}.  The \(\beta_1\) comparison is the
+negative of the prescribed ordered comparison on \(D'_{3}\).
+Any remaining multiple of \(\tau\) pairs trivially with \(u\).
+Indeed \eqref{wild:projectedtest} puts \(u-p_w\) in the additive
+first elliptic condition and \(p_w\) in the \(t\) projection of
+the additive surface condition.  The two odd torsion Kummers
+\(\tau,\tau t\) annihilate those entries.  Equivalently one can
+pair \(W\) with the local version of \eqref{wild:torsioncorrection}.
+A lower affine coboundary \(\lambda\partial x\) on \(b+b^*,y,z\)
+also contributes only by a multiple of \(\tau\cup u\), since
+\(f(x)\) reduces to a multiple of \(R\) and its first matrix
+digit on \(R\) is \(\tau R\).  Additional last-digit coboundaries
+do not change the invariant.
+
+At \(d=0\) the frame from \ref{wild:third} is free in the local
+affine prescription since \(P=0\).  To check independence even on
+the \(\beta_1\) coordinate, put \(k_0=(D_2)_{\mathrm{lower}}\)
+there.  The local Kummer \(fX_2/\lambda\) has entries
+\((s,s-\theta,-k_0,k_0,s+\theta)\).  Its pairing with
+\eqref{wild:projectedtest} yields \([k_0\cup u]=[H]\) using the
+diagonal coefficients \(1,1,1,-1,1\).  The extra \(Q,R\) pairings
+vanish separately.  At split places this is local isotropy and
+at nonsplit places the additive degree-two group is zero.
+Thus an alternative frame costs zero by \eqref{wild:localsupport}.
+
+By the old agreement on all three entries in \ref{wild:row}, the
+remaining local expression in \eqref{wild:endct} is the invariant of
+\[
+                         T_0+c_wH .
+\]
+Here the coefficient on \(q\) in the frame term is
+\((s+\theta)-(s-\theta)=-\theta\).
+This is exactly the invariant of \(\mathcal C\) because \(\psi=0\)
+on the old positive local groups, \(P=c_wd\), and
+\eqref{wild:endprimitive} holds.
+
+At the three new places \eqref{wild:endct} is zero since \(m_0=0\)
+locally.  The closed cochain \(\mathcal C\) also has zero invariant
+there.  Indeed \(d=P=0\) by the ordered norm calculation, and
+\(Z\) is old unramified with Frobenius readings \(0,Z(\delta),0\),
+all zero by our choice of finite data.  All remaining places admit
+unramified choices and contribute zero.  Reciprocity for
+\eqref{wild:endclosed} proves that \eqref{wild:endct} sums to zero.
+This annihilates every opposite primary test, proving the theorem.
+\end{proof}

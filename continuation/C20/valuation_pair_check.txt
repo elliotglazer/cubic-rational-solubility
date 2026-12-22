@@ -1,0 +1,13 @@
+l,J,N 2 3652958 15274008000001 gaps 2 13 p=97 s=5; other tame readings [(11, 'pole'), (61, 43), (157, 104), (30103, 19132)]
+cube gap classes at 3
+l,J,N 3 46929314 137466072000001 gaps 3 12 p=97 s=5; other tame readings [(11, 'pole'), (61, 46), (157, 88), (30103, 28274)]
+l,J,N 4 4925792 137466072000001 gaps 4 11 p=97 s=5; other tame readings [(11, 'pole'), (61, 12), (157, 142), (30103, 3810)]
+l,J,N 5 16381298 412398216000001 gaps 5 10 p=97 s=5; other tame readings [(11, 'pole'), (61, 59), (157, 9), (30103, 9179)]
+cube gap classes at 6
+l,J,N 6 463146032 3711583944000001 gaps 6 9 p=97 s=5; other tame readings [(11, 'pole'), (61, 6), (157, 14), (30103, 27071)]
+l,J,N 7 256946924 3711583944000001 gaps 7 8 p=97 s=5; other tame readings [(11, 'pole'), (61, 59), (157, 24), (30103, 15169)]
+p,r,Y,s,x,y,d 97 83 47 5 38 10 79
+traces 12 -24 -777
+Frobenius polynomial, descending (1, -12, 84, -173, 8148, -112908, 912673)
+irreducible mod 53
+no eigenvalue ratios of torsion, certified mod 53

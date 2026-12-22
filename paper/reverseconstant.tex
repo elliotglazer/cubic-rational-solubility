@@ -1,0 +1,423 @@
+\section{The two invariant directions}
+\label{sec:reverseconstant}
+\begingroup
+
+\begin{theorem}\label{reverseconstant:main}
+In the setting of Section~\ref{sec:reversebridge} suppose the
+frame is defined over $\Q$, $w\ne0$, $u,U$ are independent
+and $h$ is a nonzero multiple of $U$. Under the initial adelic
+and finiteness assumptions of Theorem~\ref{reverselower:main}
+the original surface has a rational point.
+\end{theorem}
+
+\begin{proof}
+First, $h=U$ would make $U(d^3-U)$ a cube. If $d=0$ this
+contradicts $[U]\ne0$. Otherwise put $a=U/d^3$, so that
+$a(1-a)=b^3\ne0$. Then $x=-4b$, $y=4(2a-1)$ satisfy
+$y^2=x^3+16$. Write
+\[
+             X=x+64/x^2,\qquad Y=y(1-128/x^3).
+\]
+These satisfy $Y^2=X^3-432$, and $X\ne0$. Thus the two
+numbers $(36\pm Y)/(6X)$ have cubes summing to one. By
+\href{https://math.berkeley.edu/~avizeff/Fermat/Hellegouarch-Schneps.pdf\#page=21}{Fermat's theorem for exponent three}
+one is zero, so $X=12$. The monic polynomial
+$x^3-12x^2+64$ has no root modulo five, a contradiction.
+
+It remains to consider
+\[
+           h=-U,\qquad d^3/U=1+v^3,\quad v\in\Q^\times,
+           \qquad t=27/v^3.
+\]
+In the notation of Section~\ref{sec:reversedependent} now
+$\tau=1$, $\xi=0$, $z_1=(\gamma,w)$. Write $S$ for the
+interchange of the two branch coordinates. The matrix in
+\eqref{reverseupper:slope} has $\mathcal M=US$.
+Denote the two eigenlines by $\ell_+,\ell_-$. Use the ordinary
+probe $I$, the sign probe $\theta$ when needed, $\psi_0$,
+$P,\Delta$, and the independent tests of $U$ and of $w$ from
+\ref{reverseupper:probes}. As at the start of
+Section~\ref{sec:reversedependent} we have
+\[
+             \mathcal D_{\rm c}\subset
+                         \langle z,(0,\gamma),z_1\rangle .
+\]
+
+\paragraph{The cases $v\ne\pm1$.}
+At a prime where $v$ has nonzero valuation, use a splitting
+extension $F$ of the local field containing $\zeta$,
+killing all constant characters, $[2]$ and $[3]$, and giving
+good or split multiplicative reduction. Use the scalar data
+of \eqref{reverseconic:scalar} with $m$ a sufficiently small
+nonzero cube. In the notation of Lemma~\ref{reverseweak:local},
+with $2N=\dim H^1(F,\F_3)$, we claim
+\begin{equation}\label{reverseconstant:unequal}
+    W_B=L_1\oplus L_2,\quad L_2=L_1^\perp,\quad
+                    \dim L_1\ne\dim L_2 .
+\end{equation}
+Here $L_1,L_2$ are the images for $\phi,\nu$ by the calculation
+at $c=0$ in \eqref{reverseeuler:branch}.
+
+To recall the dimension calculation, after splitting the scalings
+and normalizing the Hesse cubic the model of $J$ is
+$Y^2+aXY+Y=X^3$ with $a^3=t+27$, $Q=(0,0)$, as in the
+computation following Corollary~\ref{reversescalar:criterion}.
+Consequently
+\[
+       j(J)=\frac{(t+27)(t+3)^3}{t},\qquad
+       j(J')=\frac{(t+27)(t+243)^3}{t^3}.
+\]
+Away from three these valuations are strictly negative, one
+three times the other. Thus on the Tate curves $\phi$ either
+preserves the multiplicative coordinate or cubes it, giving
+zero or the whole space for $L_1$. Over three the normalized
+valuation of $t$ is at most zero or at least six. Strict
+inequality gives the same multiplicative alternatives.
+At the endpoints the differential valuation on good models
+is respectively zero or one, by the ratio of discriminants
+$t^3/t$. Thus $\dim L_1$ is $1$ or $1+[F:\Q_3]$, proving
+\eqref{reverseconstant:unequal}.
+
+Use the original factors and the free or constrained schedule
+of Theorem~\ref{reversedependent:main}. Include arbitrarily
+many identical copies of this split factor. Each reduces both
+scalar indices of \eqref{reverseupper:line} by at least one
+relative to the half-degree baseline, since
+$\dim(L_1\cap L_2)<N$. Indeed both eigenlines are
+anisotropic. All further split factors give at most the
+baseline by \eqref{reverseupper:line} and its proof, and the
+nonsplit contributions are fixed. Increase the common
+extension degree by multiples of all required local degrees
+as in Theorem~\ref{reverseweak:main}. Thus for each eigenline
+we have
+\[
+                   \dim Y_\ell-\dim X_\ell^*<-20.
+\]
+All auxiliary split switches below preserve these indices,
+since their graphs preserve both eigenlines and the old and
+new scalar conditions there have dimension one.
+
+\paragraph{Preparation in the free case.}
+Use $\nu_*$ as in Section~\ref{sec:reversedependent}.
+The two test ratios there agree, so after the other
+exclusions the most general combination in $X_B\cap H_X^2$
+is in $\Delta^2+\langle\nu_*,S\nu_*\rangle$.
+But $S\nu_*$ pairs nontrivially with $z$ at the original
+factor of the construction: this is minus the pairing of
+$\nu_*$ with $z_1$. Hence it is excluded. We obtain
+\eqref{reverseupper:intersection} and use the preterminal
+targets $P^2$ and $\Delta^2+\langle\nu_*\rangle$.
+
+\paragraph{Preparation in the constrained case.}
+Omit $\nu_*$ and prepare an ordinary pair $y_*$ as follows.
+At one copy of \eqref{reverseconstant:unequal} use the
+following local vector.
+\begin{itemize}
+\item If $\dim L_2>\dim L_1$, take $(0,b)$ with
+$b\in L_2\setminus L_1$.
+\item If $\dim L_1>\dim L_2$, take $(b,0)$ with
+$b\in L_1\setminus(L_2+W_0)$, where $W_0$ is the omitted-axis
+local condition. Such a vector exists. Otherwise one could
+choose a linear map $f:L_1\to L_2$ with $x+f(x)\in W_0$
+for all $x$. Isotropy of $W_0$ and $L_2=L_1^\perp$
+would identify the form on $L_1$ with the negative pullback
+of the form on $L_2$. This contradicts their ranks
+$\dim L_i-\dim(L_1\cap L_2)$.
+\end{itemize}
+Use its negative at an identical copy and zero elsewhere
+at the old set. Globalize the one nonzero coordinate with
+one additional private type $x$ prime as at the end of
+Corollary~\ref{reverseweak:small}, using $c$ equal to that
+coordinate and $u=U=w=[2]=[3]=0$ there. Take $\theta$
+trivial at the two copies and this prime. The two old
+contributions to every terminal row cancel and the private
+one is zero by taking the conic $y,b$ to be cube units.
+Use $H_X,H_Y$ as in the constrained case of
+Theorem~\ref{reverseweak:main}. The private tests and the
+two copies give
+\[
+   Y_B\cap H_Y^2=P^2+\langle y_*\rangle,\qquad
+   X_B\cap H_X^2=\Delta^2.
+\]
+In fact $b$ cannot occur in the other coordinate. The same
+test proves the stronger
+\begin{equation}\label{reverseconstant:exchange}
+                  Sy_*\notin\mathcal D+\langle w,\gamma\rangle^2
+\end{equation}
+by \eqref{reverselower:test}, since $w=\gamma=0$ at the copies.
+
+\paragraph{Decreasing the two groups.}
+In both cases use the translated cuts in the proof of
+Theorem~\ref{reverseweak:main}, for both eigenlines. For
+clarity put $Y[\ell]=\{y\in Y_B:y\bmod\ell\in H_Y\}$,
+identifying the quotient with $\F_3$. For each admissible
+projection in $H_Y$, choose local lifts into the ordinary
+branch planes and pair their $\ell$-coordinates with
+$X_\ell^*$, summing the local invariants. These functionals
+are independent of the lifts. Their common kernel
+$D_\ell$ in $X_\ell^*$ has dimension at least
+$21-\dim H_Y>\dim H_X$. Use type $x$ primes with evaluation
+zero on $H_Y$ and on the sign generators of $H_X$ except
+$U$, with $U=1$. Require nonzero evaluation on each
+$D_\ell$. As in that proof no new class in $Y[\ell]$
+can ramify, since the projection vanishes at the changing
+place and the new valuation would have to annihilate the
+evaluation of $D_\ell$.
+While either translated space exceeds the protected ordinary
+target choose the ordinary evaluation to detect one such
+excess element. This cuts that space without regrowth of
+either. Subsequently, if the full group exceeds target, pick
+an excess element. Each of its two eigenprojections is outside
+$H_Y$, so an ordinary evaluation seeing both exists. Require
+also nonzero evaluation on $X_B$ on the sign side. This is
+possible since $X_B$ is then oversized by the index formula
+and the protected intersection. In the space of sign choices
+the bad condition for $X_B$ has codimension at least one
+and each bad condition for $D_\ell$ has codimension at least
+two. The local decrease in Section~\ref{sec:reverseupper}
+applies, since the ordinary image contains a vector on
+neither eigenline. This proves the preterminal targets.
+Use the same scalar cuts and terminal argument as in
+Section~\ref{sec:reversedependent}; in particular the
+final ordinary branch group is $\langle z\rangle$ or
+$\langle z,z_1,y_*\rangle$ respectively.
+
+\paragraph{The exceptional test.}
+Suppose $z_1\in\mathcal D$. With $\xi=0$ the cochain
+\[
+         \mathcal B_1=q'\cup\gamma+p\cup w
+                    -c\cup(\gamma^2+w^2)/2-U\cup(w\gamma)
+\]
+of Section~\ref{sec:reversedependent} is already closed.
+Compute $\mathcal P(z_1)$ by the local versions of this
+formula, subtracting the global cocycle by reciprocity.
+As in Section~\ref{sec:reverseweak} the two original orientations
+cancel, since $p,c,\gamma$ change sign and $q',U,w$ are
+fixed. The possible changes of divisions do not alter the
+sum: the column correction from that comparison has invariant
+a multiple of $[c\cup\gamma+U\cup w]=0$ by
+\eqref{reversebridge:cochains}. Away from type $r$ all other
+contributions are zero by vanishing or unramifiedness.
+
+Take $J_1$ of Section~\ref{sec:reversedependent}, now with
+$dJ_1=U\cup U$. Thus $J_1^*=J_1-U^2$ is an ordinary
+character. Include its ramification in the initial set.
+At a type $r$ place, including $q_r$, choose compatible local
+roots so that $U=-w$, $\gamma=-c$. The local division
+$(-iV')_i$ used in Section~\ref{sec:reverseweak} again gives
+$p_v=-wc$, $q'_v=-J_1-c^2$. Indeed the carry and the term
+from $gV'$ in that computation are unchanged with the stated
+$J_1$. The resulting local invariant is that of
+\[
+                 (J_1^*-\kappa_9)\cup c .
+\]
+To see this, the pure $c$ terms are the Bockstein there,
+and the remaining terms besides $J_1^*\cup c$ are
+\[
+           w^2\cup c+c\cup w^2-(wc)\cup w-w\cup(wc)
+                         =-d(w^2c).
+\]
+As in the same proof use identical values of $J_1^*-\kappa_9$
+in each old type $r$ triple, and if needed simultaneously
+scale $x,y$ at an extra good split place with $w=0$ to set
+this character to zero at $q_r$. This gives
+$\mathcal P(z_1)=0$ whenever required. There is no change
+during the subsequent comparisons with common input.
+
+In the constrained case the additional pairing argument in
+Section~\ref{sec:reversedependent} now uses $a_1=a_2=0$.
+Equation~\eqref{reverseconstant:exchange} gives independence.
+Thus that argument and Proposition~\ref{reverselower:variation}
+give simultaneous lifts and the required point in all cases
+with $v\ne\pm1$.
+
+\paragraph{The cases $v=-1,1$.}
+Here $d=0$ or $d^3/U=2$. We first split the branch by a
+prime-to-three isogeny. From the formulas for $j$ above,
+$j(J')=0$ or $54000$. In the second case the curve is a
+quadratic twist of
+$Y^2=X^3-15X+22$. This model is the quotient of
+$y^2=x^3+1$ by $(-1,0)$: translating that point to zero
+gives the cubic $x^3-3x^2+3x$, the quotient cubic
+$X^3+6X^2-3X$ translates to the one displayed.
+Thus in either case $J'$ admits a rational isogeny of
+degree one or two to a curve $J'_*$ of $j=0$. On $J'[3]$
+the only stable line is $\langle R_0\rangle$ by $h\ne0$.
+Hence it maps to the CM kernel on $J'_*$.
+
+Apply this isogeny on all components, then apply $f_+,f_-$
+of the comparison index in Section~\ref{sec:reverseeuler}.
+The division by the diagonal CM kernel there has exactly
+the kernel already quotiented in $B$. We obtain a
+prime-to-three isogeny from $B$ to the product of two
+elliptic factors over the working field. It intertwines
+$\lambda$ and the two signed CM differences, also on all
+local Kummer images. The two kernel directions are
+$\ell_+,\ell_-$, up to interchange. Indeed they are
+independent of $c$ since the two maps on geometric triples
+are fixed. In the opposite kernel labels the two columns
+$(c,U),(U,c)$ are the boundaries of the two ordinary
+kernel generators. In product coordinates the boundary
+map is diagonal. The change of basis on the two grades
+is the same up to signs on the output factors, since the
+opposite map is obtained by twisting by $\chi$.
+In particular at $c=0$ the operator $US$ must be diagonal
+in the two factor directions. Since $[U]\ne0$ these are
+exactly the asserted lines. We have used no trivialization
+of the arithmetic twist of $J'_*$.
+
+Write $X_\pm,Y_\pm$ for the corresponding sign and
+ordinary groups. We claim the initial differences can be
+arranged as
+\[
+   \dim X-\dim Y=\dim X_0-\dim Y_0=-1,\qquad
+             \dim X_\pm-\dim Y_\pm=0.
+\]
+Use the old split factors, complex places only at infinity,
+and two extra nonsplit factors over three. Start with one
+odd-degree extension killing the constants as in
+Section~\ref{sec:reverseeuler}. Give the two copies the same
+odd residue degree $f$ and absolute ramification indices
+congruent respectively to one and three modulo four, by
+a further totally ramified degree-seven extension of one
+of them if necessary. Take the local scalar choice with
+$m$ sufficiently small and nonzero, so $c=\gamma=0$ and
+$T=M_0=[m]$. Give $m$ the weak class
+\eqref{reverseeuler:weak} with $I=1$ at the first and the
+trivial class at the second. There is no constraint on
+$T$ in this assignment since $c=0$.
+
+The two factors of the branch at either completion have
+ordinary CM kernels and trivial torsion boundaries by $U=c=0$.
+Each has the model of trivial label in
+\eqref{reverseeuler:scalar}. Indeed a $j=0$ curve with
+ordinary CM kernel has equation $y^2=x^3+16D^2$ since the
+two points on $x=0$ are rational. Its opposite torsion
+boundary is $[D]$ up to sign by the model of
+Section~\ref{sec:reverseconic}. Thus it is enough that
+$D$ be a cube locally, as here.
+For each branch factor the corrections to its index
+therefore sum to $f/2-f/2=0$. On each of the companion
+and the omitted axis they sum to
+$(f-2)/2-f/2=-1$. Now take one good inert place with
+$c=T$ ramified as in \eqref{reverseeuler:terms}, adding
+one to each of the four differences. Each baseline is
+$-1$, proving the claim. The extension with these local
+factors can be chosen of even degree prime to three by
+the same padding and approximation as in
+Proposition~\ref{reverseeuler:main}.
+
+Omit both $\nu_*$ and $y_*$. The protected intersections
+of \eqref{reverseupper:intersection} are now $P^2$ and
+$\Delta^2$ by the stated private tests. Use split type
+$x$ places with $U=1$, killing $H_Y$ and the other
+generators of $H_X$. On each oversized eigenline require
+nonzero evaluation of the excess on both sides, by those
+intersections and the paired dimensions. This excludes
+at most two proper affine subspaces on each side.
+Each oversized pair shrinks by one. When one pair
+is already at target, its evaluations vanish and the
+unit coordinate of $c$ avoids the one possible growing
+slope on that line by \ref{sec:reverseupper}. This gives
+$X_B=\Delta^2$, $Y_B=P^2$ before the final primes.
+The scalar cuts and the terminal argument again apply,
+now with sign and ordinary ranks both six on the branch.
+Thus $\dim X_{B,f},\dim Y_{B,f}\le2$. Equality holds:
+the two boundary columns are independent and each
+projection of $z$ has nonzero valuation at $q_r$.
+Consequently the sign group of each branch factor is
+generated by torsion boundaries and its ordinary group
+has dimension one. Finiteness and square order of the
+Tate--Shafarevich groups force both projections of $z$
+to be Kummer, as in Theorem~\ref{reverselower:main}.
+In particular $z_1=-Sz$ belongs to the branch Selmer
+group. On a pure branch test one can use the branch
+component alone in \eqref{reverselower:functional},
+so $\mathcal P(z_1)=0$ by taking the global Kummer lift
+of $z$. The remaining tests in $\mathcal D_{\rm c}$
+vanish as before, and the independence argument for the
+companion is unchanged. Apply
+Proposition~\ref{reverselower:variation},
+Lemma~\ref{reverselower:obstruction} and
+Proposition~\ref{reversebridge:target} as in the other cases.
+\end{proof}
+
+\begin{corollary}\label{reverseconstant:denominator}
+Keep $w\ne0$ and $u,U$ independent over $\Q$, now with $h=0$,
+and normalize $d^3-U=1$. Put $s_3=\min(6,\max(0,v_3(27U)))$.
+If
+\[
+       \frac{s_3}{6}-\frac12 <
+       \sum_{\substack{q\ne3\\v_q(d)<0}}
+                \frac1{[\Q_q(\zeta,w):\Q_q]},
+\]
+the conclusion still holds under the same assumptions.
+Equality is also allowed for $s_3=5$. Here adjoining $w$
+denotes passing to the field of its local kernel.
+\end{corollary}
+\begin{proof}
+By Theorem~\ref{reverseweak:main} and
+Corollary~\ref{reverseweak:small} we can suppose $s_3>3$.
+There is then at least one term on the right. At every such $q$
+we have $U=d^3(1-1/d^3)$ a local cube. Over $\Q_q(\zeta,w)$
+the two elliptic curves are split multiplicative, with $Q$ a
+component point. Indeed scaling $y^2-3dxy-y=x^3$ with $-3d$
+gives split node $y^2+xy=x^3$ with $Q$ reducing to the node.
+Use the local choice \eqref{reverseconic:scalar} with $m$ a
+sufficiently small cube. Then $c=\gamma=0$, $T=-u$, $M_0=0$.
+There is no need to kill $u$; all local lift and ray conditions
+hold by the scalar construction. As $W_B$ is the full second
+axis this gives first-axis local dimension zero.
+
+In the index preparation of Theorem~\ref{reverseweak:main}
+and its corollary retain the original and nonsplit factors.
+At one of these denominator primes include in addition
+two fixed split copies killing the constants and $[2],[3]$,
+so as to use precisely the probe $y_*=(0,y_2)$ of
+Corollary~\ref{reverseweak:small} if constrained.
+As the total degree $n$ increases use the split denominator
+fields just described as often as possible, in multiples of
+three. At three fill the increment by one split factor
+containing the fixed extensions for the good or Tate model
+calculation of \eqref{reverseconstant:unequal}, with all
+constant characters killed and $c=T=\gamma=0$. Its first-axis
+contribution is $ns_3/6+O(1)$ by that calculation (also at
+the intermediate potentially good values, where the
+differential valuation is $s_3/6$). All other padding costs
+a bounded amount by taking one split factor at each remaining
+fixed finite place. As in the proof of
+Corollary~\ref{reversescalar:criterion}, increase $n$ through
+a progression allowing all these degrees. The number of real
+places is fixed. Thus the first-axis index on the ordinary
+side is
+\[
+          n\left(\frac{s_3}6-\frac12-
+            \sum_{\substack{q\ne3\\v_q(d)<0}}
+                      \frac1{[\Q_q(\zeta,w):\Q_q]}\right)+O(1).
+\]
+In the equality case with $s_3=5$, instead fill the
+increment at three by many copies of one fixed weakly
+ramified choice as in Lemma~\ref{reverseweak:decrement}.
+Both curves still have supersingular good reduction after
+the preliminary extension: the valuations of the two
+$j$-invariants above are positive. All the initial data can
+be killed before taking the last large ramification degree.
+The comparison at bounded depth of
+Lemma~\ref{reverseweak:local} therefore applies to the
+first-axis ratio. Its geometric differential valuation is
+now $5/6$: the map $C'\to B$ uses $\nu$ once with valuation
+$1/6$, and composing with the first-axis quotient gives
+the difference on $C'$ with valuation one. In the comparison
+formula \eqref{reverseeuler:ratio} only the first term
+changes from the reference case. Thus in a fixed weak copy
+of degree $m_1$ the dimension is
+$1+5m_1/6-2$. We still have the same scalar data
+\eqref{reverseconic:scalar} and compatible lifts as in
+Lemma~\ref{reverseweak:local}; the upper inclusion for the
+two pure lines in that lemma is not required here. The
+additional $-2$ per weak copy makes the index tend to minus
+infinity also in this case.
+This allows the same translated cut and all other steps of
+Theorem~\ref{reverseweak:main} with the specified probe.
+\end{proof}
+\endgroup

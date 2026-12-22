@@ -1,0 +1,433 @@
+\section{Models and descent on the Hesse pencil}\label{wild:models}
+We explain how to obtain the scalar character \(L\), the rational
+branch model and the common twist convention of
+Section~\ref{wild:lattice} from the marked axes. This also specifies
+which part of the geometric input can be checked before applying
+the arithmetic argument. The ordinary parameter on the auxiliary
+pencil below is \(m\), unrelated to the dimension index in
+Section~\ref{wild:dimsection}.
+
+\begin{proposition}\label{wild:modelprop}
+For the axes of Proposition~\ref{wild:axesprop} one has
+\(L=-\epsilon\kappa(h_0)\). The models, common twists and
+Kummer readings of Section~\ref{wild:lattice} hold on every
+smooth fiber in the theorem. This deduction needs no infinitude
+hypothesis on rational specializations of either sign.
+\end{proposition}
+
+\begin{proof}
+\noindent\textit{The two parameter lines.}
+Put \(\ell=\sqrt{-3}\) with a fixed choice of root and set
+\[
+ a=3\ell m,\quad D_0=2m(m^2-1),\quad
+ h_m=\frac{3m^2+1}{3(m^2-1)},\quad v_m=\frac{m+1}{m-1}.
+\]
+Thus \(D=(3\ell)^3D_0,\ h_0=h_m\), and \(v_m\) is the
+radical of \(\theta\) up to inversion. Replacing \(x_0,y_0\)
+in \eqref{wild:hesse} by \(x_0/(3\ell),y_0/(3\ell)^2\)
+gives the pencil with coefficient \(D_0\) in place of \(D\),
+defined over \(\Q(m)\) since \(a^2=-27m^2\). We work first on
+that pencil. The involution fixing \(m\) here is different from
+the one fixing \(a\) on the rational branch. Over the positive
+field the coordinate changes are defined, and the subsequent
+quadratic descent will use the actual signs on the fiber.
+
+The entry \(L\) on the pencil is odd by the common residual
+sign on \(J'\) and semilinearity of \(\lambda\). Its geometric
+ramification is supported on
+\[
+               0,\quad 1,\quad -1,\quad \infty,\quad 3m^2+1=0 .
+\]
+To see this, put \(G=U^3-h_m V^3\),
+\(t=((a^2-9)V-(a^2+3)U)/12\).
+After adjoining a cube root of \(D_0\) the branch equation
+has the form \(x^3+y^3+3txy+G=0\).
+The two first derivatives give either \(x=y=0\), requiring a
+multiple root of \(G\), or \(xy=t^2,\ x^3=y^3=-t^3\), requiring
+a multiple root of \(G+t^3\). The latter binary form, in the
+coordinates \(z=V-U,t\), has discriminant
+\(M_1^4(2M_1+9)/(4(M_1+18)^2)\), with
+\(M_1=-9(3m^2+1)/2\), by substitution.
+The change of variables is unimodular. Thus outside the indicated
+set the surface and cyclic threefold have good reduction, also at
+the Gauss valuations of constant primes away from \(2,3\).
+The relative Fano surface is smooth proper there. Indeed the
+normal bundle of any geometric line has rank two and degree
+zero and embeds in \(\mathcal O(1)^3\), so both splitting
+degrees are at least \(-1\) and its first cohomology vanishes.
+Smooth proper base change for the first cohomology of the
+Fano surface gives unramifiedness of the Albanese Tate module.
+The same follows for all stable lattices, the lines of the
+branch surface and the finite-layer characters.
+
+\smallskip
+\noindent\textit{The character up to a constant.}
+Unique factorization gives a radicand for \(L\) supported on
+\(2,3,m,m-1,m+1,3m^2+1\), modulo cubes.
+For inertia \(I\) away from three divide the action on \(C\) by
+the actual scalar on \(B\). The reduction is the identity and
+the first digit is
+\[
+       \begin{pmatrix}
+          0&L_I&-\theta_I\\
+          0&0&0\\
+          0&-\theta_I&d_I
+       \end{pmatrix}.
+\]
+The normalized eigenvalues are roots of unity by potential
+semistable reduction. They are one modulo \(\lambda\), so they
+are cube roots of unity. When \(d_I\ne0\), precisely two are one
+by the first-digit characteristic polynomial. The operator is
+semisimple since the true nondegenerate \(B\) line is fixed and
+its perpendicular has two distinct eigenvalues.
+After subtracting one and dividing by \(\lambda\) the two
+different eigenvalues remain distinct on reduction. The resulting
+matrix still satisfies a separable quadratic polynomial, and
+its zero eigenspace has dimension two. Thus
+\(L_I=\theta_I^2/d_I\).
+
+Specialize \(m,m-1,m+1\) separately to valuation one at large split
+primes. These specializations and the ones below can avoid any
+fixed proper closed subset of the parameter line.
+The respective exponents of the three factors in the radicand
+are \(0,\epsilon,\epsilon\). Next choose \(v_2(m)=-j\) for
+\(j=1,2\), and take the positive local field.
+Then \(v_2(D_0)=1-3j,\ v_2(v_m)=0\). Writing \(B_0\) for
+the exponent of \(3m^2+1\) and \(C_2\) for that of two, we obtain
+\(C_2-2j(\epsilon+B_0)=0\bmod3\) for both \(j\).
+Thus \(C_2=0,\ B_0=-\epsilon\), and
+\begin{equation}\label{wild:constant}
+ L=\epsilon\kappa\big((m^2-1)/(3m^2+1)\big)+C_3\kappa(3).
+\end{equation}
+We determine \(C_3\) after constructing the surface model.
+That construction uses only the two diagonal first digits
+\(\tau,\tau+d\) on \(F\), independent of \(L\).
+
+\smallskip
+\noindent\textit{Elliptic models.}
+Over a ground field of characteristic zero a deck elliptic with
+additive first kernel has a model \(y^2=x^3+A\), since its deck
+automorphism fixes the origin and has order three. Its two
+nonzero fixed points are \((0,\pm\sqrt A)\).
+Thus \(A\) is a square and translation in \(y\) gives
+\(Y_0(Y_0+T)=X_0^3\). On the auxiliary pencil one uses the target
+with additive kernel, taking the quadratic sign twist of an
+elliptic with odd kernel when necessary. The positive digits
+are unchanged by this operation. The unit-parameter model has
+all its three-torsion over the positive field. Indeed the
+three-division polynomial in \(x\) is \(3x(x^3+1)\) for
+\(A=1/4\), and the corresponding \(y\) values lie there.
+Changing \(T\) scales \(x,y\) by \(T^{2/3},T\), hence its positive
+first digit is \(\epsilon\kappa(T)\) for a single orientation
+\(\epsilon=\pm1\) shared by the three majority axes.
+The relative parameter of the second to the first is
+\(1/D_0\) from the digit \(-d\), and that of the repeated
+axis is one. Equality of cube classes descends through degree
+two by corestriction. These statements identify the actual
+target models as well as their characters. The function \(Y_0\)
+has divisor \(3(0,0)-3(O)\), giving the stated isogeny reading.
+In detail its three-Kummer test pairs with a generator killed
+by \(\lambda\), so factors through the indicated first isogeny.
+The resulting nonzero test on the cyclic kernel is unique up to
+a unit sign.
+
+\smallskip
+\noindent\textit{Why the generic surface factor is a Jacobian.}
+The branch surfaces vary geometrically. Indeed retain the
+automorphism \(\alpha\) multiplying the \(x,y\) coordinates
+by \(\zeta,\zeta^{-1}\). Its double eigenspace gives the line
+with coordinates \(U,V\), carrying the three roots of \(G\).
+The coefficient of \(xy\) gives a distinguished point there,
+the zero of \(t\). This configuration is intrinsic to the marked
+equation since the two simple eigenspaces are the \(x,y\) axes.
+Normalize the roots of \(G\) to the three cube roots of unity.
+The cube of the distinguished coordinate is
+\[
+           \frac{(a^2-9)^3}{(a^2+3)^3h_0}
+             =\frac{(a^2-9)^2(a^2+27)}{(a^2+3)^3},
+\]
+a nonconstant function. The finite permutations of the roots
+do not remove the variation. A smooth cubic surface has finite
+automorphism group, as seen from its action on the 27 lines
+or from a marked contraction to six points. Hence the unmarked
+family also varies.
+
+If \(F\) were generically a polarized product, the order-three
+automorphism would preserve both factors by uniqueness of the
+decomposition. Both would be equianharmonic since there are
+no invariant tangent vectors. The two polarized lattice changes
+have bounded degree and the other factors are equianharmonic.
+There would be only finitely many geometric polarized fivefolds,
+by the finite choices of kernels of the bounded polarized
+isogenies. Torelli for smooth cubic threefolds would give only
+finitely many threefolds, and hence only finitely many branch
+surfaces since the deck action belongs to the finite polarized
+automorphism group. This contradicts the configuration just
+computed. Thus generically \(F\) is the Jacobian of a smooth
+genus-two curve. Torelli in genus two identifies all polarized
+isomorphisms with unique curve isomorphisms, including inversion
+via the hyperelliptic involution, so the curve descends over
+\(\Q(m)\).
+
+\smallskip
+\noindent\textit{Branch points and characters.}
+The deck action has no invariant differentials. The quotient
+has genus zero and there are four ramification points by
+Riemann--Hurwitz. The exponents at the branch points are
+\(1,1,-1,-1\) modulo three up to simultaneous reversal, since
+all four are nonzero and sum to zero. The two signed pairs
+are Galois stable. In fact the deck automorphism and its local
+eigenvalue are both conjugated by the cyclotomic sign.
+The differences in each pair give two independent elements of
+\(F[\lambda]\). For a relation, an invariant principal divisor
+would come from a deck eigenfunction, whose four orders modulo
+three are a multiple of the exponent vector. A vector
+\((u,-u,v,-v)\) has this property only when zero.
+
+On the auxiliary pencil the residual \(t,e\) signs are additive
+and odd respectively. Thus one pair is pointwise rational, and
+the other is interchanged by the involution of \(\Q(\zeta)(m)\).
+The rational pair splits the quotient, so put it at zero and
+infinity. With a deck eigenfunction chosen by linear descent
+the equation has the form
+\[
+          x^3=C_0(z-r)(z-\bar r)/z,\qquad C_0\in\Q(m)^\times .
+\]
+The branch differences over \(0,\infty\) and \(r,\bar r\)
+give the \(t,e\) axes up to signs, by the two distinct signs.
+For \(T_0=P_0-P_\infty,\ E_0=P_r-P_{\bar r}\) use
+\(f_t=z,\ f_e=(z-r)/(z-\bar r)\), whose divisors are three
+times these differences. Evaluating with local parameters
+\(x,1/x\) at the branch points gives
+\[
+ f_t[T_0]=C_0^2r\bar r,\quad
+ f_e[E_0]=\frac{r\bar r}{C_0^2(r-\bar r)^4},\quad
+ f_t[E_0]=r/\bar r\qquad\bmod\text{ cubes}.
+\]
+These functions compute the three-Kummer cup with the respective
+branch differences. Equivalently they read the two coordinates of
+the first isogeny Kummer, with the residual Gram coefficients and
+a common unit. To see the equivalence, lift a first-kernel argument
+through \(\lambda\) in the Weil pairing on three-torsion. The
+ambiguity is in the isotropic first kernel, and composing the
+Kummer division with \(\lambda\) gives the first division up to
+the common sign of \(\lambda^2=-3\).
+
+The off-diagonal first digit is zero, so \(r/\bar r\) is a cube
+in \(\Q(\zeta)(m)\). Its cube root has norm one, and Hilbert 90
+followed by a rational scaling gives \(r=u^3\),
+\(\bar r=\bar u^3\). With this change understood, the diagonal
+readings above weighted by the residual norms \(-1,1\) give,
+up to one common sign,
+\[
+                      \kappa(C_0),\qquad
+                      \kappa(C_0)-\kappa(r-\bar r).
+\]
+Their difference is the nonconstant character \(d\) up to sign.
+
+\smallskip
+\noindent\textit{Determining the quotient coordinate.}
+Put \(f_1=u/\bar u\). Any zero or pole of \(f_1\) must lie in
+the geometric bad set above. Indeed the surface factor has good
+reduction geometrically elsewhere by the polarized isogenies.
+A zero or pole would force opposite branch exponents to collide.
+For completeness scale to branch positions \(0,b,1,\infty\)
+with \(b\to0\) and remove the scalar after extension.
+At the node of the two components with coordinates \(z,z/b\)
+the radicand \((1-b/z)(z-1)\) is a unit. The cover is étale
+there in characteristic zero. On either component there are
+two simple branch points, so its cover is connected and rational.
+The two rational components meet at three nodes, giving toric
+rank two for the Jacobian by the dual graph. Resolving node
+thicknesses merely subdivides edges. This contradicts good
+reduction even after extension.
+
+Since \(f_1\bar f_1=1\), none of \(0,\pm1,\infty\) can support
+a zero or pole. Thus \(f_1\) is a constant times a nonzero power
+of \((1+\ell m)/(1-\ell m)\). For absolute exponent \(N_1\)
+the \(3N_1\) points where \(f_1^3=1\) are distinct, and
+\(r-\bar r=\bar u^3(f_1^3-1)\) has valuation one modulo three
+at all of them. By the diagonal difference these points lie in
+\(0,\pm1\), the ramified support of \(D_0\). Hence \(N_1=1\)
+and the constant is a cube root of unity by setting \(m=0\).
+Interchange the two points if needed and rescale \(z\) rationally
+to obtain
+\[
+ r=(1+\ell m)^3,\qquad \bar r=(1-\ell m)^3,\qquad
+                r-\bar r=6\ell m(1-m^2)=\ell^3D_0.
+\]
+The difference \(d=\epsilon\kappa(D_0)\) fixes the common
+proportionality sign in the diagonal readings to \(-\epsilon\).
+The first of them now gives \(C_0\sim1/T\).
+The equality of rational cube classes descends through degree
+two. This proves the generic equation and the two readings.
+
+\smallskip
+\noindent\textit{A compact-type calculation at seven.}
+We now fix the orientation by writing the common deck generator
+\(\sigma\) on the elliptic model as \(X_0\mapsto\zeta^{-1}X_0\),
+with \(\lambda=\sigma-\sigma^2\). The scalar \(\ell\) specifying
+the two branch points can use either orientation, since interchanging
+those points is harmless. Transporting the twist of parameter \(T\)
+to the unit elliptic multiplies the positive action by
+\(\sigma^{\kappa(T)}\), since the \(X_0\) coordinate is scaled
+by \(T^{2/3}\). Thus \(\epsilon=1/2=-1\) in \(\F_3\).
+The same deck generator acts on \(x\) by \(\zeta^{-1}\) in
+\(T x^3=(z-r)(z-\bar r)/z\).
+Indeed the two branch pairs have already been distinguished by
+their signs on the pencil. Changing the common twist by a class
+\(b_0\) multiplies the elliptic parameter by \(b_0\), and hence
+\(C_0\) by \(b_0^{-1}\) by the same first-digit computation.
+Here the normalization of the quotient introduces no ambi\-guity
+in the scalar class. An automorphism preserving the two pairs
+is either the identity or \(z\mapsto r\bar r/z\) for the
+generic positions, and the latter fixes
+\((z-r)(z-\bar r)/z\) identically.
+The action on \(x\) must therefore be \(\zeta^{-1}\), since
+the two possibilities would multiply the branch radicand by
+opposite powers of \(b_0\). This comparison can be made with
+an indeterminate \(b_0\) over the positive function field.
+It uses only the relative first digits.
+
+Take a rational specialization with \(v_7(m)=1\) in the smooth
+open of these computations and choose \(T=1\), possible by the
+common deck twist. Work at the place \(\zeta\equiv2\bmod7\).
+Here \(v_7(D_0)=1\), \(v_m\equiv-1\bmod7\) so \(\theta=0\),
+and \(r,\bar r\equiv1\bmod7\) with \(v_7(r-\bar r)=1\).
+We compute the inertia-invariant part of \(F\).
+Put \(\varpi^3=r-\bar r\). Over this tame cubic extension,
+the curve with \(x^3=(z-r)(z-\bar r)/z\) has a compact-type
+special fiber consisting of the two elliptics
+\[
+            x^3=(z-1)^2/z,\qquad X_1^3=w(w-1).
+\]
+The second chart is \(w=(z-\bar r)/\varpi^3,\ X_1=x/\varpi^2\).
+For the node use \(v_1=z-\bar r,\ u_1=1/w\), so
+\(v_1u_1=\varpi^3\) and
+\(x^3=v_1^2(1-u_1)/(\bar r+v_1)\). Take a cube root \(h_1\)
+of this last unit factor in the completed local ring.
+Normalization gives coordinates \(A=x^2/(h_1^2 v_1)\),
+\(B_1=\varpi/A\), with \(A^3=v_1,\ B_1^3=u_1,\ AB_1=\varpi\).
+This is regular and gives a single transverse node. Elsewhere
+the branch sections are separated and tame, so normalization
+is smooth there. The Jacobian of this compact-type model has
+good reduction with these two factors. Inertia acts trivially
+on the outer one and by a nontrivial deck power on the inner
+one by the scaling of \(X_1\). Its invariant part is therefore
+precisely the outer elliptic, with the Frobenius action of the
+displayed curve over \(\F_7\).
+
+The outer elliptic has the unit model under
+\(Y_0=-z,\ X_0=(z-1)/x\), but with the deck action reversed.
+Write \(\pi_E\) for arithmetic Frobenius on the unit elliptic
+in the original orientation. There are nine points over
+\(\F_7\), by counting on \(y^2=X_0^3+2\). Hence
+\((2\pi_E+1)^2=-27=(3\lambda)^2\).
+The two endomorphisms commute, so their difference or sum
+vanishes. The derivative of \(\lambda\) is
+\(4-2=2\bmod7\), while Frobenius has zero derivative.
+This gives \(\pi_E=(-1-3\lambda)/2\). The outer Frobenius
+scalar relative to the surface deck operator is
+\(\overline{\pi_E}\).
+
+For the lattice comparison write \(g b^*=uB+v b^*+w e\).
+Section~\ref{wild:lattice} gives the exact coefficient
+\(v=R_B+\lambda^2u\), where \(R_B\) is the scalar on the true
+axis. We have \(u\equiv\lambda L_g\bmod\lambda^2\) and
+\(w\equiv0\bmod\lambda^2\) since \(\theta=0\). Thus
+\[
+         gt=(R_B+\lambda^3L_g+O(\lambda^4))t+O(\lambda^3)e .
+\]
+For inertia \(I\) with \(d_I\ne0\) the invariant line has
+a generator \(t+\alpha e\) with \(\alpha\in\lambda^2\mathcal O\).
+Indeed \((I-1)e\) has \(e\) coefficient of exact order one
+in \(\lambda\), and \((I-1)t\) has order at least three.
+The \(t\) coefficient of \(g e\) is always in \(\lambda^2\mathcal O\)
+by the diagonal first digit. The invariant-line scalar on
+Frobenius therefore agrees with its \(t,t\) entry modulo
+\(\lambda^4\). Since \(R_B=\pi_E\) there, this proves
+\[
+       L_{\rm Frob}
+          =(\overline{\pi_E}-\pi_E)/\lambda^3\bmod\lambda
+          =-1 .
+\]
+At this specialization the first radicand in
+\eqref{wild:constant} is \(-1\) modulo seven, and
+\(\kappa(3)({\rm Frob})=1\) since \(3^2\equiv2\equiv\zeta\bmod7\).
+Hence \(C_3=-1=\epsilon\), proving
+\(L=-\epsilon\kappa(h_m)\). Every use of \(\lambda\) here has
+the same orientation on the two factors. Reversing the deck
+generator reverses the two matrix digits together.
+
+\smallskip
+\noindent\textit{Specialization and the rational branch.}
+The comparisons apply on every smooth fiber in the assertion.
+Here is the extension argument to avoid losing points by a choice
+of generic coordinates. At a geometric parameter with
+\(D_0,h_m\) finite and nonzero, the cyclic threefold with fixed
+nonzero constant scalar has good reduction. Work in the local
+ring on the parameter line there. The two polarized neighbors
+extend by their finite étale kernels in three-torsion. The
+polarized splitting projectors extend by the extension property
+of abelian schemes over a discrete valuation ring of good
+reduction. Idempotence and orthogonality persist by separatedness.
+The resulting factors are abelian schemes since their product
+is the given abelian scheme under the complementary projectors.
+The elliptic target parameter is a unit up to cube scaling,
+since its positive first digit is unramified. The same argument
+applies to the common scalar if a different unit twist is used.
+For the displayed genus-two model the four branch positions
+stay distinct and the scalar can likewise be taken a unit.
+The cyclic cover then gives a smooth model by normalization
+in the local coordinates at its four disjoint tame branch
+sections. Thus the generic polarized isomorphism of Jacobians
+extends, as does its inverse. The branch difference and first
+digit identities specialize on the finite étale layers.
+For \(v_3(a)=2\) none of \(0,\pm1,\infty,\pm1/\ell\)
+can be the corresponding parameter \(m=a/(3\ell)\).
+
+Now specialize over \(\Q(\zeta)\) and use the actual rational
+descent. If the projective Hesse coordinates scale the defining
+cubic equation, this changes only the common scalar on the
+positive field. The first elliptic target has additive first kernel
+over the actual base, so the preceding elliptic construction gives
+its parameter \(T\) over that base. The ratio and repeated-axis
+comparisons over the positive field descend by restriction and
+corestriction because all their cube classes are rational.
+The same applies to \(L\), an odd character also on the rational
+branch since \(B,b^*\) have the same sign. Indeed
+\(\lambda\Lambda_J\bmod\lambda\Lambda_{J'}\) singles out the line
+of \(Q\), normalized on the two ordered elliptics. Its orthogonal
+factor component therefore determines \(e\) up to the common sign.
+Inside \(C\) the intrinsic line of \(b\) has a unique isotropic
+partner \(b^*\) orthogonal to \(e\) with \(\beta(b,b^*)=1\)
+once \(b\) has been fixed. Reversing the common orientation of
+\(b,b^*\) leaves the matrix entry \(L\) unchanged.
+
+The four branch positions are now \(0,\infty,(1+a/3)^3,(1-a/3)^3\),
+all rational. The model with scalar \(1/T\) and the actual surface
+factor have a deck-compatible polarized isomorphism over the
+positive field. The transported quadratic descent differs from
+the usual descent of that model by a curve automorphism commuting
+with the deck generator, since both descents conjugate it to its
+inverse. On the quotient it preserves the signed pairs. Its
+action on the two branch differences is trivial, since both
+first kernels are additive on the actual rational branch.
+Exchanging either pair would negate its nonzero difference.
+It therefore fixes the four quotient points individually, hence
+acts trivially on the quotient. The remaining ambiguity is a
+deck power, and \(H^1(C_2,\mu_3)=0\) by coprimality. Changing
+the isomorphism by a deck power removes it without changing
+the first readings. This proves the actual descent of
+\eqref{wild:genus}.
+
+Finally a cubic change of scalar on the threefold acts by a
+common deck cocycle. Its action on the first two layers of
+the first elliptic is faithful, so the parameter class \(T\)
+is multiplied by the corresponding scalar class or its inverse,
+with the same fixed orientation for all twists. Both maps of
+cube classes are bijective. Consequently every desired \(T\)
+over any of the working fields is realized by a single twist,
+and the preceding comparisons determine all the other factors
+on that same twist. This completes the deduction.
+\end{proof}

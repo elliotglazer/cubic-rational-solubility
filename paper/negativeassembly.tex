@@ -1,0 +1,326 @@
+\section{Realizing the local conditions for the odd rotations}
+\label{sec:negativeassembly}
+
+\begin{proposition}\label{negative:assembly}
+Assume that the original rational surface admits a Brauer--Manin
+family. In the case of Proposition~\ref{negative:interface},
+apart from finitely many geometric classes, there is a field $k$
+of degree prime to three and a choice of old twists satisfying
+Hypothesis~\ref{negative:profile}. Thus this case gives a point by
+Theorem~\ref{negative:rank}, under its finiteness assumption.
+\end{proposition}
+
+\begin{proof}
+Retain $d_0=2m(m^2-1)$ and $h_0=(3m^2+1)/(3(m^2-1))$ in the
+local notation of Section~\ref{sec:negativeold}, and $h=r-\bar r$.
+The letter $a$ denotes the element of $\F_3$ in the common mark,
+not the former pencil parameter $3\lambda m$. Set
+$n=v_3(m(m^2-1))$, always normalizing $v_3(3)=1$. We first supply
+the auxiliary local choices, then specify their multiplicities.
+
+\subsection{Two parity adjustments for \texorpdfstring{$n\ge2$}{n at least 2}}
+\label{negative:parity}
+Use one extra place of each of the following two kinds. In each the line data are
+zero, so the simultaneous coordinate \(s=a\tau\) is allowed. The two exclusions
+required in Hypothesis~\ref{negative:profile} will come from other places. We need
+only control parities here.
+
+\paragraph{A split torus.}
+
+Write \(m=P/Q\) in lowest terms. A prime \(q\ne2,3\) divides \(3P^2+Q^2\) except for
+finitely many pairs \(P,Q\). In fact the two-adic valuation is zero or two and the
+three-adic at most one by coprimality. Such \(q\) splits in the cyclotomic field, does
+not divide \(P Q\), and makes exactly one of \(r=(1+\lambda m)^3,\bar r=(1-\lambda
+m)^3\) of positive valuation. Use \eqref{negativeold:model}. Enlarge the local field
+to split the line data and take \(\tau=0\). We may enlarge further to give split
+totally toric reduction on \(F\).
+
+To verify the reduction use the two-component rational model. With \(r\) the vanishing
+entry and \(\bar r\) a unit the marked rational line has components with coordinates
+\(z,z/r\). At the node the Kummer function is \(C_0(1-r/z)(z-\bar r)\), a unit with
+cube root after unramified enlargement and removal of any scalar valuation. Thus the
+node has three inverse images, by the tame cover construction in
+Lemma~\ref{negativeold:surface}. Each rational component has two simple branch points
+on its normalization, and the cyclic cover of it is connected rational. This gives the
+split semistable model, resolving any thicknesses if desired. Its graph has rank two.
+By the split toric uniformization of this Jacobian its Tate module is an extension of
+the rank-two period lattice (trivial Galois action) by the torus Tate module with
+Frobenius the residue-field cardinality. These two lattices have rank one over the
+local Eisenstein integers since the order-three deck transformation permutes the three
+nodes cyclically.
+
+The unramified part of the residual Kummer space is exactly the toric line. To see the
+inclusion into this line, an unramified Kummer cocycle is the coboundary of an
+inertia-fixed torsion element. Indeed one may represent the local point modulo the
+isogeny by primary torsion, since the residue characteristic is different from three.
+The coboundary has zero image in the period-lattice divisible quotient since Galois
+acts trivially there. Conversely Frobenius minus one is surjective on the divisible
+toric subgroup, since Frobenius acts by the residue-field cardinality, different from
+one. The toric line is isotropic by the polarization, so in the orthogonal basis
+\(e,t\) its two coordinates are nonzero. Neither pure coordinate can carry a nonzero
+Kummer since orthogonality against the toric unramified line forces its tame residue
+to be zero, and no pure unramified direction is available. Here the paired ordinary
+local Kummers agree since the field contains \(\mu_3\). Thus the local dimensions in
+order \(1,t,2,e\) are
+\[
+                              (1,0,1,0).
+\]
+
+\paragraph{A wild field with trivial line data.}
+
+Take a finite extension \(D/\mathbf Q_3\) of odd degree which kills all the classes
+\(d,\theta,L\), for example the field adjoining cube roots of rational
+representatives. Let the absolute ramification index and residue degree be
+\(e_0,f_0\), both odd. Choose \(T=\tau_{\rm mod}\) a uniformizer. We spell out the
+inner comparison of Lemma~\ref{negativeold:surface} to track the sign. For
+\(x^3=C_0 h^2 v/(1-v)^2\)
+up to cubes, put \(Y=v/(1-v)\). The class \(Y(Y+1)\) is \((C_0 h^2)^{-1}\), so the
+scalar parameter is \emph{\((C_0 h^2)^{-1}\)}. The new variable \(y=Y/(C_0h^2)\) gives
+the cube product, and its evaluation gives the same line as \(v\). On the outer
+comparison the parameter is \(C_0\). Since \(C_0=1/T\) up to cubes and \(h\) is now a
+cube in the positive field, the four scalar spaces are in order
+\[
+                      K(T),\quad K(1/T),\quad K(T),\quad K(T).
+\]
+This application uses the exact outer and inner comparison valid when \(v_3(h)>3\),
+with \(v_3(3)=1\).
+
+For a scalar parameter of valuation \(j=1,2\), its odd Kummer has dimension one plus
+\(f_0\) times the number of integers in \(0<a<3e_0/2\) congruent to \(j\) modulo
+three. Indeed a point \(y(y+T)=X^3\) with \(v(y)<v(T)\) has \(v(y)\) a multiple of
+three. Its class, up to the constant scalar choices, is given by \(1+T/y\), with
+positive depth congruent to \(j\). For \(v(y)>v(T)\) one gets \(v(y/T)\equiv j\bmod3\)
+and uses \(1+y/T\) after removing the parameter class. Equal valuations force \(y+T\)
+of strictly higher valuation, reducing to the latter case by interchanging the
+factors. Each allowed unit grade is attained in full by taking \(X\) with suitable
+valuation and unit in the near-zero solution \(y\sim X^3/T\), by Hensel's lemma. More
+explicitly for depth $a$ choose $v_D(X)=(a+2j)/3$. The unit correction $1+y/T$ has
+arbitrary nonzero leading coefficient since cubing is bijective on the residue field.
+The possible leading grades give the dimension bound since every single Kummer class
+comes from a point and grades beyond \(3e_0/2\) vanish. The parameter itself is
+provided by torsion. The two counts are \((e_0+1)/2,(e_0-1)/2\). Thus \(K_t\) alone
+has opposite parity. Together the adjustments make \(K_e\) alone have opposite parity,
+exactly as required.
+
+\subsection{A cubic auxiliary completion when \texorpdfstring{$n=1$}{n equals 1}}
+\label{negative:cubicaux}
+
+Write \(D=\mathbf Q_3(\sqrt[3]{4d_0})\), a totally ramified cubic field generated by a
+uniformizer \(\pi\) satisfying \(\pi^3=3c\), \(c\) a unit. Take \(T=4\), so
+\(\tau=-d\) over \(D\). Every rational unit class maps into the line \(U\) of depth
+four in the \(\pi\)-unit filtration modulo cubes. Indeed each representative \(1+3a\)
+lies at depth three and is moved to depth four on dividing by a cube of \(1+\pi w\)
+with matching leading coefficient. The class of 4 stays nonzero since it was
+independent of \(4d_0\). Similarly all rational classes now lie in \(U\). In
+particular \(\theta=c_1d,\ L=\ell d\) there.
+
+For \(T_1=1+3w\) rational integral the Kummer space on \(y(y+T_1)=X^3\) over \(D\) is
+precisely \(U\) for \(w=\pm1\bmod3\), and has dimension two for \(w=0\bmod3\). In fact
+the points approaching 0 or \(-T_1\), or infinity, give only classes in \(U\) by their
+valuations as in Section~\ref{negative:parity}. Taking \(X=\pi\) and the solution near
+zero gives a nonzero class there for \(w=0\) (the unit correction \(1+y/T_1\) has the
+same nonzero depth-four reduction as \(4\)). For \(w=\pm1\) torsion supplies that
+line. In the remaining residue class \(y\equiv1\) modulo \(\pi\), put \(Z=2y+T_1\),
+\(X=-1+\pi A\). Then
+\[
+ Z^2=3(2w-1)+4\pi^3 A^3+12\pi A-12\pi^2 A^2+9w^2.
+\]
+The depth-three term must cancel, giving \(A^3=(1+w)/c\bmod\pi\). At depth four the
+coefficient is \(A/c\), since the cube of a unit differs from the cube of its residue
+representative at depth at least three. For \(w=1\) this is nonsquare, and for
+\(w=-1\) it vanishes, forcing \(Z\) of depth at least three. For \(w=0\) it is a
+nonzero square, so a \(Z\) of depth two is obtained and gives a second line in the
+image. No third line can occur since all classes then have depth at least two and the
+third grade vanishes. In particular the spaces \(K_1,K_2\) both equal \(U\).
+
+For the genus-two factor use \(C_0=1/T\), \(v=(z-r)/(z-\bar r)\) and \(v_3(r-\bar
+r)=5/2\). We claim \(K_t=U\). It contains \(\tau\) by torsion. Any class in it is
+given by evaluations of \(z\) on divisors of points of degree at most two over \(D\),
+since the target here is the original curve's Jacobian and one may subtract twice the
+rational base. The normalized values at the branch points give the same conclusion by
+regularization. If \(v_3(z-r)<1\), the outer comparison of
+Lemma~\ref{negativeold:surface} works, so the norm belongs to \(K(1/T)=U\). If
+\(v_3(z-r)\ge1\), the divisorial norm of \(z/r\) over a field containing the branch
+data is rational and of depth at least three, giving exactly the same bound.
+Restriction-corestriction through the quadratic positive field costs only a factor
+two.
+
+The dimension of \(K_e\) is even, in fact two. Work over \(D(\zeta)\) and project to
+the odd sign at the end. If \(v_3(z-r)>3/2\), the inner comparison applies and the
+norm after projection is in \(K((C_0h^2)^{-1})=K(1)\). Otherwise the evaluation of
+\(v\) has depth at least one in \(v_3\), so its norm has depth at least three over
+\(D\) and contributes at most \(U\). Both generators of \(K(1)\) occur with trivial
+other component by the inner comparison in reverse. In detail if \(Y(Y+1)=X^3\), take
+\(v=Y/(Y+1)\), so \(v_3(1-v)\le0\) for the two integral points used above. Then
+\(z-\bar r=h/(1-v)\) has depth at least \(5/2\), making \(z\) a cube and supplying the
+required point over \(D(\zeta)\). In this form the class of \(v\) is obtained up to
+sign and is fixed as a radicand, so it descends to the odd \(e\)-coordinate. Thus the
+four local dimensions are \((1,1,1,2)\), the desired parity adjustment by itself.
+
+We verify the simultaneous lift. Over \(D\) use the torsion first-lift representative
+for \(\tau=-d\), \(\theta=c_1d,\ L=\ell d\) used in
+Proposition~\ref{negativeold:local}, namely $-b^*-\ell b-c_1 e_2$ after removing $db$.
+The lower-coordinate obstruction \(Z=Q\cdot n_X-\eta_z\) is an additive character. By
+Lemma~\ref{negativeold:criterion} it suffices to check its pairing with \(d\) since
+\(K_Q\subset K_1=U\). Over the cyclotomic positive field \(K=\mathbf Q_3(\zeta)\), the
+action on the three layers of \(J'\) factors through a group \(G\) of exponent three
+since every element has the form \(1+\lambda A\) and its cube is trivial modulo
+\(\lambda^3\). This group has class at most two. It includes the field \(D K\) in the
+corresponding fixed field, since the first matrix determines \(\tau,d\) separately.
+The restriction of \(Z\) to \(D K\) factors through the index-three subgroup \(H\) of
+\(G\). This uses only that the lower lift of the torsion is calculated from the second
+digit, with the middle and bottom coordinates from the first. Transfer from \(G\) to
+\(H^{\rm ab}\) is zero. Indeed elements outside \(H\) give their cube. For \(g\in H\)
+the three conjugates by \(1,s,s^2\) give \(g^3[s,g]^3\) with the commutator central.
+Thus \(\operatorname{cor}_{DK/K}Z=0\), and pairing with the rational class \(d\) gives
+zero as claimed. The degree-two restriction detects the invariant over \(D\).
+
+\subsection{The reciprocal chart \texorpdfstring{$v_3(m)<0$}{v3(m) negative}}
+\label{negative:reciprocal}
+
+Here there is a particularly simple auxiliary choice over \(\mathbf Q_3\) itself with
+local dimensions \((1,1,1,0)\). Normalize \(r,\bar r\) by the rational cube
+\(m^{-3}\), so \(r=(m^{-1}+\lambda)^3\), and write \(A=r+\bar r,\ B=r\bar r,\ h=r-\bar
+r\). Thus \(v_3(A)\ge3,\ v_3(B)=3\), \(B=(m^{-2}+3)^3\),
+\(h=\lambda^3\cdot2(1-m^{-2})\). The scalar class \(d_0=2(1-m^{-2})\) is a noncube
+unit. Take \(T=1/d_0,\ \tau=-d\), so both scalar elliptic spaces are the unit line.
+The odd \(t\) and \(e\) projections are contained in the unit line by rescaling \(z\)
+by a cube of valuation \(3/2\) over the positive field. Indeed after this scaling the
+two roots are units. If the scaled coordinate is a nonunit, the equation forces its
+valuation to be a multiple of three, and the second evaluation is a unit. Near either
+root the equation forces the valuation of the corresponding difference to be a
+multiple of three since the roots are distinct on reduction. Taking norms gives the
+claim in the base field. Torsion attains this line in the \(t\) coordinate.
+
+The odd \(e\)-projection is zero. For detail, the corresponding target is the
+quadratic twist of the displayed genus-two curve by the hyperelliptic involution
+\(z\mapsto B/z\), fixing \(x\). Thus \(V=(z-r)/(r(z-\bar r))\) is rational on the
+twist, and the equation there is
+\[
+             x^3=C_0 h^2 \frac{V}{1-AV+BV^2}
+\]
+with \(C_0 h^2\) a cube. Changing coordinates by cubes has no effect. Use divisors of
+points of degree at most two, subtracting the rational canonical divisor supported on
+the pair \(z=0,\infty\), whose \(V\)-evaluations are cubes. If \(v_3(V)>-3/2\), the
+denominator is a unit. Valuations in fields of degree at most two then force
+\(v_3(V)\ge0\), whence the denominator is a cube and \(V\) too. If \(v_3(V)<-3/2\),
+replace it with \(1/(BV)\).
+
+It remains to consider \(V=\pi^{-3}Z\) with \(Z\) a unit in a ramified quadratic
+field, \(\pi^2=\pm3\). If \(\pi^2=3\), the reciprocal radicand modulo \(\pi^3\), after
+removing a cube, is
+\(Z^{-1}+Z\), since \(B/\pi^6\equiv1\bmod\pi^4\).
+Writing \(Z=\epsilon(1+\pi b)\), \(\epsilon=\pm1\), this is
+\(\epsilon(2+3 b^2)\bmod\pi^3\).
+For a cube it must be \(-\epsilon\) modulo \(\pi^3\), which would require \(b^2=-1\)
+over the residue field. If \(\pi^2=-3\), the denominator reduces to \(1-Z^2\), hence
+has positive valuation. Its valuation must be at least \(3/2\) by the cubic equation.
+This forces \(Z=\pm1\bmod\pi^3\), and its norm is a cube over \(\mathbf Q_3\). Indeed
+an element of $1+\pi^3\mathcal O$ has norm in $1+9\mathbf Z_3$ by the trace, and the
+omitted power of $\pi$ is a cube. These calculations concern divisors supported away
+from the branch locus. Regularized branch evaluations agree, or one can use the
+density of such divisors in each local Picard class modulo the open Kummer kernel.
+This proves the vanishing.
+
+Here \(\theta=c d,\ L=\ell d\) since all three characters are units. The simultaneous
+\(s=0\) desired for \(\tau=-d\) is available from the torsion lift $-b^*-\ell b-c e_2$
+of Proposition~\ref{negativeold:local}, again after removing $db$. The lower tests
+\(K_Q\) of Lemma~\ref{negativeold:criterion} vanish since any scalar \(rQ\) Kummer
+projects from the \(C\)-part to \(r e\) in the local \(e\) coordinate, which is zero.
+Thus this choice works for any \(a\), and the comparison for proportional characters
+in Proposition~\ref{negativeold:local} applies.
+
+\subsection{The global choice of completions}
+
+There is always a rational place away from three where $d$ ramifies.
+In fact $d_0\sim v(v+1)$ with $v=(m+1)/(m-1)$. At every prime
+where the valuation of $v$ is nonzero modulo three the valuation
+of $v(v+1)$ is also nonzero modulo three. If $d$ were unramified
+away from three, the rational radicands $d_0,v$ would both be
+supported modulo cubes on three alone. This contradicts the
+independence of $d,\theta$.
+
+Choose the old data of Proposition~\ref{negativeold:local}.
+Use $\tau=-d$ at the tame ramification sites, in particular
+excluding $d$ from $K_e$. At a selected such site with $\theta=c d$
+we can additionally take separate copies with $\tau=d$ if
+$a=-c$, excluding $d$ from $K_2$. We repeat all the initial choices
+away from three an even number of times, using the two geometric
+directions in pairs whenever they are required.
+
+\begin{enumerate}
+\item At \(n=1\) use the ordinary \(\mathbf Q_3\) choice \(\tau=-d\) with \(a\) free,
+and one extra completion of Section~\ref{negative:cubicaux}. The ordinary first space
+is the line of \(d\) while \(\theta\) is independent. The \(\rho\)-test in
+Section~\ref{negative:comparison} is therefore absent. At the extra completion
+\(K_1=K_2\).
+\item For \(n\ge2,\ n\equiv2\bmod3\), use \(\tau=-d\) with \(a\) free. For
+\(n\ge2,\ n\equiv1\bmod3\), use \(\tau=d,\ a=-\theta/d\) at three, excluding \(d\)
+from \(K_2\) there. For \(n\ge2,\ n\equiv0\bmod3\) with \(d=0\), take the locally
+trivial data with \(a\) free.
+\item For \(n\ge2,\ n\equiv0\bmod3\) with \(d\ne0\), use the unramified quadratic
+field and the twist in Proposition~\ref{negativeold:local}. With the reciprocal inner
+sign as in Lemma~\ref{negativeold:surface}, one of \(K_2,K_e\) is a line and the other
+the full unit plane. The first two \(K_1,K_t\) are the full unit plane. If \(K_2\) is
+a line it is \(\langle\tau-d\rangle\). Take \(a=-\theta/d\), giving
+\(a(\tau+d)-\theta=a(\tau-d)\). This excludes \(d\) from \(K_2\). If \(K_e\) is a line
+it is \(\langle\tau+d\rangle\) and \(a\) is free. In both cases the difference between
+the geometric \(s_v\) and the prescribed \(s\) is in \(K_e\cap K_2\) by the tritangent
+calculation there. Its multiple of \(Q\) is Kummer on \(J'\), and the alternating
+correction pairing vanishes since the intersection is only a line.
+\item For all \(n\ge2\) add the two adjustments of Section~\ref{negative:parity}.
+\item For \(v_3(m)<0\) use Section~\ref{negative:reciprocal}, with \(a\) free. This
+ordinary choice gives the desired relative parity by itself in odd multiplicity.
+
+\end{enumerate}
+Where $a$ is free at three, choose it to allow the second tame
+copy, using a fixed ramified prime. When $a$ is constrained at
+three, that place itself excludes $d$ from $K_2$.
+The scalar-containment condition in Section~\ref{negative:comparison}
+now follows from $K_2\subset K_1$ at the auxiliary choices and the
+other local comparisons of Proposition~\ref{negativeold:local}.
+
+We explain the degree and the geometric sum. Choose one sufficiently
+large prime $N>3$ avoiding the degrees of all the prescribed finite
+Galois data. At three when $n\ge1$ the auxiliary field is of odd degree
+divisible by three. In Section~\ref{negative:parity} adjoin one
+additional cubic extension if necessary. Use an odd number of
+these auxiliary copies, filling the remaining degree with even
+multiplicity of the primary field of degree one or two. Indeed we
+can choose the odd multiplicity modulo four to leave degree divisible
+by four. For the reciprocal chart take $N$ copies of the one
+ordinary choice. At each other specified finite place first take
+the required primary copies and any indicated split toric adjustment.
+Take a filler field of odd degree divisible by three on which
+$d,\theta,L$ all vanish, by adjoining cube roots individually when
+needed and enlarging if necessary. Use a ramified scalar there. The
+residual data on the two neighbors are split on passing to the
+cyclotomic field, and scalar inertia gives all four dimensions one.
+Such a filler therefore makes no change in the relative parity.
+Use it with a suitable multiplicity modulo four and add further
+blocks of degree four in the primary choices. These blocks can be
+four copies of one rational local choice or two repetitions of
+the quadratic direction algebra. All these specifications are
+possible at once for any sufficiently large such $N$.
+
+At each place with proportional readings the comparison calculation
+of Proposition~\ref{negativeold:local} applies after every local
+extension. Indeed pass to the quadratic direction algebra, compare on
+each component, then divide the sum by two. Thus each chosen degree
+$e_0$ there contributes $e_0/2$ times the original two-direction
+invariant. Where actual geometric directions must be used, they are
+used with equal multiplicities. At a filler or other auxiliary
+completion with trivial readings the same extension argument
+applies to both directions in that completion. Consequently the
+total comparing sum is $N/2$ times the sum over the original field,
+hence is zero by Brauer--Manin orthogonality. If $n=1$ the
+$\rho$-test was absent. Infinite places add no cohomology at three.
+All comparisons are for the prescribed simultaneous lifts, and
+we include from the outset all the exceptional primes for the
+finite cochain data.
+
+Finally these local algebra specifications are realized by a number
+field $k$ of degree $N$, by polynomial approximation with an auxiliary
+irreducibility prime. Its degree ensures the required disjointness.
+This gives all the assertions of Hypothesis~\ref{negative:profile}.
+\end{proof}

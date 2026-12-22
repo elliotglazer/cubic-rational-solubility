@@ -1,0 +1,14 @@
+three orthogonal A2 pairs, 27 rotations, and two conjugacies verified
+cusp and nodal deformation valuation pairs 6162
+SL2 elementary generation modulo 3 order 24
+SL2 elementary generation modulo 9 order 648
+E6 Cartan determinant and connectivity of commuting graph 3 6
+D5 sign group, nontrivial character orbit sizes 16 [5, 10]
+fixed plane determinant and modulo-three kernel 3 [(0, 0, 0, 0, 0, 0), (1, 2, 0, 1, 2, 0), (2, 1, 0, 2, 1, 0)]
+E1 count 5 4
+E1 count 25 32
+C1 order readings at 3 mod 27 [27, 18]
+C1 order readings at 3 mod 81 [81, 54]
+C1 order readings at 3 mod 243 [243, 243]
+C1 order readings at 3 mod 729 [729, 729]
+C1 plane and norm signs checked

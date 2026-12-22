@@ -1,0 +1,545 @@
+
+\section{The three-adic index choices for the signed plane}
+\label{sec:scalardonors}
+
+We continue the signed setting of
+Proposition~\ref{scalarplane:one}. The original completions can
+use the sign field, but making \emph{all} completions split
+would fix the two global indices. We supply additional places
+with a different effect. An important feature is that the
+extra tests still see only the same plane coordinate.
+
+Arrange $v(s)\ge0$ and, for unit $s$, $s\equiv1\bmod3$.
+Take a field $D_0$ of odd degree with absolute ramification
+index $e=2b+1$ divisible by three and residue degree $l$.
+Put $H=D_0(\lambda)$. We may suppose that all lines split
+over $D_0$ and that over $H$ the nonzero differences of
+the finite labels are cubes. Also require any indicated
+fixed nonzero constants in the calculation, including the
+elliptic ground coefficient, to be cubes. These finitely
+many conditions can be obtained as in
+Section~\ref{sec:scalarcluster}, taking the fixed field of
+a Sylow two-subgroup after including the cube roots and
+their conjugates. Here the independence of the negative
+sign and the three-group on the lines is used. We may
+prescribe further odd ramification and unramified base
+change. We normalize integral valuations by
+$v_H(\lambda)=e$.
+
+\begin{proposition}\label{scalardonors:main}
+At a place as above there is a scalar valuation $1$ or
+$-1$ in $D_0$ with
+\[
+ \Delta=-l,\qquad h-z_0\le0,\qquad
+                    h_a\le z_{0,a}\quad\text{for every axis }a.
+\]
+
+Both defect spaces are confined to $f^\perp$ with $f$ as in
+Proposition~\ref{scalarplane:one}. More precisely,
+\[
+\begin{array}{c|c|r|r|r}
+  & & v_{D_0}(t)& d_{D_0}(E_t)& h-z_0\\\hline
+ v(s)=0 & v(v_0)>0 &-1& -1+(b+1)l&-l\\
+ v(s)=0 & v(v_0)<0 & 1& -1+bl&0\\
+ v(s)>0 & v(v_0)\ge0&-1&-1+(b+1)l&-l\\
+ v(s)>0 & v(v_0)<0& 1&-1+bl&0
+\end{array}
+\]
+In the second and fourth rows both defect spaces vanish.
+\end{proposition}
+
+\begin{proof}
+Use the ordered coordinates $e_0,f_1,f_2$ for the simultaneous
+evaluations
+\[
+ \frac{(T-x)(T-y)}{T(T-1)},\qquad
+ \frac{T-x}{T-y},\qquad \frac{T}{T-1}.
+\]
+In this proof $e_0$ denotes the middle \emph{axis}; $e$
+is the ramification index. The sign for cube classes
+on $e_0$ is invariant, and the two other coordinates are
+anti-invariant. Hence on a residue grade of integral depth
+$j$ with $0<j<3e$, $3\nmid j$, the middle entry survives
+descent to $D_0$ when $j$ is even and the two plane entries
+when $j$ is odd. In fact one can take a uniformizer of $H$
+negated by conjugation, and the residue field is unchanged.
+Valuation itself contributes only on the middle axis.
+
+Put $C=[c]$, now the elliptic coefficient as well.
+Its class has valuation $-2v_{D_0}(t)$ modulo three.
+As in Section~\ref{sec:scalarcluster} we have $C$ separately
+on all three axes by evaluation at the branch points.
+The first row follows by the proof of
+Proposition~\ref{scalarcluster:main}: that proof used only
+$v(y),v(x-1)\ge3/2$ and the cube hypotheses for the differences,
+once the splitting field was taken. In the second row the
+two close pairs are $x,y$ and $0,1$. Rescale them as in the
+last calculation in Proposition~\ref{scalarplane:one}, without
+truncating the labels. The common coefficient still has class
+$C$ and the two pair axes are now $f_1,f_2$. The same three-disk
+argument gives $\mathscr D(C)$ on those axes and
+$\mathscr D(-C)$ on $e_0$. Indeed the disks at the two
+pairs give the class of $1-u$ on the corresponding pair
+axis alone modulo coefficient classes. On the disk at infinity
+the two entries of each pair agree, so the last elliptic
+space occurs on $e_0$. This also follows by permuting the
+three orthogonal axes given by the three partitions into
+pairs in the sum-zero space. Counting the invariant
+directions of $\mathscr D(-C)$ gives $1+bl$ and the two
+anti-invariant counts are $bl$ each. This gives the
+second row.
+
+\paragraph{A pair and two single labels.}
+For the last two rows write
+\[
+       a=(1+\lambda v_0)/2,\qquad \gamma=s^3/2,\qquad
+                         x=a+\gamma,\quad y=a-\gamma .
+\]
+Assume also that $a,a-1$ if nonzero are cubes over $H$.
+Neither is zero, by the signed relation.
+Here $v_H(\gamma)\ge6e$.
+
+The isolated pair argument of
+Proposition~\ref{scalarplane:one} gives
+$f_1\mathscr D(C)$ in the pure plane over $H$.
+We construct the remaining two coordinates. At all sample
+points used below, $v_H(T-a)\le0$. Hence $T-x,T-y$
+both equal $T-a$ modulo cubes, and the required equation
+and evaluation coordinates become
+\[
+   cT(T-1)(T-a)^2\text{ a cube},\qquad
+     2[T-a]-[T]-[T-1],\quad [T]-[T-1].
+\]
+We shall suppress independent multiples of the class $C$
+when forming rows.
+
+Consider first $v(v_0)\ge0$ and $v_{D_0}(t)=-1$.
+Write $\delta=2a-1$, so $v_H(\delta)\ge e$.
+For every $j$ in the range $1\le j<3e$, $j\equiv1\bmod3$,
+take $w$ of depth $j$ in class $-C$, with arbitrary nonzero
+leading coefficient. Solve
+\[
+                       T(T-1)(T-a)^2=w
+\]
+near zero. The linear coefficient $-a^2$ is a unit.
+The middle evaluation, after removing its constant,
+is $[1-T/a]$, with nonzero leading coefficient proportional
+to that of $w$. The other coordinate, after the same convention,
+is $[1-T]+[1-T/a]$. This has depth strictly greater than
+$j$ since $a\equiv-1$ in the residue field.
+
+For $j\equiv2\bmod3$ in the same range, choose instead
+$w$ of depth $j$ in class $C$. Put $T=a+1/u$ and solve
+\[
+            u=w\,B(u),\qquad
+            B(u)=1+\delta u+a(a-1)u^2 .
+\]
+
+The small solution is unique and gives the asserted
+cube condition. Take the difference of the evaluations
+for $w$ and $-w$. The $f_2$ function is
+$(1+au)/(1+(a-1)u)$ so its quotient starts with $1+2w$.
+The middle function is $1/B(u)$, and the corresponding
+quotient is
+\[
+                    1-2\delta w+O(\delta w^2).
+\]
+For the factor of $\delta$ in the error one can solve in
+integral power series with $a(a-1)=(\delta^2-1)/4$.
+At $\delta=0$ the small solution is odd in $w$ and the
+quotient is one. This gives, when $v_H(\delta)=e$ and
+$j<2e$, a nonzero middle term at depth $j+e$ with arbitrary
+leading coefficient. Otherwise the middle term is a cube,
+since $j+v_H(\delta)>3e$. Strictness here uses
+$3\mid e$ and $j\equiv2\bmod3$.
+
+For $v(v_0)<0$ put $b'=1/a$, so $v_H(b')\ge e$, and use
+$v_{D_0}(t)=1$. To produce the $f_2$ grades, take
+$j\equiv2\bmod3$, and solve near zero
+\[
+                        T(T-1)(1-b'T)^2=w
+\]
+for $w$ of class $-C$, of depth $j$.
+The two coordinates, modulo constant terms, are
+$[1-b'T]$ and $[1-T]+[1-b'T]$. Thus $f_2$ has grade $j$,
+and the middle class has grade $j+e$ if
+$v_H(b')=e$, $j<2e$, and vanishes otherwise.
+
+To produce the middle grades take $j\equiv1\bmod3$,
+$w$ of class $C$, put $T=a/u$ and solve
+\[
+                 u=w(1-b'u)(1-u)^2 .
+\]
+The middle function is $(1-u)^2/(1-b'u)$ and the
+$f_2$ function is $1/(1-b'u)$. These give a unit
+leading coefficient on the middle grade and nothing on
+$f_2$ at that grade. The required leading coefficients
+for all choices of $w$ are available by bijectivity of
+cubing on the residue field.
+
+\paragraph{Exhaustion and the pure rows.}
+Take a residue-field basis over $\F_3$ at each of the
+indicated depths. Together with the two independent
+valuation classes these give $2+2el$ independent rows
+on the last two coordinates. Adding the first pair space
+we have $3(1+el)$ rows, exhausting the local Kummer
+image over $H$. The independence uses the indicated
+leading coordinates at grades prime to three. For the
+descent the rows can be counted by their associated
+graded spaces, by exactness for the order-two action.
+The middle unit grades $1\bmod3$ have $b$ even members,
+and the $f_2$ unit grades $2\bmod3$ have $b$ odd members.
+Thus the local $B$ dimension is $1+2bl+\dim D(C)$,
+where $D(C)$ is the anti-invariant part of
+$\mathscr D(C)$. This gives the last two index calculations.
+
+
+To determine the pure $f_2$ space, project these chosen rows
+to the middle coordinate. Its valuation class, the rows with
+grades $1\bmod3$, and those starting at $j+e$ from grades
+$j\equiv2\bmod3$ are independent there. In fact the latter
+grades remain $2\bmod3$ since $3\mid e$. All remaining
+$f_2$ rows have zero middle coordinate. Thus the pure
+$f_2$ space consists exactly of the class $C$ and the
+$f_2$ grades $j\equiv2\bmod3$ subject to
+\[
+   0<j<3e,\qquad
+   j>2e\ \text{if the coupling has depth }e .
+\]
+Here the coupling depth is $v_H(\delta)$ in the first
+calculation and $v_H(b')$ in the second.
+When $v(v_0)<0$, a pure unit row comes from
+$T(T-1)(1-b'T)^2=w$ with $1-b'T$ a cube. It therefore
+lies in $\mathscr D(C)$ itself. Thus $X=0$ and $Z=0$
+even over $H$, by the self-duality of the projected
+condition with the pure condition.
+
+When $v(v_0)\ge0$, the scalar unit grades are $1\bmod3$,
+so none of the displayed pure unit grades are lost modulo
+the scalar. To compute $h-z_0$, use that over $H$ the image
+of the pure plane modulo the scalar is the full annihilator
+of $\Pi\cap F\mathscr D(C)$ in the dual of
+$F\mathscr D(C)$. The Hilbert symbol with values viewed in
+$\F_3$ interchanges the two sign characters under duality.
+
+Consequently $h$ counts the odd surviving grades with
+multiplicity $l$, while $z_0$ counts the even ones with the
+same multiplicity. Their list starts and ends with an even
+number, whether it is the full list of $e$ grades or the
+last $e/3$ grades. This proves $h-z_0=-l$. The axis
+inequalities follow as both spaces are confined to the
+$f_2$ axis, with zero quotient on $f_1$. In using the
+quotient calculation, the lines split at these places,
+so $r=0$.
+\end{proof}
+
+
+\subsection{Potentially good reduction at the additional places}
+
+Here is a way to exclude a component-group error even in the two
+rows having negative adjusted elliptic index. We use the following
+elementary test on the branch configuration.
+
+\begin{lemma}\label{scalardonors:compact}
+Consider a cyclic cover of prime degree three of the projective
+line over a finite extension of $\Q_3$. Write it geometrically
+as $z^3=h(T)$ with $h$ a product of powers of the branch factors
+times a constant. Suppose on each edge of the tree spanned by
+the branch points the sum of the branch orders on either side
+is nonzero modulo three. The Jacobian has potentially good
+reduction.
+\end{lemma}
+
+\begin{proof}
+Work on the analytic curves over the completed algebraic closure.
+If the Jacobian did not acquire good reduction, the source would
+contain an embedded circle. Indeed pass to split semistable
+reduction and a regular semistable model. The character lattice
+of the torus in the reduction of the Jacobian is the first
+homology of the dual graph by
+\href{https://arxiv.org/pdf/1308.3864}{Baker--Rabinoff,
+Theorem~2.3}, and the graph is realized on the analytic curve.
+Use compatible skeleta for the cover, including the marks,
+as in \href{https://arxiv.org/pdf/1303.4812}{Amini--Baker--Brugall\'e--Rabinoff,
+Theorem~A and \S4}. One may take the circle in the skeleton
+since the open disks away from it do not contribute cycles.
+
+The circle maps nontrivially to a tree because the fibres
+are finite. Take a point in the interior of an edge of
+its image of type three, avoiding the vertices and
+the branch vertices. It has at least two distinct preimages
+on the circle: the two arcs joining points mapping to
+opposite sides both pass over it. In particular $h$ is a
+cube in its completed residue field. Indeed the fibre there
+is the spectrum in the analytic sense of the finite algebra
+given by $z^3=h$ over that field.
+
+Represent the point by the Gauss norm at a radius $r$ outside
+the value group, choosing the affine coordinate as convenient.
+In the completed residue field every nonzero Laurent expansion
+has a unique dominant term, and its norm is the norm of the
+coefficient times an integral power of $r$. In fact Laurent
+polynomials are dense, since one can invert a nonzero
+polynomial by factoring its leading term for this norm and
+using a geometric series. The exponent for $h$ equals the
+sum of the orders in the disk. Thus the point cannot lie
+on the tree spanned by the marks.
+
+Orient the disk to contain no marks, and take its center
+as origin. Here $h$ and its inverse are analytic on the
+closed disk and $h$ has dominant exponent zero. The same
+holds for the exponent of a cube root. Write such a root
+as $P+N$, the nonnegative and strictly negative parts of
+its Laurent expansion. The leading constant makes $P$
+a unit on the disk, and $\|N/P\|<1$.
+
+If $g=N/P\ne0$, its dominant exponent is strictly negative.
+In particular $\|g\|^2\ne |3|$ since the value group is
+divisible. Thus the dominant term of
+\[
+                     h/P^3-1=3g+3g^2+g^3
+\]
+has negative exponent, impossible for the left hand side.
+It follows that the cube root extends to the disk. The
+three roots are distinct units with invertible differences
+there, so the inverse image is a disjoint union of three
+closed disks. Each meets the rest of the analytic curve
+only at its single boundary point. The circle cannot cross
+into such a disk and return. This proves the lemma.
+\end{proof}
+
+For the signed model at three, no disk isolates three of
+the finite labels from the remaining finite label and
+infinity. Indeed, after the normalization in
+Proposition~\ref{scalarplane:one}, if $v(s)>0$,
+$x,y$ lie above the same residue different from $0,1$
+or are both large and close to each other relative to
+their distance from zero. If $v(s)=0$, either $x,y$
+are near $1,0$ respectively or both are large and at
+unit distance from each other. The only zero partition
+modulo three would require precisely three finite labels.
+Lemma~\ref{scalardonors:compact} therefore applies.
+Potentially good reduction is unchanged by isogeny and
+twisting by a finite group, so it holds also for the
+threefold which supplies the local comparison.
+
+
+\begin{lemma}\label{scalardonors:tame}
+In the last two negative-$v(v_0)$ situations of
+Proposition~\ref{scalardonors:main} one can take an odd
+degree field $D_0$ with all the splitting conditions,
+$e\equiv3\bmod4$, and the positive choice of
+Lemma~\ref{tamebalance:two}. Then
+\[
+      d_{D_0}(E_1)=(e+1)l/2,\qquad
+         \Delta\le0,\qquad h-z_0\le0 .
+\]
+Again all defects occur on the indicated single axis,
+with none in the case $v(s)=0$.
+\end{lemma}
+
+\begin{proof}
+Use the Sylow choice to acquire potentially good reduction
+over a tame extension, also extracting a cube root of $2$.
+We can multiply the ramification index further by three
+to get the desired congruence, preserving the splitting.
+Both inequalities now follow from
+Proposition~\ref{tamebalance:strict} and
+Proposition~\ref{tamegraph:tame} because all relevant
+component groups have prime-to-three orders. The identity
+is Lemma~\ref{tamebalance:two}. For $v(s)>0$ the isolated
+pair calculation still gives $f_1\mathscr D(C)$ in the
+pure plane over the sign field, proving the axis assertion
+by duality and descent.
+
+
+Suppose $v(s)=0$. We verify that the two original pairs
+still supply the whole scalar space on each of their axes
+when the gap is exactly $3/2$. Arrange that $H$ has
+residue degree divisible by three. Normalize a pair to
+$0,1$ with coordinate $u$. The condition for integral
+$u$ is now
+\[
+                  u(u-1)(1+a_1u)(1+a_2u)\text{ a cube}
+\]
+with $a_i\in K$ of valuations at least $3/2$ in the
+original normalization. Here the constant factor is a
+cube by the splitting assumptions. The extra factors
+have classes in the last unit line $W$, of depth
+$3e$ over $H$. They are cubes if the residue of $u$ lies
+in $\F_3$, by the depth-three unit calculation over $K$
+and unramified extension of degree divisible by three.
+Indeed a depth-three unit over $K$ becomes a cube by the
+residue equation $z-z^3=d$ with $d\in\F_3$, followed by
+cubing from depth two to depth four.
+
+For $u$ of positive valuation with $u(u-1)$ a cube,
+the evaluation gives the pure pair row as in the isolated
+case. We get all of $W$ on the given axis by taking
+$u(u-1)=z^3$ near zero with $v_H(z)=e$. Then $1-u$
+has arbitrary nonzero leading coefficient on that
+grade. Thus both plane axes already contain $W$.
+
+For other integral solutions of the scalar equation
+with residue outside $\F_3$, the derivative of $u(u-1)$
+is a unit. Solve the modified equation with the same
+right hand side, changing $u$ by an element of depth
+at least $3e$. The plane evaluations give the desired
+pair value modulo the two copies of $W$. This proves
+the full plane inclusion since inversion treats poles
+as before. The opposite inclusion on pure rows follows
+by duality over $H$, and both descend to $D_0$.
+\end{proof}
+
+\subsection{Using the index choices together}
+\label{sec:scalardonors:schedule}
+
+For the signed rational configuration consider original
+places over three obtained by taking the product of the
+quadratic direction algebra and the sign algebra, with
+any fixed number of copies. The total local degree of
+one copy is four. One can keep these completions, add
+only line-split places above three, and arrange, on a
+field with one real place and odd degree $N$ prime to three,
+the following simultaneous numerical conditions:
+\[
+ d(E)=1,\qquad d(P)\ \text{even and arbitrarily negative},
+ \qquad z=z_0,\quad h\le z,\quad h_a\le z_a .
+\]
+Here take the number of original copies prime to three.
+At the other prescribed finite places assume the original
+local data are taken with split sign and satisfy the
+local comparison, and fill with line-split data as below. One may include any fixed number of equal negative
+index decrements on the two factors away from three
+before making the last adjustments. All assertions about
+the plane are conditional on the indicated scalar and
+marked local solubility. This is a choice of local
+numerical data, still distinct from the construction of
+global lower letters.
+
+
+Indeed take one place of Proposition~\ref{scalardonors:main}.
+When $v(v_0)<0$, take also two identical places of
+Lemma~\ref{scalardonors:tame}, enlarging their common
+residue degree by an arbitrarily large odd factor after
+the first place has been fixed. This gives an arbitrarily
+large positive sum of the adjusted elliptic indices
+$d_{D_0}(E)-[D_0:\Q_3]/2$. The sum of the differences
+$\Delta$ is negative and odd, and its absolute value can
+be made arbitrarily large by choosing the residue degree
+of the first place sufficiently large at the outset.
+In using two tame places keep their contribution identical
+in both counts. Only one real place remains, contributing
+$-1/2$ to the adjusted elliptic sum. All sign-split places
+give zero excess and zero adjusted elliptic sum.
+Propositions~\ref{scalarplane:one} and \ref{scalaraway:all}
+and the single-axis calculations give the graph inequalities:
+at the original split places over three use
+$h=z_0$ and the local axis inequality from
+Section~\ref{sec:middlegraph}. Passing to $Z$ costs no
+dimensions. All defects have the same possible axis.
+
+
+At a remaining prescribed prime away from three use a
+field of odd degree splitting the lines and killing the
+joint action on the untwisted three-torsion apart from
+the sign, as in Proposition~\ref{tamebalance:indices}.
+Use a twist by a uniformizer. Over the sign field it
+has the direct sum condition, so there is no defect.
+Use just one such odd filler if the sign is nonsplit,
+then fill by split even copies of that field. Thus the
+negative adjustment here is bounded independently of
+$N$. Where the sign was already split all the fillers
+are neutral. Include any desired coupled places away from
+three in advance with total degree an even multiple of
+the filler degree, enlarging by unramified extensions.
+At three any further split fillers can be taken to have
+both defects confined to the stated axis by taking the
+sign extension of the field of
+Proposition~\ref{scalardonors:main} and the scalar used
+there. Use the divisibility construction of
+Proposition~\ref{tamebalance:indices} for one $N$, choosing
+the multiplicities so that $N$ minus the total original
+degree is divisible by three. Approximation and the final
+equal decrements of that proposition now give the stated
+indices and graph inequalities.
+
+
+\subsection{Supplying the required plane images}
+\label{sec:scalardonors:coupling}
+
+Suppose now that the signed configuration is over $\Q$, with
+both additive characters independent and with the plane
+metric scalar. At a finite place away from three with
+$r$ ramified let $u$ be its nonzero inertia column.
+Such places occur: the cyclic cubic characters of $\Q$
+unramified away from three have dimension one, by
+Kronecker--Weber. At each such place the sign splits by
+the tame relation. The first digit of the scalar-normalized
+inertia on the threefold has a pair of nonzero eigenvalues,
+counted with multiplicity, by the nonzero minor $u^tc$
+in Lemma~\ref{middledirections:coupled} and the anisotropy.
+They are the reductions of the digits of nontrivial cube
+roots by the valuation argument of
+Proposition~\ref{scalaraway:all}. Take the coupled choices
+of Lemma~\ref{middledirections:coupled}, passing to unramified
+extensions to kill the Frobenius image on the lines if
+necessary. These give the plane direction $u$ up to scalar.
+In particular $j\ge1$ in Section~\ref{sec:middlemore}.
+
+If any such direction is different from $f$, its copies
+suffice for surjectivity in \eqref{middlegraph:delta}:
+$uD$ maps onto $Z$ by the single-axis description.
+We give the modification when all these directions are
+$f$. Put $g=f^\perp$, using the same letter for a generator.
+Then $g^t r$ is nonzero and unramified away from three,
+so it ramifies at three.
+
+
+When $v(s)=0$ and $v(v_0)<0$ we have $Z=0$ already.
+For $v(s)=0$ and $v(v_0)>0$, the character in question
+has class $p+q=[x/\bar x]$ up to sign. This is a unit
+of depth at least three in $K=\Q_3(\lambda)$, hence
+unramified: the residue equation for the cube root is
+the separable equation $z-z^3=d$. Thus this case cannot
+occur. In the remaining case $v(s)>0$, $g$ is the second
+coordinate, and the same argument applied to $q$ forces
+$v(v_0)=0$ or $-1$. Indeed for $v(v_0)\ge1$ the ratio
+$x/(x-1)$ agrees with $-1$ to depth at least three,
+and for $v(v_0)\le-2$ it agrees with $1$ to that depth.
+
+Include identical split pairs of the overfields $H$ in
+Proposition~\ref{scalardonors:main}, taking $3\mid e$.
+In each such field we have
+\[
+              \dim\big(\im(\Pi\to F\mathcal W)/X\big)\ge1
+\]
+locally, with a representative on the $g$ axis.
+When $v(v_0)=0$ use a row with $j=2$ in the calculation
+of the $f_2$ component. Its plane leading grade is $2$,
+whereas the pure unit grades on this axis begin after
+$2e$ and the scalar unit grades are $1\bmod3$. The
+valuation contributions agree. When $v(v_0)=-1$ we have
+$X=Z=0$ locally, but the pure plane misses the scalar
+unit grade $2$ by the same calculation. Thus $\Pi$
+strictly contains $FD$ by orthogonality over $H$,
+and the extra projection must lie on the $g$ axis
+modulo $FD$ since the isolated first pair splits off.
+
+
+Choose the map $M$ first on the inputs from $X$, with
+$\delta_M$ injective there. On a pair take the difference
+of the same extra projection on both members. It belongs
+to $\ol\Pi_0$ and contributes one independent input to
+$M$ outside the inputs from $X$, since $X$ lies entirely
+on the $g$ axis. Its image under $\delta_M$ can be arbitrary
+in $Z$, since $gD$ maps onto $Z$, independently of the
+translation in \eqref{middlegraph:delta}. It suffices to
+take $z-h$ pairs, a number unchanged by split additions.
+We keep also copies of the available tame direction $f$.
+In the proof of Section~\ref{sec:middlemore} this replaces
+only the argument for surjectivity of $\delta_M$.
+At the new pairs the lines split, so one uses the zero
+marked comparison. On $V_v$ any change of the second
+scalar letters within the local scalar space is immaterial.
+

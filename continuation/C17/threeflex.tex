@@ -1,0 +1,394 @@
+\section{Gluing three plane cubics along a common line}
+
+We now prove Theorem~\ref{thm:construction}. The geometric
+input from the companion note \emph{Rank growth from simultaneous
+plane sections of cubic surfaces} will be the full geometric
+line group in two explicit families. We deform the three fixed
+plane sections to allow a split divisor on their common line
+at any prescribed finite set of places.
+
+Embed \(E\) by \(|3O|\). Over an algebraic closure, choose
+three ordered triples \(D_i\) of distinct collinear points
+of \(E\), one in each of three copies of the plane.
+Each triple is parametrized by a dense open of \(E^2\)
+using the first two points \(P,Q\) and the third \(-P-Q\).
+Identify each of the three lines with a common projective
+line in coordinates \([x:z]\), matching the ordered triples.
+The projective identification is unique once specified for
+one triple. After choosing linear lifts and scaling each
+cubic, the common restriction is one separable binary cubic
+\(f(x,z)\). Write the equations as
+\[
+   f(x,z)+v q_i(x,z)+v^2 l_i(x,z)+a_i v^3=0,
+\]
+where \(q_i\) is quadratic and \(l_i\) linear.
+
+The quadrics \(f_x,f_z\) are independent by separability.
+Changing the direction of the complementary coordinate
+replaces \(q_i\) by
+\[
+                  d q_i+e f_x+h f_z,\qquad d\ne0.
+\]
+First assume every \(q_i\) has nonzero class modulo
+\(\langle f_x,f_z\rangle\). Fix a binary quadratic \(Q_0\)
+outside this span and scalars \(c_1,c_2,c_3\) with
+\(c_3=c_1+c_2\), all nonzero. One can uniquely choose the
+complementary vector in each plane so the corresponding
+quadratic is \(c_i Q_0\). With \(l_i,a_i\) referring to these
+new coordinates, the cubic pencil is
+\begin{equation}\label{eq:deformed}
+\begin{aligned}
+ 0={}&f+(c_1y+c_2w)Q_0+y^2l_1+w^2l_2+yw(l_3-l_1-l_2)\\
+     &+a_1y^3+a_2w^3+(a_3-a_1-a_2)y^2w
+                        +\lambda yw(y-w).
+\end{aligned}
+\end{equation}
+Its restrictions to \(w=0,\ y=0,\ y=w\) are the prescribed
+curves. These three restrictions determine the affine pencil,
+since a cubic vanishing on the three planes is a multiple
+of \(yw(y-w)\).
+
+We record why the geometric pencil is independent of the
+coordinate choices for fixed \(D_i\) and \([c_1:c_2]\).
+Changing the common binary coordinates or the scale of \(f\)
+is a common change in the ambient equation. After such a
+change, replacing \(Q_0\) by a scalar multiple plus a
+combination of \(f_x,f_z\) changes the three complementary
+vectors by a common scaling together with shifts in the
+\((x,z)\) directions proportional to \(c_i\).
+These are the restrictions of a single ambient coordinate
+change, using \(c_1y+c_2w\) for the shifts. Simultaneous
+scaling of the \(c_i\) just scales \(y,w\).
+Changing any initial linear lift by a scalar scales all its
+coordinates and is absorbed by the normalization of \(f\)
+and the complementary vector. Only an affine change of
+\(\lambda\) can remain. In particular existence of a full
+geometric line group over the parameter line is unchanged.
+
+\begin{lemma}\label{lem:generic}
+For a nonempty open of ordered triples and ratios
+\([c_1:c_2]\) the quadrics have the required nonzero classes,
+and the pencil \eqref{eq:deformed} has generic smooth member
+with geometric line group \(W\).
+\end{lemma}
+
+\begin{proof}
+We work over algebraically closed constants.
+First recall two families at the boundary where all \(q_i=0\).
+
+For \(E:Y^2=X^3+A X+B\), \(A\ne0\), use the family
+\[
+   x^3+A xz^2+Bz^3-z(y^2+w^2)
+                           +yw(\mu z+\nu y+\rho w)=0 ,
+ \quad \nu=-t\rho,\qquad \mu=(1+t^2-s^2)/t .
+\]
+The three planes are \(w=0,\ y=0,\ w=t y\).
+On these planes the square terms use respectively
+\(y^2,\ w^2,\ s^2y^2\).
+All three linear forms \(l_i\) are nonzero when \(st\ne0\);
+a rescaling makes the last plane \(w=y\).
+The companion note, in its proof for \(j\ne0\), gives
+geometric group \(W\) over the three parameters \(s,t,\rho\).
+
+For clarity, the group stays \(W\) over the \(\rho\)-line
+with \(s,t\) generic geometric constants. This group is normal
+in \(W\) by the exact sequence for extending the constants.
+It contains a reflection. Indeed at a generic node of the
+discriminant in that proof, \(st\rho\ne0\) and the partial
+derivative with respect to \(\rho\) is \(yw(w-ty)\ne0\),
+since the three fixed planes cut smooth curves.
+Such nodes occur on the parameter cover. In the explicit
+nodal parametrization there, taking \(y=w\ne0\) gives
+\(t=-1,\ s^2=4-3c/y^2\) for a nonzero critical value \(c\).
+Hence none of the excluded parameters vanishes generically.
+The nodal component projects dominantly to \(s,t\) by the
+nonzero derivative. Thus a generic \(\rho\)-line meets it
+transversally, giving reflection inertia. All root reflections
+are conjugate and generate \(W\), proving the assertion.
+
+For \(j(E)=0\) use the affine pencil in the invariant-zero
+section of that note, with good geometric parameters as
+constructed there. Its three equations have
+\(f=x^3+Bz^3,\ q_i=0\) and nonzero linear forms
+\(-q_1' z,-q_2' z,-p' x\) for the corresponding nonzero
+parameters \(q_1',q_2',p'\). Its geometric line group over
+the pencil is \(W\). The plane cubics are projectively
+isomorphic to \(E\) over the algebraic closure, by choosing a
+flex as origin. Thus in both cases we start with three embedded
+copies of \(E\), each \(l_i\ne0\), at a pencil with group \(W\).
+
+In the \(i\)-th plane move its line \(v=0\) to
+\(v=\epsilon L_i(x,z)\), where \(L_i\) is a binary linear form,
+and use \(v-\epsilon L_i\) as new complementary coordinate.
+The binary restriction changes only in order \(\epsilon^2\).
+Its three simple roots lift uniquely, and the projective
+identifications and scalar changes restoring \(f\) may thus
+be taken to equal the identity modulo \(\epsilon^2\).
+The first derivative quadratic becomes
+\[
+                          2\epsilon l_i L_i+O(\epsilon^2).
+\]
+One can make \(2 l_iL_i\) nonzero modulo \(f_x,f_z\), since
+these last two quadrics have no common linear factor. Scale
+the \(L_i\) to achieve any prescribed nonzero classes
+\(c_i Q_0\) in the leading terms, with \(c_3=c_1+c_2\).
+By rescaling the three complementary vectors by units
+\(1+O(\epsilon)\) and translating them by \(O(\epsilon)\)
+in the binary coordinates, impose exactly
+\(q_i=\epsilon c_iQ_0\). This is a formal family specializing
+to the original pencil up to choice of origin of its parameter.
+At the generic point it has the form \eqref{eq:deformed}
+after rescaling \(y,w\).
+
+The geometric line group cannot drop along this passage from
+the special to the geometric generic fibre. For instance,
+take a finite set of loops in the complex pencil away from
+the discriminant generating the line action. The preceding
+deformations are convergent near zero by simple-root lifting
+and linear algebra. The same compact loops stay in the smooth
+locus for nearby pencils, and continuation in the finite
+\'etale scheme of lines preserves the permutations up to
+simultaneous conjugation. The argument applies over complex
+numbers after embedding the finitely generated fields of
+definition, and gives a nonempty analytic open of full
+geometric group.
+
+Finally this condition contains a nonempty Zariski open.
+Here are details to pass between the two kinds of open sets.
+Over an open of the irreducible parameter space
+\((E^2)^3\times\PP^1\) make the coordinate choices by rational
+functions. The covering marking the full configuration of
+lines over the locus of smooth members is finite \'{e}tale
+of degree \(|W|\). Full geometric group on a pencil is
+equivalent to geometric connectedness of this covering over
+the smooth parameter line. Over the function field in the
+parameters and \(\lambda\), choose a primitive element of the
+finite separable algebra by separating its geometric points.
+Its powers remain a basis generically in \(\lambda\) on an
+open in the other parameters. Clear denominators and remove
+common polynomial factors in \(\lambda\) from the resulting
+polynomial in the primitive element. On a further open it
+remains primitive in \(\lambda\), by the polynomial B\'ezout
+identity for its coefficients, and of constant total degree.
+Geometric connectedness now means absolute irreducibility in
+the two variables, an open condition by homogenization and
+projective polynomial multiplication. The analytic open above
+meets all the initial dense opens. This proves the lemma.
+\end{proof}
+
+
+\section{Descent to rational pencils}
+
+\begin{lemma}\label{lem:special}
+There are choices giving \eqref{eq:deformed} over \(k\) with
+geometric group \(W\), with \(f\) split over all \(k_v\)
+for \(v\in S\). We may also require that no projective
+isomorphism of the first and second plane cubics takes their
+axis triples to each other with the prescribed matching, even
+over \(\overline k\).
+\end{lemma}
+
+\begin{proof}
+For a single ordered collinear triple
+\(D=(P,Q,-P-Q)\), take
+\[
+                         D_1=D,\quad D_2=mD,\quad D_3=nD .
+\]
+Here \(m,n\) are positive integers and multiplication acts
+pointwise on \(E\). Where the three points remain distinct
+the new triples are collinear by the elliptic group law.
+
+The union of these families is Zariski dense in \((E^2)^3\).
+Indeed for a generic pair \(X=(P,Q)\), the positive multiples
+of \(X\) are dense in \(E^2\) over the algebraic closure of
+the function field. To see this one may embed the constants
+in \(\mathbf C\) and choose a complex pair avoiding all
+proper algebraic subgroups. There are only countably many,
+since a connected elliptic subgroup is determined by the
+corresponding sublattice in the complex uniformizing torus,
+and the components of a subgroup are torsion cosets of its
+identity component. Positive multiples have the same Zariski
+closure as all multiples by stabilization of the closures of
+tails, and the latter is a subgroup. Such pairs form a dense
+set in every analytic open by the Baire theorem.
+For each of them the independent choices of \(m,n\) have
+dense image in the last two factors, proving the assertion.
+
+The additional exclusion is open and nonempty since the
+projective automorphism group of a smooth plane cubic is finite.
+Indeed the translations preserving the plane line bundle are
+three-torsion, and the automorphisms fixing the origin form a
+finite group. Together with Lemma~\ref{lem:generic}, density
+therefore allows us to fix \(m,n\) with the desired properties
+on a nonempty open of \(D,[c_1:c_2]\).
+One can require these properties for every ordering of \(D\):
+the geometric conditions are unchanged by simultaneous
+reordering, and we intersect the six translates of the open.
+Consequently the conditions hold over a nonempty open of
+ordinary lines cutting \(E\), times the ratio line, by the
+finite cover ordering the three distinct intersection points.
+
+At each \(v\in S\) there are local lines cutting \(E\) in
+three distinct rational points, by joining two general local
+points and taking the third intersection. Such lines contain
+a nonempty \(v\)-adic open by simple-root lifting.
+Choose a \(k\)-line and a ratio over \(k\) in the given
+Zariski open meeting these local requirements, by weak
+approximation. For each resulting \(D_i\), its line is
+defined over \(k\) and the projectivity matching the three
+points to \(D_1\) is defined over \(k\) by uniqueness and
+Galois equivariance of multiplication. The normalization of
+the restrictions and first derivatives is linear algebra
+over \(k\). This produces the required pencil.
+\end{proof}
+
+\section{Three independent restrictions}
+
+\begin{lemma}\label{lem:indep}
+For the pencil of Lemma~\ref{lem:special} the three restriction
+points \(R_i=3(\ell\cap C_i)-\mathcal O_{C_i}(1)\), viewed in
+\(E\) over the function field of the cover marking one line
+\(\ell\), are independent modulo \(p\) for every sufficiently
+large prime \(p\).
+\end{lemma}
+
+\begin{proof}
+Work geometrically. Each finite member of the pencil is
+integral with isolated singularities, since its restriction to
+a fixed plane is smooth of degree three. It cannot be a cone:
+projection from the vertex would give a projective isomorphism
+between the first two sections inducing the prescribed matching
+on their common line. Hence it has only finitely many lines.
+Through a singular point the possible directions are the common
+zeros of the quadratic and cubic terms, finite by integrality
+and the absence of a vertex. A line in the smooth locus has
+normal bundle of degree minus one by the normal bundle sequence,
+so is isolated in the scheme of lines.
+
+Write \(C_i\) for the fixed sections, and
+\(F_i(v_i)=f(v_i)+c_i Q_0(v_i)+l_i(v_i)+a_i\)
+for their affine equations in two coordinates \(v_i\).
+A line missing the common axis has the form
+\[
+            (x,z)=y v_1+w v_2,\qquad v_3=v_1+v_2 .
+\]
+It lies on a unique finite member if and only if
+\(F_i(v_i)=0\) for all three indices, by restricting
+\eqref{eq:deformed} to the line and using divisibility by
+\(yw(y-w)\).
+The generic lines do miss the axis. Otherwise all 27 would
+meet it by transitivity. Only the three roots of \(f\) are
+available, and each point on a smooth cubic surface is on at
+most three lines by the tangent plane section.
+
+Let \(\Gamma\) be the smooth complete curve with the function
+field of the marked-line cover, irreducible by the full
+geometric group. Let \(f_i:\Gamma\to C_i\) be the intersection
+maps. In \(C_1\times C_2\) the incidence is the affine divisor
+obtained by imposing
+\[
+     F_3(v_1+v_2)-F_1(v_1)-F_2(v_2)=0 .
+\]
+After cancellation the degree in each pair of variables is
+at most two. Bihomogenize in bidegree \((2,2)\).
+There is no component at infinity. At a point \(v_1\) on the
+first axis with \(f(v_1)=0\), restriction to the second affine
+curve gives
+\[
+                df_{v_1}(v_2)+(c_3-c_1)Q_0(v_1),
+\]
+a nonconstant linear polynomial in \(v_2\) by separability.
+The same argument works at the other infinity. The other
+two pairs of curves have the same description after solving
+for the missing vector by subtraction and cancelling the
+pure cubic terms with the corresponding signed equations.
+Again the restriction at a single infinity has linear part
+\(\pm df_{v_i}(v_j)\).
+
+For each pair the resulting divisor is thus a positive
+multiple of the image of \(\Gamma\), with no other components.
+Indeed every affine component must dominate the parameter line
+by finiteness of lines on every finite member, and the pair
+determines the marked line and parameter uniquely. In particular
+both projections are nonconstant by the positive intersection
+numbers of this divisor with both rulings. Its class is a sum
+of pullbacks from the two curves. Restriction to fibres of the
+first projection therefore gives linearly equivalent divisors
+on the second curve. It follows that
+\[
+          f_{j,*}f_i^*=0\quad(i\ne j),\qquad
+          f_{i,*}f_i^*=[\deg f_i]
+\]
+on the corresponding Jacobians. A possible multiplicity
+in the divisor is harmless since homomorphism groups of
+abelian varieties are torsion-free. In fact each projection
+degree divides six, since its product with the divisor
+multiplicity is the corresponding ruling intersection.
+
+If \(\sum_i a_i'R_i\) is divisible by \(p\) in the marked
+function field, the dividing point gives a morphism
+\(\Gamma\to E\). On Jacobians this makes
+\(3\sum_i a_i' f_{i,*}\) divisible by \(p\).
+Composing with each \(f_i^*\) shows that
+\([3a_i'\deg f_i]\) is divisible by \(p\) as an endomorphism
+of \(E\). Restricting to \(E[p]\) shows \(p\mid a_i'\)
+as soon as \(p\nmid3\prod_i\deg f_i\). This proves the lemma.
+\end{proof}
+
+\section{Simultaneous local splitting}
+
+\begin{proof}[Proof of Theorem~\ref{thm:construction}]
+Enlarge \(S\) to include all bad places of \(E\) and all places
+above three. Apply Lemma~\ref{lem:special}.
+At \(v\in S\), each of \(f(x,z)\) and \(yw(y-w)\) has three
+distinct roots on its local projective line. By projective
+changes over \(k_v\) each is a scalar multiple of
+\[
+           (U+\sqrt{-3}\,V)^3+(U-\sqrt{-3}\,V)^3
+                             =2U(U-3V)(U+3V) .
+\]
+Choose \(\eta\in k_v^\times\) equating the scalar for
+\(\eta yw(y-w)\) with the one for \(f\).
+Set \(\lambda=\eta\tau^{-3}\) and replace \(y,w\) by
+\(\tau y,\tau w\). The smooth limit as \(\tau\to0\) is
+\[
+                           f(x,z)+\eta yw(y-w)=0 .
+\]
+Over \(k_v(\mu_3)\) this is equivalent to the sum of four
+cubes with equal coefficients. Every line is defined over
+that field, by the three partitions into pairs of coordinates
+and the nine choices of cube roots for each partition.
+The finite \'{e}tale scheme of lines near the smooth limit
+shows that the same local field contains all lines for
+sufficiently small nonzero \(\tau\) and a nonempty open
+neighborhood of the resulting \(\lambda\).
+
+Choose a sufficiently large prime as in
+Lemma~\ref{lem:indep} also avoiding the order of
+\(E(k)_{\rm tors}\). Apply the specialization lemma of
+\emph{Rank growth from simultaneous plane sections of cubic
+surfaces} with these local opens. Explicitly one preserves
+the full Galois group in the joint closure of the line
+splitting field, the finitely many covers dividing the
+nonzero combinations of the three points modulo this prime,
+and the prescribed constants including the torsion field.
+Hilbert irreducibility with weak approximation permits all
+the indicated opens. The line splitting extension over the
+parameter is regular by its full geometric group, so the
+specialized extension is disjoint from the prescribed constants.
+Repeat, adjoining earlier extensions to the constants.
+The three points remain independent modulo torsion, yielding
+three reflection copies by the restriction argument in the
+same companion note.
+
+For each prime in the parity statement of
+Theorem~\ref{thm:even} these three copies give \(a_p\ge3\),
+hence \(a_p\ge4\). Each copy has one line-stabilizer invariant
+over \(W^+\), by the character calculation in the three-field
+note, and has no \(W^+\)-invariants. This gives both corank
+bounds. Under finiteness over \(D_\ell^+\), the rational
+Tate module of the Tate--Shafarevich group over \(L\) has no
+invariants under the corresponding even line stabilizer.
+Thus none of the four copies can be accounted for by that
+module, proving both rank assertions.
+\end{proof}

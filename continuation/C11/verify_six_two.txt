@@ -1,0 +1,8 @@
+b=0 mod 23, repeated-root candidates leave L=0,-H
+1 : 18 0 0 15 d=4 w=0
+22 : 5 0 0 8 d=4 w=0
+p 23 tested 6436343 kept 25 exceptions 2
+22 double-root limits all have ten odd directions
+exception 1 D [0, 0, 0, 12, 0, 0, 19] normalized norm root [1, 0, 0, 5, 0, 0, 5, 0, 0, 16, 0, 0, 22] simple factor [13, 0, 0, 1, 0, 0, 22]
+exception 22 D [0, 0, 0, 12, 0, 0, 19] normalized norm root [1, 0, 0, 5, 0, 0, 5, 0, 0, 16, 0, 0, 22] simple factor [13, 0, 0, 1, 0, 0, 22]
+trigonal m=2 residue exclusions complete

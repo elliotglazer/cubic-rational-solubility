@@ -1,0 +1,405 @@
+\section{Starting the scalar comparison}
+\label{sec:middlestart}
+
+Here we justify the initial scalar lift and the compatibility
+of the ordered norm data in the Heisenberg case of
+Section~\ref{sec:middlemore}. We use the tangent construction
+of Section~\ref{basejoint:section} on the original field.
+For this purpose its affine \emph{projection} suffices. No
+claim about preservation of a specified global fivefold lift
+under the changes of the scalar is necessary.
+
+\subsection{One Brauer class for the initial pairing}
+
+Let the original field be $k_0$, and assume that the group
+on the lines there is $H_3$ with independent sign, acting
+in the coordinates of Section~\ref{sec:middlefour}. Use the
+same notation $r=(\alpha,\beta)^t$ for its additive
+characters and their restrictions to a field retaining that
+group. The ordered basis may be any fixed basis over $k_0$.
+For the scalar action the first digit $\tau$ varies by the
+odd Kummer cocycle of the twist, in a fixed choice of unit.
+Take the graph projections over $k_0$, so that the elliptic
+projection of a lift of $\eta$ gives the two scalar lifts
+of $r$ after applying $J^{-1}$. Indeed the elliptic
+projection of a graph vector $(d,m,p)$, after the map
+multiplying by $\lambda$, is $p+\lambda^2G^{-1}d$ in the
+chosen coordinates. One uses the same graph and twist
+frames for both of these lifts. Write $Q$ for the tangent
+direction variety of Section~\ref{basejoint:section}.
+
+For $a,b\in\langle\alpha,\beta\rangle$ fix an additive
+cochain $z_{ab}$ through $H_3$ with $dz_{ab}=a\cup b$.
+Such cochains exist by the Heisenberg multiplication law
+and the square primitives $z_{aa}=-a^2/2$, with square
+taken pointwise. If $Y_a$ is the second letter over $a$,
+then
+\begin{equation}\label{middlestart:Brauer}
+     dY_a=-\tau\cup a,\qquad
+     \Theta_{ab}=Y_a\cup b-\tau\cup z_{ab}
+                         \quad\text{is closed}.
+\end{equation}
+
+\begin{lemma}\label{middlestart:unram}
+Using the two-letter lift given by the tangent construction,
+$\Theta_{ab}$ defines a class in $\Br(Q)[3]$. Its value on
+either direction is computed by \eqref{middlestart:Brauer}
+using any compatible local frames. At a local group acting
+through a noncentral cyclic subgroup on the lines its
+invariant is zero whenever $r$ is scalar Kummer and the second letter is locally Kummer.
+\end{lemma}
+
+\begin{proof}
+Take the geometric construction in
+Section~\ref{basejoint:section} over $k_0(Q)$ and project
+as above. Changes of divisions by a bottom coboundary do
+not change the class. A change $\tau\mapsto\tau+dm$ of
+twist frame changes $Y_a$ to $Y_a-ma$ up to an odd
+coboundary. This follows either by changing the basis in
+the two-letter kernel or by projecting
+\eqref{basejoint:equation}. Hence the change of the
+displayed class is represented by $-d(m z_{ab})$ up to
+another coboundary.
+
+The construction is unramified on the open of directions
+off the line divisors, by the finite-level argument of
+Section~\ref{basejoint:section}. On the stabilizer of
+any one line we have $\eta_g=(1-R_g)w_\ell$. Its plane
+coordinate $Jr_g$ is thus zero. Its middle coordinate
+must then also be zero. But on the center $\delta_J$ is
+nontrivial: using $d\delta_J=r^tJ\cup r$ one obtains
+$\delta_J([g,h])=-2r_g^tJr_h$. Consequently each line
+stabilizer has trivial image on all the lines.
+In particular over the henselian field at the generic point
+of any line divisor both $b$ and $z_{ab}$ vanish, since a
+line is defined there. The class has zero residue there too.
+Purity gives the assertion, with the references and the
+corestriction convention of Section~\ref{basejoint:section}.
+
+For a central local image the local value is
+$-\tau\cup z_{ab}$. We do not drop such a contribution
+from the original directions. It vanishes at a place
+splitting the lines. For a noncentral cyclic image take
+a linear combination $x$ of the entries of $r$ generating
+its character space, and write the restrictions as
+$a=i x,b=j x$. The primitive differs from
+$-ij x^2/2$ by a multiple of $x$, annihilated by $\tau$ by
+scalar duality. We can use $Y_a=iY_x$ since changes by
+local odd Kummers pair to zero with $b$. For the diagonal
+entry the first-order alternating determinant pairing of
+the length-two lift $(x,Y_x)$ with itself is represented
+up to a unit by
+\[
+  x\cup Y_x+(x\tau)\cup x-Y_x\cup x
+        =-2Y_x\cup x-\tau\cup(x^2)-d(x Y_x),
+\]
+with products inside parentheses pointwise.
+Its invariant vanishes by local duality on the elliptic
+curve with its principal polarization. This proves the
+assertion in the noncentral cyclic case.
+\end{proof}
+
+\subsection{Local sums and the first global scalar}
+
+We spell out a permissible schedule. Take a Brauer--Manin
+family over $k_0$. Over a finite set of original places
+take both tangent directions at the family, extending to
+the sign algebra, with the same number of copies at each
+place. One can also use multiplicities constant only modulo
+three. Move the points in the open of directions as in
+Section~\ref{basejoint:section}. At all other prescribed
+places use one of the following:
+\begin{enumerate}
+\item a completion splitting the lines, with arbitrary
+scalar and full comparison from the fixed line,
+\item a noncentral cyclic coupled copy with its local
+comparison from Lemma~\ref{middledirections:coupled},
+\item an unramified comparison at a good unramified place
+away from three.
+\end{enumerate}
+The original finite set is taken large enough for good
+reduction, unramified cochain data, and spreading out of
+the corestrictions of the finitely many classes in
+Lemma~\ref{middlestart:unram}. The original data may be
+placed in a number field $k/k_0$ realizing these local
+algebras, preserving the lines, independent sign and
+nonzero $\rho$. This last requirement is imposed whenever
+the places of the second kind are used.
+
+For any prescribed local scalar compatible with those
+comparisons we then have
+\begin{equation}\label{middlestart:sum}
+             \sum_v\operatorname{inv}_v\Theta_{ab}=0 .
+\end{equation}
+Indeed corestrict the Brauer class of
+Lemma~\ref{middlestart:unram} to the surface, as in
+Section~\ref{basejoint:section}. The original sum is the
+constant multiple given by the copies and the sign algebra
+of the sum at the family over $k_0$. The other original
+places give zero by spreading out. The supplementary
+places give zero separately by the lemma or unramifiedness.
+In particular there is no dependence on the number of
+supplementary coupled copies.
+
+Now fix the field $k$ and begin with a set of places $S_0$
+containing the indicated ones, all bad and ramified places
+of the fixed data, the places over two and three, and the
+infinite places. Enlarge it as in Section~\ref{sec:grassmann}
+to kill the indicated class groups modulo three, using good
+unramified comparisons. Choose the prescribed inert
+decrements, if any, at places splitting the lines. Choose
+as many places of the second kind in
+Section~\ref{sec:middlegraph} as required, away from $S_0$,
+with positive Frobenius trivial on the lines and
+$\rho(\mathrm{Fr})\ne0$. They exist by Chebotarev:
+an odd character trivial on the positive line kernel
+would factor through $H_3\times\{\pm1\}$ and be a
+coboundary, by the central negative element.
+At all these new places prescribe valuation one in the
+scalar, but leave units free.
+
+There exists an initial scalar with those local cube
+classes on $S_0$, the indicated new valuations, and no
+other valuations nonzero modulo three except at one more
+place splitting both the sign and the lines. To see this,
+impose localizations on the odd digit $\tau$, which ranges
+over the odd Kummer classes as the twist varies. At the
+new places impose just the residue; one unit of valuation
+changes this residue by the same nonzero scalar after
+normalizing each inertia generator. The Poitou--Tate test
+space is the full group of additive characters unramified
+off $S_0$, since the unramified degree-one groups annihilate
+one another away from three. The functional to be cancelled
+vanishes on $R_1$: this follows from local scalar duality at
+$S_0$, and the supplementary primes split the lines.
+Evaluation on the positive line kernel realizes every
+functional vanishing on $R_1$, because the only additive
+characters factoring through the joint line and sign
+group are those in $R_1$. Thus a single extra Frobenius
+can cancel the test exactly, by Chebotarev. Unramified
+units at that prime are free too. It does not change any
+index or add a plane defect. At every new ramified place
+the comparison can come from the fixed line.
+Include all these places in the recorded set $S$.
+
+At this stage the first scalar Selmer spaces need not yet
+be minimal. Assume that their dimension difference is one
+by the index choices. Write $N,d$ for the dimensions of
+the full additive and scalar local spaces at $S$. Then the
+relaxed additive image $H$ has dimension $N-d+1$, since
+the two first Selmer dimensions are those of $H\cap D$
+and $(H+D)^\perp$. The additive characters $R_1$ and the
+odd character $\rho$ are in the respective relaxed spaces.
+Their localizations are injective, and $\tau,\rho$ are
+independent by fresh scalar ramification.
+
+Use Lemma~\ref{grassmann:formula} with retained spaces
+$R_1$ and $\langle\rho\rangle$ to realize the graph of
+Section~\ref{sec:middlemore}. The proposed graph is
+annihilated by $\tau$ and by $\tau+\rho$ and so also by
+$\rho$. The evaluation hypothesis follows on the full
+spaces by the joint line and sign argument just used, the
+odd and additive parts being independent by conjugation.
+More explicitly, on the positive line kernel both are
+characters; their respective possible kernels of restriction
+are zero in odd cohomology and $R_1$ in additive cohomology.
+The two spaces have opposite signs under conjugation by
+a negative element. At each switch $\rho$ and $r$ vanish
+locally on the new primes. Thus at these primes the threefold
+local conditions are direct sums of the same scalar lines,
+by division of the three kernel vectors in split coordinates.
+This justifies using the relaxed scalar images on every
+coordinate of the first threefold spaces, with no extra
+kernel of localization. The lower comparisons at these primes
+are the zero ones. All old local cube classes are unchanged.
+The switched scalar groups satisfy
+\[
+       A_E=R_1,\qquad B_E=\langle\tau\rangle,
+\]
+using the current $\tau$.
+
+\begin{lemma}\label{middlestart:lift}
+At the scalar just obtained, both additive characters admit
+global length-two scalar Selmer lifts. This persists at the
+preliminary switch of Section~\ref{sec:middlefour}.
+\end{lemma}
+\begin{proof}
+Include the switch sites in the set for global cohomology.
+For either $a$ the equation $dY_a=-\tau\cup a$ has a
+global solution, by local solubility and degree-two
+injection. To make this solution locally Kummer one can
+add a global odd character. By Poitou--Tate the tests are
+the additive first scalar Selmer classes $b\in R_1$.
+Their values are the sums of invariants of the differences
+of the global and designated local second letters cupped
+with $b$. These sums vanish by \eqref{middlestart:sum}
+and reciprocity on the closed global
+\eqref{middlestart:Brauer}. The auxiliary ramification
+all splits the lines, and the same calculation holds after
+the preliminary switch, which preserves the first groups.
+\end{proof}
+
+\subsection{Ordering and the terminal product}
+
+We detail the remaining compatibility checks. They apply
+with $H_0,H_1$ now referring to the full groups unramified
+off the enlarged set of places. The graph calculations using
+$H,H^\perp$ impose the direct sum local conditions at earlier
+switches first; they do not assert injectivity on the original
+recorded set for the unrestricted $H_0,H_1$.
+
+\begin{lemma}\label{middlestart:order}
+Use the initial geometry and scalar construction above,
+the private sites and pivot in Section~\ref{sec:middlemore},
+and the lower local comparisons provided by the tangent
+or the indicated local lifts. The preliminary switch can
+arrange the old length-two scalar lift of $\alpha$ in
+Lemma~\ref{middlelocal:kernel} with its prescribed orders,
+up to the common shifts at split places and the permitted
+private changes. The center constraint for the terminal
+norm problem then holds. The remaining prescriptions of
+Sections~\ref{sec:middleprobe}, \ref{sec:middlelocal},
+\ref{sec:middlefour} and \ref{sec:middlemore} use only the
+product input of Corollary~\ref{normprimes:product}.
+\end{lemma}
+
+\begin{proof}
+First observe that at an old local place the compatible
+two lower scalar letters come from local Kummer divisions.
+Indeed apply the graph projections to the lift in the
+geometric construction. For the scalar ordering choose
+a first division in a compatible tower. On changing the
+local scalar frame by a cube root of unity both lifted
+columns change by the same scalar. On restricted sign
+groups this changes the second letters by a common
+multiple of $r$.
+Use Lemma~\ref{middlestart:lift} and the single-prime
+calculation in Section~\ref{sec:middlefour}. In detail,
+at a split place with $\alpha_v\ne0$ use all local
+additive cosets annihilating $\alpha_v$, and at every
+other place use all local additive cosets. Here and in
+this paragraph the pivot and the private sites reserved
+for middle tests are omitted. Each such coset extends
+globally with zero cosets elsewhere except at the pivot,
+since the sole dual test is $\tau$. The lifted characters
+$x$ of a basis of the cosets are independent modulo $R_1$
+and the private tests. The primitive $dz_x=x\cup\alpha$
+exists by local scalar duality, the imposed annihilation
+and degree-two injection. The closed expression used to
+fix the readings is
+\[
+             z_x\cup\tau_*+
+                  x\cup\big(Y_\alpha-(\alpha\tau_*)\big),
+\]
+where $\tau_*$ includes the preliminary switch and the
+parentheses indicate pointwise product. Normalize the
+new global lift at the pivot by its one torsion ambiguity.
+Outside the designated place the old local variations in
+this expression now have zero invariant, by annihilation
+or the normalization. Thus the required variations are
+controlled by the values of $z_x$ at the preliminary prime,
+with a common nonzero residue coefficient. For clarity, comparison through a
+local coboundary $dm$ in $\tau_*$ changes
+$Y_\alpha-(\alpha\tau_*)$ by $-\alpha\cup m$ up to a
+bottom coboundary. The closed expression changes by
+$-d(z_x\cup m)$ up to a coboundary. Thus at nonsplit
+places no extra term depends on the local cube root used.
+The commutators of Section~\ref{sec:middlefour} prescribe all these values.
+They preserve the first data, and use different dual
+coordinates from the operations at the private pairs.
+
+This gives the requested second letter of $\alpha$ on
+the old groups up to the allowed shift at split places.
+In fact the annihilator of the restricted tests there
+is precisely the line of $\alpha_v$. Use this same shift
+on the local $\beta$ letter and the threefold comparison,
+using the compatible division and frame change on the
+ordered point. At a nonsplit place use the chosen untwisted
+frame, so no independent shift is needed.
+At the private sites and at the new preliminary site, the
+lines are trivial and the scalar is ramified. All scalar
+second letters over zero are in the torsion line, so
+arbitrary such prescriptions are effected by the division
+changes in Section~\ref{sec:middlefour}. These arguments
+fix the old local ordered entries for $\alpha$ before the
+terminal extension is chosen. When the last scalar division
+is prescribed, keep the actual local point and its first
+division modulo sufficiently divisible changes, as in
+Lemma~\ref{middleaxis:ordered}.
+
+The center of the line action contributes exactly the
+test obtained by taking $\mu=\beta$ in the Shapiro
+calculation of Lemma~\ref{middlelocal:kernel}. Indeed a
+primitive with differential $\alpha\cup\beta$ through
+$H_3$ restricts to a nonzero multiple of the central
+character on the center and is a character over $L$.
+A change of this primitive by a character through
+the lines introduces only a base character. The same
+calculation applies here even though $\beta$ need not
+be private. Its hypotheses are the matching of the
+ordered $\alpha$ divisions to a global lift over the
+old scalar, and vanishing of $\alpha\cup\beta$ locally,
+already supplied by the primitive. More explicitly the
+ordered Kummer ratio $w_1/w_2$ gives the required
+second letter on $\ker\chi\cap\ker\alpha$. Over a
+split place the remaining ambiguity is a multiple of
+$\alpha$, annihilated by $\beta$. Over a nonsplit
+place an odd class inflated from the sign and $\alpha$
+has zero cohomology class, by the central negative
+element. The Shapiro sum is therefore zero by reciprocity
+as in that lemma. The auxiliary $o$ splits all these
+fixed cochains and creates no center contribution.
+
+For the other character totals, prescribe at $o$ the
+scalar multiplied by the Kummer source of
+Lemma~\ref{frozen:split}, rescaling the residue unit
+consistently. The local character $\alpha$ there is zero,
+so we may take an ordered plane element from any sufficiently
+general local first division in the zero coset.
+The norm classes at the recorded places including $o$
+are those of a single global scalar times the fixed norm
+constant, with this source included. The valuations of
+that scalar outside the set are zero modulo three.
+Reciprocity gives zero total against the full old additive
+group and $X_o$. Correct the sign if necessary by a base
+scalar, and make the initial choices of representatives
+as in Lemma~\ref{frozen:split}. The total on the lines
+is now zero.
+
+It is important that the auxiliary transfer places in
+Section~\ref{sec:middlefour} need not have been included
+in the sets for forming the first spaces. Choose them
+away from the ramification of the fixed fields \emph{after}
+forming those fields. The good local entries can be taken
+to be units by the unramified calculation there. They have
+trivial total in the old unramified problem, before the
+indicated local scaling. After scaling, the total changes
+by the claimed transfer and the scalar by a cube. The
+chosen scalar cochains remain unramified, and the actual
+local comparison there uses unramified Kummer lifts.
+Neither a private base scaling nor these transfers alters
+the ordered first division under the scalar identification.
+
+All the control operations of the cited sections consequently
+take place in one finite quotient over $k$. Take a normal
+extension large enough for every cochain, the scalar sources
+at $o$, and all their conjugates. The unramified transfer
+places require no enlargement for new cochains. Their
+locations and the local orders are fixed before the prime
+theorem is applied. Each operation either prescribes the
+product in the abelianization over $L$ by the transfer law,
+keeps it by inverse changes on the two representatives, or
+uses a commutator over $L$.
+By Corollary~\ref{normprimes:product} with the ordered
+elliptic specialization one obtains a global plane
+element approximating the chosen orders and realizing
+both representatives up to conjugacy over $L$. We may
+choose primes above the two given primes in the common
+extension to realize those representatives themselves.
+The $\beta$ gauges in Section~\ref{sec:middleprobe}
+therefore apply to the actual second letter, with the
+single common shift dictated by the first one when
+$\alpha_v\ne0$. At $\alpha_v=0$ these gauges leave just
+the same harmless common shift of the column $r$.
+No third-letter ordering of $\beta$ has been used.
+\end{proof}

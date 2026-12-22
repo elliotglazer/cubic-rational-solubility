@@ -1,0 +1,1 @@
+7796 normalized split Frobenius comparisons and 864 dyadic gluing obstructions checked.

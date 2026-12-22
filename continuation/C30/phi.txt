@@ -1,0 +1,4 @@
+Monomial counts for the three terms [76, 100, 91]
+Total before reduction 239 after 0
+With reversed sign 77 surviving monomials
+Counter({(1, (0,)): 228, (-1, (1,)): 204})

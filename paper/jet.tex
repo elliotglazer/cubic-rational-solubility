@@ -1,0 +1,278 @@
+\section{Lifting a class while varying the cubic twist}\label{sec:jet}
+
+A bound on a Tate--Shafarevich exponent is useful only if we can lift a specified Selmer class through enough layers. The lift must also have prescribed local divisions. This section treats the case where the primes used for this operation have zero local cohomology on the uniformizer kernel. We give the cochain details since the later argument for the whole Prym has local contributions at the new primes.
+
+Write $M$ for the first layer, a finite dimensional $\F_3$-representation, and $M^\circ$ for its ordinary linear dual. Thus $M^*=M^\circ\chi$. Use a lattice over $\OO=\Z_3[\zeta]$ on which Galois acts semilinearly with sign $\chi$. We normalize its reduction to be $M$, and write $M^{(h)}$ for the quotient through length $h$ in $\lambda$. The grade of weight $j$ is $M_j=M\chi^j$. For example for the variety $A$ take
+\[
+ M^{(h)}=A_{h-1}[\lambda^h],\qquad
+ M^{(h+1)}\xrightarrow{\lambda}M^{(h)},\qquad M=F .
+\]
+The conjugate symbol on a scalar or a formal variable will change $\lambda$ or that variable to its negative. A cubic twist multiplies the action by a scalar $\zeta^{a(g)}$, where $a$ is a Kummer cocycle, using a generator to identify $\mu_3$ with the sign line. Denote its linear coefficient in $\lambda$ by $A_a(g)$, a fixed nonzero multiple of $a(g)$. At a place where $A_a=\mathrm d b$ the map from the old to the new module given by the chosen cube root has multiplier $1-\lambda b$ to first order. We choose these local isomorphisms consistently throughout a calculation.
+
+\subsection{Relative equations}
+Fix a finite set $\Sigma$ containing the archimedean places, places over three and ramification of the initial data. We can enlarge it to kill the class group modulo three over $k(\zeta)$, by adjoining the places below finitely many ideal generators. Write $G_{k,S}$ for the Galois group unramified off $S$. At extra good primes used in this section assume arithmetic Frobenius acts by $-1$ on $M$ and has positive cyclotomic sign. At each such prime the local cohomology of $M_j$ and $M_j^\circ$ vanishes in all degrees by local duality and Euler characteristic. The same holds for filtered extensions of them. In particular, for these residual modules adjoining such primes to $\Sigma$ changes neither $H^1$ nor $H^2$ of the global unramified-outside group. In the localization exact sequence the extra inertia term is cohomology over the residue field of the module with an inverse cyclotomic twist, which has no invariants or coinvariants.
+
+\begin{lemma}[Relative obstruction]\label{jet:cone}
+Let $S$ contain $\Sigma$. In the compact support complex on $G_{k,S}$ use the differential
+\[
+ D(X,c)=\big(\mathrm d X,(\operatorname{res}_v X-\mathrm d c_v)_{v\in S}\big).
+\]
+Infinity uses Tate cochains, which may be omitted here at odd order. Suppose through length $n$ we have a cocycle $X_n$ and specified local cocycles $P_v$ with comparisons $\operatorname{res}_v X_n=P_v+\mathrm d c_v$. Suppose $P_v$ have prescribed lifts through length $n+1$. Retaining both $X_n$ and the comparisons through length $n$, the obstruction to a lift is a functional on
+\[
+ Y_n=H^1(G_{k,S},M^\circ\chi^{n+1}).
+\]
+Changing the desired final local coefficient by a cocycle changes the functional by its local Tate pairing, up to the common sign convention. If prescribed changes range over a linear subspace, it suffices to test its annihilator.
+\end{lemma}
+\begin{proof}
+Take arbitrary cochain lifts $\wt X,\wt c$ and subtract $(0,(\wt P_v))$ from $D(\wt X,\wt c)$. This is a cocycle in degree two in the last layer $M_n$, well defined modulo relative boundaries. Its vanishing is equivalent to lifting. Compact support Poitou--Tate duality pairs its class perfectly with $Y_n$. See \href{https://arxiv.org/abs/1104.1484}{Lim, Definition~4.2.1 and Theorem~4.2.6}. Explicitly, for a relative cocycle $(B,(b_v))$ and a test $y$, take a primitive $h$ with $\mathrm d h=B\cup y$ and sum the local invariants of $b_v\cup y-h$. This formula uses cohomological dimension two at three and the trace map on compact support cohomology. It proves the assertion on allowed local changes. Places at which all local groups vanish may be suppressed. More generally one may use the usual unramified condition at extra good places, with its orthogonal unramified dual, by the localization sequence.
+\end{proof}
+
+
+We want to move the global cocycle when we change the twist. Thus in a given step we lift \emph{some} new lower solution, starting with one at parameter zero. Our control of the lowest layer will be pointwise. Choose cocycle representatives so that the residual local target is the actual restriction of the fixed global cocycle $x$ and the residual comparisons are zero. A comparison with zero residual coefficient cannot in general be replaced by an arbitrary one.
+
+\begin{lemma}[Elimination through finite length]\label{jet:finite}
+Take finitely many twist directions and an independent parameter in $\F_3$ for each. Suppose we have a solution through length $n$ at zero and compatible prescribed local lifts through length $n+1$, transported by the products of the chosen local isomorphisms. There is a finite abelian obstruction group with successive layers the relative $H^2$ groups of weights $1$ through $n$, and an obstruction function of the parameters with the following properties.
+\begin{enumerate}
+\item Vanishing below a given weight produces a solution through the corresponding length with the prescribed residual representatives. At the first remaining weight the function gives its actual lifting obstruction.
+\item Through weight $j$ the function is a sum in the finite abelian group of functions each involving at most $j$ distinct directions. The mixed term of weight $j$ on $j$ distinct directions is multilinear. It can be computed using only graded equations with formal variables $z_i^2=0$ of sign $\chi$ and action multiplier $\prod_i(1+z_i A_i)$, where $A_i$ is the linear coefficient of the $i$th twist. At old places use the same expansion of the local scalars.
+\item At all acyclic added primes the dimensions of the obstruction spaces remain fixed. Splittings in this construction may be preserved on earlier cochains when more such primes are adjoined.
+\end{enumerate}
+In the last layer one may project to any selected space of tests, retaining the lower conditions.
+\end{lemma}
+\begin{proof}
+In each residual parity split the complex linearly into boundaries, representatives of cohomology and a complement to cycles. In degree two let $h$ invert the differential on boundaries into the chosen complement in degree one, and be zero on the other summands. Let $p$ project onto the chosen representatives. At finite precision lift these splittings and maps to $\Z_3$-linear ones in the two parities separately. More precisely choose coordinates $1,\lambda$ in a CM basis. Each parity is a module of continuous functions with values in a free module over a truncated $\Z_3$ ring. A basis modulo three lifts to a basis by successive division by three, since the filtration quotients agree up to the truncation. This works also for infinitely many cochains. A continuous cochain with finite discrete coefficients factors through a finite quotient, and the inclusions of function spaces split as modules. The lifted decompositions agree on each graded piece of the corresponding parity via $\lambda^2=-3$. No equivariant splitting is asserted.
+
+Let $Z_0$ be any cochain lift of the reference solution. Write $D_a$ for the differential of the combined twist and $b_a$ for its right side in the cone. Solve
+\[
+ h(D_a Z(a)-b_a)=0,\qquad Z(a)-Z_0\in\im h .
+\]
+On $\im h$ the operator $hD_a$ is identity on graded pieces. Its inverse there is the finite geometric series in $1-hD_a$. The correction has positive weight and at zero parameters starts in weight $n$. Project
+\[
+ \mathcal W(a)=p\big(D_aZ(a)-b_a\big).
+\]
+The first nonzero grade of the unprojected error is closed because the right side is closed. It is killed by $h$, so is detected by $p$. This proves the first assertion, including the interpretation of the leading value. The obstruction group is the resulting positive-filtration part of the lifted representative space. All operations on a final quotient of the top layer make sense as operations in finite abelian groups.
+
+
+Expand the inverse and the products of twisting factors, using inclusion and exclusion about zero parameters to specify the part involving any given set of directions. A term depending on $l$ distinct directions has weight at least $l$, because a nonconstant contribution of any twisting factor contains a $\lambda$. All intervening linear maps preserve the filtration. For equality each direction contributes just its linear coefficient, and no other weight can be used. Hence that term is the calculation with square-zero variables in the statement, including the conjugation signs on the coefficients. This is a calculation on the associated graded of a sum of functions, before any digit extraction. It does not regard the ring of length greater than two as a ring of characteristic three.
+
+Finally inflation is injective on cochains and an isomorphism on cohomology on enlarging by acyclic primes, omitting them in the local part of the cone. A boundary in the larger complex lying in the old one was already a boundary. Splittings can therefore be extended. The same construction works for a cone enlarged by local linear variables with compatible filtered lifts, provided the residual splittings and bounded obstruction spaces in the statement are available.
+\end{proof}
+
+\subsection{A mixed coefficient by local duality}
+Write $I$ for a set of previously chosen directions and $z_I=\prod_{i\in I}z_i$ in the ring with $z_i^2=0$. Write $[\,\cdot\,]_I$ for its coefficient. Give each $z_i$ the action of $\chi$. Put $\Psi=\prod_{i\in I}(1+z_iA_i)$. Use $P^\flat$ for a $1$-cocycle for this formal action and $Q^\flat$ for a cocycle with the inverse scalar on the dual module. We take the constant coefficient of $Q^\flat$ in $M^\circ\chi^{|I|}$, so
+\[
+ G_I=[P^\flat\cup Q^\flat]_I
+\]
+has values in the trivial line. Throughout we use the evaluation pairing for this cup. The inverse twist is obtained by conjugating the scalar variables in a positive twist.
+
+\begin{lemma}[Local comparison]\label{jet:local}
+Introduce a last variable $w$, $w^2=0$, with additional scalar $1+wB'$. At an old place write $B'=\mathrm d b$, and suppose $P^\flat=\wt p+\mathrm d_\Psi c'$ for the transported prescribed local cocycle $\wt p$. Transport that cocycle by $1-wb$. The global change in the equation at $w$ is $B'\cup P^\flat$ with local primitive
+\[
+ b\wt p-B'\cup c'=bP^\flat-\mathrm d_\Psi(bc').
+\]
+At a place with $P^\flat=\mathrm d_\Psi t_v$ one can instead use $-B'\cup t_v$ when the desired local class is zero. If the proper subsets containing the new direction are solved, the contribution of the last direction to the top obstruction tested against the constant term of $Q^\flat$ is given by the relative cup with $Q^\flat$ followed by $[\,\cdot\,]_I$.
+\end{lemma}
+\begin{proof}
+Write the new cochain and local comparison as $P^\flat+wR$ and $c'+wc''$. Removing the relative differential of $(R,c'')$ from the coefficient of $w$ gives exactly the displayed global and local terms by the cup differential rule. The two primitives agree up to coboundaries wherever one uses the zero target and both apply. In the presence of lower solutions the error before this removal has only its top component, so only the constant test acts on it. After the removal the higher test components must be included. Cupping with the full dual cocycle changes the product by a relative boundary, proving the formula.
+\end{proof}
+
+
+\begin{lemma}[Last Frobenius]\label{jet:frobenius}
+Suppose the old local formal targets of $P^\flat,Q^\flat$ are constant cocycles transported by inverse multipliers, up to coboundaries. Suppose at each earlier new prime $P^\flat$ is a coboundary and outside the indicated places both systems are unramified. Assume $I$ is nonempty, or else assume $G_I$ is locally trivial in cohomology. Choose $B'$ with support modulo cubes at one further good prime $q$ split on $\chi$, locally zero in cohomology at the old places, unramified at earlier new primes. Suppose both systems at $q$ are unramified, and $P^\flat$ locally a coboundary. Up to a common sign, the contribution of Lemma~\ref{jet:local} is
+\begin{equation}\label{jet:primitive}
+ \operatorname{inv}_q\left(B'\cup
+  \big(g_I-[t_q\cup Q^\flat]_I\big)\right),\qquad
+ \mathrm d g_I=G_I,\quad \mathrm d_\Psi t_q=P^\flat|_q.
+\end{equation}
+Here $g_I$ may be chosen before $q$. The indicated local character is unramified and its Frobenius value is multiplied by a fixed nonzero scalar when the valuation of the multiplier is prescribed to be one modulo three. A choice of local primitive $t_v$ at earlier new primes is understood in the normalization of $g_I$.
+\end{lemma}
+\begin{proof}
+When $I\ne\varnothing$, $G_I$ is locally zero in cohomology at the old places since the transports cancel in the product. It is trivial at the earlier primes by the coboundary assumption and elsewhere by unramified cohomological dimension. Restriction to $k(\zeta)$ is injective on the global $H^2$ of the trivial line, by corestriction, and Brauer reciprocity there gives a primitive. Choose it unramified away from the old and earlier new primes. At an earlier prime require
+\[
+ g_I-[t_v\cup Q^\flat]_I
+\]
+to be unramified. Indeed off the old set the desired changes on inertia are a finite collection of restrictions of local characters, since where $G_I$ is unramified it has an unramified primitive. Over $k(\zeta)$ these changes are Kummer valuations, simultaneously realizable with zero valuations modulo three elsewhere off the old set by our class group enlargement. Project to invariants for the original coefficient line and descend by the prime-to-three extension. The correction is one global character.
+
+The global product in Lemma~\ref{jet:local} is $B'\cup G_I$ with primitive $-B'\cup g_I$. At old places the local discrepancy, modulo a boundary, is $\mathrm d(bg_I)$. At earlier primes it is a cup of two unramified characters. The remaining difference at $q$ gives \eqref{jet:primitive}. Its dependence on a tame ramified class is exactly the pairing of valuation with unramified Frobenius by local reciprocity.
+
+For clarity, if the chosen Frobenius has order two on all the finite data \emph{including} a primitive field, the corrected character has value zero, since it factors on the decomposition group through a group of order at most two. If we change the Frobenius by left multiplication by an element fixing both systems, the change in this value is $g_I$ on that element. This follows directly from $\mathrm d g_I=G_I$. Primitives may be included in finite data by extensions with elementary abelian three-kernel once the underlying systems are included.
+\end{proof}
+
+
+\subsection{Obtaining enough mixed coefficients}
+In the next two lemmas assume $M$ has a perfect invariant symmetric form $\beta$ identifying $M^\circ=M$. Let $G^0$ denote the kernel of the fixed \emph{linear} residual data, including the signs. Assume $x(G^0)=M$, and that the finite linear group contains a central involution $s$ of positive cyclotomic sign acting by minus one on $M$. The same then holds on its dual and both grades. We will use new primes of this involution type. We assume the prescribed local data of Lemma~\ref{jet:finite}. For step $n=1$ permit changes by local deck scalars at split old places. At steps $n\ge2$ we may simply test a subspace of $Y_n$ if its annihilator consists of allowed final changes.
+
+\begin{lemma}[Range of mixed coefficients]\label{jet:range}
+Arrange the variables in $n$ blocks of any fixed finite sizes, with all directions supported on disjoint sets of new primes. In projection onto the dual of a complement to
+\begin{equation}\label{jet:exceptionalspace}
+ Z_n=\{y=Lx:\ L:M\to M_{n+1}\ \text{equivariant},\quad
+ L^\dagger=(-1)^{n+1}L\}
+\end{equation}
+in the tested space, the multilinear coefficients of weight $n$ with one variable from each block can be prescribed independently. In \eqref{jet:exceptionalspace} intersect with the tested space and take adjoints on the underlying vector space. For $n=1$ test only those $y$ surviving the indicated local scalar changes.
+\end{lemma}
+\begin{proof}
+We detail the choice of directions. In the first $n-1$ blocks arrange that all formal systems on at most $n-1$ distinct variables are solvable with compatible lower cochains. Do this for $x$ and for bases of both residual cohomology groups in degree one, using their actual restrictions as constant local terms and transporting those terms. We only need the graded formal systems for the auxiliary classes. Choose the next direction from a sufficiently large fresh set of primes with the specified Frobenius, each trivial in the exponent-three ray quotient of $k$. This is possible by taking a lift of order two to the joint field and applying Chebotarev. The ray modulus ensures that the corresponding elements are cubes at old places. Take linear combinations of their Kummer cocycles and local primitives. In the graded elimination of Lemma~\ref{jet:finite}, each requirement involving this new direction once and any earlier directions is linear in that combination. The number of equations and their residual target dimensions are bounded independently of the number of fresh primes. Hence a nonzero combination works. Use the same splittings throughout. Its support is disjoint from those used before and it has a nonzero inertia value on some private prime. This proves the induction on directions in the first blocks.
+
+For the last block use one new prime per direction. We first explain how, for $n\ge2$, to solve the equations involving just this new variable. These may concern auxiliary classes with arbitrary old restrictions. Let $X$ be their direct sum including $x$, with coefficient module $M_X$. Form the extension of $\chi$ by $M_X\chi$ with action
+\[
+ g(v,z)=(gv+X(g)\chi(g)z,\ \chi(g)z).
+\]
+It is a representation by the cocycle identity. Include the representation and cocycles representing a basis of its dual first cohomology unramified off $\Sigma$ in the finite data. At $q$ require the selected involution to lift with order two on these data. There is a unique invariant vector $(v,1)$ for the inertia prescription, since the action on the first summand is minus one. All the unramified dual tests evaluate to zero on it, being cohomologically zero on the order-two group. Hence Poitou--Tate, changing unramified to unrestricted at $q$ with zero local condition at $\Sigma$, gives a cocycle $(Z,B')$ with that tame value. In coordinates modulo three the pointwise product $B'X-Z$ satisfies
+\[
+ \mathrm d(B'X-Z)=-B'\cup X .
+\]
+At an old place write $(Z,B')=\mathrm d(u,b)$ locally. The same product is $-bX-\mathrm du$. This gives exactly the transported equation at weight one, with the common choice of $B'$ and its old primitives. The identifications of a tame generator and the linear coefficient of $\zeta$ may rescale the inertia prescription by a common unit.
+
+
+If $n=1$ there are no lower positive equations. A change of the local cube root at a split old place adds a multiple of $x$ to the last local coefficient. Thus the surviving tests have $\beta(x\cup y)=0$ locally there. At a nonsplit place the local $H^2$ of the trivial line is zero. At the remaining places classes are unramified. This gives the empty-set primitive of Lemma~\ref{jet:frobenius} for all surviving tests. Use a prime in the trivial cube ray class in this case.
+
+For each nonempty subset $I$ of the first directions of size at most $n-1$, include the primitives of Lemma~\ref{jet:frobenius} for the appropriate pairs of systems in the finite data. To impose equations for proper subsets including the last direction use tests in the full corresponding dual groups and proceed in increasing subset size. On the first groups of directions the local conditions at old places are the prescribed transports. At all their new primes the systems are local coboundaries by acyclicity. A lift of $s$ of order two to all these finite data exists, since the auxiliary fields over the linear data are obtained by successive extensions with three-group kernels. This lift gives zero for each nonempty-subset contribution by \eqref{jet:primitive}. Paired with the preceding weight-one construction this solves the proper-subset equations. We now vary only the final coefficients.
+
+For each tuple $J$ with one chosen variable from each of the first $n-1$ blocks, take inertia elements $\tau_j$ at the private primes normalized to have value one on their own direction. Choose $h,h'\in G^0$ on which all first-direction characters vanish. This places no restriction on their residual values under $x,y$, since multiplying by the private inertias does not affect those values. Take the commutators
+\[
+ l_J=[\tau_1,[\ldots,[\tau_{n-1},h]\ldots]],\qquad
+ c_J=[l_J,h'],\qquad [a,b]=aba^{-1}b^{-1}.
+\]
+For $n=1$ take $l_\varnothing=h$. Each inner value acts trivially on the formal modules. On a cocycle this commutation therefore multiplies the value by the scalar difference of the indicated inertia, independently of the value of the cocycle on that inertia itself. On the positive and inverse systems supported on $J$ the values of $l_J$ are respectively $z_J x(h)$ and $(-1)^{n-1}z_J y(h)$. They vanish on systems missing a variable of $J$. Consequently $c_J$ fixes all the cocycle data. For $n\ge2$ it fixes the first-step auxiliary field, which was unramified at the earlier private primes. In all cases it acts trivially on abelian ray fields.
+
+
+On the primitive for $J$ the value at $c_J$ is
+\begin{equation}\label{jet:commutator}
+ -\beta(x(h),y(h'))+(-1)^{n-1}\beta(x(h'),y(h)).
+\end{equation}
+Indeed on the subgroup generated by $l_J,h'$ the systems have trivial action and the differential of the primitive gives precisely this antisymmetrization. Its value on other subset coordinates of size at most $n-1$ is zero. Thus all proper-subset equations remain soluble under these changes. Products of the commutators give sums of increments since the systems vanish on them.
+
+A test annihilating all increments must vanish on $\ker x$ inside $G^0$, by taking $x(h)=0$ and varying $x(h')$. Hence on $G^0$ it is $Lx$ for an equivariant map $L$, by surjectivity and conjugation. The difference from $Lx$ inflates from the linear group, whose first cohomology on the indicated module is zero by its central negative sign. For example compare the cocycle on $sg$ and $gs$ to express it as a coboundary. Equation~\eqref{jet:commutator} now gives exactly \eqref{jet:exceptionalspace}. Conversely such maps annihilate all increments. This proves the claimed range on each tuple. Select a fresh prime by Chebotarev for the entire array prescribed in each last direction. Different last directions impose no further joint requirement since the desired coefficients use only one of them.
+\end{proof}
+
+
+\subsection{Extracting an actual twist}
+The graded calculation controls precisely the coefficients that use all the blocks. Repeated variables give many other coefficients, even in lower equations we need to preserve. The following elementary counting argument lets us leave those coefficients unspecified.
+
+\begin{lemma}[Finite extraction]\label{jet:count}
+Use $n$ blocks of independent inputs, each uniformly distributed on $\F_3$, or each uniformly distributed on $\{0,1\}$. Let $\mathcal W$ take values in an abelian three-group $J$ of bounded size, with an elementary abelian subgroup $J_*$ of dimension $d$. Suppose modulo $J_*$ the function vanishes at zero and is a sum of functions each involving at most $n-1$ inputs. Suppose in $J$ its terms using every block are, up to functions missing a block,
+\[
+ \sum_{a=1}^d\sum_{j=1}^m e_a\prod_{i=1}^n t_{i,a,j},
+\]
+where the $e_a$ form a basis of $J_*$ and the $t_{i,a,j}$ are distinct inputs in their respective blocks $i$. For $m$ sufficiently large in terms of $n$ and the size bound only, some input gives $\mathcal W=0$. The same conclusion holds with additional boundedly many equations of the indicated lower type vanishing at zero.
+\end{lemma}
+\begin{proof}
+Include additional equations as direct summands of $J$. First the fraction of solutions modulo $J_*$ has a positive lower bound independent of $m$. For a coordinate of order $3^b$ in the quotient, take nonnegative integer representatives $u$ of the separate summands. In the product of their $(1+z)^u$ in $\F_3[z]$, the coefficient of $z^{3^l}$ gives the $l$th ternary digit of their sum. This follows by factoring the resulting power using Frobenius. Each coefficient of a single factor is a function of at most $n-1$ inputs, hence has a polynomial representation of degree at most $2(n-1)$. In the product, a term in degree $3^l$ uses at most $3^l$ nonconstant coefficients. Multiply one minus the square of each required digit to give a polynomial of bounded degree representing the common indicator. This is nonzero at the origin. On a product of the indicated finite sets, a nonzero polynomial function of total degree at most $D$ has support at least a fraction $3^{-D}$. Reduce in each variable by its monic vanishing polynomial. Induct on an occurring variable, using the nonzero leading coefficient in the other variables and at least one nonvanishing specialization.
+
+For a character $\psi$ of $J$ nontrivial on $J_*$, apply Cauchy--Schwarz in successive independent blocks to $|\mathbf E\,\psi(\mathcal W)|^{2^n}$. This bounds it by the cube average with independent pairs of each block and alternating conjugations on the vertices. Each function missing a block cancels in the abelian group, regardless of carries. Each diagonal monomial becomes the product of the $n$ differences of its input pairs. For a coordinate where $\psi(e_a)\ne1$ the mean of the corresponding factor is
+\[
+ 1-(2/3)^{n-1}\quad\text{for ternary inputs},\qquad
+ 1-\tfrac32\,2^{-n}\quad\text{for binary inputs}.
+\]
+Indeed in the first case a difference is uniform and in the second it is zero with probability $1/2$, equally likely to be either sign otherwise. The factors are independent and at least $m$ of them give this saving. Thus each such character contributes $o(1)$. In Fourier inversion the remaining characters contribute together exactly $\Pr(\mathcal W\bmod J_*=0)/|J_*|$, bounded below as asserted.
+\end{proof}
+
+
+\subsection{Evaluation by alternation}
+\begin{lemma}\label{jet:alternating}
+Let $H$ be an abelian variety with the indicated uniformizer, with $\lambda^\vee=-\lambda$ on its dual after choosing the corresponding convention. Suppose $X_n$ is an actual lower solution on $H_{n-1}[\lambda^n]$, locally Kummer, reducing to $x$. In the next relative obstruction let the local witnesses be higher Kummer divisions of the same local points. For an ordinary dual Kummer test, meaning a global class in the dual residual Selmer group, the evaluation is up to sign the Cassels--Tate pairing of the images of $X_n$ and the test. In particular this is zero if the test is obtained from $x$ by an integral map $L$ whose product $L\lambda^{n-1}:H_{n-1}\to H_{n-1}^\vee$ is self-adjoint. Integrality at three suffices.
+\end{lemma}
+\begin{proof}
+Apply the isogeny pairing to the exact sequence
+\[
+ 0\to H_n[\lambda]\to H_n[\lambda^{n+1}]
+ \xrightarrow{\lambda}H_{n-1}[\lambda^n]\to0.
+\]
+The local conditions are ordinary isogeny Kummers. They give an exact sequence of local conditions by dividing the same point once further, allowing connecting classes from local lower invariants. More explicitly, on the left the condition is the inverse image of the middle Kummer group, since the composite map to $H^1(H_n)$ is the defining test for either condition. On the right the map is surjective on local Kummers. With a global cochain lift, the differential paired with the test admits a primitive. Subtracting it from the local difference with a Kummer lift paired against that test gives the compact support formula of Lemma~\ref{jet:cone}, up to overall sign. This is the isogeny formula of \href{https://arxiv.org/abs/2103.08530}{Morgan--Smith, Theorem~1.3 and the comparison with abelian varieties}. Any permitted ordinary change of local Kummer lift pairs trivially with the test. If the test comes from the indicated map, the value is a self-pairing with respect to that symmetric homomorphism. It is zero by functoriality and antisymmetry at odd order. Prime-to-three denominators may be cleared.
+\end{proof}
+
+
+\subsection{Exceptional endomorphisms on the sixfold}
+Let $\mathbf i$ denote the generator $\lambda\ell$ preceding \eqref{elliptic:residual}. Write a vector of $F$ as $(t,w,u)$ along $h$, the four middle coordinates $(\mathbf i,e_1,e_2,e_3)$, and $z$. The reduction of the Hermitian form is
+\[
+ \beta((t,w,u),(t',w',u'))=s_0(tu'+ut')+B(w,w')
+\]
+with $s_0\ne0$, $B$ nondegenerate diagonal. As $h$ has norm two, a change of $h$ by a multiple of $z$ is understood to make it isotropic. This leaves the top and middle coordinates and the actions of $p,\iota$ unchanged. Internal multiplication by $\lambda_d$ induces a homomorphism $\mathsf D:A_i\to A_{i+1}$, skew for the principal polarization. It preserves both lattices, commutes with rotations and $p$, and changes sign under $\iota$. On the residual module it sends $h$ to the sum of the three $e_j$, takes each $e_j$ to $z$ and kills $z$ and $\mathbf i$.
+
+\begin{lemma}\label{jet:exceptional}
+For full rotations, cyclic permutation and simultaneous negative conjugation, the following lists span the exceptional maps of \eqref{jet:exceptionalspace}.
+\begin{enumerate}
+\item For odd $n$ they are the identity, the projection to $\mathbf i$, and the map $h\mapsto z$ zero on the other basis vectors.
+\item For even $n$ they are $\mathsf D$ and the skew exchange
+\[
+ S(t,w,u)=\big(0,t\mathbf i,-B(\mathbf i,w)/s_0\big).
+\]
+\end{enumerate}
+At the first mixing place of \eqref{elliptic:slope}, requiring $L\theta$ locally Kummer leaves only the identity or $\mathsf D$, respectively. Even after application of $J=jI$, no linear combination with nonzero coefficient of $S$ is locally Kummer on the dual uniformizer module $W'$.
+\end{lemma}
+
+\begin{proof}
+Disregard the common scalar character in testing commutation. The involution $\iota$ has sign $+1$ on $h,z$ and $-1$ on the middle four-space. A rotation acts as
+\[
+ n_v:(t,w,u)\longmapsto
+ \big(t,w+tv,u-s_0^{-1}B(w,v)-(2s_0)^{-1}tB(v,v)\big),
+\]
+where $v$ ranges over the three-space of the $e_j$. This follows by multiplying the internal lattice coordinates, or by orthogonality and the middle translation formula. A symmetric map commuting with $\iota$ has the form
+$(at+bu,P_0w,dt+au)$ with $P_0$ self-adjoint. Commutation with $n_v$ forces $b=0$ and $P_0v=av$ for all the displayed $v$. By self-adjointness the remaining middle direction is just a scalar on $\mathbf i$. This proves the first assertion.
+
+A skew map anticommuting with $\iota$ has the form
+\[
+ (-s_0^{-1}B(w,b'),\,ta'+ub',\,-s_0^{-1}B(w,a')).
+\]
+Commutation with the $n_v$ gives $B(v,b')=0$ and
+$B(w,b')v=B(w,v)b'$ for every $v,w$, so $b'=0$. Finally $p$ fixes $a'$, giving the two claimed directions.
+
+Subtract the identity in the symmetric case. The remaining image has zero top component. If its external coefficient is nonzero, \eqref{elliptic:slope} applied to this putative Kummer class gives a nonzero top Frobenius value, a contradiction. The only other possibility is a multiple of $\gamma z$. It has zero inertia but nonzero Frobenius in the coinvariants, because $p$ permutes just the middle three axes. No nonzero unramified class is Kummer here by the inertia calculation preceding \eqref{elliptic:slope}.
+
+In the skew case the pairing with $\theta$ is
+\[
+ \operatorname{inv}_v\beta(\theta\cup S\theta)
+ =2B(\mathbf i,\mathbf i)\operatorname{inv}_v(c\cup\gamma)\ne0.
+\]
+The integral map $\mathsf D$ carries local Kummers to local Kummers. Applying $J$ and testing against the local Kummer $\tau$ gives the same nonzero value up to a unit by adjunction, since $J^\vee=r$ and $r\tau=\theta$. Here $r:P\to A$ denotes the marked evaluation map and $I$ is the dual of its factor through $Q$. This proves the last assertion.
+\end{proof}
+
+
+\begin{proposition}[Relative lift on the fixed factor]\label{jet:ambient}
+Use the twists and assumptions of Proposition~\ref{elliptic:base}. At $t_0$ choose a common geometric primitive $p^0_A$ of the actual cocycle $\theta$, so $\mathrm d p^0_A=\theta$ as a cocycle on $A$. At the original old places use this point under a local twisting isomorphism. At added support primes take a primitive in $F$, possible by the zero Frobenius prescription. Call the local primitives $p_{A,v}$. Include any additional good places needed for class group calculations among the original places before doing so. For any prescribed integer $d\ge1$ one can twist further at good primes with $\chi=1$, $\epsilon=-1$ and trivial line action, locally trivially at the preceding places, to obtain a point $Y\in A_1(k)$ with a geometric division $\wt Y\in A(\bar k)$ satisfying
+\begin{equation}\label{jet:point}
+ \lambda\wt Y=Y,\quad \mathrm d\wt Y=\theta,\quad
+ \wt Y-p_{A,v}\ \in\ \lambda^{d-1}A_{d-1}(k_v)
+\end{equation}
+at the indicated places, in the primary completions. All comparisons use compatible local isomorphisms. At each new prime the residual class is locally exact and we can take Frobenius of order two on the residual affine data. The first-layer elliptic conclusions persist, and the added supports can avoid any fixed finite set included from the start.
+\end{proposition}
+\begin{proof}
+Apply the preceding construction with $M=F$ and $x=\theta$. The central sign and full translation follow from the marked data, equivalently the surjectivity argument in Section~\ref{elliptic:frob}. At each old place specify successive cocycles by dividing $p_{A,v}$ geometrically by $\lambda^{n-1}$ at length $n$ and taking the differential. At length one the required cocycle and comparisons are $\theta,0$. At each new prime the local modules are acyclic at every depth. The reference old primitive at $t_0$ is the image under $r$ of the difference of $\mathcal P_x$ and the marked point of the covering curve. Its description in terms of the block and the mark does not require the final slice to have been chosen.
+
+First consider the step to length two. Allow the choice of split local transport scalars, keeping the residual comparisons zero. It remains to justify vanishing on all symmetric exceptional maps, including any which fail to lift. Compare with $t_0$, where a global division of $p_A^0$ supplies a solution with the prescribed comparisons. If $y=Lx$ with symmetric associated form, the $2$-cocycle $\beta(x\cup y)$ has the primitive
+\[
+ g(s)=-\tfrac12\beta(x(s),Lx(s)).
+\]
+Indeed this is the polarization identity and follows by expanding the cocycle law for $x$. Thus if $B'$ is the linear twisting coefficient from $t_0$ to the trial twist, the extra global term $B'\cup\beta(x\cup y)$ has primitive $-B'\cup g$. At original places the local transport calculation in Lemma~\ref{jet:local} cancels it. At an added support with $x=\mathrm d v$ use the differentials of a common cochain lift of $v$ as local comparisons in the two modules. Their differences from other prescribed lifts are final-layer cocycles and pair trivially with the locally exact $y$. The discrepancy in \eqref{jet:primitive} vanishes since $\beta(v,Lx(s))=g(s)$ by expanding $\beta(sv,Lsv)=\beta(v,Lv)$. Elsewhere everything is unramified. The same comparison applies to any further twists in this first step. This proves the required vanishing. A local scalar adjustment also pairs to zero against these symmetric tests by graded commutativity.
+
+
+At every step from length $n\ge2$ to $n+1$ allow a local change at the first mixing place by the image of a lower invariant under the last kernel connecting map. Here and only here this permits the full residual Kummer subgroup without disturbing the residual comparison. In fact both local primary torsion groups are killed by $\lambda$, and away from three all Kummer classes come from that torsion. Their images in the length-$n+1$ module vanish, since they are Kummers of $\lambda^n$ times the underlying point. Conversely each lower invariant used this way reduces by $\lambda^{n-1}$ to zero, so the comparison remains zero at length one. By local duality the surviving tests are ordinary Kummers at the mixing place. Lemma~\ref{jet:exceptional} therefore leaves only the identity or $\mathsf D$. These maps preserve local Kummer conditions everywhere, and in each case $L\lambda^{n-1}$ is self-adjoint. Lemma~\ref{jet:alternating} applies as soon as the lower equations are solved.
+
+At each step use Lemmas~\ref{jet:finite} and~\ref{jet:range} with diagonal coefficients as in Lemma~\ref{jet:count}. Choose an actual twist solving the lower equations and the tested complement of the last obstruction. The omitted tests vanish by the preceding arguments. Thus the lift exists inductively to every fixed finite length. Only finitely many new directions are used at each step and we can protect their supports thereafter.
+
+Take length $d+2$. The projection to length $d$ is globally Kummer by Proposition~\ref{elliptic:base}, since the image on $\Sha$ is multiplication by $-3$. Write the resulting global cocycle as the differential of $\wt Y_d$ dividing $Y$ by $\lambda^d$, adjusting the division point by torsion to give literal equality. Put $\wt Y=\lambda^{d-1}\wt Y_d$. Locally subtract the prescribed length-$d$ division and the local comparing cochain. The result is rational, and multiplying it by $\lambda^{d-1}$ gives exactly $\wt Y-p_{A,v}$, since the comparison has zero residual projection. This proves \eqref{jet:point}. At each new prime the affine action was unchanged by the last Frobenius increments on the coefficient field, and is of order two on the residual data. This concludes the proof.
+\end{proof}
+
+
+\subsection{Inflated branch tests}\label{jet:infsection}
+We record the degree-one group cohomology needed when using $W'$ as a dual module. The invariant symmetric form identifies $F$ with the linear functions on block labels. The letters above each label form a block of size $b$ divisible by six.
+
+\begin{lemma}\label{jet:inflation}
+Suppose the permutation group on the letters is $G=\mathfrak S_b^{\,F}\rtimes(F\rtimes H)$ where $H$ is the line and sign group above, including the independent inversion on $F$. Then $H^1(G,U)$ is spanned by $\eta$. The group $H^1(G,U_1)$ is spanned by the images of $\mathsf D\theta$ and $S\theta$ under the inclusion of the linear functions, with the indicated twist.
+\end{lemma}
+\begin{proof}
+Let $L_0=\F_3[\Omega]$ and $\mathbf1$ denote its constant line. Write $\alpha=\chi^i$ for either grade. In $L_0/\mathbf1$ the internal product of symmetric groups has invariants exactly the block functions modulo constants and vanishing first cohomology. Indeed its first cohomology with values in $L_0$ vanishes by Shapiro since a letter stabilizer has no quotient of order three. Its first and second cohomology with trivial coefficients vanish as well. For the latter assertion, in any central extension by a group of order three lift the Coxeter generators to involutions. Each power of a product specified in the Coxeter relations then lies in the central kernel and is inverted by one of the two generators. It is therefore trivial. This supplies a section also for the commuting relations between factors.
+
+
+Put $G_0=F\rtimes H$. Inflation and the constant-line sequence for the block functions identify
+\[
+ H^1(G,(L_0/\mathbf1)\alpha)
+ \simeq \ker\big(H^2(G_0,\alpha)\longrightarrow H^2(H,\alpha)\big).
+\]
+Here Shapiro identifies the maps as restriction, split surjective in degree one since $\alpha$ is inflated. The kernel consists exactly of the $H$-equivariant alternating forms on $F$ with values in $\alpha$. Indeed an extension in the kernel is split on $H$. Restrict to $F$ and take commutators. An invariant alternating form is realized by using half that form as a cocycle on $F$ and extending by the given action of $H$. Subtract it. In the resulting abelian extension of $F$ the cube map $F\to\alpha$ vanishes, since inversion on $F$ acts trivially on $\alpha$. Thus there is a linear splitting. The discrepancy in the $H$-action on this splitting is a cocycle in $\Hom(F,\alpha)$ with vanishing class by the central negative sign. Adjusting the splitting proves the claim.
+
+The cocycle of linear functions $g\mapsto \beta(L\theta(g),-)$ gives the alternating form of $L$ up to a nonzero scalar when $L$ is skew. Indeed on translations lifting to actual functions gives commutator $\pm 2\beta(Lv,v')$. Its values lie in $U\alpha$ by divisibility of the block size. For $\alpha=\chi$ the list is therefore Lemma~\ref{jet:exceptional}. For $\alpha=1$ a skew map commuting with $\iota$ preserves the middle space and the $(h,z)$ plane. On the plane it is diagonal with entries $a,-a$. Commutation with $n_v$ forces the middle restriction to equal $a$ on the nondegenerate rotation three-space. Skewness forces $a=0$ and the remaining one-dimensional restriction vanishes as well.
+
+Finally the degree sequence for $U\subset L_0/\mathbf1$ adds exactly $\eta$ in grade zero and nothing in grade one. Indeed invariant block functions modulo constants have degree zero, and the boundary of the unit degree is \eqref{prym:branch}. This proves the lemma.
+\end{proof}
+

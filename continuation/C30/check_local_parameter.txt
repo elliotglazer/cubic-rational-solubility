@@ -1,0 +1,3 @@
+Plane identity, scalar identity and 3-adic leading term verified exactly.
+Constant cubic field points checked.
+760 dyadic and triadic simple-root tests.

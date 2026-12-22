@@ -1,0 +1,2 @@
+Counter({('height', 3): 224, ('height', 4): 2})
+elapsed 2.011082887649536

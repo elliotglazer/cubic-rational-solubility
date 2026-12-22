@@ -1,0 +1,451 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Three off-diagonal characters and the minority factor}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\FF}{\mathbf F_3}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\inv}{\operatorname{inv}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\disc}{\operatorname{disc}}
+\newcommand{\Br}{\operatorname{Br}}
+\newcommand{\BB}{\mathcal B}
+\newcommand{\cor}{\operatorname{Cor}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\nn}{\operatorname{N}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\res}{\operatorname{res}}
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\Large\bfseries Three off-diagonal characters and the minority factor\par}
+\medskip
+Working note \enspace $\cdot$ \enspace 22 December 2026
+\end{center}
+\begin{abstract}
+For the norm--trace pencil with nonzero linear coefficient,
+three off-diagonal entries on a neighbouring unimodular
+lattice are exactly the three cubic rotation characters,
+up to sign. We prove this using a unit calculation on an
+ordered cover and local monodromy at one boundary divisor.
+In particular the exceptional split-\(H\) case over the
+rationals has minority dimension three and gluing exponent
+three whenever \(G,J\) are irreducible. It cannot occur in
+the large-gluing range. No solubility or finiteness hypothesis
+enters this calculation.
+\end{abstract}
+
+\section{Result}
+
+Let \(k\) be a number field, \(D\) any cubic \'etale algebra
+and
+\[
+\begin{gathered}
+ X:\ \nn_{D/k}(u)=H(S,T),\qquad T=\Tr_{D/k}(u)/3,\\
+ H(s)=p s^3+s+r,\qquad G=H-1,\qquad
+ J=H+\disc(H)/(27p^2).
+\end{gathered}
+\]
+Here \(p\ne0\), \(s=S/T\) and we assume \(H,G\) separable.
+Write \(h,g,j\) for the permutation signs of \(H,G,J\)
+and \(\chi\) for the cyclotomic sign modulo three. Thus
+\(j=\chi h g\) by the discriminant identity.
+
+Use the notation of the main manuscript
+(\texttt{partition.tex}, lemma \texttt{partition:minority}).
+The intermediate Jacobian \(\mathcal J\) of the cyclic cubic
+threefold of \(X\) has a deck-simple minority factor \(W\)
+of dimension \(m\), and a pure connected polarized complement
+\(C\). Put \(N=\exp(C\cap W)\). Both \(m,N\) depend only
+on the geometric surface. In particular we can and will
+take \(D=k^3\) for their calculation.
+
+\begin{theorem}\label{thm:minority}
+Assume \(G,J\) irreducible. Then \(m\le3\).
+In each of the following cases \(m=3\) and \(N=3\).
+\begin{enumerate}
+\item \(H\) is reducible and \(h\ne\chi\).
+More generally, \(H\) is reducible, the two cubic fields
+\(G,J\) are nonisomorphic, and \((h,g)\ne(\chi,\chi)\).
+\item \(H\) is irreducible, the three cubic fields are
+pairwise nonisomorphic and \((h,g)\ne(\chi,\chi)\).
+\end{enumerate}
+\end{theorem}
+
+Here each cubic field means a root field. Over \(\QQ\),
+split \(H\) always falls under the first case. The argument
+obtains the three characters without identifying the
+neighbouring threefold with a particular Picard Jacobian.
+
+\section{The lattice of the fixed part}
+
+In geometric split coordinates write
+\[
+       z_i=T-\zeta^i x-\zeta^{-i}y,\qquad i\in\FF,
+       \qquad \zeta^3=1,\quad \zeta\ne1 .
+\]
+The equation of \(X\) becomes \(x^3+y^3+3Txy+G(S,T)=0\).
+Write \(B\) for the three-cycle of the \(z_i\), lifted by
+fixing the extra coordinate of the cyclic threefold. Let
+\(U=(B-1)\mathcal J\) and \(V=\ker(B-1)^0\).
+The tangent representation on the intermediate Jacobian
+is the degree-one residue representation, up to taking the
+dual throughout. For a linear substitution preserving the
+cubic this is the degree-one substitution times its determinant,
+as in \texttt{repeatedforms.tex}. Hence the two moving
+directions of \(B\) are the majority directions \(x,y\),
+with eigenvalues \(\zeta,\zeta^2\), and the minority line
+is fixed. The field embedding by the derivative on that
+line gives \(B|_W=1\). Thus
+\[
+          \dim U=2,\quad \dim V=3,\quad
+                       U\subset C,\quad W\subset V.
+\]
+The two factors \(U,V\) are polarized complements, by
+\(B\)-invariance and the eigenspaces. If \(m<3\), the
+space \(V\) contains a deck-stable elliptic subvariety
+defined over \(k\). For \(m=1\) use \(W\), and for \(m=2\)
+use the connected complement of \(W\) in \(V\).
+
+Use the signed Tate lattice
+\(\mathcal T=T_3(\mathcal J)\chi\) with its unimodular
+Hermitian form over \(\mathcal O=\ZZ_3[\zeta]\), with
+uniformizer \(\lambda=\zeta-\zeta^2\), as in
+\texttt{mastersetup.tex}. The alternating polarization and
+Hermitian form have the same dual lattices via the inverse
+different. Denote the saturated sublattices by
+\(\mathcal T_U,\mathcal T_V\). Reduction of \(\mathcal T\)
+modulo \(\lambda\) identifies with the space \(M\) of
+line differences \(R/3\Lambda\), equivariantly and
+isometrically up to scalar by \texttt{mastergeo.tex},
+lemma \texttt{fano:residual} and its pairing comparison.
+In particular geometric automorphisms acting on the lines
+give the same linear action on \(M\).
+
+\subsection*{Three rotation directions}
+
+We recall the marking needed in this computation. Besides
+the nine grid lines \(z_i=0,\ S=t_jT\) with \(t_j\)
+the roots of \(H\), the eighteen other lines are
+\[
+          z_i=\frac{3(u-t_{\pi(i)})(S-t_{\pi(i)}T)}
+                        {3t_{\pi(i)}^2+1/p},
+                 \qquad \pi\in S_3,\quad J(u)=0 .
+\]
+These are the line formulas of the two pencil manuscripts.
+Independent permutations of the three labels (coordinates,
+\(H\)-roots and \(J\)-roots) preserve incidence and act
+faithfully. Indeed grid lines meet in a common row or column,
+and a graph meets the grid according to its assignment.
+At the same \(u\), graphs meet precisely for relative
+transpositions. At different \(u\) they meet precisely for
+relative three-cycles. For the last assertion, identical
+assignments would require three different values of \(S/T\).
+A relative transposition fixing label \(i\) would force
+\(S=t_iT\), then \(u+u'=-t_i\) by the other coordinates,
+impossible as \(H,J\) have no common root. The four
+remaining graphs must meet, since a line meets ten others.
+For the same \(u\), a three-cycle would force all the
+coordinates equal to \(T\). Substitution gives the polynomial
+\(3(u-X)(S-XT)-(3X^2+1/p)T\) vanishing at all three \(t_i\),
+forcing \(S=-uT,\ (3u^2+1/p)T=0\), impossible. A transposition
+gives one linear equality.
+
+Use the rotation model of \texttt{definitepair.tex},
+lemma \texttt{definitepair:model} and proposition
+\texttt{definitepair:sylow}. The elementary abelian subgroup
+of order 27 of these formal permutations is conjugate to
+the full rotation group. In that model
+\(Z=\FF z\) is its fixed line, and
+\(Z^\perp/Z\) is the three-dimensional dot-product space
+up to an overall scalar. For a middle vector \(x_0\)
+and a rotation \(r_v\) one has
+\[
+               r_v x_0=x_0-(x_0\cdot v)z,\qquad
+               r_v z=z.
+\]
+On a fixed dual vector to \(z\) the displacement modulo
+\(Z\) is \(-v\). The three coordinate axes are exactly
+the rotation directions fixing nine lines. By the grid
+and graph labels these are the \(J\)-rotation and the sum
+and difference of the coordinate and \(H\)-rotations.
+Thus after choices of signs and ordering the vectors for the
+coordinate, \(H\), \(J\) rotations themselves are
+\[
+                  d=(1,1,0),\qquad f=(1,-1,0),
+                         \qquad l=(0,0,1).
+\]
+This calculation uses formal permutations and remains
+valid if any arithmetic rotation vanishes.
+
+In particular
+\[
+      \mathcal T_V/\lambda\mathcal T_V=M^B
+           =\langle z,f,l\rangle,\qquad
+      \mathcal T_U/\lambda\mathcal T_U
+           =\langle z,d\rangle.
+\]
+Indeed the first inclusion is equality by dimension, and
+one can use perpendiculars for the second. The restricted
+forms have radical \(Z\). The polarization kernel on either
+factor is \(U\cap V\). This is contained in the kernel
+of \(B-1\) on \(U\), of order nine by its tangent eigenvalues,
+and has order divisible by three by the radical calculation.
+Since its order is a square it has order nine and exponent
+three. This already gives \(N=3\) if \(m=3\).
+
+\subsection*{The three-dimensional quotient}
+
+The discriminant module of \(\mathcal T_V\) has order nine
+and is cyclic over \(\mathcal O\) by the one-dimensional
+radical. For a lift \(z_0\in\mathcal T_V\) of \(z\), put
+\[
+       \mathcal L=\mathcal T_V+\mathcal O\,z_0/\lambda ,
+                    \qquad P=\mathcal L/\lambda\mathcal L .
+\]
+This is the intrinsic intermediate lattice of index three.
+It is integral and unimodular. Indeed \(z_0\) pairs into
+\((\lambda)\) on \(\mathcal T_V\), and its norm is rational
+integral at three, hence divisible by \(\lambda^2\).
+The image of \(\mathcal T_V\) in \(P\) is the nondegenerate
+plane spanned by \(f,l\). Let \(e\) generate its orthogonal
+line. The image of \(z_0/\lambda\) has a nonzero \(e\)-component.
+
+Write \(\alpha\) for the sign on \(Z\). The Galois action
+in the orthogonal basis \(e,f,l\) has respective signs
+\begin{equation}\label{eq:signs}
+                       \alpha\chi,\quad \alpha h,\quad \alpha j.
+\end{equation}
+Indeed the first follows from the quotient of \(\mathcal L\)
+by \(\mathcal T_V\). For the other two, apply a conjugated
+formal rotation to a vector dual to \(z\). Conjugation
+multiplies the rotation vector by the corresponding
+permutation sign and the choice of dual vector introduces
+\(\alpha\). These assertions apply also over the function
+fields of this family.
+
+Let \(F\) be the compositum of the sign fields and
+\(k(\zeta)\), with \(D=k^3\). For \(\gamma\in G_F\) define
+\[
+         M_\gamma=\frac{\alpha(\gamma)^{-1}\gamma-1}
+                               {\lambda}\pmod{\lambda}
+                  \quad\text{on }P .
+\]
+The entries are additive characters. Each matrix is
+self-adjoint for the residual form. Indeed the original
+multiplier is one modulo three and \(\bar\lambda=-\lambda\).
+The two entries in positions \(12,13\) are nonzero scalar
+multiples of the \(H,J\) rotation characters respectively,
+allowing a character itself to be zero. To verify this,
+lift \(f,l\) in \(\mathcal T_V\). After applying
+\(\alpha(\gamma)^{-1}\gamma-1\), their residues in
+\(\mathcal T_V/\lambda\mathcal T_V\) are the respective
+multiples of \(z\) given by the rotation formula. In fact
+over the sign fields the action on \(M\) is by rotations,
+so \(\alpha(\gamma)=1\) there. Division by \(\lambda\)
+turns each such coefficient into the same nonzero
+multiple on projection onto \(e\).
+The dot squares of \(f,l\) are both nonzero, proving the claim.
+
+\section{The third character}
+
+\begin{lemma}\label{lem:third}
+In the same basis the \(23\) entry is a nonzero scalar
+multiple of the \(G\)-rotation character over \(F\), for
+every smooth parameter above.
+\end{lemma}
+
+\begin{proof}
+Use the two-parameter family over \(E=\QQ(\zeta)\).
+Put \(L_0=1/(27p)\) and order the roots \(U_\pm,V_\pm\)
+of the two quadratics
+\[
+            X^2-rX-L_0,\qquad X^2-(r-1)X-L_0 .
+\]
+Their discriminants give the \(H,G\) signs over \(E\),
+since the corresponding cubic discriminants are
+\(-27p^2\) times these. The \(J\)-sign is their product.
+Write
+\[
+     x=\frac{U_+-V_+}{V_--V_+},\qquad
+     y=\frac{U_--V_+}{V_--V_+},\qquad s_0=x+y-1 .
+\]
+These letters are now parameters. The ordered cover is
+\[
+ \mathcal B=\operatorname{Spec}
+           E[x,y,1/(xy(x-1)(y-1)(x-y)s_0)] .
+\]
+Indeed the sums of the two pairs differ by one and their
+products agree, giving the inverse formulas
+\[
+ V_+=-\frac{xy}{s_0^2},\quad
+ V_-=-\frac{(x-1)(y-1)}{s_0^2},\quad
+ r=\frac{x(x-1)+y(y-1)}{s_0^2},\quad
+ L_0=-\frac{xy(x-1)(y-1)}{s_0^4}.
+\]
+The cover involutions are
+\[
+        a:(x,y)\longmapsto(y,x),\qquad
+        b:(x,y)\longmapsto(1-x,1-y).
+\]
+
+The \(23\) character on the generic point is unramified
+on \(\mathcal B\). Indeed the smooth family of cubic
+threefolds has the relative Albanese of its Fano surfaces,
+with the given deck and permutation actions. The saturated
+fixed lattice, its residual radical and the intermediate
+lattice above are local systems, as seen also by forming
+them on one stalk and transporting by monodromy.
+By Kummer theory its class is a unit modulo cubes on
+\(\mathcal B\), since this affine coordinate ring is a
+localization of a polynomial ring and has trivial Picard group.
+By \eqref{eq:signs} the transformation sign of that entry
+under conjugation is \(h j=g\) over \(E\). More explicitly
+one conjugates the matrix \(1+\lambda M_\gamma\) modulo
+\(\lambda^2\) by a matrix whose reduction is diagonal as
+in \eqref{eq:signs}. The two involutions fix \(\zeta\).
+Thus the unit class is fixed by \(a\) and negated by \(b\).
+
+Modulo constants the unit group has the six free generators
+\(x,y,x-1,y-1,x-y,s_0\). Signs of units are cubes.
+The indicated eigenspace modulo cubes, including the
+constant part, is exactly the one-dimensional span of
+\[
+            \left[\frac{xy}{(x-1)(y-1)}\right]=[V_+/V_-].
+\]
+Indeed the swap \(a\) requires the two coefficients in
+each exchanged pair to agree, and \(b\) exchanges the two
+pairs and fixes the last two classes and all constants.
+The displayed class cuts out the \(G\)-rotation. To see this,
+adjoin \(d_0^2=-L_0\), a change of degree prime to three.
+Then \(v_0=V_+/d_0\) has square \(V_+/V_-\) and
+\(d_0(v_0+v_0^{-1})=r-1\).
+For \(\theta^3=v_0\) put \(S=3d_0(\theta+\theta^{-1})\).
+Substitution gives \(G(S)=0\), and varying the cube root
+gives all three roots by separability. Restriction through
+the quadratic change is injective.
+
+It remains to show that the coefficient in this one-dimensional
+space is nonzero. Use geometric inertia at \(x=0\), with \(y\)
+transcendental and constants algebraically closed. Here
+\(p\) has a simple pole, and \(r\) specializes to \(y/(y-1)\),
+different from zero and one. The monic cubics \(H/p,J/p\)
+are Eisenstein, since their constant terms are
+\[
+                 r/p,\qquad (r-r^2-4L_0)/p .
+\]
+A generator of the cubic inertia quotient thus has both
+entries \(12,13\) nonzero.
+
+After adjoining \(u^3=1/p\) and changing the old variable
+\(S\) to \(u S'\), the equation uses
+\[
+                   H=(S')^3+u S'T^2+rT^3 .
+\]
+It extends smoothly, since at \(u=0\) both \(H\) and \(G\)
+are separable. The cyclic threefold extends smoothly too.
+By good reduction and the change of coordinates, inertia
+acts through the automorphism scaling \(S'\) by \(\zeta\)
+or its inverse, fixing the other coordinates. This commutes
+with \(B\). On the tangent space of \(V\), with directions
+\(S',T\) of majority type and the extra coordinate of minority
+type, the automorphism scaling \(S'\) by \(\zeta\) has
+eigenvalues \(\zeta^2,\zeta,\zeta\) up to common inversion,
+by the determinant factor. Passing to one deck eigenspace
+in complex homology uses the majority directions and the
+conjugate minority direction, or their conjugates.
+The multiplicities there are therefore two and one.
+By comparison the same holds over \(\QQ_3(\zeta)\) on
+\(\mathcal L\otimes\QQ_3\). Equivalently, use the
+special fibre over a characteristic-zero residue field,
+embed its field of definition into \(\mathbf C\), and
+compare the action on homology and on torsion.
+
+Subtracting the repeated scalar eigenvalue gives an
+operator of rank one on this three-space. Its reduction
+modulo \(\lambda\) is zero since inertia is scalar
+there and has order three. Hence after dividing by
+\(\lambda\) the integral operator still has rank at most
+one on reduction. This latter matrix is \(M_\gamma\)
+up to a scalar matrix. It is self-adjoint in an orthogonal
+basis and its \(12,13\) entries are nonzero. Its \(21\)
+entry is therefore nonzero, and the minor on rows \(1,2\)
+and columns \(1,3\) forces the \(23\) entry to be nonzero.
+This proves the assertion at the generic point.
+
+The unit character equality on \(\mathcal B\) specializes
+at every point since both are characters of the same
+\'etale fundamental group. Every parameter becomes an
+ordered point over the stated field \(F\). Changing the
+order or basis changes at most the signs of the entries.
+\end{proof}
+
+\section{Consequences for the minority dimension}
+
+\begin{proof}[Proof of Theorem~\ref{thm:minority}]
+If \(m<3\), take the elliptic subvariety in \(V\) above and
+intersect its rational Tate space with \(\mathcal L\).
+This gives a saturated rank-one \(\mathcal O\)-lattice,
+Galois stable even under the semilinear action away from
+\(k(\zeta)\). Its reduction is therefore a line
+\((x_1,x_2,x_3)\) in \(P\) invariant by all the signs
+in \eqref{eq:signs} and simultaneously an eigenline
+for every \(M_\gamma\). The latter assertion follows by
+dividing the scalar-adjusted action on a primitive generator
+by \(\lambda\).
+
+Over \(F\) nonzero cubic rotation characters for distinct
+cubic fields are nonproportional. Indeed if their kernels
+coincide over \(F\), the compositum of the two Galois
+closures has three-part of order three. Their intersection
+then has degree divisible by three. Neither \(C_3\) nor
+\(S_3\) has a proper quotient of order divisible by three,
+so the closures agree and the root fields are isomorphic.
+
+If \(H\) is reducible, the \(12\) and \(21\) entries are
+zero and the other two off-diagonal pairs are nonzero
+characters. Were \(x_3=0\), the last row would give
+a relation between the \(G,J\) characters, impossible
+when the fields differ. If \(h\ne\chi\), they necessarily
+differ since \(j=\chi h g\). With \(x_3\ne0\), the first
+two rows force \(x_1,x_2\ne0\). In the irreducible case
+of the theorem the same conclusion that all three entries
+are nonzero follows since any zero coordinate gives a
+relation between the two rotations in its row. In both
+cases invariance by \eqref{eq:signs} now gives
+\(h=j=\chi\), whence \(g=\chi\). This is excluded.
+We conclude \(m=3\), and the kernel calculation gives \(N=3\).
+\end{proof}
+
+\begin{corollary}\label{cor:high}
+Over \(\QQ\), among the normalized surfaces of the theorem
+with \(G,J\) irreducible and either \(m<3\) or \(N>3\),
+the split-\(H\) case is absent. Under elliptic three-primary
+Tate--Shafarevich finiteness over \(\QQ\) and the two
+prime hypotheses \(P(9,9)\) and \(P(2,3)\) of
+\emph{Three prime-value hypotheses for cubic norm--trace
+surfaces}, the finite Brauer test of the pencil manuscripts
+decides rational solubility in this range.
+\end{corollary}
+\begin{proof}
+If \(H\) is irreducible, use the irreducible criterion.
+Otherwise \(H\) has a single rational root with the other
+two conjugate over \(\QQ(\zeta)\), since \(h=\chi\).
+The binary argument of that supplement uses just \(P(2,3)\).
+The stated arithmetic tests use the original \(D\) even
+though we computed the geometric invariants at split \(D\).
+\end{proof}
+\end{document}

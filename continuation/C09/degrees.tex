@@ -1,0 +1,336 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,amssymb,mathtools}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\F}{\mathbf F}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Res}{\operatorname{Res}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\allowdisplaybreaks
+\emergencystretch=2em
+\begin{document}
+\begin{center}
+{\bfseries Field degrees and the finiteness input on the additive Hesse family}\\[3pt]
+22 December 2026
+\end{center}
+
+Use the notation of \emph{Rational solubility on the additive
+Hesse pencil} (A, source digest \texttt{48199967b66a}) and
+its valuation-two paper (V, \texttt{6a19e278f649}).
+This note modifies the choices of fields in A11. All auxiliary
+scalars and all point comparisons are as in A17.
+
+\begin{theorem}
+For the everywhere locally soluble smooth cubic surfaces in A(1),
+the conclusion of A1.2 follows from the following hypothesis.
+Over number fields \(K/\Q\) of degree prime to six, assume
+three-primary finiteness of the Tate--Shafarevich groups of
+principally polarized abelian fourfolds. It suffices to use
+fields disjoint from the line and sign field of the given surface.
+
+More precisely, outside \(v_3(a)=1\) the working field \(k\)
+itself can have degree prime to six. At \(v_3(a)=1\) it may be
+taken quadratic over a field \(K\) of degree \(7+6j\) for a
+sufficiently large integer \(j\). In all cases it suffices to
+assume finiteness on the elliptics and the principally polarized
+surface of the single final twist over \(k\).
+\end{theorem}
+
+\section{Why these fields suffice}
+
+Write \(J\) for the final Fano Albanese. By V2--V4 the isogenies
+give \(J\) the same three-primary finiteness as the product of
+the two elliptic systems and the surface, with a possible common
+quadratic twist. Here and throughout, an isogeny transfers
+finiteness by the isogeny Selmer sequence in both directions.
+The deck difference \(\lambda\) is an isogeny to the sign twist,
+as are the corresponding maps on the factors. Thus we may
+ignore this common sign in checking finiteness.
+In particular finiteness on \(J/k\) gives finiteness on
+\(J/k(\zeta_3)\). Indeed on the three-primary group the two
+idempotents for the quadratic extension exist, and the two
+summands identify with the groups over \(k\) on \(J\) and
+its sign twist by restriction and corestriction. This supplies
+the instance of A1.1 used in A17.
+
+Take \(K=k\) if \(k\) has degree prime to six. When \(k/K\)
+is quadratic use the restriction of scalars \(\Res_{k/K} B\) of
+each terminal factor \(B\) separately. It has dimension at most
+four and is principally polarized. Indeed over an algebraic
+closure it is the product of its two conjugate factors and
+the product polarization is equivariant, hence descends as a
+principal polarization. Its Tate--Shafarevich group over \(K\)
+is that of \(B\) over \(k\). This follows from the degree-one
+Shapiro isomorphism on global points over a separable closure
+and the corresponding product of local isomorphisms, since the
+decomposition group permutes the factors with orbits indexed
+by the places over the base place. The localization maps
+commute with these identifications. A product with copies of
+a fixed elliptic curve gives dimension four whenever necessary,
+and its Tate--Shafarevich group contains that of each factor
+as a direct summand. These arguments use no parity conjecture.
+
+\section{Odd degree away from valuation one}
+
+Use the elementary cases and exclusions of A6, and V8 at
+valuation two. For the remaining valuations in this section
+use the tables of A11 for \(n<0\) or \(n\ge4\). We explain
+the changes at the sign-inert rational tame primes in the
+original finite specifications. At each such prime introduce
+one additional odd-degree local factor of degree three.
+If \(d\ne0\), then \(d\) is ramified and \(\theta=0\).
+Use the cubic field obtained by adjoining a cube root of \(D\).
+If \(d=0\), take the unramified cubic extension, which kills
+\(\theta\) by the tame calculation of V6. These fields remain
+nonsplit for the sign. Keep any explicitly prescribed rational
+nonsplit copies of A11, which come in a block of four in the
+case here. Use the usual split extensions for all other copies.
+The additional local factor has
+\[
+           d=\theta=0,\qquad T=1,\qquad X_2=0 .
+\]
+Both odd elliptic dimensions are zero. This follows from
+good reduction and triviality of the unramified odd line.
+The surface contributes a bounded odd dimension, at most
+two. At a nonsplit toric place it contributes one, since the
+odd condition is the full diagonal. There is no contribution
+to a fixed row because \(s=\theta=0\). In the negative
+comparisons the zero prescription is exactly the case of
+A13.4 with \(d=\theta=0\).
+
+Thus \(k_1-k_2\) is unchanged. Let \(b\) be the total extra
+surface dimension at these fixed places. Decrease by \(b\)
+the required excess of the number of \(\pi^2\) copies over
+the number of \(\pi\) copies in A(24)'s degree-27 construction,
+using the table of A11.2. Each unit of excess changes
+\(k_F-2k_1\) by one. Add as many balanced pairs as needed.
+Finally use the degree-27, \(T=1\) copies for the signature
+padding, now choosing their number to make the total degree
+odd. Such a copy increases \(k_1-l\) by 13 against \(27/2\)
+in half the total degree, so the required number of complex
+places eventually lies between zero and half the degree
+rounded down. All changes of the wild degree are divisible
+by three. At a sign-inert tame prime the remaining degree
+is even, so a remaining unramified factor of that degree
+splits the sign. At the other tame primes one may use an
+unramified residual factor of either parity. A basic copy
+is retained at every prescribed prime. Conditions on
+restrictions of that copy impose no further fixed-row
+constraints. As in A11.6, take the growing counts large
+compared with the bounded corrections. The graph estimates
+and resulting primary choices are unchanged. The auxiliary
+Eisenstein prime of A11.1 still gives disjointness.
+
+\section{A quadratic tower at valuation one}
+
+Assume now \(n=1\) and exclude the elementary cases of A6
+and A7.4. In particular \(d_3=0\) and \(d\ne0\) globally.
+There is a tame ramification of \(d\). In the construction
+below take all original tame copies split for the sign.
+
+If some tame ramification of \(d\) has \(\theta=0\), use
+A11.3, prescribing both choices \(\tau=\pm d\) at that
+ramification. This includes a rational sign-inert
+ramification, since then \(\theta=0\) over the rational
+completion and ramification of \(d\) survives the unramified
+quadratic extension. In A11.3 only the sign of the
+\emph{chosen completion} enters the two local lines,
+the zero projection and the graph counts. We give the
+growing counts explicitly below. At all other nonzero
+\(d\) use the negative prescription. If every ramification
+has \(\theta\ne0\), all are rationally split for the sign.
+Use A11.4 or A11.5 as there. In every case impose
+\(s=0,\ A_{1,w}=0\). The symbol \(r\) denotes the number
+of fixed additive surface rows of A11. The only possible
+row is \(\theta(t+k_3e)\). Thus \(r=0\) on both all-negative
+profiles. At any split negative ramification with nonzero
+\(\theta\) the surface \(e\) condition excludes that row.
+
+\subsection{Wild completions}
+
+Put
+\[
+ \begin{split}
+ C_2&=\Q_3(\sqrt3),\quad C=\Q_3(\zeta_9)^+,\quad
+ W=C(i),\quad i^2=-1,\\
+ P_0&=\Q_3(\zeta_9),\qquad P=\Q_3(\zeta_9,i).
+ \end{split}
+\]
+Here the plus on the ninth cyclotomic field denotes the
+fixed field of inversion. The extension \(C\) is totally
+ramified cubic, \(W/C\) unramified quadratic, and \(P_0/C\)
+ramified quadratic. In particular \(C,W\) are nonsplit for
+the sign and both kill \(\theta_3\), by A7.4. Let
+\(\pi=-(\zeta_9+\zeta_9^{-1})-1\), so
+\(\pi^3=3(1-\pi^2)\).
+
+\begin{lemma}
+Over \(C\) and \(W\), with respective residue degrees \(f=1,2\),
+the odd elliptic condition \(K(1)\) has dimension \(f+1\).
+\end{lemma}
+\begin{proof}
+The calculation over \(C_{3,f}\) in A11.3 uses only
+\(\pi^3\equiv3\bmod\pi^5\), which holds here. In detail
+the unit grades modulo cubes are \(1,2,4\) of dimension \(f\).
+Grade three is removed by cubing in grade one, and units
+of depth five are cubes. Small solutions of
+\(Y(Y+1)=(\pi z)^3\) give all of grade four since
+\[
+              (1+Y)/(1+\pi z)^3\equiv1-\pi^4z
+                                       \pmod{\pi^5}.
+\]
+The nonunit cases contribute at most that grade by the
+factor valuations. If \(Y,Y+1,2Y+1\) are units, reduction
+modulo \(\pi^3\) forces \(Y\) to be Teichm\"uller there.
+Indeed its product with \(Y+1\) is Teichm\"uller there
+and the derivative is a unit. If \(u=2Y+1\) is small, then
+\(1-u^2\sim4\) modulo cubes, and
+\(4/(1+\pi)^3\equiv1-\pi^4\bmod\pi^5\). Thus \(u\) has
+grade two and leading coefficient \(1\) or \(-1\), giving
+one additional dimension. The choice \(u=\pi^2\) realizes
+it, since the remaining discrepancy has depth at least five.
+\end{proof}
+
+The local odd counts to be used are
+\[
+\begin{array}{c|r|c|rr|r}
+  \text{field}&\text{degree}&T&k_1=k_2&k_F&l\\ \hline
+ \Q_3&1&9&1&3&0\\
+ C_2&2&9&2&4&0\\
+ C&3&1&2&4&0\\
+ C&3&\pi&3&5&0\\
+ W&6&1&3&7&0\\
+ P_0&6&1&4&8&1\\
+ P&12&1&7&14&1
+\end{array}
+\]
+Indeed the full diagonal gives the scalar dimension for
+the surface at \(T=1\). For \(T\ne1\) in these nonsplit
+rows only one more odd torsion direction occurs by A8.
+The elliptic counts besides the lemma follow from A11.3--4
+and split local duality. On the rational and \(C_2\) rows
+use the rational \(T=9\) lift of A8 and its restriction.
+Every other row has \(d=\theta=0\) and uses zero.
+In particular the case \(C,\ T=1\) can be used
+independently of the case \(C,\ T=\pi\).
+
+Set \(m=7+6j,\ N=2m\). Prescribe the completions over three
+of a degree-\(m\) field \(K\) to be
+\[
+                       \Q_3,\quad C,\quad C,\quad jW .
+\]
+The following table gives the extensions to \(k\), including
+the elliptic scalars as in the preceding table. Commas
+within a single column indicate a split quadratic algebra.
+The columns of counts give \(k_1-l,k_F-2l\) before the
+common \(jP\) contribution.
+\[
+\begin{array}{c|c|c|c|rr}
+ \text{profile}&\Q_3&C&C& k_1-l&k_F-2l\\ \hline
+ \text{two signs }r=0\text{ or inactive}
+      &\Q_3,\Q_3&W&P_0&8&19\\
+ \text{two signs }r=1
+      &C_2&W&P_0&8&17\\
+ \text{active}
+      &C_2&C_\pi,C_1&P_0&10&21
+\end{array}
+\]
+Here \(C_\pi,C_1\) mean the two choices above on \(C\).
+Above each \(W\) further choose \(P\), adding \(6,12\)
+to the last two columns. All prescribed tame copies
+are sign-split and change neither of those columns.
+Take \(k\) totally imaginary. Thus \(r_2=m\) and
+\(h=1+r_2+l\). The two upper rows give
+\[
+                  k_1=k_2=h,\qquad k_F-2h=3-2r ,
+\]
+and the last row gives \(k_1=k_2=h+2,\ k_F-2h=3\).
+These are precisely the requirements of A11.3--5.
+In the two-sign cases test the possible fixed surface row
+on the tame conditions before choosing the table row.
+The two choices with \(T=9\) at the first base place
+both impose exactly the same fixed-row test. Indeed the
+quadratic restriction retains the rational condition and
+detects it by trace. Also the character \(\theta_3\)
+remains nonzero there. The further wild copies have
+zero \(\theta\), so the value of \(r\) is independent of
+the choice of table row.
+
+\subsection{Tame counts and simultaneous realization}
+
+Use the basic split copies of A11.1 at the originally
+prescribed tame primes. At a rationally split prime the
+base may have rational copies, each split in the
+quadratic extension. At a rationally inert prime use
+rational copies of the base and their unramified
+quadratic extensions. Copies requiring cubic killing
+of the two characters can use cubic base completions
+with the same choice of splitting according to the
+rational sign. Here at a toric prime \(d=0\) and the
+character to kill is unramified. At the finitely many
+other marked places one can repeat a required bounded
+copy in pairs if the quadratic algebra is split.
+The unused local base degree can be taken as a single
+unramified completion, with the unramified quadratic
+extension over it. It gives a restriction of the
+basic split data at that prime.
+
+We verify that the estimates of A11.6 still apply.
+If there is a rationally split ramification of \(d\),
+take \(8j+O(1)\) negative copies there and,
+when needed, \(j+O(1)\) positive copies at a
+ramification with \(\theta=0\). They can be taken
+in pairs at a rationally split prime. At an inert
+prime each uses two units of degree. These counts fit
+\(N=14+12j\), including if the two blocks are at
+the same split prime. In the active case keep the
+two distinct active readings and a private split
+\(P\) as in A11.4. The negative copies give a
+saving larger than the diagonal cost \(7j\) of
+the unmarked \(P\)'s.
+
+If no ramification of \(d\) is rationally split,
+\(\theta\) is unramified away from three. There is a
+tame toric prime of opposite slope by the elementary
+alternative in A7.4. At an inert ramification of
+\(d\) take \(5j+O(1)\) negative and
+\(\lceil j/2\rceil+O(1)\) positive copies over
+the unramified quadratic extension. At the opposite
+toric prime take \(3j+O(1)\) split copies of degree at
+most two. These use at most \(11j+O(1)\) and \(6j+O(1)\)
+units of degree respectively, at distinct rational primes.
+Thus the net savings on the two diagonals grow at least
+as \(j+O(1)\) and \(9j+O(1)\). The pure-axis and
+witness estimates use the unmarked \(P\)'s and
+the growing negative block exactly as in A11.6.
+All new deviations from the old estimates are bounded.
+In particular the incidence margin may be fixed first.
+
+Use polynomial approximation to realize the base data
+for \(K\), requiring total ramification at one further
+good rational prime unramified in the line and sign field.
+One may take \(K\) totally real. By weak approximation
+choose an element of \(K^\times\) in the prescribed local
+square classes for the quadratic step, negative at all
+real embeddings and of valuation one at the totally
+ramified prime. Adjoining its square root realizes \(k\).
+The further prime is totally ramified in the whole
+tower. Any common subfield with the line and sign
+field would be both totally ramified and unramified
+there, so disjointness follows.
+
+The new wild places either use the same \(T=9\) local
+class by restriction, or have zero mark. The wild
+comparison of A14 and the zero-mark calculation of A13.4
+therefore apply. At every tame place the previous local
+proofs use the same split choices. The three-prime changes
+of A4, graph argument of A11.6 and ordered construction
+of A5 take place over \(k\) after the local choices are
+fixed. They use sign disjointness and the displayed
+indices, with no additional degree requirement.
+The terminal arguments of A10 and A12--17 now prove
+the theorem, by the finiteness transfer in Section 1.
+\hfill\(\square\)
+
+\end{document}

@@ -1,0 +1,11 @@
+split-control source labels, braces, math shifts and environments verified
+kummer-image source labels, braces, math shifts and environments verified
+factor-signs source labels, braces, math shifts and environments verified
+pointed-return source labels, braces, math shifts and environments verified
+note: reading from standard input; outputs will appear under the base name "texput"
+note: using only cached resource files
+note: Running TeX ...
+note: Writing `texput.aux` (938 B)
+
+
+tectonic exit code 0

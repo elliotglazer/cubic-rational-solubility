@@ -1,0 +1,90 @@
+two
+b=0 mod 23, repeated-root candidates leave L=0,-H
+1 : 18 0 0 15 d=4 w=0
+22 : 5 0 0 8 d=4 w=0
+p 23 tested 6436343 kept 25 exceptions 2
+22 double-root limits all have ten odd directions
+exception 1 D [0, 0, 0, 12, 0, 0, 19] normalized norm root [1, 0, 0, 5, 0, 0, 5, 0, 0, 16, 0, 0, 22] simple factor [13, 0, 0, 1, 0, 0, 22]
+exception 22 D [0, 0, 0, 12, 0, 0, 19] normalized norm root [1, 0, 0, 5, 0, 0, 5, 0, 0, 16, 0, 0, 22] simple factor [13, 0, 0, 1, 0, 0, 22]
+trigonal m=2 residue exclusions complete
+four
+conjugate pairs Counter({12: 456, 10: 20, 6: 4})
+H roots 4 64 75
+d=1 k=0 tested 1 kept 1
+d=1 k=1 tested 24 kept 0
+d=1 k=2 tested 3936 kept 0
+d=1 k=3 tested 475224 kept 0
+d=2 k=0 tested 0 kept 0
+d=2 k=1 tested 0 kept 0
+d=2 k=2 tested 3672 kept 0
+d=2 k=3 tested 422496 kept 0
+d=3 k=0 tested 0 kept 0
+d=3 k=1 tested 0 kept 0
+d=3 k=2 tested 1176 kept 0
+d=3 k=3 tested 123264 kept 0
+survivor 1 0 1 2 0 1 0 0 1 0 0 0 4 0 0 0 1 0 0 0
+residual trigonal test complete
+H roots 4 64 75
+d=1 k=4 tested 19167720 kept 0
+H roots 4 64 75
+d=2 k=4 tested 16968528 kept 0
+H roots 4 64 75
+d=3 k=4 tested 14727144 kept 0
+p=11^2 tested 1742400 retained 0
+curves 22
+d=2 tuples 2402 systems 363316 tested 4359792 kept 0
+d=3 tuples 286504 systems 385960 tested 4631520 kept 26
+all 26 remaining elliptic configurations force a split geometric cover
+five
+d=1 s=1 tested 23191344 loose 1584 kept 0
+d=1 s=3 tested 229805136 loose 120 kept 0
+d=2 s=1 tested 20542896 loose 0 kept 0
+d=2 s=3 tested 203233536 loose 0 kept 0
+d=3 s=1 tested 17858880 loose 0 kept 0
+d=3 s=3 tested 176390784 loose 0 kept 0
+671022576 degree-five tests complete
+finish
+six_ell extra
+curves 22
+d=2 tuples 4804 systems 665032 tested 7980384 kept 0
+d=3 tuples 0 systems 0 tested 0 kept 0
+six_pair6
+s=1 tested 1713481 loose 1713481 kept 0
+s=3 tested 209116919 loose 0 kept 0
+six_res67 2 6
+k=6 s=0 X=1464
+k=6 s=2 X=16093
+k=6 s=4 X=174240
+d=2 k=6 denominator choices 108
+s=0 matched 158112 tested 1710720 loose 0 kept 0
+s=2 matched 1738044 tested 18519732 loose 0 kept 0
+s=4 matched 18817920 tested 203589936 loose 0 kept 0
+six_res67 3 6
+k=6 s=0 X=1464
+k=6 s=2 X=16093
+k=6 s=4 X=174240
+d=3 k=6 denominator choices 11448
+s=0 matched 1544672 tested 1507586 loose 0 kept 0
+s=2 matched 16760975 tested 15972536 loose 0 kept 0
+s=4 matched 181302484 tested 176852950 loose 0 kept 0
+six_res67 3 6 full
+k=6 s=0 X=1464
+k=6 s=2 X=16093
+k=6 s=4 X=174240
+d=3 k=6 denominator choices 3888
+s=0 matched 47310 tested 46098 loose 0 kept 0
+s=2 matched 515016 tested 491188 loose 0 kept 0
+s=4 matched 5598478 tested 5460562 loose 0 kept 0
+six_res67 3 7
+k=7 s=1 X=17568
+k=7 s=3 X=175560
+d=3 k=7 denominator choices 11448
+s=1 matched 18304833 tested 17854755 loose 4 kept 4
+s=3 matched 182727666 tested 173739306 loose 0 kept 0
+exact odd-part degrees [52, 52, 52, 52]
+six_ell6
+curves 22
+d=2 tuples 2402 admissible 1522 matrices 219168 systems 26930204 rejected 404456 tested 28881948 kept 0
+d=3 tuples 286504 admissible 183096 matrices 34931808 systems 31099886 rejected 666054 tested 30433832 kept 0
+remaining degree-six and degree-seven tests complete
+all finite tests for the degree-six trigonal case have passed

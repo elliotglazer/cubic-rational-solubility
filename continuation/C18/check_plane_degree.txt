@@ -1,0 +1,4 @@
+93 reduced signed classes through determinant 96
+d=4 with 0 double centres: 620
+d=5 with 0 double centres: 87304
+d=7 with 6 double centres: 4974460

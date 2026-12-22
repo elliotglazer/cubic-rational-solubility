@@ -1,0 +1,7 @@
+d 3 field order 5 Weierstrass order 6
+d 6 field order 5 Weierstrass order 6
+d 3 field order 7 Weierstrass order 3
+d 6 field order 7 Weierstrass order 9
+field order 7 group order 9 multiples [(1, 6, 1), (4, 5, 1), (2, 3, 1)]
+field order 37 group order 27 multiples [(1, 36, 1), (22, 23, 1), (14, 33, 1)]
+conic residues [13, 20, 31]

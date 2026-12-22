@@ -1,0 +1,1 @@
+Counter({'isolated': 7350, 'distant': 1800, 'short forbidden by second digit': 600, 'close': 12, 'triple': 2})

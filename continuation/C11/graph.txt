@@ -1,0 +1,22 @@
+ p=5 b=0 A=[3] U=[1] V=[1]
+p=5 b=0 monic=1 coprime=1 solutions=1
+p=5 b=1 monic=25 coprime=18 solutions=0
+p=5 b=2 monic=625 coprime=462 solutions=0
+p=11 b=0 monic=1 coprime=1 solutions=0
+p=11 b=1 monic=121 coprime=108 solutions=0
+p=11 b=2 monic=14641 coprime=13092 solutions=0
+p=17 b=0 monic=1 coprime=1 solutions=0
+p=17 b=1 monic=289 coprime=270 solutions=0
+p=17 b=2 monic=83521 coprime=78066 solutions=0
+p=23 b=0 monic=1 coprime=1 solutions=0
+p=23 b=1 monic=529 coprime=504 solutions=0
+p=23 b=2 monic=279841 coprime=266664 solutions=0
+p=29 b=0 monic=1 coprime=1 solutions=0
+p=29 b=1 monic=841 coprime=810 solutions=0
+p=29 b=2 monic=707281 coprime=681270 solutions=0
+p=41 b=0 monic=1 coprime=1 solutions=0
+p=41 b=1 monic=1681 coprime=1638 solutions=0
+p=41 b=2 monic=2825761 coprime=2753562 solutions=0
+p=47 b=0 monic=1 coprime=1 solutions=0
+p=47 b=1 monic=2209 coprime=2160 solutions=0
+p=47 b=2 monic=4879681 coprime=4771536 solutions=0

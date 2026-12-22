@@ -1,0 +1,3 @@
+counts Counter({'shallow': 55278, 'deep': 55278, 'first': 27556, 'low': 27390, 'middle': 333, 'residue': 166, 'e−3': 166, 'critical': 166, 'unramified': 1})
+irreducible residues [(0, -1, 2), (1, -2, 1), (2, 1, 1)]
+product identity OK

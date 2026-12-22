@@ -1,0 +1,1 @@
+Counter({'lattices': 7230, 'square-roots': 6850, 'combined': 128, 'cube-removals': 30})

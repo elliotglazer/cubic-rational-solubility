@@ -1,0 +1,9 @@
+E: y^2=x^3-1 over F_7 has 4 points.
+E: y^2=x^3-1 over F_13 has 12 points.
+Partner square-class -1 excluded modulo 9.
+3^5, prime list through 123: [61, 67, 73, 103]
+First mutual pair, product: (7519, 73, 103)
+Height lower bound: 3760
+3^7, prime list through 619: [547, 577, 619]
+First mutual pair, product: (338593, 547, 619)
+Height lower bound: 169297

@@ -1,0 +1,2 @@
+[('AB0', 528), ('elimination', 13512), ('final', 260), ('m0', 12804), ('main', 76682), ('outside', 1796)]
+Exact polynomial checks on the I parametrization passed

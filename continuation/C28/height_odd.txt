@@ -1,0 +1,1 @@
+threshold 1000000000000000000000 Counter({'lattices': 147540, 'points': 143618, 'products': 26536, 'thin': 8408, 'Q tests': 1598, 'thick': 142}) survivors 0

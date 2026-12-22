@@ -1,0 +1,7 @@
+a=-45/14: Hesse smoothness and local unit checks passed.
+Newton polygons checked for 33 orders and six residue units, including exceptions.
+a=9/10: second-pair endpoint ratio checked.
+Cardano identity and norm factorization checked on 23994 finite tuples.
+Rational-height lower density = 223/243.
+Final rational-height lower density: 68035782181/68208956928 0.9974611142759037
+Opposite sign of the single toric relation checked.

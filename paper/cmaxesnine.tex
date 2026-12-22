@@ -1,0 +1,421 @@
+\section{The remaining level nine and its quadratic field}
+\label{sec:cmaxesnine}
+
+Continue with $(S,m,m_0,D)=(H_3,3,9,1)$ and the notation
+of Section~\ref{sec:cmaxesell}. The letter $\sigma$ now
+denotes the permutation sign of the pair on the whole
+rational Galois group. Write $\chi$ for the cyclotomic sign.
+All conclusions are up to the same finite exceptions as in
+that section.
+
+\begin{proposition}\label{cmaxesnine:parameter}
+The following relations hold:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $q\in\Q$, $\alpha$ cuts out $E(\sqrt[3]q)$ over
+$E=\Q(\zeta)$, and $\sigma$ cuts out $\Q(D_1)$ over $\Q$,
+where
+\[
+                     D_1^2=1-4/q.
+\]
+\item Over $F=E(D_1)$ the line of cubic characters generated
+by $\psi$ is the Kummer line of
+$P=(1-D_1)/(1+D_1)$. In particular
+$q=(1+P)^2/P$.
+\item $q-1=3t^3q^j$ for some $t\in\Q$,
+$j\in\{0,1,-1\}$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+First, the unordered dual pair of three-isogenies between
+$D_+,D_-$ is stable up to isomorphism over $\Q$. Indeed
+the enlargement at three in Section~\ref{sec:cmaxesell}
+is intrinsic: after dividing the form on the old lattice
+by three it adjoins the radical modulo $\lambda$ divided
+by $\lambda$. It is therefore stable also for the
+semilinear action, before the scalar twist.
+The integral endomorphism $j$ defined there is
+conjugated into its Eisenstein line, by the volume
+calculation of Lemma~\ref{scalarell:detchar}, also
+for a semilinear similitude (compose in the diagonal
+basis with coefficient conjugation). The new
+multiplicative factor is a unit by integrality and
+$j^2=1$. Since the squares of units are all the
+cube roots of unity, the unordered eigencurves are
+carried to isomorphic ones by scalar multiplication,
+and the isogenies are carried to the same isogenies
+up to sign.
+
+Consequently the Galois translates of $s_0$ are $s_0$
+and $729/s_0$. Thus $X$ goes to a cube root of unity
+times $X$ or $1/X$. But $X+1/X$ belongs to $E$, and
+$\zeta^i X+\zeta^{-i}/X$ does not belong to $E$ when
+$3\nmid i$, since $\tau X=1/X$ and $X\ne\pm1$.
+It follows that $X+1/X$ and
+$q=(X+1)^2/(X^2-X+1)$ are rational.
+Put $D_1=\lambda(X-1)/(X+1)$, giving the asserted square.
+The calculation of $\alpha$ was given in
+Corollary~\ref{cmaxesell:remaining}. Moreover $\alpha$ and
+$\psi$ are independent on $G_F$: the two ratios have
+independent first digits on the Sylow, since in row III
+the differences on $(w_1+w_2+w_3)/\lambda$ modulo
+$\lambda$ span the fixed plane for $H_3$. This last
+assertion follows immediately from
+\eqref{definitepair:rotations}, using the order-three
+permutation and a sum-zero rotation not in $I$ on a
+vector of $D_C$ outside the plane.
+
+We next compute $\psi$ by a second tangent comparison.
+Write $Q=(0,0)$ on $D_+$ in the equation with
+$a_1=3Y,a_3=1$. Over $FL$ consider
+\[
+   \frac{f_Q(R)}{f_{Q^\tau}(R^\tau)}
+       =\frac{(Y-\zeta X)(Y-1)}{(Y-X)(Y-\zeta)}
+       =f .
+\]
+Here the tangent at $Q$ is given by the ordinate,
+and the formula uses the points $R,R^\tau$ of
+\eqref{cmaxesell:tangent}. Its Kummer character spans
+the line of $\psi$ on $G_{FL}$.
+Indeed use the difference of the two paired matrix
+readings in that proof, with columns for $R,Q$ on
+one side and for their conjugates on the other.
+Both columns are negated on passage to the conjugate.
+Since the kernel column is a nonzero multiple of $(0,1)$,
+only the first row of the matrix difference matters.
+By~\eqref{cmaxesell:matrix} that row after division by
+three is $(2c/3,2d)$, with $d\equiv0\bmod3$.
+The first coordinate of $R$ is nonzero, and
+\eqref{cmaxesell:congr} makes $c/3\bmod3$ a nonzero
+multiple of the exponent of $\psi$.
+
+Here is a descent of the displayed function to $F$.
+Do the functional calculation on $Y^3=1+X^3$, writing
+$\gamma Y=\zeta Y$. Set
+\[
+          r_1=\frac{X(Y-X)}{Y-1},\qquad
+          l=1+r_1+r_1\gamma(r_1).
+\]
+Then $\gamma f/f=r_1^3$ and $r_1$ has norm one, so
+$f l^3$ is a rational function of $X$ alone.
+Modulo cubes that function equals
+\[
+              \zeta^2\,\frac{X+\zeta}{X+\zeta^2}
+                    =\frac{1-D_1}{1+D_1}.
+\]
+Indeed the divisor of $f$ upstairs is a multiple of
+three: at $X=0$ use $Y^3-1=X^3$, and at infinity
+use $(Y/X)^3-1=X^{-3}$. Thus modulo three the divisor
+downstairs is supported at the three branch points
+$X^3=-1$. At $X=-1$ the product is $27$, and at
+$X=-\zeta$ it has order one downstairs. For the latter,
+$r_1=\zeta^2$ at $Y=0$ and the linear term of $l$ in
+$Y$ has coefficient
+$(X-1)(\zeta^2+\zeta(1+\zeta))/X\ne0$.
+The third order is determined modulo three by degree;
+evaluation at $-1$ gives the displayed constant modulo
+cubes.
+
+Specialize this identity. Both $\psi$ and the Kummer
+class displayed are anti-invariant under $\tau$, and
+the kernel on restricting from $F$ to $FL$ is generated
+by the invariant class of $q$. This proves (ii) over
+$F$. Conjugation by any element of the rational Galois
+group acts on the exponent character of $\psi$ by
+$\chi\sigma$, since the eigenaxes are permuted with
+sign $\sigma$ and the coefficients conjugated with
+sign $\chi$. The corresponding Kummer class thus
+transforms by $\sigma$. As $P$ is sent to itself or
+its inverse according to the sign on $D_1$ and its
+class is nontrivial, this proves (i).
+
+For (iii) we specify the sign in
+\eqref{cmaxesell:tangent}. Use the same Tate pairing
+convention throughout, writing the alternating form
+as the trace of the Hermitian form divided by $\lambda$,
+with common scalar normalized by the reference $E_*$.
+The coefficient on $e_1$ for $W^\circ$ reduces to
+$-1/2=1$ modulo three by opposite gluing to $v$ of
+norm $3/2$ and division by three. Call this coefficient
+$c_1$. In the basis on $e_1,e_2$ the form has diagonal
+entries $c_1,-c_1$. Passing to $(x,\pm u\bar x)$ in the
+alternating form gives twice the trace form with
+coefficient $c_1$, since $u\bar u=1$. Dividing by two
+gives the intrinsic elliptic pairing. Its orientation
+modulo three on $1,\lambda$ is consequently the same
+as that on the reference curve: changing an Eisenstein
+Tate generator multiplies the latter by a norm unit,
+which is one modulo three. The opposite lower-left
+entries in the proof of \eqref{cmaxesell:tangent}
+therefore give exponent $-2$. Hence $[q-1]=[3]$ over
+$L$. Restricting as in Corollary~\ref{cmaxesell:remaining}
+gives (iii) over $E$, then over $\Q$ since a rational
+cube class cannot die in a quadratic extension.
+\end{proof}
+
+\begin{lemma}\label{cmaxesnine:local}
+Under Proposition~\ref{cmaxesnine:parameter}, either of
+the following conditions suffices for the construction
+of Proposition~\ref{cmaxes:rotation}.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item At an inert rational prime $p\ne3$ both $\alpha$
+and $\psi$ are ramified on $G_F$.
+\item At three the sign $\sigma$ differs locally from
+$\chi$, and both $\alpha$ and $\psi$ are nontrivial
+on the local $G_F$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+For (i) use the same tame generator as in
+Proposition~\ref{cmaxes:rotation}. For (ii) select a
+negative involution $s$ preserving both axes in the
+joint finite group used there. It exists by taking
+the two-part of a lift with $\chi=-1,\sigma=1$.
+Choose $h$ in the local $G_F$ with both cubic readings
+nonzero, possible since two proper subgroups cannot
+cover the group. Use $g=hsh^{-1}s^{-1}$ in the joint
+finite group. This is a three-element since the Sylow
+three-subgroup is normal with elementary abelian
+quotient. It is inverted by $s$ and has both readings
+nonzero since $s$ negates both characters.
+
+In either case the residual action is of type (iii) in
+Lemma~\ref{cmaxes:cyclic}. Indeed its difference on the
+reduction of $(w_1+w_2+w_3)/\lambda$ is a multiple
+of $u+z$ or $u-z$ since both character readings are
+nonzero. In the orthogonal flag with totally isotropic
+plane $\langle u,z\rangle$ the action is unipotent
+with three blocks of sizes $2,1,2$ on the diagonal.
+Let $N$ be its difference from the identity. Its rank
+is even by taking the skew-adjoint difference of the
+action and its inverse, of the same rank, and is at
+most three. The two successive off-diagonal maps are
+negative adjoints on the graded pieces, so $N^2$ has
+rank one with image precisely the displayed line.
+It follows that $N$ has rank two, giving order three and
+$\ker N\cap(\ker N)^\perp=\operatorname{im} N^2$.
+This line is furnished by the integral eigenaxis
+$w_2$ or $w_3$.
+
+In (ii) the proof of Proposition~\ref{cmaxes:rotation}
+also works if the negative involution is not in inertia.
+Take $D_0$ there fixed by $\langle g,s\rangle$,
+so its cyclotomic sign is nonsplit. Take the quadratic
+extension $D/D_0$ from Lemma~\ref{mixedpairthree:cube},
+including the ramified quadratic choice for unramified
+sign. Neither the second-kernel calculation nor the
+parity test requires anything more. The filler using
+the whole joint field still works since its degree
+relative to $D_0$ is twice an odd number.
+\end{proof}
+
+\begin{proposition}\label{cmaxesnine:thin}
+In addition to the finite alternatives and the cases
+where the preceding constructions give points, it
+suffices to treat
+\[
+                  q=\frac1{1-3t^3},\qquad
+                  v_3(t)>0\quad\hbox{or}\quad v_3(t)<-1.
+\]
+At every rational prime $p\equiv2\bmod3$ the valuation
+of $1-3t^3$ is divisible by three, and that of $1-4t^3$
+is even.
+\end{proposition}
+
+\begin{proof}
+First, if $v_3(q)<0$ is not divisible by three, then
+$D_1^2$ is a square in $\Q_3$, and $P$ has nonzero
+valuation modulo three by $q=(1+P)^2/P$.
+Hence Lemma~\ref{cmaxesnine:local}(ii) applies.
+
+We also claim
+\[
+            p\ne3,\quad v_p(q)>0\quad\Longrightarrow
+                 \quad 3\mid v_p(q).
+\]
+Otherwise the Kummer class of $q$ is ramified in the
+local field over $F$, whereas $P$ is a unit by the same
+identity, hence has unramified Kummer character. Choose
+an inertia element there with $\alpha\ne1$. This element
+acts with finite order on the three-adic Tate module of
+$D_+$: the $j$-invariant is integral, since from
+$q=(1+X)^2/(X^2-X+1)$ we get $X$ integral and a unit,
+hence $s_0$ a unit at $p\ne3$. Use potential good
+reduction and the good reduction criterion.
+The reference $\rho_3$ is unramified, by $y^2+y=x^3$.
+On the chosen element
+$\xi\ne1$, $\xi_1=\xi^{-1}$, $P_0=0$, so
+$r\equiv\xi\bmod3$ and $s\in\lambda^3\OO$
+in~\eqref{cmaxesell:congr}. The matrix is the identity
+modulo $\lambda$ and has determinant one, whence its
+order is a power of three. Its action on the rank-two
+$\Z_3$-module of $D_+$ has order three since the
+trace is $r+\bar r$, the off-diagonal character in
+\eqref{cmaxesell:matrix} is nontrivial, and higher
+three-power roots have degree greater than two over
+$\Q_3$. Thus $r+\bar r=-1$ and
+\[
+                (r-\xi)(r-\bar\xi)=-s\bar s
+                           \in\lambda^6\OO.
+\]
+Consequently $r\equiv\xi\bmod\lambda^5$, contradicting
+\eqref{cmaxesell:long} since
+$3(\xi-\xi^{-1})/5$ has $\lambda$-valuation three.
+This proves the claim.
+
+If $j=0$ in Proposition~\ref{cmaxesnine:parameter}(iii),
+every negative valuation of $q$ away from three is a
+multiple of three as well. Thus $q$ has nontrivial
+valuation modulo three at three, since it is not a cube.
+But $q-1=3t^3$ then forces $v_3(q)<0$, already treated.
+For $j=-1$, every valuation of $q$ away from three
+is again a multiple of three since $q(q-1)=3t^3$.
+If $q=3x^3$ then $q-1=y^3$ for rational $y$,
+and if $q=9x^3$ then $q-1=9y^3$. Both give only
+finitely many possibilities by~\eqref{cmaxesell:fermat}
+with $c=3$.
+
+It remains to consider $q=1/(1-3t^3)$.
+If $v_3(t)=0$, $q$ is a noncube in $\Q_3$ by
+reduction modulo nine. We have $D_1^2=-3(1-4t^3)$.
+For $t\equiv1\bmod3$ the latter has valuation two
+and $D_1^2/9\equiv1\bmod3$; for $t\equiv-1\bmod3$
+it has valuation one with $1-4t^3$ nonsquare.
+Thus $\sigma\ne\chi$ and $P-1$ has valuation one
+in $\Q_3(D_1)$, making $P$ a noncube.
+If $v_3(t)=-1$ then $v_3(q)=2$ and $v_3(D_1^2)=-2$.
+Again $\sigma\ne\chi$ and $P+1$ has valuation one
+in the unramified or trivial extension $\Q_3(D_1)$,
+so $P$ is a noncube. All these noncubes remain
+noncubes in the local compositum $F$, giving the
+assertion by Lemma~\ref{cmaxesnine:local}(ii).
+
+Finally, at $p\equiv2\bmod3$ a negative valuation of
+$q$ not divisible by three would make the Kummer classes
+of $q$ and $P$ ramified in the local compositum:
+the latter follows by $q=(1+P)^2/P$.
+This gives the point construction by
+Lemma~\ref{cmaxesnine:local}(i).
+An odd valuation of $1-4t^3$ would ramify the sign
+$\sigma$, giving the point construction by
+Proposition~\ref{cmaxes:inert} since on the positive
+group the determinant of the pair on its first kernel
+agrees with $\sigma$.
+\end{proof}
+
+\subsection{A dyadic place of multiplicative reduction}
+
+\begin{proposition}\label{cmaxesnine:dyadic}
+In the residual case of Proposition~\ref{cmaxesnine:thin}
+with $v_2(t)=0$, the preceding arithmetic constructions
+give $X(\Q)\ne\varnothing$.
+\end{proposition}
+
+\begin{proof}
+Pass to $k=\Q(D_1)$, so all three pure axes are stable,
+and $k(\zeta)=F$. Since $D_1^2=12t^3-3\equiv1\bmod8$
+there is a place of $k$ equal to $\Q_2$. Here $q$ has
+a pole of order $h>0$. From
+$X=(\lambda+D_1)/(\lambda-D_1)$ we obtain
+$v_2(X)=\pm h$: the sum of the valuations of numerator
+and denominator is $2+h$ and the smaller valuation is
+one. The two curves $D_+,D_-$ thus have negative
+$j$-valuations, of absolute values $3h,9h$, from the
+formulas in Section~\ref{sec:cmaxesell} and
+$s_0=27X^3$. In particular they have no complex
+multiplication, since a CM elliptic invariant is integral.
+The geometric endomorphism algebra commuting with $E$
+on $W$ is therefore $E$: the complete geometric
+endomorphism algebra up to isogeny is $M_2(\Q)$ and we
+take the centralizer of $E$. By
+Lemma~\ref{partition:minority} and the Tate theorem we
+have the full algebra on $W$ over $F$. Its image is
+independent from the three different character images
+on the pure axes, as in Proposition~\ref{cmaxes:qcases}.
+
+Over $k$ use the self-dual surface lattice of $W^\circ$
+from Section~\ref{sec:cmaxesell}, without the scalar
+twist $\nu$ of that construction, and self-dual
+elliptic lattices as in Proposition~\ref{cmaxes:qcases}.
+Denote the resulting surface by $A$. Choose a finite
+local Galois field $L'/\Q_2$ containing the sign, the
+lines, the pure Hom action and the action on sufficiently
+many division layers of $J$. Require it to split all
+$A[3]$ and the first three-division groups of the
+$D_\pm$, and to kill $\nu$ over $\Q_2(\zeta)$.
+These choices can be read on sufficiently many layers:
+the pure Hom action over $F$ is read after comparison
+with $\rho_3\equiv1\bmod3$, and the eigencurves of
+$W^\circ$ are defined over $F$. The kernel beyond the
+line, sign and pure Hom actions is a three-group.
+As in Proposition~\ref{cmaxes:inert} every two-subgroup
+of the joint image is elementary abelian. Choose a negative
+involution and take the fixed field $D'$ of this
+involution in $L'$. Then $L'=D'(\zeta)$ and a geometric
+line is defined over $D'$ by oddness of 27.
+
+For any of our factors $B$ with the corresponding
+isogeny over $D'$ one has the parity identity
+\[
+         d_{D'}(B)\equiv
+               v_3\big(\#B(L')[3^\infty]\big)\pmod2 .
+\]
+Indeed the local index can be computed on the finite
+three-primary parts alone, since the residue
+characteristic is two and the isogeny has a dual up to
+sign composing to multiplication by three.
+The difference of the lengths over $D'$ for $B$
+and $B^\chi$ is congruent to their sum, which gives
+the right side by quadratic decomposition. This also
+applies to cubic twists.
+
+Over $L'$ the addition map $D_+\times D_-\to A$
+is an isogeny of two-power degree. Both curves have
+split multiplicative reduction there. Indeed each is
+a quadratic twist of a Tate curve and on three-torsion
+the two diagonal characters of the Tate representation
+are trivial over $L'$. Rationality of the three-torsion
+therefore kills the twisting character. By Tate
+uniformization the three-primary length for either
+curve is
+\[
+         v_3(\#\kappa_{L'}^\times)+
+                     v_3\big(|v_{L'}(j)|\big)
+\]
+with the normalized valuation on $L'$. The first
+terms cancel in parity, and the two absolute
+$j$-valuations differ by a factor of three.
+We get $d_{D'}(A)$ odd.
+
+A uniformizer twist over $D'$ gives even index on $A$.
+Indeed over $L'$ the original inertia on the rational
+Tate module is unipotent. An inertia element acting
+on the scalar cube root by a primitive cube root gives
+twisted difference from the identity of determinant
+of three-valuation two over $\Q_3$, by the two
+Eisenstein eigenspaces. Thus the rational three-primary
+part has order at most nine. It contains $A[\lambda]$
+of order nine, since this is unaffected by cubic twisting.
+For the three elliptic factors the respective terms
+are equal to one another for either choice of the twist,
+since the factors with the prescribed Eisenstein actions
+become mutually isomorphic over $L'$.
+
+In the assembly of Proposition~\ref{basejoint:main}
+over $k$ use an extra special product at this place
+consisting of four copies of $D'$, one with the
+uniformizer twist and three untwisted. Its total degree
+is divisible by four. Repeat it an odd power-of-three
+number of times sufficient for the residue cancellations,
+as in Proposition~\ref{cmaxes:rotation}. This makes
+the surface parity odd while preserving equality on
+the elliptic factors. Indeed the direction and
+cyclotomic fillers contribute zero to the surface
+parity and every pair sum, and further good supports
+do likewise as in Corollary~\ref{properprecision:oddcase}.
+Use the optional negative prime for simultaneous odd
+elliptic parities, retaining the joint algebra in the
+field choice. Theorem~\ref{properprecision:main}
+and Lemma~\ref{fano:point} then give a point over an
+extension of degree prime to three, as required.
+\end{proof}

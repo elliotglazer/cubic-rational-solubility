@@ -1,0 +1,4 @@
+tested colorings passing all three pair-sum conditions 20277
+score 0 count 2836
+score 3 count 7062
+endpoint pole count 698690 working-field degree 1397380

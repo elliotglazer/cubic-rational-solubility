@@ -1,0 +1,3 @@
+Checked 700 rational parameter specializations and 5 z values per specialization.
+Checked 606 smooth genus-two models over 12 prime fields and all 43950 rational points on them.
+The elliptic equations, flexes, involution, conjugation law, branch identification and three-term trace agree.

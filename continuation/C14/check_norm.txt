@@ -1,0 +1,2 @@
+rotation lift and integral cosets verified
+weighted norm, alternating primitive and nonsplit signs verified

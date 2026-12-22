@@ -1,0 +1,6 @@
+H 16 s values 158 keys 144 index seconds 0.0
+u values 157 pairs 24806 divisor matches 523 reduced matches 523 cubes 0 total seconds 0.003
+H 128 s values 10042 keys 9717 index seconds 0.034
+u values 10041 pairs 100831722 divisor matches 98145 reduced matches 86360 cubes 0 total seconds 0.689
+H 400 s values 97354 keys 95759 index seconds 0.419
+u values 97353 pairs 9477703962 divisor matches 1326611 reduced matches 1148648 cubes 0 total seconds 10.736

@@ -1,0 +1,5 @@
+1/3 point verified, prime 61 W0 residue 13 available surface classes [1, 13, 47]
+24 point verified, prime 67 W0 residue 29 available surface classes [1, 29, 37]
+9/10 point verified, prime 103 W0 residue 56 available surface classes [1, 46, 56]
+cover identities: 596 rational samples
+a = 24, mixed pair confirmed 126 -9/7

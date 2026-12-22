@@ -1,0 +1,10 @@
+Wild group r=1. Orbit counts {1: 7, 3: 84, 6: 84, 9: 350, 18: 1855, 27: 588, 54: 14266}
+Nonsplit by distinguished subfield {'Kcirc': 588, 'other': 392, 'Cu': 42, 'rational': 7}
+Cubic pi^3=3u, u=1. Unit parameters 1,2,4 give sizes [9, 3, 3].
+Cubic pi^3=3u, u=4. Unit parameters 1,2,4 give sizes [9, 3, 3].
+Cubic pi^3=3u, u=-2. Unit parameters 1,2,4 give sizes [9, 3, 3].
+j=0, m=3. 22 profiles passed. Maximal inert counts 2, 17, 2.
+j=1, m=9. 22 profiles passed. Maximal inert counts 2, 17, 2.
+j=2, m=27. 22 profiles passed. Maximal inert counts 2, 17, 2.
+j=3, m=81. 22 profiles passed. Maximal inert counts 2, 17, 2.
+j=4, m=243. 22 profiles passed. Maximal inert counts 2, 17, 2.

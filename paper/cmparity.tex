@@ -1,0 +1,790 @@
+\section{Parity for a surface with a pure threefold complement}
+\label{sec:cmparity}
+
+Continue with $X$ over $\Q$. We call a deck-stable abelian variety
+\emph{pure} here if $\sigma^2$ acts by the majority eigenvalue
+$\zeta$ on all of its regular differentials. There is no assumption
+of a decomposition into elliptic factors over the ground field.
+
+\begin{theorem}\label{cmparity:main}
+Assume $X(\A_\Q)^{\Br X}\ne\varnothing$. Let $C\subset J_1$
+be a pure threefold over $\Q$, with polarized complement $W$.
+In the first affine construction of
+Proposition~\ref{basejoint:main} one can use an extension $K/\Q$
+of degree prime to three, with the disjointness, local choices and
+precision properties of Theorem~\ref{prymparity:main}, giving
+\[
+                         \rank W_t(K)\equiv1\pmod2 .
+\]
+Here we assume finiteness of the three-primary
+Tate--Shafarevich groups for $J_t,J_t^\chi$ over $K$.
+In one case we also assume finiteness of the two- and
+three-primary Tate--Shafarevich groups of an auxiliary elliptic
+curve over $K(\mu_3)$. The parity holds for every scalar twist
+with the chosen initial local classes, subject to these finiteness
+hypotheses. One can require odd rank on $C_t$ as a whole as well,
+and hence even rank on $J_t$.
+\end{theorem}
+
+For example, when the largest pure geometric subvariety has
+dimension three, it is defined over $\Q$. Indeed $\sigma^2$
+and $\zeta$ are conjugated together, so the pure part is
+Galois invariant. Equivalently, it is the sum of the images
+of all geometric deck homomorphisms from
+\[
+             E_0:y^2=x^3+1,\qquad \sigma^2:x\longmapsto\zeta x .
+\]
+This follows from the period-lattice argument of
+Lemma~\ref{prymparity:structure}. We keep the convention
+$\lambda=\sigma^2-\sigma$ and the reverse local index $d_D$ of
+Section~\ref{sec:prymparity}.
+
+\subsection{The integral lattice and its polarization}
+
+Let $L_0=\Hom_{\rm deck}(E_0,C)$ over the algebraic closure,
+free of rank three over $\OO=\Z[\zeta]$. Indeed $C$ is geometrically
+deck-isomorphic to $E_0^3$ by the same period-lattice argument.
+The semilinear Galois action on $L_0$ factors through a finite
+group. The restricted polarization gives a positive definite
+Hermitian matrix $h$ in a geometric basis. Over the complex numbers
+this description follows from the Riemann form of the product
+polarization, with Rosati involution given by conjugate transpose.
+
+Replace the lattice at three by a maximal Galois-stable integral
+lattice $L$ for $h$ containing $L_0\otimes\Z_3$ in the rational
+space. This is a finite problem inside the dual of the starting
+lattice. The new lattice, unchanged at every other prime,
+again gives an abelian variety over $\Q$ and a deck isogeny
+from $C$. In detail, take its intersection with the rational
+homomorphism space imposing also the original integrality
+conditions away from three. This gives a free $\OO$-module of
+rank three with the required completions. In a basis the matrices
+of the semilinear action give descent on the product of three
+copies of $E_0$, and the inclusion gives a descended isogeny.
+The same $h$ is integral everywhere in this basis. It remains
+a polarization since its pullback by the isogeny is the original
+polarization. More explicitly, the associated symmetric
+homomorphism over $\C$ is given by an integral Hermitian form
+positive on the tangent space, hence a polarization by the
+Riemann bilinear relations. We use $C$ for this new model, with polarization
+$P:C\to C^\vee$.
+
+The Hermitian dual satisfies
+\[
+                  L\subseteq L^\#\subseteq\lambda^{-1}L .
+\]
+Indeed, if $s\ge2$ is least with $\lambda^s L^\#\subseteq L$,
+adjoining $\lambda^{s-1}L^\#$ gives a strictly larger invariant
+integral lattice since $h(L^\#,L^\#)\subseteq
+\lambda^{-s}\OO_3$, where $\OO_3=\OO\otimes\Z_3$.
+The pairing $\lambda h\bmod\lambda$ on $L^\#/L$ is perfect
+alternating by Hermitian duality and $\ol\lambda=-\lambda$.
+Thus this quotient has dimension zero or two. A stable line
+would permit a further enlargement by its inverse image.
+
+Consequently the three-primary kernel $T=C[P](3)$ is either
+zero or a symplectic plane inside $V=C[\lambda]$, of determinant
+$\chi$. Indeed $P$ on the geometric product is given by the
+matrix of $h$. Its elementary divisors at three are either
+units or associates of $\lambda$, with two of the latter in
+the plane case. The perfect alternating polarization pairing
+on the kernel restricts to a perfect pairing on $T$ into
+$\mu_3$. Also $V=L/\lambda L$ by evaluation at a rational
+generator of $E_0[\lambda]$. In this description $T$ is the
+radical of $h\bmod\lambda$ and $V/T$ is orthogonal. In particular
+$V$ itself is orthogonal when $T=0$. Twisting by the scalar
+leaves these first kernels, pairings and characters unchanged.
+
+Put
+\[
+                        U=M\oplus V,\qquad \Delta=\det U .
+\]
+As in the preceding section use $[s]=(1-s)/2$ for a sign $s$.
+The eight-space $U$ need not be orthogonal over the full
+group. We record one useful consequence on dyadic inertia $I$
+after cutting the action to a two-group. There $\chi=1$ and
+\begin{equation}\label{cmparity:inertia}
+                 U|_I\simeq R|_I\oplus (V|_I)^{\oplus2},
+                 \qquad R=W[\lambda].
+\end{equation}
+In fact for a group acting linearly over $\OO_3$ the
+semisimplified reduction modulo $\lambda$ is independent of
+the lattice. Compare nested stable lattices and use the equality
+of composition factors of kernel and cokernel of multiplication
+by $\lambda$ on their finite quotient, by additivity.
+This applies to the actual first kernel by using the rational
+Tate space over this inertia group, and the reductions are
+semisimple there. Thus $R|_I$ is self-dual, since $M|_I$ and
+$V|_I$ are self-dual. We do not require a perfect symmetric
+form on $R$. When $T\ne0$, the same argument on an inertia
+subgroup acting through a two-group away from three gives
+$M|_I\simeq V|_I\oplus R|_I$ as well.
+
+\input{hesselevel.tex}
+
+\subsection{The correction for a noninvertible polarization at three}
+
+Write $K'=K(\mu_3)$, quadratic by disjointness, and put
+$A=C_t$, $B=A^\chi$, $\varphi=\lambda:B\to A$,
+$\bar\varphi=-\lambda:A\to B$. Write $P_A,P_B$ for the twisted
+polarizations and $n_f$ for the three-exponent of the index on
+free global point lattices of an isogeny $f$. Let $\tau_A,s_A$
+be the three-exponents of the orders of rational torsion and
+the Tate--Shafarevich group respectively, considering only the
+primary part at three. The finiteness assumed in the theorem
+passes to factors, duals and isogenous models.
+
+By Greenberg--Wiles and the duality used in
+Lemma~\ref{prymparity:index},
+\[
+ \sum_v d_{K_v}(A)= n_\varphi-n_{\varphi^\vee}
+  +\tau_A-\tau_B-\tau_{B^\vee}+\tau_{A^\vee}+s_B-s_A .
+\]
+Indeed the kernel dimensions on global torsion cancel the
+global terms in Greenberg--Wiles. The images on the two
+primary Tate--Shafarevich groups have equal size by
+adjunction, and $s_{A^\vee}=s_A$ by duality. Since
+$P_B\bar\varphi=\varphi^\vee P_A$ and
+$n_\varphi+n_{\bar\varphi}=\rank A(K)$, we obtain modulo two
+\[
+ \rank A(K)\equiv\sum_v d_{K_v}(A)+e(A)+e(B),\qquad
+         e(A)=n_{P_A}+\tau_A+\tau_{A^\vee}+s_A .
+\]
+The polarization Cassels--Tate pairing at three is alternating
+with radical $\Sha(A)[P_A](3)$ by antisymmetry and perfect
+duality. Thus $s_A$ agrees modulo two with the exponent of
+the order of this radical. The Kummer exact sequence gives
+\[
+           e(A)\equiv\dim\Sel_{P_A}(A/K)(3)-\dim T(K)\pmod2 .
+\]
+The same formula holds for $B,T\chi$. If $T=0$ there are
+no corrections. Otherwise restriction to $K'$ and the two
+eigenspaces under its involution identify the sum of these
+corrections with
+\[
+         \dim\Sel_{P_A}(A/K')(3)-\dim T(K') \pmod2 ,
+\]
+including the local conditions by restriction and norm.
+
+For $T\ne0$ choose $E/K$ with $E[3]\simeq T$ as in
+Lemma~\ref{hesse:choice}, with the local choices at three made below.
+The pairings agree up to sign, which suffices. At a place $w$
+of $K'$ compare the local Kummer subspaces $L_C,L_E$ for the
+three-primary part of $P_A$ and for multiplication by three on
+$E$, respectively, in $H^1(K'_w,T)$. They are maximal
+isotropic for the same symmetric Tate pairing by local duality
+for the two self-dual isogenies as in Section~\ref{master:setup}.
+Write
+\[
+               d(L_C,L_E)=\dim L_C-\dim(L_C\cap L_E)\pmod2 .
+\]
+Then, with $w_{\rm loc}$ the local root number,
+\begin{equation}\label{cmparity:comparison}
+ \rank W_t(K)\equiv
+     \sum_v\big(d_{K_v}(J_t)+d_{K_v}(C_t)\big)
+       +\sum_w\big([w_{\rm loc}(E/K'_w)]+d(L_C,L_E)\big)\pmod2 .
+\end{equation}
+The second sum is omitted for $T=0$.
+
+To see this take a finite set of places containing all where
+the two conditions could differ, with unramified conditions
+elsewhere. The global localization image with these places
+relaxed is maximal isotropic by Poitou--Tate duality. The
+intersection dimension with either product of local conditions
+is the corresponding Selmer dimension minus the common strict
+dimension. In a split orthogonal space the parity of the
+codimension of intersection of two maximal isotropics is
+additive over triples. Indeed the determinant of any isometry
+taking one to another is the sign of this codimension. Swap
+hyperbolic pairs in a common adapted basis and observe that
+the stabilizer has determinant one. This proves the comparison
+of Selmer dimensions. The ordinary three-Selmer dimension minus
+rational three-torsion has the parity of the elliptic rank by
+Cassels--Tate. Finally
+\href{https://arxiv.org/pdf/0906.1815}{T.~and V.~Dokchitser,
+\emph{Root numbers and parity of ranks of elliptic curves},
+Corollary~1.6} gives this rank parity over the quadratic
+extension under finiteness of the two-primary group there.
+Together with the index lemma for $J_t$ this proves
+\eqref{cmparity:comparison}.
+
+At split places of $K'/K$ the second sum has cancelling pairs,
+since both local conditions are defined over $K$. The combined
+local index is even there by the endomorphism calculation of
+Section~\ref{sec:prymparity}, now with total dimension eight.
+At a real place the combined index gives the bit of $\Delta$
+on complex conjugation. The comparison, when present, contributes
+one since the complex root number is $-1$ and the local
+cohomology is zero.
+
+\subsection{Finite places away from three}
+
+Take a nonsplit $v\nmid3$ and write $D=K_v$, $D'=K'_w$.
+This extension is unramified quadratic. We use
+\[
+             [w_{\rm loc}(E/D')]\equiv a(E/D)\pmod2
+\]
+for the local conductor exponent, by
+\href{https://arxiv.org/pdf/1402.2939}{\v Cesnavi\v cius,
+\emph{The $\ell$-parity conjecture over the constant quadratic
+extension}, Theorem~1.6}. Ignore the elliptic terms for $T=0$.
+
+Suppose first that $T\ne0$ is unramified. If $E$ has good
+reduction its local Kummer subgroup is unramified and its
+root bit is zero. Otherwise $E$ is multiplicative. Indeed
+the kernel of reduction modulo three on
+$\mathrm{GL}_2(\Z_3)$ is torsion-free, so finite inertia
+would force good reduction by the N\'eron--Ogg--Shafarevich
+criterion. In the remaining potentially multiplicative case
+the splitting character is unramified by Tate uniformization,
+since a sign times a unipotent cannot reduce to the identity
+unless the sign is positive. Consequently $E$ is split
+multiplicative over $D'$. Its Tate parameter has valuation
+divisible by three since $T$ is unramified. The distance of
+the elliptic Kummer subgroup from the unramified subgroup is
+one. In fact Tate uniformization identifies $E(D')/3$ with
+the multiplicative group modulo cubes and the parameter.
+Its Kummer residues span exactly one dimension, coming from
+the valuation coordinate with a uniformizer attaining the
+bound, as one sees by dividing a multiplicative representative
+by taking a cube root. This cancels the conductor bit one.
+Thus in \eqref{cmparity:comparison} we can replace $L_E$
+by the unramified subgroup and omit the root term, by
+additivity of distance. This argument includes any new bad
+places of the auxiliary curve.
+
+At good places of the original data with unramified scalar,
+the two local indices are zero and $L_C$ is unramified when
+defined. At any other good place with scalar ramification,
+inertia fixes just the first kernel on the three-primary
+torsion of the twisted varieties and their duals, exactly
+as in Section~\ref{sec:prymparity}. Thus
+\[
+ d_D(J_t)+d_D(C_t)\equiv\dim M^{g^2}+\dim V^{g^2},
+\]
+where $g$ is Frobenius over $D$. The $M$ term is odd by the
+Cayley transform argument there. If $T=0$ then $V$ is
+orthogonal and contributes one as well. Otherwise the
+determinant of $g$ on $T$ is $-1$, so either $T^{g^2}=0$
+or $g^2$ is the identity there. In the former case
+$\dim V^{g^2}=1$ and the entire local $H^1(D',T)$ is zero
+by local duality and the local Euler characteristic.
+
+In the latter case put $f=g^2$. On $V$ the map induced by
+$P_A$ has rank one and kernel $T$. Its image line has
+trivial $f$ action. The unramified part of $L_C$ has dimension
+\[
+              \dim P_A(V)^f-\dim P_A(V^f)=3-\dim V^f .
+\]
+Indeed the primary quotient of local points of the target
+is represented by torsion and thus by the first kernel of the
+dual fixed by $f$. An unramified connecting class means
+precisely that there is a preimage over the maximal unramified
+extension, again necessarily in the first kernel on taking
+the primary part, because the target point is torsion.
+Quotient by the image from the ground field. This gives the
+equality. The dimension of $L_C$ is two by duality and the
+local Euler characteristic, so its distance to the unramified
+subgroup cancels the displayed index sum. No semisimplicity of
+$g$ on $M$ or $V$ is required.
+
+At an initial finite place $q\ne3$ take the odd-degree
+field $D/\Q_q$ as in Section~\ref{sec:prymparity}, including
+all needed original second kernels for $J,C$ and the duals
+in the reduction to a two-group, and twist by a uniformizer.
+Let $I$ be the inertia image. Over a nonsplit such field the
+index parity is
+\begin{equation}\label{cmparity:tame}
+                   d_D(J_t)+d_D(C_t)\equiv\dim U^I\pmod2 .
+\end{equation}
+Indeed the scalar on second kernels over an inertia subgroup
+is nontrivial even after raising a generator of its order-three
+quotient to a suitable power of two. Thus the actual torsion
+fixed by inertia is exactly the invariant part of the first
+kernel. The two Frobenius signs give the parity of the full
+inertia invariants by semisimplicity, orthogonality on $M,V/T$
+and the fact that $T^I$ for $T\ne0$ is either zero or all
+of $T$ with Frobenius of determinant $-1$. This last alternative
+follows because inertia has two-power order and determinant
+one on $T$.
+
+If $T\ne0$ is unramified the preceding comparison with the
+unramified subgroup now gives zero distance for $L_C$, since
+$P_A(V)^{G_{D'}}=P_A(V^{G_{D'}})$ by semisimplicity.
+Here the argument with inertia preimages uses
+$P_A(V)^{G_{D'}}$ because taking inertia invariants is exact
+on the first kernels as well. When $T$ is ramified the local
+cohomology vanishes. For potentially good reduction inertia on
+the three-adic Tate module of $E$ is finite and acts faithfully
+modulo three. In the potentially multiplicative case any
+ramification on $T$ here is by a nontrivial quadratic sign on
+inertia. The conductor exponent is then twice the exponent
+of that sign by the Tate curve description. In particular
+in either case the bit is the Swan term of $T$, since the
+inertia invariants vanish and wild inertia is a group of
+order prime to three, preserving the dimensions of invariants
+under reduction.
+
+For odd $q$, the Swan term is zero here, and cyclic inertia
+gives
+\[
+                     \dim U^I\equiv[\Delta(\mathrm{rec}_D(-3))]
+                              \pmod2
+\]
+by the determinant, since $T|_I$ for $T\ne0$ is symplectic.
+We will treat the dyadic case separately.
+
+\subsection{The two local indices at three}
+
+Include in the choice of $D_0,H_0$ of
+Section~\ref{sec:prymparity} the finite semilinear image on $L$.
+The tame ramification index $a$ is still $2,4$ or $8$.
+Together with $\chi$, the reduction modulo $\lambda$ detects
+this semilinear two-group, since the linear congruence kernel
+is pro-three. A two-element of
+$\mathrm{GL}_3(\F_3)$ has order at most eight, by the possible
+eigenvalue degrees. As before enlarge the residue field by
+odd degree as needed, then take a totally ramified cubic
+$D/D_0$, $H=DH_0$, and $t$ a uniformizer of $D$.
+
+On the Kummer filtration used for
+Proposition~\ref{prymparity:three} the threefold contributes
+exactly its first kernel $V$ at valuation and at all type-two
+unit grades, with zero at type one. Indeed over $H$ this is
+the calculation for the product $E_{0,t}^3$. For descent the
+same assertion holds with the branch-coordinate action on
+$V$, since $E_0[\lambda]$ is rational, the equations are over
+$D$, and the semilinear coefficient action on the quotient
+by $\lambda$ acts by the ordinary residual matrices on
+$L/\lambda L$. The three branch points of the elliptic
+equation are rational in this model.
+
+Thus the type-one rank for $J_t\oplus C_t$ is still one.
+For $T=0$ the preceding section applies literally to the even
+orthogonal module $U$. When $T\ne0$ it applies to the even
+orthogonal piece $M\oplus(V/T)$ since the action factors
+through a two-group and is semisimple. The additional $T$
+valuation plus subtracted kernel contribution is even.
+In the ordinary case inertia has eigenvalues $1,-1$, and
+Frobenius fixing $\mu_3$ acts by equal signs. In the other
+case inertia has primitive eighth roots and neither sign
+occurs. By the type-two table in the proof of
+Proposition~\ref{prymparity:three} the unit contribution is
+odd for either $1,-1$ or either primitive pair $\{1,3\}$,
+$\{5,7\}$ of exponents at $a=8$. This is exactly the bit of
+$\chi(\mathrm{rec}_D(-3))=-1$ in the determinant. Consequently
+\begin{equation}\label{cmparity:three}
+          d_D(J_t)+d_D(C_t)
+          \equiv1+[\Delta(\mathrm{rec}_D(-3))]\pmod2 .
+\end{equation}
+
+\subsection{The comparison at three}
+
+Here $T\ne0$ and $D'=D(\mu_3)\subset H$. Choose $E$ using
+Lemmas~\ref{hesse:choice} and~\ref{hesse:three}. At all
+copies of $D$ use the ordinary split or supersingular comparison
+according to the inertia type. The same choice of orientation
+works for all copies. Approximation preserves good reduction
+over $D'$ and the indicated local Kummer image. In particular
+the root bit is zero. We claim that
+\begin{equation}\label{cmparity:distance}
+                         d(L_C,L_E)=1\pmod 2 .
+\end{equation}
+
+Use the filtration on $H^\times/H^{\times3}$ by valuation
+and unit depths $m\in[1,B]$, with $B=3e_H/2$,
+$e_H=v_H(3)$. Its nonzero grades are valuation, depths
+prime to three below $B$, and depth $B$ of dimension one.
+The last is the unramified line. Indeed the cube law kills
+the lower depths divisible by three by extracting the leading
+term. For a uniformizer $\pi$ use $(1+\pi^{e_H/2}X)^3$ at the
+top depth. After subtracting one and dividing by $\pi^B$
+the reduction is a separable additive cubic with a split
+kernel of size three, from $\mu_3$. This leaves a one-dimensional
+cokernel and gives an unramified extension for its nonzero
+classes. Hensel lifting kills all higher depths.
+
+The filtration is self-dual, pairing complementary depths
+by the Hilbert symbol. Vanishing for $m+n>B$ already follows
+from the Steinberg relation applied to $-u$ and to $-u(1+v)$
+with $v_H(u)=m$, $v_H(v)=n$, since $1+u(1+v)$ and $1+u$
+differ by a cube. Here the Steinberg relation itself is the
+norm identity for $1-\sqrt[3]{-u}$. Dimension and perfectness
+give the rest. Tensor with $T$ using a fixed primitive cube
+root and take invariants for $\Gal(H/D')$. This is exact since
+it is a two-group and restriction of local duality multiplies
+by a unit.
+
+Distances modulo two can be computed on the associated graded
+in this self-dual filtration. Here the middle grade is absent
+since the midpoint is either not integral or divisible by
+three. Explicitly take the maximal isotropic of strictly upper
+grades. The distance to it is the sum of dimensions of lower
+grades occupied. By additivity over triples, mutual distance
+is the sum of those two numbers modulo two. The same formula
+holds for the associated graded spaces, which are maximal
+isotropics in the graded split orthogonal space. In particular
+we need no identification between the actual lifts inside
+a grade.
+
+Over $H$ the elementary divisors of $P_A$ at three are
+$1,\lambda,\lambda$ up to units. Thus $L_C$ over $H$ is $T$
+tensored with the $\lambda$-Kummer subgroup of $E_{0,t}$ in
+multiplicative Kummer coordinates. Indeed integral matrix
+operations over $\OO_3$ act on pro-three completions and
+their primary connecting images, and changes among source
+first-kernel generators act by ordinary residual matrices.
+The $\lambda$-evaluation used in Section~\ref{sec:prymparity}
+on a single elliptic curve is the connecting map up to
+the scalar identification of its one-dimensional kernel with
+$\mu_3$. On $H/D'$ the cyclotomic character is trivial, so the
+tensor description descends. There is a full $T$ at valuation
+and at all unit grades $m\equiv-2a\bmod3$ below $B$, and
+no other contributions, before taking invariants.
+
+\paragraph{Ordinary case.}
+Over $D'$ the comparison torsion is the sum of the connected
+and \'etale lines with the same unramified sign $\delta_0$.
+Over $H$ the comparison condition gives the full units on the
+connected line and just the unramified classes on the \'etale
+line. Indeed the finite flat sequence is split by
+\eqref{hesse:ordinary}, so over the integers of $H$ its
+two summands are $\mu_3$ and $\Z/3$. The integral Kummer
+image is exactly the flat first cohomology of this kernel
+by Lang's theorem and smooth lifting of torsors under the
+good model. Properness identifies integral and field points.
+
+The valuation and full selected unit grades for $T$ descend
+in pairs of identical dimensions. The intersection in the
+associated graded on each selected unit grade is exactly the
+connected line there. There are $e(D/\Q_3)$ selected grades
+divisible by $a/2$. Indeed they have the form $m=(a/2)n$
+with $0<n<3e(D/\Q_3)$ and $n\equiv-4\bmod3$.
+Each gives dimension the residue degree of $D$ on the
+connected line by semilinear descent, even if $\delta_0$ is
+nontrivial. There is no intersection at the valuation or
+top grade. The intersection dimension is odd, while the
+dimension of $L_C$ is even. This proves
+\eqref{cmparity:distance}.
+
+\paragraph{Supersingular case.}
+Put $e=e(D/\Q_3)$, odd. Here $a=8$, $e_H=8e$ and $B=12e$.
+Use the image of \eqref{hesse:supersingular} over $D'$.
+Its nonzero three-torsion points have formal parameter of
+valuation $e$ in $H$ by Lemma~\ref{hesse:three}. The
+three-primary quotient is represented on the formal group
+since supersingular reduction has no geometric three-torsion
+points.
+
+We compute the Kummer depths directly in the integral formal
+group law, written $\oplus$. Its multiplication by three
+is of order nine in reduction by supersingularity. On the
+open unit disk its power series factors as
+\[
+                    [3](z)=u(z)\prod_{P\in T}(z-z_P),
+\]
+where $u$ is an integral power series with unit constant
+term and $z_P$ is the parameter of $P$. Indeed divide off
+the nine known roots one at a time and reduce. Distinct
+parameters differ by valuation $e$ by the group law.
+A point with parameter $x$ of valuation $0<n<9e$ thus
+has division parameters $z$ of valuation $n/9$.
+Fix any subgroup $G\subset T$ of order three and put
+\[
+                q_G(z)=\prod_{P\in G}(z\oplus z_P),
+                \qquad y=q_G(z) .
+\]
+Then $v_H(y)=n/3$ with the valuation extended to the
+algebraic closure. The expression $q_G$ is invariant under
+translation by $G$. For $Q\in T\setminus G$ we have
+\[
+            v_H\big(q_G(z\oplus z_Q)-q_G(z)\big)=3e .
+\]
+Indeed as a series in $u_0$, the difference
+$q_G(z\oplus u_0)-q_G(z)$ has the three known zeros $z_P$
+for $P\in G$ and reduction of order three. Factoring as
+before gives the equality.
+
+Consequently $H(y)$ is exactly the field of the projection
+to $T/G$ of the three-Kummer class, since $T$ is rational over
+$H$. In the ramified case the extension is cyclic cubic.
+For its normalized valuation $v$ and nonidentity automorphism
+$\gamma$,
+\[
+              v(y)=n,\qquad v(\gamma y-y)=9e .
+\]
+The ramification break is at most $9e-n$, with equality when
+$3\nmid n$. Indeed for a totally ramified cyclic cubic of
+break $b$, $v(\gamma y-y)\ge v(y)+b$, with equality for
+valuation prime to three, by expanding in a uniformizer.
+If $3\nmid n$ the extension is necessarily ramified.
+
+A cubic Kummer class at depth $m$ prime to three below $B$
+has break $B-m$. Apply the same calculation to the cube root
+of $1+\pi^m u$ minus one for a unit $u$. Its valuation in
+the extension is $m$ and its difference from its conjugate
+has valuation $B$. Classes with nonzero valuation component
+have break $B$ by applying it to a cube root of a representative
+of valuation one. Thus the projected image has depth at least
+$3e+n$, exact if $3\nmid n$. For $n\ge9e$ the equation
+$[3](z)=x$ with $z=\pi^e Z$, divided by $\pi^{9e}$,
+reduces on the left to a separable additive polynomial.
+In fact the reduction is a scalar times the product over
+the nine distinct reductions of $z_P/\pi^e$, an additive
+subspace by the group law. Thus division is possible over
+the maximal unramified extension by Hensel lifting.
+These arguments apply to every projection, so the entire
+image in $H^1(H,T)$ is supported in depths above $3e$.
+
+By self-duality it contains all depths above $9e$.
+In each middle grade $3e<m<9e$ prime to three it has at
+least one copy of the additive residue field, from
+$n=m-3e$ and the formal filtration. Indeed the next formal
+step has strictly higher depth and every parameter of exact
+depth $n$ gives a nonzero projected class. This already
+saturates its dimension $8e[\kappa_H:\F_3]+2$. The upper
+grades give $4e[\kappa_H:\F_3]+2$ and the $4e$ middle
+grades give the rest. Thus in each middle grade the formal
+quotient at $n$ maps isomorphically onto the graded image,
+equivariantly over $D'$. We need no residue-field linearity
+of this isomorphism.
+
+The inertia order over $D'$ is four. Its characters on
+$T$ have exponents $1,3$ on a primitive fourth root.
+Thus the ambient unit grades below the top descend with
+one residue dimension for odd $m$ and zero for even $m$.
+The valuation and top grades vanish, since both scalar
+grades have trivial inertia over $D'$ and $T$ has no
+inertia invariants. The middle comparison grade survives
+precisely when $4\mid n$, since the formal parameter of
+$E_s$ is over $D'$. Each nonzero grade contributes the
+odd residue degree of $D$ by Galois descent. The distance
+therefore has parity the cardinality of
+\[
+ \{\,0<m<9e : m\ {\rm odd},\quad m\equiv2\bmod3,\quad
+           (m<3e\ \text{or}\ m\not\equiv3e\bmod4)\,\}.
+\]
+Indeed these are exactly the selected $C$ grades omitted by
+the comparison. Here $m\equiv5\bmod6$, and below $3e$
+there are $(e-1)/2$ such integers. In $(3e,9e)$ there are
+$e$, of the form $3e+2+6l$, $0\le l<e$. The omitted ones
+have $l$ even, hence number $(e+1)/2$. The sum is $e$,
+proving \eqref{cmparity:distance}.
+
+\subsection{The dyadic alternative for the surface}
+
+Take initially the odd-degree extension $D$ of $\Q_2$
+used in \eqref{cmparity:tame}. This is tamely ramified.
+The Swan term of $T$, if present, is multiplied by the odd
+ramification index. We prove that either the combined
+contribution in \eqref{cmparity:comparison} is
+$[\Delta(\mathrm{rec}_D(-3))]$, or we can obtain odd
+contribution over a totally ramified extension of $D$
+of degree divisible by four using a uniformizer twist there.
+For the ramification conventions and the subgroup and quotient
+rules we use Serre, \emph{Local Fields}, Chapter~IV,
+\S\S1--3.
+
+\paragraph{Even Swan term.}
+Assume first that $T=0$ or its Swan conductor is even.
+For $T\ne0$ the wild image lies in
+$\mathrm{SL}_2(\F_3)$, whose Sylow two subgroup is the
+quaternion group $Q_8$. For example take the subgroup
+generated by
+\[
+ \begin{pmatrix}0&1\\-1&0\end{pmatrix},\qquad
+ \begin{pmatrix}1&1\\1&-1\end{pmatrix} .
+\]
+They square to minus the identity and anticommute.
+If the wild image is cyclic, the whole inertia image is
+abelian, since the tame quotient is cyclic of odd order
+and $\Aut(C_4)$ and $\Aut(C_2)$ have two-power order.
+In this case the Swan term stays even over every further
+extension. For a nontrivial wild image no nonidentity
+wild element fixes a nonzero vector, so that the term
+is twice the last upper break, an integer by Hasse--Arf
+over an unramified field killing the residue action.
+
+If the wild image is $Q_8$, the restriction of $R$ to
+inertia after the odd-degree extension is the faithful
+two-dimensional quaternionic representation through
+this same quotient. Indeed at this stage the joint
+inertia image is a two-group. The irreducible module
+$T|_I$ has only alternating invariant forms, as its
+endomorphisms are scalars by the displayed matrices.
+Hence the orthogonal $M$ contains it with even multiplicity,
+necessarily twice since $V$ contains it once and
+$M|_I\simeq R|_I\oplus V|_I$. Thus $R|_I\simeq T|_I$.
+In particular $\Delta|_I=1$ and $\dim U^I$ is even.
+With even Swan conductor the combined bit is already
+$[\Delta(\mathrm{rec}_D(-3))]=0$ here.
+
+For all remaining cases take the two-dimensional
+representation $R$ on the whole decomposition group and
+its inertia image $I\subset\mathrm{GL}_2(\F_3)$. It is
+self-dual on inertia and $\Delta|_I=\det R|_I$ by
+\eqref{cmparity:inertia}. If there is a negative determinant
+element $x$ in $I$ whose cyclic subgroup is normalized by
+a lift of Frobenius, pass to a totally ramified extension
+with inertia exactly this cyclic image on $R$, and then
+a further totally ramified quartic preserving it, as in
+Section~\ref{sec:prymparity}. Over the final field the
+parity is odd with a uniformizer twist by
+\eqref{cmparity:tame} and cyclicity.
+
+Otherwise $\Delta(\mathrm{rec}_D(-3))=1$. Here is the
+verification. We need only treat nontrivial determinant
+on inertia. An element of order eight on $R$ is impossible
+since its primitive eigenvalues $\alpha,\alpha^3$ do not
+form an inverse pair. Thus all negative elements are
+involutions and $I_+=I\cap\mathrm{SL}_2(\F_3)$ is cyclic
+of order at most four. Indeed a Sylow two subgroup of
+$\mathrm{SL}_2(\F_3)$ is quaternion, and an $I$ of order
+sixteen would contain a cyclic group of order eight by
+Sylow conjugacy, using the multiplications by $\F_9^\times$.
+Choose negative $x$, which inverts $I_+$ since every
+$xn$ with $n\in I_+$ is an involution. Write
+$\phi x\phi^{-1}=xn$ for a Frobenius lift. Then $n$ is
+not a square in $I_+$, since changing the lift by an element
+of $I_+$ changes $n$ by an arbitrary square. The character
+$\alpha$ trivial on $x$ and nontrivial on $I_+$ satisfies
+$\Delta|_I=\alpha\alpha^\phi$. By the transfer argument in
+Lemma~\ref{prymdyadic:switch} this gives the assertion.
+If the parity $\dim R^I$ is odd, use the further totally
+ramified quartic to retain it. Otherwise the initial bit
+is as required.
+
+\paragraph{Odd Swan term.}
+Suppose $T$ has odd Swan conductor over $\Q_2$. We prove
+that there is a totally ramified extension of degree four
+on which its wild image is still $Q_8$ and its conductor
+still odd. Composing with $D$ retains these properties by
+tame base change. In fact the prime-to-two degree and the
+totally ramified two-power degree multiply, and the
+relative ramification index over the quartic is the
+original odd index of $D$. As shown above, the combined
+local index before adding the Swan bit is zero for
+quaternionic wild image. This gives the desired odd switch.
+
+Work first over $\Q_2$. The wild image on $T$ must be
+$Q_8$ by the cyclic case above. Inertia is either $Q_8$
+or $\mathrm{SL}_2(\F_3)$, the latter with tame quotient
+of order three. In both cases each nontrivial wild
+subgroup has no invariants and the Swan conductor equals
+twice the last upper jump $s$. Pass through the unramified
+part and then the tame quotient of degree $c=1,3$ in the
+finite Galois extension cut out by $T$. The quaternion
+extension left is totally ramified and has nonintegral last
+upper jump $cs$. By
+\href{https://www.numdam.org/item/10.5802/jtnb.576.pdf}{Elder--Hooper,
+\emph{On wild ramification in quaternion extensions},
+Theorem~1.3, quoting Fontaine}, its biquadratic quotient
+has just one break $b$ and the central lower break is $3b$.
+The same paper, \S1.2, gives $b$ odd with $1\le b<2c$.
+Thus $cs=3b/2$ and
+\[
+                        s\in\{1/2,3/2,5/2\}.
+\]
+For $s<2$ take the successive fields obtained by adjoining
+$\sqrt 2$ and then $\sqrt[4]2$. The quadratic breaks are
+$2$ and $4$, respectively, both strictly larger than $s$,
+so the filtration through this quotient is unchanged.
+Indeed the quadratic character with greater jump is
+nontrivial even on the kernel of the given quotient above
+its last jump. Thus restricting to the character kernel
+does not alter any of its ramification images, and the
+Herbrand change of variable is the identity below the
+quadratic jump.
+
+The remaining case has $c=3,b=5,s=5/2$. Over
+$D_1=\Q_2(\sqrt 2)$ the projective image still has last
+jump $5/3$, whereas the linear image has last jump
+$2s-2=3$ by the Herbrand formula for the quadratic extension
+of break two. The wild image is still $Q_8$ since it maps
+onto the projective four group and no proper subgroup
+does so. Let $P_0/D_1$ be the Galois extension cut out
+by the projective representation. Its ramification index
+is twelve and its upper change of variable is
+\[
+             \psi_{P_0/D_1}(u)=5+12(u-5/3)\qquad(u\ge5/3).
+\]
+The scalar quadratic character on $G_{P_0}$ consequently
+has jump $21$. Take a quadratic character $\theta$ of
+$D_1$ of jump three, for instance that given by adjoining
+$\sqrt{1+\sqrt 2}$. The latter has this jump since
+subtracting one from the square root gives a uniformizer
+and the conjugate difference has valuation four. Its
+restriction to $G_{P_0}$ also has jump $21$.
+
+These two quadratic characters on $G_{P_0}$ have identical
+leading term. In fact $e(P_0)=24$, so a quadratic character
+of break $21$ corresponds to a squareclass of exact unit depth
+$48-21=27$ by the quadratic defect formula
+(Elder--Hooper, \S2.1). The grade at this odd depth is
+the additive residue field, since any square leading below
+depth $48$ has even depth. Both classes are invariant under
+$\Gal(P_0/D_1)$, the first by centrality. A lift of arithmetic
+Frobenius acts on this grade by $u\mapsto c_0u^2$ with
+$c_0\ne0$, since $D_1$ has residue field $\F_2$. Its fixed
+space has dimension at most one over $\F_2$, giving equality
+of the leading terms. The product squareclass has greater
+depth and hence smaller break if ramified. Thus the linear
+representation multiplied by $\theta$
+has upper jump strictly less than three over $D_1$, with
+projective action unchanged.
+
+After removing the unramified and tame part the biquadratic
+jump is still five. If $b_3$ is the central lower jump of
+the twisted representation, then $b_3\ge10$ by the
+commutator inclusion $[G_5,G_5]\subset G_{10}$. Indeed
+the image at lower level five maps onto the full
+biquadratic group, so is all of $Q_8$. Also $b_3<21$
+by strict reduction of the last jump, and $3\mid b_3$
+because the tame quotient of order three acts trivially
+on the center but on the last lower grade by the
+$b_3$-rd power of the fundamental tame character.
+Finally $b_3$ is odd. The central extension over $P_0$
+is quadratic with $2e(P_0)=48>21$, so the only possible
+even break $2e(P_0)$ is excluded, by Elder--Hooper,
+\S2.1. Hence $b_3=15$, giving last upper jump
+\[
+                 5/3+(15-5)/12=5/2 .
+\]
+Pass to the quadratic extension defined by $\theta$.
+Its break is three, larger than $5/2$, so this jump
+is unchanged there. The twist now disappears, yielding
+the claimed quartic field for the original representation.
+This finishes the dyadic argument.
+
+\subsection{Choice of the global field}
+
+\begin{proof}[Proof of Theorem~\ref{cmparity:main}]
+Use the assembly in Section~\ref{sec:prymparity}. Include
+the original threefold and its dual in the finite data for
+good reduction and ramification, independently of the
+auxiliary elliptic curve to be chosen after the field.
+In the switch case the sole dyadic switch is repeated
+an odd power-of-three number of times and the remaining
+dimensions filled by the degree-four direction and
+cyclotomic algebras there. Its contribution is one.
+Otherwise use an odd-degree special field at each place
+with odd repetition and the same degree-four fillers.
+All special fields at finite places have an actual line.
+All repetitions can be made divisible by the fixed power
+of three needed in Section~\ref{basejoint:section}.
+
+In the latter case each special index at a place $q$
+is $[\Delta(\mathrm{rec}_{\Q_q}(-3))]$ modulo two
+except that three adds one by \eqref{cmparity:three}.
+If the comparison in \eqref{cmparity:comparison} is
+present it adds one at three by \eqref{cmparity:distance}
+and one at infinity, leaving the sum unchanged.
+The quadratic product formula thus gives odd combined
+parity. In both cases the computations away from three
+show that all further good places contribute zero,
+including any bad places of the auxiliary elliptic
+curve among them. The optional good negative prime of
+Proposition~\ref{basejoint:main} changes the parity of
+$J_t$ by one and hence also that of $C_t$. This proves
+the theorem.
+\end{proof}

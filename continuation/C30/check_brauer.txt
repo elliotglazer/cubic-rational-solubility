@@ -1,0 +1,1 @@
+531441 radical exponent and pair comparisons, 729 crossed-product cocycle identities, and three defining relations passed.

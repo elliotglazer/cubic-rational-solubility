@@ -1,0 +1,3 @@
+Counter({'quotient': 4591, 'orientation': 556, 'combined': 140, 'money': 140})
+Counter({'reduced': 354, 'stabilizer': 160, 'partition': 32, 'orbit': 12})
+survivors Counter({'grid': 10, 'five triangles': 2})

@@ -1,0 +1,455 @@
+\section{Descent on the moving factor}\label{sec:image}
+
+The inclusion of a fixed abelian subvariety in the Prym creates a local problem. A rational point of the quotient need not lift to a rational point of the Prym. The discrepancy can vary with the completion, and counting only the local conditions coming from the fixed subvariety would lose it. We instead use the images of two dual isogenies on Tate--Shafarevich groups. Their Selmer preimages have a useful global pairing, even when the local discrepancies are large.
+
+We use Hypothesis~\ref{prym:finite} throughout this section. As in Section~\ref{sec:prym} we work at three, ignoring isogenies of degree prime to three. Write $s=I^\vee$, $r=sj$, $J=jI$, where $I:A\to P$ is the inclusion of the principally polarized sixfold. The inputs from the incidence construction are
+\[
+ rI=sJ=[N],\qquad rd=\lambda s
+\]
+with grades understood, equivariance for the cubic action, and injectivity of $I,J$ on $3$-primary torsion. We take $e=v_3(N)>0$. We will distinguish the quotient $C=Q/JA$ from the covering curve $C_t$. Put
+\[
+ K=\ker r,\qquad D'=\ker s,\qquad R=P/IA .
+\]
+The kernels here are connected up to factors of order prime to three by duality. Thus $K^\vee=C$ and $(D')^\vee=R$. Denote by $a:K\to R$ and $b:D'\to C$ the restricted quotient maps. They are dual, with kernels $A[N]$ via $I$ and $J$, respectively. Put $i'=i+1\bmod 2$. The maps $j_i,d_i$ induce the bottom arrows of the commuting diagram
+\[
+\begin{array}{ccccc}
+ K_i&\xrightarrow{\ g_i^0\ }&D'_i&\xrightarrow{\ f_i^0\ }&K_{i'}\\
+ {\scriptstyle a_i}\downarrow &&{\scriptstyle b_i}\downarrow&&{\scriptstyle a_{i'}}\downarrow\\
+ R_i&\xrightarrow{\ g_i\ }&C_i&\xrightarrow{\ f_i\ }&R_{i'} .
+\end{array}
+\qquad
+ g_i^\vee=g_i^0,\quad f_i^\vee=-f_{i'}^0 .
+\]
+Successive horizontal arrows compose to $\lambda$. The upper ones are restrictions. Write $F=A[\lambda]$ and regard it as a submodule of $W$ and of $U$ via $I$ and $J$. Then
+\begin{equation}\label{image:kernels}
+ \ker g_i=\ker g_i^0=T_i,\qquad
+ \ker f_i=V_i=(U/F)_i,\qquad
+ \ker f_i^0=M_i=(F^\perp)_i=V_{i'}^* .
+\end{equation}
+Indeed on the subvarieties removed by the two quotients the arrows are the identity and $\lambda$. Apply the kernel sequence and duality, using the dot form of Lemma~\ref{prym:modules}. In particular $\pi_A=s|_U:U\to F$ is the first moment on the branch labels, with the perfect form on $F$ understood. It kills $JF$ since $3\mid N$. Write also $\pi_A:V\to F$ for the induced map.
+
+In the two larger kernels below $E_i$ denotes a finite module, distinct from the companion curve $E_t$.
+\begin{align}
+ H_i&=K_i[g_i a_i]=T_i\oplus I A_i[N],\label{image:H}\\
+ E_i&=D'_i[f_i b_i],\qquad 0\to A_i[N]\to E_i\to V_i\to0 .
+ \label{image:E}
+\end{align}
+The polarization $g_i a_i$ is the restriction of $j_i$ to $K_i$. Both displayed summands lie in the kernel, are disjoint, and their orders multiply to its order. To see the pairings, pull $j_i$ back under addition $A_i\times K_i\to P_i$. The result is $[N]\oplus g_i a_i$, since the cross map is $r_i|_{K_i}=0$. The kernel of addition is the graph $z\mapsto-Iz$ on $A_i[N]$. It is isotropic for this product pairing. The subgroup $0\times T_i$ is in its orthogonal and has the original $j_i$ pairing by functoriality. Thus \eqref{image:H} is orthogonal with the inverse Weil pairing on $A_i[N]$. Equivalently this inverse pairing identifies the kernels of $a_i,b_i$ in duality, since the dual map of $a_i$ is $b_i$ and $g_i a_i=b_i g_i^0$. The composite in \eqref{image:E} is dual to $-f_{i'}b_{i'}$. The injection dual to $E_i\to V_i$ is $M_{i'}\to E_{i'}$, and its projection to $V_{i'}$ is the natural map through $U_{i'}$.
+
+\subsection{Selmer preimages and the endpoint criterion}
+
+Write
+\[
+ B_{R,i}=a_i\Sha(K_i),\qquad B_{C,i}=b_i\Sha(D'_i).
+\]
+There is a perfect pairing on these images given by
+\[
+ (a_i X,b_i Y)\longmapsto
+   \langle X,b_iY\rangle=\langle a_iX,Y\rangle .
+\]
+Indeed functoriality of Cassels--Tate gives well-definedness and its nondegeneracy on the original finite groups gives nondegeneracy on the images. Under this pairing $g_i$ defines an alternating form on $B_{R,i}$ since $g_i a_i$ is a polarization and we are at an odd prime. The maps $f_i,f_{i'}$ are adjoint up to sign by the diagram.
+
+For an isogeny $u$ with source $R_i$ or $C_i$ define $J_u$ to be the preimage of the corresponding $B$ in $\Sel_u$. Equivalently it is the projection of $\Sel_{u a_i}$ or $\Sel_{u b_i}$. For example a class in $B_{R,i}[u]$ lifts to a class of $\Sha(K_i)$ killed by $u a_i$. Lift again to the composite Selmer group. Any difference from the desired class in $\Sel_u$ is a global Kummer of the common target, which lifts by the same point. In particular
+\begin{equation}\label{image:J}
+ J_u/\{\text{global Kummers}\}=B_{\mathrm{source}}[u].
+\end{equation}
+
+Here and below we use the following residual data of the marked slice. Write $L=\F_3[\Omega]$ and $\mathcal N\subset L$ for the affine functions on the $3^6$ labels, pulled back to the letters. The blocks have a common size $n$, divisible by six and sufficiently large. Then $JF=\mathcal N/\F_3\mathbf1$, $V=L^0/\mathcal N$, and $M=\mathcal N^\perp/\F_3\mathbf1$. The linear label space is $F$ up to the chosen perfect form. The permutation group is the product of all internal symmetric groups extended by the full affine label group. The linear and relative monodromy over these data give the full symplectic group on $T$ and all translations
+\begin{equation}\label{image:shears}
+                 \Hom_{\F_3}(L/\mathcal N,T).
+\end{equation}
+These act on the extension $0\to T\to R[\lambda]\to V\to0$ by restriction to $V$ and on the marked lift by the extra degree-one coordinate. The linear image includes the independent central binary sign acting by $-1$ on labels. These are the inputs from Lemma~\ref{specialization:translation} and Propositions~\ref{geometry:labels} and~\ref{geometry:relative} after specialization.
+
+In particular $F_i(k)=T_i(k)=U_i(k)=0$. For the last assertion, an invariant function modulo constants is constant on blocks by internal transpositions, and its differences under the affine group are constants. The constants for translations form a linear functional invariant under inversion, hence zero. The function is constant. Also $R_i[\lambda](k)=0$ since an invariant with nonzero projection to $V_i$ would be moved by \eqref{image:shears}. Thus $R_i(k)$ has no rational $3$-primary torsion in either grade, and all $3$-primary torsion on $C_i(k)$ equals $V_i(k)$ by $f_i$. The same absence of torsion holds for $K_i,D'_i$ by inclusion in $P_i,Q_i$ and Lemma~\ref{prym:modules}. Put
+\begin{equation}\label{image:pq}
+ h_i=\dim V_i(k),\qquad p_i=\dim J_{g_i}-h_i,\qquad q_i=\dim J_{f_i}.
+\end{equation}
+The $h_i$ torsion Kummers in $J_{g_i}$ come from lifting $V_i(k)$ to $R_i[\lambda]$, so these subspaces are fixed under the cubic twists.
+
+\begin{lemma}\label{image:small}
+If $p_0=p_1=0$ and $(q_0,q_1)=(1,0)$, then $B_{R,i}=B_{C,i}=0$ in both grades.
+\end{lemma}
+\begin{proof}
+By \eqref{image:J}, $g_i$ is injective on the image groups, hence an isomorphism there by perfectness. In particular each $B_{C,i}$ admits a perfect alternating form. On them $\lambda_i=g_{i'} f_i$ has kernel of size at most $3^{q_i}$. Since $\lambda_1$ is injective and $\lambda_1\lambda_0=-3$, the group $B_{C,0}[3]$ has size at most three. Thus $B_{C,0}$ is cyclic. A cyclic group with a perfect alternating form is zero. Injectivity in grade one finishes the proof.
+\end{proof}
+
+\begin{corollary}\label{image:exponent}
+Under the hypotheses of Lemma~\ref{image:small}, if $3\Sha(A_i)=0$ in both grades, then $3N^2\Sha(P_i)=0$.
+\end{corollary}
+\begin{proof}
+For $X\in\Sha(P_i)$, $3X$ lifts to $H^1(k,K_i)$ along $K_i\to P_i$ by applying $r_i$. Its localizations lie in the image of the connecting map from $A_i(k_v)$, killed by $N=r_i I_i$. Thus $3NX$ comes from $\Sha(K_i)$ and maps to zero in $H^1(k,R_i)$. Write $3NX=I_i z$ for $z\in H^1(k,A_i)$. Then $Nz=r_i(3NX)=0$.
+\end{proof}
+
+\subsection{Local defects and two numerical identities}
+
+Write $\ell_3(G)=\log_3|G|$ for finite primary groups. At $v$ let
+\[
+ G^P_{i,v}=\ker\big(H^1(k_v,A_i)\to H^1(k_v,P_i)\big),\qquad
+ G^Q_{i,v}=\ker\big(H^1(k_v,A_i)\to H^1(k_v,Q_i)\big)
+\]
+on primary parts. They are killed by $N$ and $G^P_{i,v}\subseteq G^Q_{i,v}$. Denote their logarithmic sizes by $\mu_{i,v},\nu_{i,v}$, respectively. Their annihilators on the $3$-completion of $A_i(k_v)$ are $s_iQ_i(k_v),r_iP_i(k_v)$ by local duality. Throughout we take images of local points on these completions when using this convention.
+
+In $H^1(k_v,A_i[N])$ write $\mathcal K^a,\mathcal K^b,\mathcal K^N$ for the local Kummers of $a_i,b_i,[N]$. Their images in $H^1(k_v,A_i)$ are respectively $G^P,G^Q,0$, and
+\begin{equation}\label{image:local}
+ \mathcal K^a\cap\mathcal K^N=\partial_N rP(k_v),\qquad
+ \mathcal K^b\cap\mathcal K^N=\partial_N sQ(k_v).
+\end{equation}
+For the first image assertion, lift a local point of $R$ to a geometric point of $K$ and compute the boundary also in $0\to A\to P\to R\to0$. If the boundary equals $\partial_N M$, subtract $I$ of an $N$-division of $M$ to obtain a rational point of $P$ with $r$-image $-M$. The argument reverses and applies also to $b$. Consequently
+\[
+ \ell_3(\mathcal K^a)-\ell_3(\mathcal K^N)=\mu-\nu,\qquad
+ \ell_3(\mathcal K^b)-\ell_3(\mathcal K^N)=\nu-\mu.
+\]
+
+Put $s_u=\ell_3(\Sel_u)$ and $\kappa_u=s_u-s_{u^\vee}$. We use the Greenberg--Wiles formula
+\[
+ \kappa_u=\ell_3(\ker u(k))-\ell_3(\ker u^\vee(k))
+ +\sum_v\Big(\ell_3(\coker u(k_v))-\ell_3(\ker u(k_v))\Big)
+\]
+on primary parts, as in
+\href{https://www.asmith-math.org/CRMnotes.pdf}{A.~Smith, \emph{Galois cohomology and the Greenberg--Wiles formula}, Theorem~1.8}.
+The formula counts the full finite local kernels and cokernels, including at infinity. In particular
+\begin{equation}\label{image:bindex}
+             s_{b_i}-s_{a_i}=\sum_v(\nu_{i,v}-\mu_{i,v})
+\end{equation}
+by comparison with $[N]$.
+
+\begin{lemma}\label{image:balance}
+With $\lambda_A:A_0\to A_1$ and $d=d_0$ one has
+\begin{align}
+ q_0-q_1&=\kappa_d-\kappa_{\lambda_A}+h_0-h_1
+     +\sum_v(\nu_{1,v}-\nu_{0,v})+s_{a_1}-s_{a_0},\label{image:eqbalance}\\
+ p_0+p_1+q_0+q_1&\equiv\rank R(k)\pmod2 .\label{image:eqpar}
+\end{align}
+\end{lemma}
+\begin{proof}
+The local logarithmic cokernel-to-kernel ratio is additive in compositions and exact ladders by the snake lemma. Compare $0\to A_0(k_v)\to Q_0(k_v)\to C_0(k_v)\to G^Q_{0,v}\to0$ with the analogous sequence for $P_1$ via $\lambda_A,d,f_0$. For exactness one can first use full local groups and then take the $3$-adic valuations of the finite orders. The final-pair contribution is $\mu_{1,v}-\nu_{0,v}$. Adding global kernels gives
+\[
+ \kappa_{f_0}=\kappa_d-\kappa_{\lambda_A}+h_0+
+                              \sum_v(\mu_{1,v}-\nu_{0,v}),
+\]
+since the dual kernel is in $U_1$. By the Kummer sequence
+$s_{f_i b_i}=s_{b_i}-h_i+q_i$ since the lost subgroup is $C_i[f_i](k)$ and there is no rational torsion on $D'_i$. Both composite kernels have zero global invariants. Hence
+\[
+ (s_{b_0}-h_0+q_0)-(s_{b_1}-h_1+q_1)
+     =\kappa_{f_0 b_0}=\kappa_{f_0}+\kappa_{b_0}-h_0 .
+\]
+Substitute \eqref{image:bindex} to obtain \eqref{image:eqbalance}.
+
+For parity follow the four arrows on $R_i,C_i$ as in Lemma~\ref{prym:parity}. On points the product of cokernel-to-kernel ratios is $3^{\rank R(k)}$. The global kernels have logarithmic sizes $0,h_0,0,h_1$. On the finite image groups the sum of the four logarithmic source sizes is even by duality. The images of $g_i$ have square order by alternation modulo the radical and the two images of $f_i$ have equal order by adjunction. Thus the four kernel sizes contribute even parity as well. Now use \eqref{image:J}.
+\end{proof}
+
+\subsection{Transport at large polarization degree}\label{image:transportsec}
+
+We will eventually take another twist to lift the marked class to high order. A comparison of the residual Kummers by itself would leave open a change in which classes lift through $a$ and $b$. The following lemma controls this at the two endpoints. For finite primary coefficients all identities of completed points and their divisions can be used modulo arbitrarily high powers of three. Equivalently use actual point representatives at the finite precision in question. Changing them by a sufficiently high multiple changes none of the indicated Kummers or congruences.
+
+\begin{lemma}\label{image:transport}
+Compare two twists isomorphic by the chosen twisting maps at a finite old set $\Sigma$ containing all bad and ramified places of the first twist, those above three and infinity. At the additional ramified primes suppose both $F_i$ and their Cartier duals have zero local cohomology, including invariants, and the $g_i,f_i$ Kummer conditions stay unramified. Elsewhere outside $\Sigma$ assume good unramified conditions. Suppose at the endpoints
+\[
+ 3\Sha(A_i)=0,\qquad 3^cG^P_{i,v}=3^cG^Q_{i,v}=0,\qquad
+ m=3^{c+2},\quad m^2\mid N
+\]
+on primary parts, with $G^P=G^Q=0$ away from $\Sigma$. Identify the completed point groups $\mathcal P_i=A_i(k)\otimes\Z_3$ and their two $\lambda$ arrows. Suppose corresponding points have the same global $\lambda$-Kummers. Use divisions with identical cocycles. At each old $v$ suppose the differences of the corresponding divisions in grade $i$ lie in $s_iQ_i(k_v)$ on the completed points. Then $J_{g_i},J_{f_i}$ coincide as subspaces under the common residual identifications.
+\end{lemma}
+
+\begin{proof}
+The hypothesis on divisions gives differences of the undivided points in $rP$ by $rd=\lambda s$. Either requirement on differences is automatic modulo $m$-precision by the local dualities above. The requirement on divisions is also automatic wherever $G^P=0$.
+
+\par\smallskip\noindent\textbf{The fixed-factor lifts.}\enspace
+We first describe $\Sel_{a_i}$. Suppress the grade. For $\beta_v\in H^1(k_v,A)[m]$, lift it through $A[m]$ and include into $A[N]$. Its class $\sigma_v(\beta_v)$ modulo $\partial_N rP(k_v)$ is independent of lift. Indeed changing the lift adds a Kummer of $(N/m)A(k_v)$, contained in $rP(k_v)$ by duality. The admissible data for a Selmer class are a tuple $\beta_v\in G^P_v$ at old places, zero elsewhere, and $M\in\mathcal P$ satisfying
+\begin{equation}\label{image:admissible}
+ \sum_v\langle\beta_v,L_v\rangle_v=0\quad(L\in\mathcal P),\qquad
+ \sigma_v(\beta_v)+\partial_N M_v\in
+            \mathcal K^a/\partial_N rP(k_v)\quad(v\in\Sigma).
+\end{equation}
+Here the first pairing is local Tate, using the principal polarization, and $L_v,M_v$ denote local images. By global duality with finite primary Tate--Shafarevich group the first equality gives a class $\beta\in H^1(k,A)$ with these localizations. For clarity this form of duality also follows from finite Poitou--Tate. For all sufficiently large $l$, the given tuple killed by $3^c$ can be lifted locally to $A[3^l]$ with Kummer ambiguity. Its obstruction is the sum of the pairings against $\Sel_{3^l}(A^\vee)$. A projection of that group to level $3^c$ is Kummer once $3^{l-c}$ kills the dual primary Tate--Shafarevich group. Thus the obstruction vanishes by the displayed equality. Project a resulting global lift to $H^1(k,A)$.
+
+Now $3^{c+1}\beta=0$ since $3\Sha(A)=0$. Choose any lift $z_s$ to $H^1(k,A[m])$. Then $z=z_s+\partial_N M$ in $H^1(k,A[N])$ satisfies the required local conditions. Conversely every $\Sel_a$ class arises this way by applying the Kummer exact sequence to the difference. This description need not be unique. The admissible data coincide at the two endpoints by \eqref{image:local} and local duality.
+
+\par\smallskip\noindent\textbf{The polarization projection.}\enspace
+For $x\in\Sel_g$, require $(x_v,z_v)$ to lie in the $ga$-Kummer under \eqref{image:H}. The allowable $z_v$ form a coset of $\mathcal K^a$ by the composition sequence. Their images $\beta_v$ in $H^1(k_v,A)$ lie in $G^Q_v$. Indeed their sum with $x_v$ maps to zero in $H^1(k_v,K)$, and on composing with $j$ the entire $T$ term dies. Thus the same admissibility calculation applies with this coset in the second condition and with the corresponding images for $\beta_v$. Outside the old set the correction is an ordinary $N$-Kummer at good places and has zero cohomology at the additional places, by the $\lambda$-filtration on $A[N]$. Since $rP$ annihilates $G^Q$ the first test still agrees. This proves the assertion for $J_g$.
+
+\par\smallskip\noindent\textbf{The branch projection.}\enspace
+Write $A=A_i$, $A'=A_{i'}$, suppressing other grade indices, and $\mathrm d$ for a cochain differential. We have
+\begin{equation}\label{image:fextension}
+ E_i=\{(z,u)\in A[N\lambda]\oplus U:Nz=-\pi_A u\}/
+                          \{(w,-Jw):w\in F\}.
+\end{equation}
+Here $A[N\lambda]$ denotes the kernel of $N\lambda:A\to A'$. The pair represents $Jz+u\in D'$. Conversely the image by $d$ of an element of $E_i$ lies in $I A'[N]$, so divide its coordinate by $\lambda$ and subtract the $J$-image. This proves the description. The map to $A'[N]$ given by $\lambda z$ takes the local $fb$-Kummer to the local $a_{i'}$-Kummer, by $f b=a_{i'} f_i^0$.
+
+Let $y\in\Sel_f$. If $y\in J_f$ the preceding map followed by $\lambda^\dagger=N/\lambda:A'\to A$ gives
+\begin{equation}\label{image:moment}
+                   -\pi_A y=\partial_\lambda M_0,\qquad M_0\in\mathcal P_{i'}.
+\end{equation}
+Indeed $\lambda^\dagger$ kills the small summand of the admissible description for $\Sel_{a_{i'}}$ and takes an $N$-Kummer to a $\lambda$-Kummer. Here and below $N/\lambda$ is the integral arrow with product $N$ in both orders. If \eqref{image:moment} holds, fix the same representative of $y$ and a cochain $u$ in $U$ lifting it for both twists. Write $\mathrm d u=J b_2$ for a $2$-cocycle $b_2$ in $F$. Use a division cocycle $z_0=\partial_{N\lambda}M_0$ with $Nz_0=-\pi_A y$ as cocycles by adjusting the division by torsion. The cochain $(z_0,u)$ lifts $y$ to $E_i$ and has differential $b_2$ in $A[N]$.
+
+At each place choose an $fb$-Kummer lift of $y_v$ represented by $(z_0+w_v,u)$. Such a lift exists by the common target of the two isogenies. Here $w_v$ takes values in $A[N]$ and $\mathrm d w_v=-b_2$. The same $w_v$ works at both endpoints at old places, since $z_0$ changes there by the $N$-Kummer of the difference of the pointed divisions, up to a coboundary. This is in $\mathcal K^b$ by \eqref{image:local}. At added acyclic places take the same $w_v$ in $F$, using $H^2(k_v,F)=H^1(k_v,A[N])=0$. At all remaining places use common unramified representatives in the residual modules and a common unramified $w_v$ in $F$, possible by cohomological dimension one. The initial global residual cochains may be chosen unramified outside $\Sigma$, since $y$ is unramified there and the lift to $U$ can be chosen by a set section.
+
+For the exact sequence \eqref{image:E} with Kummer conditions, the lifting obstruction pairs against $\Sel_a$ by
+\begin{equation}\label{image:ct}
+             \sum_v\operatorname{inv}_v\bigl(e_N(w_v\cup z)+p_v\bigr),
+       \qquad \mathrm d p=e_N(b_2\cup z).
+\end{equation}
+We use additive notation for roots of unity, with $e_N$ the inverse Weil pairing. Up to overall sign this is
+\href{https://arxiv.org/abs/2103.08530}{Morgan--Smith, \emph{The Cassels--Tate pairing for finite Galois modules}, Definition~3.2 and Theorem~1.3}, which identifies its left kernel with $J_f$. The local conditions form an exact sequence since the quotient Kummers lift by the same point and the inverse-image condition is the kernel Kummer by composition. In \eqref{image:ct} use $z=z_s+\partial_N M$ as above. The right side in the differential of $p$ kills $z_s$ since $F$ annihilates $A[m]$ inside $A[N]$. It uses only the projection of $\partial_N M$ dual to $F$, namely $\partial_{\lambda^\vee} M$ by functoriality. Divisions can be chosen to give identical representatives. We may choose a common primitive $p$ in $\mu_3$ by global $3$-cohomological dimension. Outside $\Sigma$ the same argument applies to $w_v$, so all these terms agree.
+
+At old places $3w_v$ is a cocycle whose image in $H^1(k_v,A)$ is killed by $3^c$. Indeed three times the local lift lands in $\mathcal K^b$, and $3z_0$ is an ordinary $N$-Kummer since $3/\lambda$ is integral. Write $mw_v=\mathrm d h$ in $A(\bar k_v)$ and put $B_v=(N/m)h\in A(k_v)$. Using an $m$-division of $h$ as $N$-division of $B_v$ gives
+\[
+                         w_v=w_{v,s}+\partial_N B_v,\qquad mw_{v,s}=0 .
+\]
+The term against $z_s$ depends only on the local class $\beta_v$, since the two small cochains pair trivially by $m^2\mid N$ and the other term is a local Tate pairing with $B_v$.
+
+Finally, let $\Delta\in A'(k_v)$ be the difference of the pointed $\lambda^\vee$-divisions of $M$ at an old place. For the two chosen $N$-divisions write $H$ for their difference, so that $(N/\lambda^\vee)H=\Delta$. Choose $H'$ with $\lambda^\vee H'=H$. Then $NH'=\Delta$. By adjunction the change of the term against $\partial_N M$ is the local pairing of the cocycle $\lambda w_v$ with $\partial_N\Delta$. Indeed $\mathrm d H=\lambda^\vee\mathrm d H'$ and $\mathrm d w_v$ lies in $F$. The image of $\lambda w_v$ in $H^1(k_v,A')$ belongs to $G^P_{i',v}$ by the $a_{i'}$-Kummer projection, since $\lambda z_0$ is an ordinary $N$-Kummer. The pairing vanishes because $\Delta\in s_{i'}Q_{i'}(k_v)$. Thus every test in \eqref{image:ct} agrees for the corresponding admissible data. This proves the claimed equality of projections.
+\end{proof}
+
+\paragraph{The marked class.}
+Suppose $\tau$ from \eqref{prym:branch} is locally Kummer, $\eta=j\tau$ and $\theta=r\tau$. Let $\wt Y$ be a global division with $\mathrm d\wt Y=\theta$, and for each $v$ take $\mathrm d p_v=\tau_v$ in $P$. If
+\begin{equation}\label{image:marked}
+                   \wt Y-rp_v\in sQ(k_v)
+\end{equation}
+on the completed groups, then the projection $\bar\eta$ belongs to $J_{f_0}$. To see this take a geometric lift $q$ of $\wt Y$ by $s$. The $D'$-valued cocycle $\eta-\mathrm d q$ is locally the differential of $jp_v-q$, which can be adjusted by a rational $Q$-point to have zero $s$-image on primary parts. It therefore gives a class of $\Sha(D')$ mapping under $b$ to the image of $\bar\eta$ in $\Sha(C)$. Apply \eqref{image:J}. This argument uses no lift of the original norm class to $\Sha(K)$. At a place with $G^P=0$, \eqref{image:marked} is automatic.
+
+In our application the two global $\lambda$-Kummers $\theta,\mathsf D\theta$ in opposite grades are nonzero. Here $\mathsf D$ denotes the integral skew operator on the fixed factor. Nonvanishing follows on the full translation subgroup by its nonzero action there. They span the two point quotients, since the dimensions sum to $\rank A(k)=2$ by composition and torsion-freeness. Their points and the $\lambda$-images of these points generate the two completed lattices because they generate modulo $\lambda$ on the direct sum, hence modulo $\lambda^2=-3$, and one applies Nakayama. More explicitly the two generators in each grade are a basis over $\Z_3$, and $\lambda$ sends each pair to the corresponding opposite pair with one entry multiplied by $-3$. They identify the point groups in Lemma~\ref{image:transport}. At constrained places a matching pointed division of the first point modulo $m$ gives matching divisions for the other generators by applying $\mathsf D$ and $\lambda$. At places with $G^P=0$ in both grades no such precision is necessary.
+
+\subsection{Finding detecting Frobenius elements}\label{image:detectsec}
+
+We give the residual calculation for the line action used after the prime-to-three base change. Its $3$-subgroup is $\mathcal S=\F_3^3\rtimes\langle\rho\rangle$, with cyclic permutation $\rho$, and its quotient of order two acts by simultaneous inversion on the rotations and trivially on $\rho$. Include also the independent binary sign. Write $\mathcal H$ for this whole linear group. On the labels $F=\epsilon\oplus\epsilon\chi\mathcal R$ use coordinates $(a,t,x,u)$, $x\in\F_3^3$, so $a$ is the external scalar coordinate. On $\mathcal R$ the rotations and permutation have the form
+\[
+ n_d(t,x,u)=(t,x+td,u-d\cdot x+(d\cdot d)t),\qquad
+ \rho(t,x,u)=(t,\rho x,u).
+\]
+In particular $x\cdot x+2tu$ is invariant. These coordinates come from the three internal Eisenstein summands. Indeed take the top vector from the common inverse-uniformizer vector, the middle vectors from the coordinate units, and the common bottom class from their uniformizer multiples. The top vector can be made isotropic by adding a multiple of the bottom. Scale the middle vectors together to normalize the linear term of the three rotations, and normalize the bottom by its pairing with the top. Preservation of the form then gives the displayed quadratic term.
+
+\begin{lemma}\label{image:quadratic}
+For either sign grade, a class in $H^1(\mathcal H,\Sym^2 F^\vee\otimes\chi^i)$ is zero if its values, regarded as homogeneous quadratics, satisfy
+\[
+                c(p)(z)=0 \qquad (p\in\mathcal S,\ pz=z).
+\]
+Here $F^\vee$ is the ordinary linear dual.
+\end{lemma}
+\begin{proof}
+These evaluations vanish on coboundaries. Restriction to $\mathcal S$ is injective since its index is prime to three. On that group use right cocycles, so $c(gh)=c(g)\circ h+c(h)$ and $\Delta_j f=f\circ n_{e_j}-f$, where $e_j$ are the three coordinate units. Equivalently pass from left cocycles by inversion of the argument. Separate the coefficients of $a^2,a,1$ since $a$ is arbitrary at a fixed label. The first vanishes immediately.
+
+For the linear coefficient of $a$ the values at $n_{e_j}$ have the form $A_jt+B_jx_j$ since their fixed spaces are $t=x_j=0$. Subtracting the differences of a linear combination of the $x_j$ removes $A_jt$. Testing $n_{e_j}n_{e_l}$ on $t=0$, $x_j=-x_l$ shows $B_j=B_l$. Now use $u$ and the $x_j$ to remove these terms. The value at $\rho$ must be invariant under all rotations, hence is a multiple of $t$ and vanishes by the fixed-label test.
+
+For the quadratic on $\mathcal R$ write
+\[
+ c_j=c(n_{e_j})=A_jt^2+B_jtx_j+C_jx_j^2+D_jtu+E_jx_ju
+             +\sum_{l\ne j}(G_{jl}t+H_{jl}x_j)x_l .
+\]
+This exhausts quadratics vanishing on the fixed space, by polarization. The order-three relation $\Delta_j^2c_j=0$ gives $C_j=-D_j$. For $l\ne j$,
+\[
+ \Delta_l c_j=D_jt(-x_l+t)+E_jx_j(-x_l+t)+(G_{jl}t+H_{jl}x_j)t .
+\]
+Comparing with $\Delta_j c_l$ gives common $E_j=E$, $H_{jl}+E=-D_l$ and $G_{jl}+D_j=G_{lj}+D_l$. Subtract the coboundary of $E u^2$ to kill the $E_j$. The coboundaries of the $x_j u$ now kill all $D_j$, since $\Delta_j(x_j u)=tu-x_j^2+t^2$ and $\Delta_l(x_j u)=x_j(-x_l+t)$. Hence all $C_j,H_{jl}$ vanish and $G$ is symmetric off the diagonal. Use $x_jx_l$, $x_j^2$ and $tx_j$ to eliminate the rest. Finally the rotation-invariant quadratics are exactly the span of $t^2,x\cdot x+2tu$. For example setting the three differences of a general quadratic to zero first kills $u^2$ by the $x_j u$ terms, then the $x_lu$ by the $x_jx_l$ terms for $j\ne l$, and leaves precisely these two forms. Their restrictions to $x=(b,b,b)$ are independent. Testing $\rho$ therefore finishes the proof.
+\end{proof}
+
+Write $\mathcal G$ for the branch permutation group
+\[
+            \mathcal G=S_n^{F}\rtimes(F\rtimes\mathcal H).
+\]
+\begin{lemma}\label{image:inflation}
+In $H^1(\mathcal G,V_i)$ the classes are the quadratic inflations of Lemma~\ref{image:quadratic}, together in grade zero with one independent class $\bar\eta$.
+\end{lemma}
+\begin{proof}
+First use $L/\mathcal N$. On the internal product $S_n^F$ its first cohomology vanishes. Indeed for $L$ this follows from Shapiro and the absence of an order-three quotient of a point stabilizer. For the trivial internal module $\mathcal N$ the second cohomology vanishes. To see this, in a central extension by that module lift each adjacent transposition by its unique lift of order two. Each required power of a product of two lifts lies in the kernel and is inverted by conjugation by a lift, hence is trivial. The Coxeter presentation gives a splitting, including the relations between the factors. Internal invariants in $L/\mathcal N$ are block functions modulo affine ones since a transposition difference supported on two letters cannot be a nonzero block function.
+
+Put $\mathcal J=\F_3[F]/\mathcal N$ for this last module. The translation group $F$ has
+$H^1(F,\mathcal J)=H^2(F,\mathcal N)$ by the regular representation. Its part invariant under the independent inversion is zero. Indeed apply $0\to\F_3\to\mathcal N\to F^\vee\to0$. The extension cocycle is evaluation on translations up to sign, so its boundary maps are cup with the tautological class followed by contraction. In $H^2(F,\F_3)$ the even part $\bigwedge^2 F^\vee$ is exhausted by the preceding cup products. The even part of $H^2(F,F^\vee)$ is $\beta F^\vee\otimes F^\vee$ and maps injectively to $H^3(F,\F_3)$ by cup product, where $\beta$ is the Bockstein. These descriptions follow by tensoring the periodic resolutions of the cyclic factors, where each degree-one generator is exterior and its degree-two Bockstein gives the polynomial generator. Inversion acts by $-1$ on both kinds of generators. The grade twist is trivial on this inversion.
+
+By inflation--restriction only $H^1(\mathcal H,\mathcal J^F\otimes\chi^i)$ remains. The invariants $\mathcal J^F$ are homogeneous quadratics modulo affine functions. Indeed in the unique polynomial with exponents at most two in each variable, a translation difference in one coordinate lowers its leading positive degree in that coordinate by one, with nonzero coefficient. If all such differences are affine there are no terms of total degree above two. Finally apply the degree sequence for $V=L^0/\mathcal N\subset L/\mathcal N$. Every block function has augmentation zero as $3\mid n$, so the degree map on invariants is zero and the quadratic cocycles already lift to $V_i$. The connecting class of $1$ in grade zero is exactly $\bar\eta$. In grade one the target has no invariants.
+\end{proof}
+
+We next explain the necessary joint prescriptions. All tests of an unramified class at a new place mean its value at Frobenius in coinvariants. We choose the prime of the finite extension above the place as well, so the representative of its Frobenius conjugacy class may be fixed. At all switching places take
+\[
+           \chi=1,\qquad\epsilon=-1,\qquad
+           p\in\mathcal S,\qquad\text{affine shift zero}.
+\]
+Thus labels transform by $-p$. The element $p$ is unipotent, so both $F_i$ and their duals have zero local cohomology by local Euler characteristic. The same holds through every $\lambda$-layer on $A$, even after a local cubic twist. Under these hypotheses the local Kummer conditions for $g_i a_i$ and $f_i b_i$ identify with those for $j_i$ and $d_i$. Indeed addition $A\times K\to P$ and its analogue $A\times D'\to Q$ have acyclic kernel $A[N]$, so induce isomorphisms on completed points. The $A$-arrows contribute no Kummer classes. Equivalently the local cohomology identifications on the branch side come from
+\[
+                   M_i\longrightarrow U_i\longrightarrow V_i,
+                \qquad M_i\longrightarrow E_i\longrightarrow V_i .
+\]
+They respect pairings up to a fixed unit by \eqref{image:kernels}--\eqref{image:E}.
+
+\paragraph{Polarization tests.}
+For a class in $H^1(k,T_i)$, failure to vary its Frobenius value on the kernel of the marked residual action means inflation from that action. Restrict an inflated class to the shear group \eqref{image:shears}. Its restriction is an equivariant homomorphism hence evaluation at a vector of $(L/\mathcal N)_i(k)$, by absolute simplicity of $T$ for the symplectic group. Such vectors lie in $V_i(k)$ by the internal transposition and degree arguments above. Subtract the torsion $g_i$-Kummer of the vector, which has exactly this restriction. The remainder vanishes because the central symplectic minus identity on the quotient acts as $-1$ on the coefficients and trivially on cohomology. Thus the only dependencies are torsion Kummers. For any finite list independent modulo these Kummers in each grade the joint variation gives the full product of the copies of $T_i$. Indeed the joint image is a submodule of this semisimple sum, and the absolutely simple $T_0,T_1$ are inequivalent by the nontrivial multiplier sign.
+
+Use $s$ also for Frobenius in the local calculations, distinguishing it from the map $I^\vee$ by its argument. The symbols $\ell,u_i,r_i$ in the width calculations refer to Lemma~\ref{prym:width}. Take $p=1$ and an involution on the letters over label inversion, fixing at least four letters over the origin. Set $u=\dim U^s$ for this Frobenius $s$. Vary one transposition on spare origin letters to make $u$ odd. A symplectic involution on $T$ can then have $\ell=u+1$ fixed dimensions. Here and below the genus bound leaves room for all specified dimensions, since genus grows quadratically and the number of letters linearly. For a nonzero $m\in T^s$ choose the connecting map $U^s\to T_s$ to be an isomorphism onto the annihilator of $m$. The shear gives full freedom since $U^s\to V^s$ is bijective. Its extra degree-one coordinate permits $\tau(s)=0$ for a fixed letter over the origin. Torsion Kummer evaluations lie in the connecting image, hence pair trivially with $m$. Use the preceding variation to make the pairing nonzero for one chosen surplus class in each grade with $p_i>0$.
+
+\paragraph{Branch tests.}
+Suppose first that a class of $H^1(k,V_i)$ outside the marked line inflates from $\mathcal G$. By the two lemmas there are $p\in\mathcal S$ and a label $z$ fixed by $p$ detecting its quadratic part. At $s$ as above, exchange a pair of letters over $z,-z$ and fix a letter over zero. Their sum minus twice the origin letter gives a vector in $M^s$ pairing against the cocycle by twice the nonzero evaluation. This uses the homogeneous representative of the quadratic modulo affine functions, and $\bar\eta$ evaluates to zero at the fixed origin letter.
+
+Otherwise the class has nonzero restriction even on the kernel of the marked residual action. Indeed over the permutation data the symplectic group has no quotient of order three, and its central minus identity kills coinvariants of the shear. Hence the restriction image on this kernel equals the one over the permutation field. It is a nonzero $\mathcal G$-submodule of $V_i$. If a value is nonconstant within a block, a transposition difference gives a nonzero multiple of a letter difference, hence all such differences by conjugacy. Otherwise take translation differences of a nonzero block polynomial of degree at least two until a nonzero homogeneous quadratic modulo affine functions remains. For these classes take $p=1$. An internal difference at fixed origin letters, or the preceding opposite-pair test on a label with nonzero quadratic value, gives a nonzero test on the restriction image. A class admitting the internal differences can in fact use \emph{any} $p$ with enough fixed letters over zero.
+
+For one such prescription, or two available with common $p$, keep at least four fixed origin letters. In the invariant testing space $M^s$ avoid the subspace constant on the origin block, and the at most two proper subspaces killing the desired evaluations or restriction images. Three proper linear subspaces over $\F_3$ cannot cover the space, since they share zero. For the resulting $m$, the remaining variations of the lift of $s$ need avoid at most two proper affine hyperplanes on the joint restriction image. This works without independence of the two branch tests. Adjust an unused transposition at the origin to make $u$ odd before the choice of $m$. For the branch switch take $\ell=u-1$ and the connecting map surjective with kernel $\langle m\rangle$, identifying $M^s$ with $U^s$. As before arrange $\tau(s)=0$. All prescriptions before the final restriction-image adjustment are independent of the symplectic and shear choices.
+
+\subsection{Keeping finite lifting tests fixed}\label{image:odd}
+
+We use many possible pairs of new primes and select an odd number of pairs at once. Only the first prime of each pair will change an individual $T$ or $U$ condition. The second balances the ray class of the first. At the second take $\ell=u$ and an invertible connecting map, arranging even $u$ by an unused transposition. In both types of switch the two grades have the same local description since $\chi=1$. Choose a fixed letter for the marked representative and prescribe $\tau(s)=0$ at both primes. Thus the norm condition holds for the new local twists. The fixed letter also gives local index one.
+
+For the balancing prescription use the exponent-three ray quotient for a modulus imposing cubes at the old places and at any previously selected active primes. Take it sufficiently divisible at places over three. We need the second prime to have inverse ray class to the first. The only possible common exponent-three abelian quotient with the marked residual action factors through the cyclic permutation $\rho$. Indeed the internal symmetric groups and the large symplectic group have no quotient of order three, the symplectic minus sign kills the shear coinvariants, inversion kills the affine translations, and simultaneous internal conjugation kills the rotations in the abelian quotient. Thus a $3$-element of inverse permutation projection is compatible, with independent $\epsilon=-1$. Chebotarev supplies the second prime with the stated geometric freedom. The ray condition gives a scalar multiplier with valuations $1$ modulo three at the two primes, zero modulo three elsewhere, and a cube at the prescribed places. Indeed multiply the product ideal by a cube ideal to make it principal with generator $1$ modulo the modulus. All primes in a finite construction may be taken distinct and outside any previously fixed finite sets.
+
+For a fixed old set $\Sigma$ as above let $S$ be its union with \emph{all} candidate pairs, and $G_{k,S}$ the group unramified outside $S$. For each subset use the product multiplier, identifying at old places by products of chosen local cube roots. Call a global lift to $E_i$ of a given $V_i$-class \emph{relaxed} if it meets the original transported $fb$-Kummer conditions at $\Sigma$, is unramified off $S$, and its projection is unramified at every added place. Thus we momentarily omit the requirement that the projection meet the new Kummer condition at a selected active prime.
+
+\begin{lemma}\label{image:oddlemma}
+For sufficiently many candidate pairs one can select a nonempty odd subset preserving all the following data simultaneously in both grades.
+\begin{enumerate}[label=(\roman*)]
+\item The image of $H^1(G_{k,S},A_i[N])$ in the product of local groups at $\Sigma$, and $s_{a_i}$.
+\item For each element of $H^1(G_{k,\Sigma},V_i)$, existence or nonexistence of a relaxed lift.
+\item Existence of a prescribed finite-length marked lift on $A$ with its initial local Kummer classes at $\Sigma$ and the specified first-layer comparisons there.
+\end{enumerate}
+The finite lengths, $\Sigma$ and the original data are fixed before the number of pairs is chosen. The assertion of (iii) also holds for a fixed finite list of these lifts.
+\end{lemma}
+\begin{proof}
+Use binary indicators $z_j\in\{0,1\}\subset\F_3$ for the multipliers. We show that all these data are determined by a bounded list of polynomials of bounded degree in the indicators. Both bounds may depend on the original data. The cardinality of $S$ is allowed to grow.
+
+For (ii) fix a projected cocycle and lift it by a set section to an $E_i$-cochain. At each old place enumerate the finitely many allowable local cohomology classes and choose representatives with exactly the prescribed projection. For matching up to coboundary we must also allow changes by lifts of local $V_i$-invariants. These too form a finite list. After this enumeration the unknown correction lies in $A_i[N]$, with matching modulo coboundaries there. Globally we may likewise prescribe the projection exactly by adjusting a lift by a coboundary. Its differential and the local differences give the right side of a relative cochain equation. The relative complex for a coefficient $D$ has terms and differential
+\[
+ C^h(G_{k,S},D)\oplus\bigoplus_{v\in\Sigma}C^{h-1}(k_v,D),
+ \qquad (b,t)\longmapsto
+            \bigl(\mathrm d b,\operatorname{loc} b-\mathrm d t\bigr).
+\]
+There is no matching equation at an added prime since the correction module is acyclic there. An unramified projection at an unselected prime has unramified lift by the local isomorphism. At the empty subset the relaxed projections therefore equal the original $J_{f_i}$.
+
+For (i) enumerate instead the possible old localizations in $A_i[N]$. To count $s_{a_i}$ impose the old $a_i$-Kummer conditions and count lifts of each such tuple. For (iii) use the same construction with the prescribed projection to the first $\lambda$-layer and with the remaining kernel filtered by powers of $\lambda$. One may fix an actual working set of old representatives and comparing cochains from the starting solution in (iii). In particular if a first-layer comparing cochain is prescribed, make its lift part of the chosen data and correct only in the higher kernel. At new places the entire coefficient group has zero cohomology, and the local Kummer condition is automatic.
+
+Each successive residual coefficient is $F_0$ or $F_1$ and is unchanged. Relative cohomology in degrees one and two is finite, with dimensions independent of the pool. Indeed adding one of these places changes neither group because in the localization sequence the possible new terms come from the invariants and first cohomology over the residue field of $F_i(-1)$, both zero. Equivalently use Poitou--Tate and the vanishing of all the local groups at the added place. Then apply the relative long exact sequence with the old local complexes fixed.
+
+Solve the cochain equation successively through this finite filtration. At each stage record the coordinates of the obstruction in relative $H^2$. Use a linear right inverse on boundaries and add representatives of all relative $H^1$ classes to obtain the list of possible preimages modulo coboundaries. Every actual solution is accounted for because a lower-layer relative coboundary lifts and may be subtracted in the next layer. When counting solutions of a homogeneous correction equation, distinct choices at a successful stage give distinct classes in the fibre. This follows from the relative long exact sequence as the relative $H^0$ of the preceding quotient is zero. Thus the successful leaves count the fibre in relative cohomology. Forgetting the local comparing cochains divides that count by the size of the cokernel of the global-to-old-local $H^0$ map on the whole correction module. For (i) the global invariants vanish by the filtration, and the old invariant orders are unchanged. Summing over the old allowable localizations gives the desired order.
+
+For precision about degrees, choose linear extensions of all the residual right inverses, cohomology representatives and projections to the relevant cochain spaces. Define the same operations on unsuccessful branches too, extending a finite set section or a division operation arbitrarily off its domain. For each group element the twist action and each old transport are changed by a cubic scalar whose exponent is linear in the indicators. All finite-group operations can be written in fixed $\F_3$ coordinates as polynomials of bounded degree, including the carries for higher exponents. The cochain differential uses only a bounded number of such operations per value. Linear operations on the residual cochains preserve the degree bound even for infinite-dimensional cochain spaces. Expand in monomials with cochain coefficients and apply the operator to the coefficients. These coefficients are continuous cochains by interpolation on the finite cube. The number of steps and the number of branches per step are bounded independently of the pool. This proves the asserted degree and number bounds, with no need to bound the sizes of auxiliary splitting fields.
+
+Require every recorded polynomial to equal its value at zero. This preserves failures as well as successes. For the resulting equations $f=0$ form the product of $1-f^2$. It equals one at zero and has bounded degree $D_0$. If it vanished on every odd subset it would be invariant under multiplication by $\prod_j(1-2z_j)$ as a function on the cube. The products of subsets of the $1-2z_j$ form a basis of functions there. Degree at most $D_0$ uses only subsets of size at most $D_0$, and multiplication by the full product replaces them by their complements. This is impossible for a nonzero function when the pool size exceeds $2D_0$.
+\end{proof}
+
+\subsection{Auxiliary global classes at the active primes}\label{image:testers}
+
+Use the chosen polarization or branch Frobenius prescription. At all active primes use the same Frobenius on the residual data and the same one-dimensional tame direction $\langle m\rangle$. We now construct two families of global tests whose unramified entries can be controlled off the diagonal. For the polarization construction use $D_i=T_i$ in this paragraph and for the branch construction use $D_i=M_i$, keeping the curve $D$ unchanged. Choose arithmetic Frobenius lifts and tame generators consistently with a chosen primitive cube root. For unramified coefficients at a split cyclotomic prime $q$, local $H^1$ is the sum of coinvariants and invariants, with coordinates the unramified value and tame residue. This follows by inflation--restriction, splitting by the uniformizer character on invariant vectors and using a Frobenius lift annihilated by that character. The pairing of two unramified coordinates is zero, and so is that of two tame coordinates since the uniformizer character cups with itself to zero. For an alternating coefficient form the local pairing is therefore
+\[
+                 B(u,v')+B(u',v)
+\]
+on coordinates $(u,v),(u',v')$. For symmetric coefficients, in the two opposite grades the corresponding formula is $B(u,v')-B(u',v)$. We absorb the common unit into $B$ using the standard local invariant of a uniformizer against an unramified character. No semisimplicity of Frobenius on the whole module is needed.
+
+For each active prime $q_j$ choose
+\[
+ w_j^i\in H^1(k,D_i)
+\]
+with tame residue $m$ at $q_j$, unramified away from $\Sigma,q_j$, and with the same old local classes at $\Sigma$ for all $j$ in a given grade. Here is the existence argument. Before choosing any candidates, enlarge $\Sigma$ by one detecting place for each class in the original finite $H^1(G_{k,\Sigma},D_i^*)$ having a nonzero localization somewhere. A class unramified off the enlarged set and zero at it was already unramified off the original set. Thus any remaining strict dual test is locally zero everywhere. The change-of-conditions sequence of Poitou--Tate now permits the first specified residue with unrestricted old localizations. Fix the active Frobenius on all the enlarged $H^1(G_{k,\Sigma},D_i^*)$ cocycles as well, by choosing any lift of the required element to their joint finite field and keeping that lift. To obtain $w_j^i-w_1^i$ with zero old classes, prescribe $m,-m$ at $q_j,q_1$, respectively. The dual tests now have no old restrictions. Their two contributions cancel by the common Frobenius choice. This proves existence in both grades.
+
+Write $b^i_{jl}=B(w_j^i(\mathrm{Fr}_{q_l}),m)$ using the unramified coordinate, including on the diagonal. When choosing $q_l$ with $l>j$, the pair $b^0_{jl},b^1_{jl}$ can be prescribed arbitrarily, independently for each earlier $j$. Indeed let $\delta_j$ be inertia at $q_j$ normalized by the residue. For $\nu$ of positive cyclotomic sign the commutator $[\nu,\delta_j]$ adds $(\nu-1)m$ to both cocycle values. It preserves the fixed initial data and every other earlier test since they were unramified at $q_j$. In the polarization case take a symplectic element with $B((\nu-1)m,m)\ne0$. In the branch case take the transposition of two letters in the origin block with different entries of $m$, giving $-(m_a-m_b)^2$ up to the fixed scalar. Conjugate the commutator by an element of negative cyclotomic sign fixing the resulting vector in the untwisted grade. Such a symplectic similitude is obtained in a symplectic basis containing that vector, and in the branch case we may fix the two indicated letters. The conjugate adds opposite shifts in the two grades. These operations give both independent coordinates, including if multiplying the Frobenius lift on the right, since $m$ is invariant.
+
+When selecting each later active prime, first adjust its Frobenius by inertia at the earlier balancing primes to make all earlier multipliers local cubes. This is possible since each multiplier has its own balancing prime and the tests are unramified there. The commutators used next preserve those conditions since inertia acts trivially on the Kummer coefficients at the earlier primes and $\chi(\nu)=1$. The current multiplier is a cube at earlier active primes by its own ray condition. The construction is inductive, choosing new active primes away from all earlier ramification. It ensures that at each selected active prime its local Kummer condition is independent of which other multipliers are selected.
+
+\subsection{The polarization switches}\label{image:polarizationswitch}
+
+At the old places the localization subgroup $\mathcal D$ of $H^1(G_{k,S},A_i[N])$ is its own annihilator by Poitou--Tate, since the added cohomology vanishes. In the product of local cohomologies for $H_i=T_i\oplus I A_i[N]$ intersect the old $ga$ conditions with the inverse image of $\mathcal D$ and project to the $T_i$ summand. Call the resulting combined condition $\mathcal B_i$. It is self-annihilating. Indeed in an orthogonal sum $X\oplus Y$, if $L=L^\perp$ and $\mathcal D=\mathcal D^\perp\subset Y$, a vector $(x,0)$ annihilating $L\cap(X\oplus\mathcal D)$ lies in $L+(0\oplus\mathcal D)$. This proves the assertion by projection, and works for the finite pairings of mixed exponents. Here we used \eqref{image:H} and local duality for its polarization.
+
+The group $J_{g_i}$ is precisely the group of $T_i$-classes with this combined old condition and the indicated individual conditions at the added primes, unramified elsewhere. Indeed choosing the global $A_i[N]$ coordinate with the given old localization supplies the missing lift. Lemma~\ref{image:oddlemma}(i) keeps $\mathcal B_i$ fixed. At an active polarization prime $\ell=u+1$ and the connecting rank is $u$. The common $j_i$ condition is the connecting image in coinvariants, the annihilator of $m$. Lemma~\ref{prym:width} and local duality imply that the changed condition has residues $xm$ with
+\[
+                           B(u_{\mathrm{nr}},m)=0
+\]
+on its unramified coordinate $u_{\mathrm{nr}}$. In fact the changed condition is isotropic for the symmetric form and the square of a class of residue $xm$ is $2xB(u_{\mathrm{nr}},m)$. The individual $d_i$ conditions are unchanged, so (ii) of the lemma keeps $J_{f_i}$ unchanged too.
+
+For each polarization family reciprocity gives $b^i_{jl}+b^i_{lj}=c_i$ for every $j,l$, including $2b^i_{jj}=c_i$, since the old restrictions agree. The constants are known after the first prime. Prescribe $b^i_{jl}=a_i'$ for $j<l$ with $2a_i'\ne c_i$. After choosing an arbitrarily large pool take an odd subset as in Lemma~\ref{image:oddlemma}. For a new projected global class write $x_l m$ for its residues on the selected active primes. Pairing with the differences $w_j^i-w_k^i$ and using reciprocity shows that the entries
+\[
+                           \sum_l b^i_{jl}x_l
+\]
+are independent of $j$ on this subset. Consecutive row differences give $x_{j+1}=-x_j$, numbering the selected indices in order.
+
+If an old class was detected, its local evaluation against $m$ is the same nonzero value at every selected prime. Pair against this class. The old local contributions sum to zero by the common self-annihilating condition $\mathcal B_i$, so $\sum_l x_l=0$. Odd cardinality gives $x_l=0$ for all $l$. Exactly one dimension is lost, since on the old group all new unramified equations are the same nonzero equation.
+
+If the old group consists of torsion Kummers, no old dimension is lost. The alternating-coordinate argument bounds the gain by one. The gain is odd by \eqref{prym:parswitch}, applied with the combined self-annihilating condition $\mathcal B_i$ at the old places. Its proof uses only the three maximal isotropic spaces in the product of local groups and applies unchanged. Hence the gain is one. It follows that when $p_0,p_1$ have the same parity, both reach zero after finitely many steps. Each positive entry drops by one and a zero entry rises to one if the other is positive. The maximum strictly decreases until both are zero.
+
+\subsection{The branch switches}\label{image:branchswitch}
+
+Use the branch prescriptions of Section~\ref{image:detectsec}, now with $\ell=u-1$ and connecting kernel $\langle m\rangle$. The polarization conditions are unchanged by Lemma~\ref{prym:width}. Thus $J_{g_i}$ is unchanged by the combined-condition argument. On the branch side the common unramified subspace is the annihilator of $m$. Indeed the second connecting map of \eqref{prym:exact} is adjoint to the first up to a sign. Its image gives the common unramified condition by division on inertia invariants. Local duality and the width table give the changed condition in each grade as
+\[
+               v_{\mathrm{tame}}=xm,\qquad
+               B(u_{\mathrm{nr}},m)=\alpha_i x .
+\]
+Here the lifts $w_j^i$ use $M_i$, and the old and new projected classes use $V_i$. In the added local cohomologies we identify these modules through $U_i$ as above.
+
+Let $c_*$ be the old sum of pairings of $w_j^1$ with $w_l^0$, independent of $j,l$. Prescribe forward entries $b^0_{jl}=a$, $b^1_{jl}=b$ for $j<l$ with $a\ne c_*+b$. Reciprocity and the opposite signs of the two cross terms now give
+\[
+                b^0_{lj}=c_*+b,\qquad b^1_{lj}=-c_*+a .
+\]
+The forward and backward entries are therefore distinct in each family. Both diagonal entries and both local slopes have only a bounded number of possible values. Take an arbitrarily large subpool on which they are constant. Choose an odd subset of this subpool by Lemma~\ref{image:oddlemma}.
+
+For a new $J_{f_i}$-class write $x_l m$ for its residues at the selected active primes. Pairing with differences $w_j^{i'}-w_k^{i'}$ cancels the old terms and shows that the entries
+\[
+                   \alpha_i x_j-\sum_l b^{i'}_{jl}x_l
+\]
+are independent of $j$. If the opposite grade $i'$ had a detected old class then also $\sum_l x_l=0$. For this last assertion it is important to use the \emph{composite} kernels. By Lemma~\ref{image:oddlemma}(ii) there is a relaxed lift of the opposite old class in the current $E_{i'}$. Pair it globally with an actual Selmer lift in $E_i$. At the old places these are dual Kummer conditions. At every added place the pairing on cohomology is the original branch pairing on the projections by the dual inclusion $M_{i'}\to E_{i'}$ above. Hence only the selected active primes contribute, each by the same nonzero scalar times $x_l$. Reciprocity proves the extra equation.
+
+Let $a',b'$ be the distinct upper and lower off-diagonal constants in the resulting matrix and $d'$ its common diagonal. Consecutive row differences give
+\[
+                   (d'-b')x_j+(a'-d')x_{j+1}=0 .
+\]
+If $d'=a'$ or $b'$, all but at most one coordinate vanish. Otherwise the two coefficients agree and are nonzero in $\F_3$, so the coordinates alternate. In either case the sum equation gives zero for every coordinate on an odd subset. The same conclusion for a singleton follows from the sum alone.
+
+Thus when both grades are detected neither gains a ramified projection. Among unramified projections the relaxed possibilities are exactly the old ones, by Lemma~\ref{image:oddlemma}(ii). A relaxed lift is an actual lift if its projection meets the new unramified equation, by acyclicity of the kernel. The identical Frobenius choice makes this a single nonzero equation per grade, so both dimensions drop by one.
+
+We explain the case in which the two desired classes may require different line elements $p$. Throughout this reduction $q_0-q_1=1$ and $\bar\eta\in J_{f_0}$, as arranged below. Suppose $q_1>0$. First choose a grade-zero test outside $\langle\bar\eta\rangle$. If it detects any grade-one class too, the preceding argument applies. Otherwise the grade-one group is unchanged because the grade-zero detection gives the sum equation for grade-one residues, and every grade-one old class satisfies the unramified equation. Also $q_0-q_1$ is unchanged by \eqref{image:eqbalance}. In fact $s_{a_i}$ are protected, both local defects vanish at the added places, and the changes of both Euler differences are zero by the width table and acyclicity. Grade zero has therefore gained a class with a nonzero ramified projection in place of its lost unramified dimension. The inertia at such a prime fixes the original marked residual representation. Its value on the new projected class is a nonzero multiple of $m$, nonconstant on the origin block. Taking a difference by a suitable internal transposition gives a nonzero letter difference. This class is consequently detectable with any allowed $p$, as in Section~\ref{image:detectsec}. Choose an element detecting an old grade-one class and detect the new grade-zero class as well. This gives the simultaneous decrement. All these moves use fresh places and retain the earlier local twists at places already used.
+
+\subsection{Choosing the initial dimensions and completing the reduction}
+
+We now put the calculations in their order of application. The distinguished split mixing place is denoted by $\Gamma$. We use the local geometric prescriptions of Proposition~\ref{specialization:sieve}, the twist and supply conclusion of Proposition~\ref{elliptic:base}, and the pointed lift on the fixed factor of Proposition~\ref{jet:ambient}. In particular the linear label group is as above, with all translations by Lemma~\ref{specialization:translation}. The full internal, symplectic and shear actions used here are those of Propositions~\ref{geometry:labels} and~\ref{geometry:relative} on the specialized slice. We state precisely what the calculation gives before the last relative lift.
+
+\begin{proposition}\label{image:reduction}
+In the full line-group construction one may choose the marked slice and the twist with
+\[
+              p_0=p_1=0,\qquad J_{f_0}=\langle\bar\eta\rangle,\qquad
+              J_{f_1}=0 .
+\]
+The companion has a point, both fixed-factor ranks are two, both fixed-factor primary Tate--Shafarevich groups are killed by three, and $\tau$ is locally Kummer with local index one everywhere. The displayed projected conditions persist under the further twist of Theorem~\ref{wholejet:lift} of sufficiently large length, using Corollary~\ref{wholejet:pointed}. In particular length $4e+3$ suffices.
+\end{proposition}
+
+\begin{proof}
+\par\smallskip\noindent\textbf{The order of choices.}\enspace
+Fix the initial marked parameter $t_0$ and the ambient ample class. Use Propositions~\ref{specialization:polarization} and~\ref{specialization:old} to fix a sufficiently large degree with
+\[
+                       e\ge 2(c+2),
+\]
+where $3^c$ kills both old local defects in both grades. We require $sQ=A$ on completed local groups at $\Gamma$ by Proposition~\ref{specialization:mixing}. All these prescriptions are made before the global slice is chosen. Include the additional finite set required for the specialization sieve, using the good-ambient prescriptions with zero defects there. Shrink the old open sets so that the defect groups, local isogeny ratios and the localizations of the two $a_i$-Kummer conditions in the fixed modules are constant. For the last assertion use finite \'etale transport of the kernels. Representatives of a basis of a local Kummer image lift locally in the family by smoothness, and their cocycles under the finite \'etale isogeny are locally constant. Applying the same argument to the dual image and using orthogonality gives equality. For local sizes the same argument works in each finite group by taking generators.
+
+At the initial parameter the lift of the marked point is a rational point $x_0$ of the covering curve. For the chosen letter at the origin use
+\[
+                p^0=\mathcal P_x-x_0,\qquad \mathrm d p^0=\tau
+\]
+in the notation of Section~\ref{sec:prym}. Its $r$-image is known before the final curve is chosen. Indeed pushforward by the geometric division map annihilates a pullback from $D$ by $1+\sigma+\sigma^2=0$ on the target. What remains is its value at a ramification letter of the chosen label minus its value at the marked point. Both are independent of the eventual slice. This fixes the pointed local targets for the $A$ lift at the constrained old places.
+
+Construct two twist candidates with disjoint new supports, using Proposition~\ref{elliptic:base} twice and protecting the first support when choosing the second. Allow arbitrarily many ordinary primes of type $\mathrm P$ in each candidate. Put $d_*=2(c+2)+1$ and $h_*=d_*+2$. Apply Proposition~\ref{jet:ambient} to each with precision parameter $h_*$, protecting the old data and keeping the supports disjoint. At the additional elliptic supports the residual class $\theta$ has zero unramified value by construction. The extra primes for these lifts have $\epsilon=-1,\chi=1$ and acyclic fixed-factor coefficients. Choose a further $\lambda^{h_*-1}$-division of the pointed division $\wt Y$ of \eqref{jet:point}. Its differential gives a length-$h_*$ Kummer with first layer exactly $\theta$. At a constrained old place it compares with a corresponding division of $rp^0$ by a coboundary whose first layer is zero, since $\wt Y-rp^0$ is locally divisible by $\lambda^{h_*-1}$. These are the data to preserve in Lemma~\ref{image:oddlemma}(iii). After a switch the resulting length-$h_*$ class need only be Selmer. Its projection by $\lambda^2$ is globally Kummer because $3\Sha(A_i)=0$. Adjust the global division by kernel torsion to match the projected cocycle exactly. Applying $\lambda^{d_*-1}$ to the comparing equation now gives a division of differential $\theta$ differing from $rp^0$ by a point of $\lambda^{d_*-1}A(k_v)=3^{c+2}A(k_v)$, since the comparing coboundary still starts with zero. At $\Gamma$ only ordinary freedom is needed. The points and $\mathsf D$-images thus give the point data in Lemma~\ref{image:transport}. At this stage the two candidates and the entire finite list of their support primes are fixed.
+
+\par\smallskip\noindent\textbf{Local choices at the supports.}\enspace
+We spell out the specializations to be imposed at these large primes. At an ordinary new support prescribe good reduction, a fixed letter at the origin, and $\tau(s)=0$ at Frobenius. The origin is available because the label class is zero there, translating the label origin locally if necessary. Require that $r$ map the two spaces $W_i^s$ onto $F_i^s$. For this, at each fixed label take a fixed letter and subtract an origin letter. For a label with opposite image take an exchanged pair over that label and its negative and use their difference. The first moments give all required fixed or anti-fixed directions, even when the remaining Frobenius action is not semisimple. When $\chi(s)=1$ only the fixed directions are needed. Lift these vectors to invariant vectors by prescribing zero connecting map on them. The connecting map already vanishes on $JF$ by the inclusion $I$. On the remaining directions all linear prescriptions into the corresponding coinvariants are possible by \eqref{image:shears}, by extending the maps on subspaces to a linear map on the full quotient. At a negative cyclotomic sign the two Frobenius eigenspaces used for this are disjoint. The degree-one prescription is independent. The geometric specialization here and below uses the finite-field prescriptions of Lemmas~\ref{specialization:frob}, \ref{specialization:ordinary} and~\ref{specialization:tangent}, with all the new primes sufficiently large for the previously fixed degree.
+
+For the ramified twist the local primary torsion of $A_i$ is precisely $F_i^s$ by the primitive cubic inertia action. The local point completion is this torsion at a finite place away from three. Hence $rP=A$ locally and $G^Q=G^P=0$ by duality. At a unit twist of good reduction these groups also vanish because the maps $r,s$ have connected kernel on primary parts, so reduction and Lang's theorem followed by smooth lifting give surjectivity there. At the ordinary support the fixed letter with the marked lift gives the local norm and local index one.
+
+At an ordinary $\mathrm P$ prime use the involution on labels and keep the internal letter index on each block. Here $\chi(s)=-1$, the permutation part is trivial on the three internal slots, and the linear part on labels is an involution since the simultaneous inversion conjugates each rotation to its inverse. Both $u_i$ are large since there are fixed labels and exchanged pairs, as this involution has both signs. Choose an anti-symplectic involution on $T$ with two complementary Lagrangian eigenspaces. Then $\ell=\frac12\dim T$ exceeds $\dim U$ by our degree choice. In each grade the first-moment witnesses and the already specified $F$ directions take at most twelve dimensions. Thus each connecting rank $r_i$ can be prescribed independently from zero up to at least $u_i-12$. By Lemma~\ref{prym:width} the local change of $\kappa_d$ is
+\begin{equation}\label{image:freedom}
+                        (u_1-r_1)-(u_0-r_0).
+\end{equation}
+It can be $-1,0,1$ independently at each such prime. At the analogous $\mathrm N$ places prescribe zero change. The two $\mathrm N_0$ places may take zero connecting maps, giving a bounded change. At positive cyclotomic sign the two ranks and invariant dimensions agree, hence the change is zero.
+
+\par\smallskip\noindent\textbf{The parity place.}\enspace
+At exactly one $\mathrm P$ prime of the first candidate prescribe instead a transverse collision of two letters over a fixed label. Keep simple letters realizing the same first moments and a separate rational origin letter. On $T$ use an anti-symplectic map with neither sign eigenvalue. For example on a symplectic plane a determinant $-1$ matrix of trace one has characteristic polynomial $X^2-X-1$ with neither root in $\F_3$, and one can take orthogonal sums. Thus the connecting ranks vanish on transposition invariants. The invariant vectors over the simple letters lift as required, and the origin gives the local norm because $T^s=0$. More explicitly, the difference of the origin branch point and $b_0$ has a rational third in $J_D(k_v)$ since its primary completion is zero. The unramified part of $U$ on the main component in Lemma~\ref{prym:collision} still gives the required first moments on inertia invariants. This gives zero defects for the ramified twist. For the unit twist the vanishing of the defects is part of Proposition~\ref{specialization:sieve}(iv). The change in $\kappa_d$ is bounded in terms of $\dim U$. Exactly one candidate uses a ramified twist here.
+
+\par\smallskip\noindent\textbf{Solving the balance before specialization.}\enspace
+Off the prescribed set the specialization sieve gives zero defects, zero contribution to $\kappa_d$ for the unit parameters and the required local norm and index conditions. All terms for $t_0$ at good places or unit collisions away from three have zero local isogeny ratio by Lemmas~\ref{prym:width} and~\ref{prym:collision}. The old ratios are fixed by the local germs. Thus \eqref{image:eqbalance} can be used for each candidate before imposing the still free ranks in \eqref{image:freedom}. We verify the necessary uniform bound.
+
+The $h_i$ use only the fixed residual group. The defect sum uses only the old germs. By \eqref{image:local} each $s_{a_i}$ is the logarithm of a Selmer order for $A_i[N]$ with ordinary $N$-conditions outside the old set. It is determined by the elliptic candidate and the old germs, and differs from $s_{[N]|A_i}$ by at most the sum of the old local cohomology sizes in logarithms. These bounds are independent of the number of new supports because the old twists are fixed. The difference between the two ordinary logarithms is the difference for the two primary Tate--Shafarevich groups because the ranks agree, rational primary torsion vanishes, and $N$ kills both groups. By adjunction of the two $\lambda$-arrows, that difference in absolute value is at most $|\kappa_{\lambda_A}|+2$, subtracting the point quotients of total dimension two. Finally $\kappa_{\lambda_A}$ stays bounded. At a support prime its local change is
+$\dim F_1^s-\dim F_0^s$, by division on inertia invariants. It is zero at split cyclotomic sign and cancels for a pair of types $\mathrm P,\mathrm N$, since the simultaneous inversions with rotations are conjugate and changing $\epsilon$ exchanges the eigenspaces. The numbers of these types differ by one and there are two places of type $\mathrm N_0$. No bound on either individual Selmer order is used here.
+
+Choose the supply of $\mathrm P$ primes larger than the resulting bound, including the exceptional collision and the two bounded contributions. Because the new supports are disjoint, prescribe \eqref{image:freedom} independently for each candidate so that
+\[
+                              q_0-q_1=1
+\]
+for both. Now specialize a single global slice with the required monodromy, old germs and new local data. The ranks of $P$ for the two candidates have opposite parity by Lemma~\ref{prym:parity}. Indeed every ordinary change has a fixed letter, and there is just one double collision with changed valuation. Other unit twists have the same conditions there as the corresponding unit model. The ranks of $A$ agree. Hence one candidate has odd $\rank R(k)$. For this candidate $p_0,p_1$ have equal parity by \eqref{image:eqpar}.
+
+\par\smallskip\noindent\textbf{Reduction and last comparison.}\enspace
+We have $\bar\eta\in J_{f_0}$ by \eqref{image:marked}. At the constrained old places the pointed precision gives the required comparison by duality, at $\Gamma$ it holds since $sQ=A$, and outside this set both defects vanish. The class is nonzero by Lemma~\ref{image:inflation} and inflation--restriction. First reduce the two $p_i$ to zero by Section~\ref{image:polarizationswitch}, then the two $q_i$ to $1,0$ by Section~\ref{image:branchswitch}. In each use of Lemma~\ref{image:oddlemma} preserve the original finite-length marked lift on $A$ with its pointed old data. The same initial precision is therefore available at the end, and the fixed-factor conclusions continue to hold by Proposition~\ref{elliptic:base}. All subsequent multipliers are locally cubes on the preceding old set enlarged by every earlier support. At newly ramified places $F_i$ is acyclic in both grades, so both defects vanish by duality and the filtration on $A_i[N]$. The local conditions on the companion, the norm, and the index therefore persist as specified.
+
+Finally apply Theorem~\ref{wholejet:lift} with length $4e+3$, protecting the earlier finite set. At new places in this step both individual residual conditions remain unramified and the fixed-factor coefficients are acyclic. Corollary~\ref{wholejet:pointed}, with $d=2(c+2)+1$ and the exponent bound $3$ on $\Sha(A_i)$, recovers a division with the required constrained precision. The inequality $4e+3\ge d+2$ follows from $e\ge2(c+2)$. The same local twisting identifications are used on the fixed factor and on the Prym. Thus the two completed point systems satisfy Lemma~\ref{image:transport}, by the two generators following \eqref{image:marked}. At $\Gamma$ this comparison uses only $sQ=A$. Consequently the two pairs of projected groups still have the stated dimensions, even though Kummer groups for composite isogenies could have changed during the last lifting construction.
+\end{proof}
+
+With this length the exponent in Corollary~\ref{image:exponent} is at most $3^{2e+1}$ on the primary group. The lifting length is $2(2e+1)+1$, exactly as required by Lemma~\ref{prym:final}.

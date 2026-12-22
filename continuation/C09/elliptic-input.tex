@@ -1,0 +1,249 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,amssymb}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Cor}{\operatorname{Cor}}
+\newcommand{\Jac}{\operatorname{Jac}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\allowdisplaybreaks
+\emergencystretch=2em
+\begin{document}
+\begin{center}
+{\bfseries An elliptic finiteness criterion for the additive Hesse family}\\[4pt]
+22 December 2026
+\end{center}
+
+We use the notation of \emph{Rational solubility on the additive
+Hesse pencil} (A, source digest \texttt{48199967b66a}), the valuation-two
+paper (V, \texttt{6a19e278f649}) and the separate note \emph{Field degrees
+and the finiteness input on the additive Hesse family} (D).
+We give a second sufficient hypothesis, concerning only elliptic
+curves defined over the rationals. It uses cubic extensions of the
+working fields. The finiteness itself remains conjectural.
+
+Fix a smooth everywhere locally soluble cubic surface over \(\Q\)
+as in A(1) with parameter \(a\). Set
+\[
+ r_1=(1+a/3)^3,\quad r_2=(1-a/3)^3,\quad b=r_1-r_2=D/27,
+ \qquad A_0=\frac{r_1+r_2}{b},\qquad c=2(A_0-1).
+\]
+Here \(r_1r_2b\ne0\) and \(A_0\ne\pm1\). Define
+\[
+       E_*:\ Y(Y+1)=X^3,\qquad
+       E_a:\ v^2=u^3+(c-3u)^2 .
+\]
+Both curves are defined over \(\Q\) and have rational points of
+order three. Indeed the tangents at \((0,0)\) and \((0,c)\)
+respectively have triple contact. Nonsingularity of \(E_a\) also
+follows from the quartic model below.
+
+\begin{theorem}
+The conclusion of A1.2 for this surface follows if the
+three-primary Tate--Shafarevich groups of \(E_*,E_a\) are finite
+over number fields \(M\) with
+\[
+                      v_3([M:\Q])=1,\qquad v_2([M:\Q])\le1 .
+\]
+It suffices to consider fields disjoint from the line and sign field.
+
+More precisely take the working field \(k\) of D and the one
+terminal scalar \(T\in k^\times\) in the construction of A17 or V.
+In the cases requiring the construction put
+\[
+                  M_1=k(\sqrt[3]{T}),\qquad
+                  M_2=k(\sqrt[3]{T/D}).
+\]
+For \(E/M\) obtained from \(E/k\) write
+\[
+ \mathcal N(E,M/k)=
+ \ker\big(\Cor:\Sha(E/M)[3^\infty]\longrightarrow
+                         \Sha(E/k)[3^\infty]\big).
+\]
+The required finiteness reduces to that of
+\[
+ \mathcal N(E_*,M_1/k),\qquad \mathcal N(E_*,M_2/k),\qquad
+                                  \mathcal N(E_a,M_2/k).
+\]
+On the zero-projection profiles of A11.3--5, which include
+\emph{every} valuation-one case requiring the construction in D,
+the first group can be omitted.
+\end{theorem}
+
+\section{A degree-three map to a trace kernel}
+
+Write \(F_T\) for the Jacobian in V2 with model
+\[
+             T X_0^3=\frac{(z-r_1)(z-r_2)}{z}.
+\]
+For a cubic field extension \(M/k\) put
+\[
+        P(E,M/k)=\ker(\Tr:\Res_{M/k}E\longrightarrow E).
+\]
+Over an algebraic closure the trace is addition of three
+coordinates, so its kernel is connected. Denote by \(P_i\)
+the points of the displayed genus-two curve above \(r_i\)
+and by \(P_\infty\) the point above infinity. They are
+\(k\)-rational by total ramification.
+
+\begin{lemma}
+Suppose \(T/D\) is not a cube in \(k\). There is a \(k\)-isogeny
+\[
+       F_T\longrightarrow P(E_a,M_2/k)
+       \qquad\text{with kernel }\langle[P_1-P_\infty]\rangle
+                         \text{ of order }3 .
+\]
+\end{lemma}
+\begin{proof}
+Choose \(s\) with \(s^3=b/T\), so \(M_2=k(s)\). Over this field set
+\[
+     w=X_0/s,\qquad H=(z-r_1r_2/z)/b .
+\]
+Then \(z+r_1r_2/z=bw^3+r_1+r_2\) gives the invertible
+birational change
+\[
+ H^2=w^6+2A_0 w^3+1,\qquad
+                     z=(bw^3+r_1+r_2+bH)/2 .
+\]
+The involution \(\iota(w,H)=(1/w,H/w^3)\) fixes
+\[
+                 x=w+1/w,\qquad y=H(w+1)/w^2 ,
+\]
+and their equation is
+\[
+                       y^2=(x+2)(x^3-3x+2A_0).
+\]
+The four roots are distinct since \(A_0\ne\pm1\). The substitutions
+\(u=c/(x+2),\ v=cy/(x+2)^2\) give precisely \(E_a\).
+Equivalently the map has the direct form
+\[
+             u=\frac{cw}{(w+1)^2},\qquad
+             v=\frac{cH}{(w+1)^3}.
+\]
+It has degree two, since \(w\) satisfies
+\(w^2-xw+1=0\) and \(H\) is rational in \(w,y\).
+All maps of curves are taken on their smooth projective models.
+Let \(p:F_T\to E_a\) denote pushforward on Jacobians.
+
+By restriction of scalars \(p\) gives a homomorphism over \(k\)
+into \(\Res_{M_2/k}E_a\). Over an algebraic closure its three
+coordinates, in a suitable order, are \(p,p\rho,p\rho^2\),
+where \(\rho\) is induced by \(w\mapsto\zeta_3w\) with \(H\)
+fixed. Indeed these are the three choices for \(s\). Their sum
+is zero since \(1+\rho+\rho^2\) factors through the Jacobian
+of the \(z\)-line. The image therefore lies in the trace kernel.
+
+We compute the degree there, using the projection of the trace
+kernel onto the first two coordinates as an isomorphism.
+Write \(p^\dagger\) for pullback under the canonical principal
+polarizations. Then \(pp^\dagger=[2]\). The involution
+\(\iota\) fixes \(p\) on the right and \(p^\dagger\) on the
+left, and \(\iota\rho\iota=\rho^{-1}\). Hence
+\(p\rho p^\dagger=p\rho^2p^\dagger\). Since their sum is
+\([-2]\), each equals \([-1]\). The map \(q=(p,p\rho)\)
+therefore satisfies
+\[
+       q q^\dagger=\begin{pmatrix}2&-1\\-1&2\end{pmatrix}
+                                                    \quad\text{on }E_a^2 .
+\]
+This endomorphism has degree nine by its elementary divisors
+\(1,3\). Thus \(q\) is an isogeny of degree three.
+
+The points \(P_1,P_\infty\) have respectively
+\((w,H)=(0,1)\) and \((1/w,H/w^3)=(0,1)\).
+They are exchanged by \(\iota\) and fixed by \(\rho\).
+Their difference is consequently in the kernel. Its triple is
+the divisor of \(z-r_1\), and it is nonzero since a function
+with just a simple pole would give degree one to the line.
+This proves the claim.
+\end{proof}
+
+\section{Passing from the elliptics to the terminal comparison}
+
+Let \(U=T\) or \(T/D\), put \(M=k(\alpha)\) with \(\alpha^3=U\),
+and assume \(M/k\) cubic. The corresponding elliptic of V2 is
+\(E_U:Y_0(Y_0+U)=X_0^3\). It maps isomorphically over \(M\)
+to \(E_*\) by
+\[
+                (X_0,Y_0)\longmapsto(X_0/\alpha^2,Y_0/U).
+\]
+Thus \(E_U\) maps over \(k\) to \(\Res_{M/k}E_*\) with
+trace zero, since the three conjugates differ by the three
+deck powers and their sum vanishes. Summing the inverses of
+the three isomorphisms on the product gives a map back to
+\(E_U\), defined over \(k\) by equivariance, with composite
+\([3]\). In particular the map on three-primary
+Tate--Shafarevich groups has finite kernel.
+
+For any of the curves \(E\) used here, Shapiro on global and local
+groups gives
+\[
+     \Sha(\Res_{M/k}E/k)[3^\infty]=\Sha(E/M)[3^\infty].
+\]
+The trace induces corestriction under this identification, by
+the sum over embeddings in the induced module. The map on
+Tate--Shafarevich groups from \(P(E,M/k)\) into this group
+also has finite kernel. Indeed \([3]-\Delta\Tr\), for the
+diagonal map \(\Delta:E\to\Res_{M/k}E\), takes values in
+\(P(E,M/k)\) and restricts there to \([3]\).
+In both arguments the kernel lies in a first three-torsion
+group, finite by the usual finite Selmer theorem. Consequently
+the three kernel assumptions of the theorem give finiteness
+for \(E_T,E_{T/D}\) and \(F_T\) over \(k\), using the preceding
+lemma and isogeny invariance for the last factor. Section 1
+of D then supplies exactly the finiteness input used in A17.
+
+For the last assertion of the theorem, inspection of A10
+removes the need for the first elliptic when \(s=0\) in the
+notation of that section. Indeed \(S_2=0\), and the first and
+third elliptic components of \(Y_3\) are \(0,-D_3\), genuine
+by the ordered construction. This is true also with both tame
+signs in A11.3, since these entries follow solely from the two
+prescribed projections. Only the second elliptic and the
+surface require the finite-group arguments of A10, A13 and
+A16. The signs on each factor have the same finiteness since
+the deck difference is an isogeny to the sign twist. The
+cochain identity \(gY_3=\lambda^2\eta\) sends the resulting
+classes to zero in \(H^1(k,J_T)\) without a finiteness
+assumption on \(J_T\). The interpretation as the image of
+\(\eta\) uses the inclusion of the first kernel in the
+three-layer kernel. In the all-negative cases the possible
+second elliptic class is killed by \(g\), exactly as in A13.6
+and A16.
+
+\section{The fields}
+
+By construction \(T,D\) are independent modulo cubes in \(k\).
+In A11.1 the good ramified scalar place has \(d=0\), and
+\(d\ne0\) at a prescribed place elsewhere. At valuation two
+the two prescriptions \(\tau=\pm d\) with nonzero \(d\) at
+both signs in V8 give the same independence. The terminal
+scalar has these same local classes. Thus \(M_1,M_2\) are
+indeed fields of relative degree three and use just the one
+terminal scalar. The degrees in D give the stated valuations
+of \([M_i:\Q]\).
+
+For disjointness let \(\mathcal L\) denote the line and sign
+field over \(\Q\). By choice of \(k\) the group of
+\(k\mathcal L/k\) is unchanged. On its positive subgroup the
+characters are spanned by \(d,\theta\), with \(d\) odd and
+\(\theta\) additive under the involution. Were \(M_i\)
+contained in \(k\mathcal L\), its radical over \(k(\zeta_3)\)
+would therefore be an odd character in the line of \(d\).
+This contradicts the independence just proved, which persists
+through the quadratic extension by restriction and corestriction.
+If \(M_i\cap\mathcal L\ne\Q\), its compositum with \(k\)
+would be a proper extension of \(k\) inside \(M_i\), hence
+all of \(M_i\) by primality. This too is impossible.
+These disjointness claims concern each cubic field separately.
+Their compositum contains a cube root of \(D\).
+
+The elliptic criterion is alternative to the fourfold criterion
+of D. It reduces the dimensions of the varieties in the
+hypothesis and increases the field degrees by a factor of three.
+No simultaneous choice of independent twists has been used.
+\hfill\(\square\)
+\end{document}

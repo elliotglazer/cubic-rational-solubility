@@ -1,0 +1,4 @@
+Both endpoints give triple contact. Constant term checked.
+Tangent slope and direction determinant checked.
+Quadratic and cubic tangent coefficients checked.
+Proper colorings 254 d, m, n 177147 708334 1416668

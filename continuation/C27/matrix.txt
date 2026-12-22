@@ -1,0 +1,5 @@
+I [7] alpha [1] old valuations [1] new primes [127] new signs [1] kernel [(0, 0), (1, 0), (2, 0)]
+I [19] alpha [1] old valuations [2] new primes [7] new signs [-1] kernel [(0, 0), (1, 0), (2, 0)]
+I [7, 13] alpha [1, 2] old valuations [2, 1] new primes [439, 3001] new signs [-1, 1] kernel [(0, 0, 0, 0), (1, 2, 0, 0), (2, 1, 0, 0)]
+I [3, 7] alpha [1, 1] old valuations [2, 1] new primes [151, 24421] new signs [1, 1] kernel [(0, 0, 0, 0), (1, 1, 0, 0), (2, 2, 0, 0)]
+I [3, 13] alpha [1, 2] old valuations [2, 2] new primes [367, 1543] new signs [-1, 1] kernel [(0, 0, 0, 0), (1, 2, 0, 0), (2, 1, 0, 0)]

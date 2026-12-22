@@ -1,0 +1,149 @@
+\section{Four copies under a norm condition}
+
+\begin{theorem}\label{thm:four}
+Suppose \(E/k\) has a model \(Y^2=x^3+A x+B\) with \(AB\ne0\)
+and \(B\) a sum of two squares in \(k\). Then there are
+infinitely many mutually linearly disjoint \(W\)-fields \(L\)
+as in Lemma~\ref{lem:spec} with
+\[
+         \rk E(L)-\rk E(k)\ge24,\qquad
+         \rk E(D_\ell)-\rk E(k)\ge4
+                              \quad\text{for every line }\ell .
+\]
+The bounds are unconditional. They add for composita as above.
+\end{theorem}
+
+\begin{proof}
+Put \(c=B/2\). The affine conic \(v^2+w^2=c\) has a
+\(k\)-point since \(2\) is a sum of two squares, and is
+geometrically integral and rational. Start with the affine
+two-parameter family
+\begin{equation}\label{eq:four}
+\begin{aligned}
+ F={}&x^3+A xz^2+Bz^3-(z+n)v^2-czn^2\\
+        &\hspace{26mm}+n(2z+n)(p v-q n)=0 .
+\end{aligned}
+\end{equation}
+The planes \(n=0\) and \(z=-n/2\) both cut \(E\), in the
+second case with Weierstrass homogenizing coordinate \(n/2\).
+Adjoin two ordered points \((r,u),(s,w)\) of the conic by
+\[
+                    p=r+s,\qquad q=rs .
+\]
+This parameter cover is rational. The planes \(v=r n\) and
+\(v=s n\) cut two further copies of \(E\), with coordinates
+\(Y=u n,\ Y=w n\), respectively, and homogenizing coordinate
+\(z\). Indeed \eqref{eq:four} can be written
+\[
+ x^3+A xz^2+Bz^3-z\big(v^2-2p nv+(2q+c)n^2\big)
+                             -n(v-rn)(v-sn)=0 .
+\]
+We work where \(r\ne s\) and \(uw\ne0\).
+
+\paragraph{Singular members in the affine parameter plane.}
+Both fixed sections are smooth. Put \(n=1\) and divide by
+\(2z+1\) away from the second fixed section. The equation becomes
+\[
+             \phi(x,z,v)+p v-q=0,\qquad
+ \phi=\frac{x^3+A xz^2+Bz^3-(z+1)v^2-cz}{2z+1}.
+\]
+Singularity requires \(x=\delta z\), where \(3\delta^2+A=0\).
+The two values \(d=\delta^3+A\delta+B\) are distinct and
+nonzero by smoothness of \(E\). Substituting in the remaining
+derivatives gives
+\begin{equation}\label{eq:four-node}
+ v^2=c-dz^2(4z+3),\qquad p=\frac{2(z+1)v}{2z+1},
+                 \qquad q=\phi(\delta z,z,v)+p v .
+\end{equation}
+For each \(d\) this parametrizes an irreducible curve in the
+parameter plane, since the cubic on the right of the first
+equation is not a square and \(p\) is nonconstant.
+
+At a general solution \(zv\ne0\). The \(x\)-second derivative
+is nonzero, and after eliminating \(x\) the \(z\)-second
+derivative is nonzero since the numerator of the first derivative
+is \(dz^2(4z+3)+v^2-c\), with \(z\)-derivative
+\(6dz(2z+1)\). Now eliminate \(z\) locally as a function of \(v\).
+The final second derivative is \(-dp/dv\) along
+\eqref{eq:four-node}, generically nonzero by nonconstancy in
+characteristic zero. Thus the generic singularities are ordinary
+nodes. The normal to the discriminant image is \((v,-1)\),
+which recovers \(v\), then \(z\) from \(p\), then \(d\).
+Consequently the two components are different and a general
+member of each has a single node. Variation of \(q\) gives a
+transversal smoothing.
+
+\paragraph{The marked-line space.}
+The two fixed planes meet the surface along their common line
+\(z=n=0\) only at \(P=(0:0:1:0)\), in coordinates \((x:z:v:n)\).
+A line through \(P\) on the surface is in its tangent plane
+\(z=-n\) and must be \(x=\alpha n\) there. The coefficient of
+\(n^2v\) forces \(p=0\). Thus a general member has no such line.
+
+Every other line joins a point \(P_1\) on the first fixed
+section to a point \(P_2\) on the second, off the common line.
+If \(v(P_1)\ne0\), then \(v,n\) are independent coordinates
+on the line. The cubic with \(p=q=0\) restricts to a multiple
+of \(n(2z+n)\), leaving a linear form. There is a unique choice
+of \(p,q\) cancelling it.
+If \(v(P_1)=0\), write \(P_1=(x_0:1:0:0)\), where
+\(x_0^3+A x_0+B=0\). The tangent plane there is \(x=x_0 z\).
+It cuts only finitely many possibilities for \(P_2\) on the
+second fixed section. Each joining line then imposes at least
+one condition on the parameters by the coefficient of \(q\)
+in \eqref{eq:four}. Thus this case is absent generically.
+It follows that the generic marked-line space is birational
+to \(E^2\) by its two fixed-plane intersections. This proves
+transitivity, and Lemma~\ref{lem:reflection} gives the full
+geometric group \(W\).
+
+\paragraph{Disjointness of the conic cover.}
+Over the algebraic closure of the constants, adjoining
+\(r,s,u,w\) gives a Galois extension of degree eight.
+Indeed \(r,s\) are the ordered roots of a quadratic and
+the square classes of \(c-r^2,c-s^2\) are independent in the
+two-variable field, by their distinct divisors.
+The possible affine branch curves lie in
+\[
+             p^2-4q=0,\qquad (c+q)^2-cp^2=0 .
+\]
+The latter is a pair of lines. Neither discriminant component
+in \eqref{eq:four-node} is a line since its normal varies.
+Neither is the first parabola, since the normal there would
+give \(v=p/2\), contrary to \eqref{eq:four-node} generically.
+Any nontrivial intersection with the line splitting extension
+would be a nontrivial Galois extension of two-power degree.
+It would contain the unique quadratic extension in the \(W\)-field,
+the reflection sign, which ramifies at both nodal components.
+This is impossible. Thus the full \(W\)-action persists over
+the rational parameter cover, and the two sign changes
+\(u\mapsto-u,\ w\mapsto-w\) act independently while fixing
+the whole line field over the original parameters.
+
+\paragraph{Four independent restrictions.}
+On the marked-line cover after this base change, the first sign
+change negates the restricted point \(R_r\) and fixes the other
+three. The second does the same for \(R_s\).
+The two points \(R_r,R_s\) are nonconstant over the algebraic
+closure of the ground field. Otherwise one corresponding
+intersection point on the fixed model \(E\) would be constant,
+since the restriction multiplies it by three with the flex
+as origin. All its line conjugates would be the same by
+geometric transitivity, impossible for a pair of skew lines.
+
+Each nonconstant point is indivisible at all sufficiently large
+primes \(l\) over the marked function field. Indeed its rational
+map to \(E\) gives a subfield isomorphic to the function field
+of \(E\), with finite relative algebraic closure in the finitely
+generated marked field. A division by \(l\) would force this
+relative degree to be at least \(l^2\) by the degree of \([l]\).
+If a combination of the four points were divisible by \(l\),
+subtract its conjugates under the two sign changes. For large
+\(l\) this forces both moving coefficients to be zero modulo
+\(l\). The remaining two coefficients vanish modulo \(l\) as
+well, since the two fixed-plane points are independent over
+the original marked field by its description as \(E^2\).
+They stay independent over an extension of degree eight by taking
+the trace, for \(l>3\). Applying Lemmas~\ref{lem:spec}
+and~\ref{lem:action} proves the theorem.
+\end{proof}

@@ -1,0 +1,385 @@
+\section[The dependent second character]{Comparison on changing the exceptional input}
+\label{sec:reversedependent}
+\begingroup
+
+We retain the notation of Sections~\ref{sec:reversebridge}--\ref{sec:reverseweak}.
+We will use multiple choices of the exceptional prime of $F$,
+keeping a ray over $K(w)$ fixed. This comparison takes place
+\emph{before} the variations of the four linear primes.
+
+\begin{theorem}\label{reversedependent:main}
+Suppose the original frame is defined over $\Q$, with $w\ne0$,
+$u,U$ independent, and
+\[
+                    h=\alpha u+\beta_0 U,\qquad\alpha\ne0
+\]
+on the sign characters. Under the adelic and finiteness
+hypotheses of Theorem~\ref{reverselower:main}, the same
+conclusion holds.
+\end{theorem}
+
+\begin{proof}
+Write
+\[
+ \tau=\alpha-\beta_0,\qquad \xi=h+\tau U=\alpha(u+U),
+             \qquad z_1=(\gamma,\tau w).
+\]
+In the notation of \eqref{reverselower:test}, the nonzero-$w$
+type $r$ test of \ref{reverseupper:end} gives
+\[
+           \mathcal D_{\rm c}\subset
+                  \langle z,(0,\gamma),z_1\rangle .
+\]
+At type $r$ sites $z_1=-(c,-h)$, hence is admissible in
+the branch, and at types $x,y,D,s$ it is zero or unramified
+in an unramified plane. All extra split and nonsplit
+completions in the index preparation kill both entries.
+Use the terms free and constrained as in the proof of
+Theorem~\ref{reverseweak:main}, now according as $z_1$ fails
+a branch condition at the original factors or passes all
+of them. Use the same choices of the three indices there:
+the branch difference is $1$ in the free case and $-1$
+otherwise.
+ In the potentially multiplicative case above three
+use the modification in Corollary~\ref{reverseweak:small}
+if needed. No local donor or condition on a scalar index
+is required here.
+
+\paragraph{The free case.}
+Use the same probes as in \ref{reverseupper:probes} except
+for the following change to $\nu_*$. At one failing split
+place choose $(\nu_1,\nu_2)$ in the opposite branch plane
+with
+\[
+          \cInv(\gamma,\nu_2)+\tau\cInv(w,\nu_1)\ne0
+\]
+by the cross pairing. Put both entries zero at the other
+original factors and any places already used for $\theta$.
+At a new nonzero-$w$ type $r$ triple choose these entries
+in the opposite branch plane so that
+$W(\nu_1)=W(\nu_2)=0$, where $W$ is the sum of the old symbols
+against $w$ in Section~\ref{sec:reverseconic}. The columns
+$(c,-h),(U,c)$ change the two sums independently, since
+$w$ is unramified nonzero and $c$ ramifies. They preserve
+the sum of the displayed expression since $z_1$ is admissible.
+Arrange also that at one place of that triple the local vector
+is $(U,c)$, using the others for the corrections.
+
+Take a global sign class $\nu_2$ with these data and one
+additional supporting prime $p_2$ where $w=u=\theta=0$,
+$U\ne0$. Use type $x$ with $c=\nu_2$ and set $\nu_1=U$ there.
+Take the global $\nu_1$ with one further supporting prime
+$p_1$ where $w=u=\theta=0$, $U\ne0$ and $\nu_2=-h$.
+Use type $x$ with $c=\nu_1$ there.
+The ray requirements on $w$ hold by the two zero sums and
+the sign requirements use independence by the private supports.
+This gives $L(\nu_2)\ne0$.
+
+Include also the usual separate tests of $U$ and $w$, with
+the new probes vanishing. In the proof of
+\eqref{reverseupper:intersection} with $U$ adjoined to $H_X$,
+it remains after the private tests to consider a constant
+matrix taking $\nu_*$ to a locally admissible pair.
+At $p_2$ and the designated type $r$ place this requires
+the matrix to commute with the corresponding slope
+\eqref{reverseupper:slope} on the second basis vector.
+Writing the matrix as $\left(\begin{smallmatrix}a&b\\d_1&f\end{smallmatrix}\right)$
+gives $a=f$ and $U d_1=-h b$. The ratios $h/U$ at the
+two places are $\beta_0$ and $-\tau$, which are distinct.
+Thus only scalar matrices remain. This proves the indicated
+intersection.
+
+\paragraph{The constrained case.}
+Omit $\nu_*$ and use an ordinary probe $y_*=(y_1,y_2)$.
+Start $y_1$ at a single type $x$ prime splitting $w$ and
+all old sign classes, by the Poitou--Tate construction of
+\ref{reverseupper:probes}. Set $c=y_1$ there and require
+$y_2$ to vanish there. Next use two type $x$ places with
+$u=w=0$, $U=y_1\ne0$ in the chosen components, and a type
+$r$ triple with $w=u=-U\ne0$, $y_1=U$. Require vanishing
+of the other preceding probes. Within each family take the
+same evaluations on all sign classes unramified off the
+earlier set, including the private prime of $y_1$. For $[2]$
+we do not require zero at these places, only the indicated
+equality. Realize $y_2$ trivial at the earlier set with
+opposite nonzero inertias at the two type $x$ places and
+three equal nonzero inertias at the triple, with no other
+ramification. The sums of the inertia coefficients within
+each family are zero, as required by duality.
+ Set $c=y_2$
+at these five places, giving the second column.
+
+The two probes vanish on the four split terminal outputs.
+Here are details of the old symbols which give these rows.
+At the first place one can take the conic $y$ and $b$ cube
+units, hence $y,D,s,r$ cubes, and $x$ of class $c$.
+At the two further type $x$ places take $y,b$ cube units
+again; all unit classes of $y,D,s,r$ are then the same
+in the two chosen components. At type $r$ take $D=2$
+and $m$ near $-\bar A/A$, choosing $1\pm\bar A/A$ cube
+units. This is possible, with the prescribed class of
+$\bar A/A$, by the independent simple roots and the same
+finite-field argument as in Lemma~\ref{reverseeuler:component}.
+The unit classes of $x,y,D,s$ are then identical across the
+triple. In each family the remaining input class is determined
+by $T=c=y_2$. It pairs trivially with $y_2$ after subtracting
+the common unit terms. Against the unramified $y_1$ the
+valuations cancel. These choices give the asserted zero
+evaluations by reciprocity. Subsequent changes of branch
+condition use primes killing $y_1,y_2$. Scalar reductions
+at type $s$ can affect only the inert column.
+
+For $H_Y$ with $y_1,y_2$ adjoined, the ordinary intersection
+is now $P^2+\langle y_*\rangle$. After the separate tests
+of $w$ and of the other protected classes this follows by
+the same matrix calculation as in the free case, at type
+$x$ and type $r$ with the pair $(U,c)$. The sign intersection
+is $\Delta^2$. There is an additional exclusion which we
+will use:
+\begin{equation}\label{reversedependent:exchange}
+              (y_2,\tau y_1)\notin
+                     \mathcal D+\langle w,\gamma\rangle^2 .
+\end{equation}
+Indeed at either of the two further type $x$ places the
+first coordinate $c$ forces branch second entry $-h$,
+leaving $\tau U+h=\alpha U\ne0$, unramified and thus off
+the omitted-axis line. Here $w=\gamma=0$.
+
+\paragraph{Common upper reduction.}
+Apply the dependent case with two available slopes in
+Section~\ref{sec:reverseupper}. That argument needs the
+protected intersections and matched differences of
+dimensions; these have just been established. In the
+constrained case whenever $\dim Y_B>7$ one has
+$\dim X_B>6$, and the same avoidance on the two spaces
+works, using the extended $H_Y$. If a type $r$ triple
+reaches target early the determinant argument for its
+remaining places applies since then both evaluation images
+are zero. Terminal branch ranks are seven and six on the
+sign and ordinary sides in the free case, and six and six
+in the constrained case. Thus with the scalar groups as
+in \eqref{reverseupper:target} we have
+\[
+ X_{B,f}=\langle(c,-h),(U,c)\rangle,\qquad
+ Y_{B,f}=
+ \begin{cases}
+       \langle z\rangle &\text{free},\\
+       \langle z,z_1,y_*\rangle &\text{constrained}.
+ \end{cases}
+\]
+In the second row the independent valuations of $z,z_1$
+at $q_r$ give independence from the probe $y_*$.
+The support and ordinary probe conditions of
+Lemma~\ref{reverselower:space} still apply.
+
+\paragraph{Changing the exceptional prime.}
+It remains to annul $\mathcal P(z_1)$ if $z_1\in\mathcal D$.
+This membership depends only on the original places.
+With $V'$ as in \ref{sec:reverseweak}, define the ordinary
+cochain $J_1$ by
+\[
+       \chi_g gV'-V'=U_g\wt Q+J_1(g)R_0,\qquad
+                  dJ_1=-h\cup U .
+\]
+The formula follows by the cocycle law. Include all ramification
+in the congruence set. Use a fixed ray field over
+$L'=K(w)$, stable over $K$, and impose the same ray class
+on a lift of the supporting prime of each exceptional input
+$v$ in $K$. This is consistent with the required ray in $K$
+since that ray splits $w$: lift a Frobenius satisfying the
+abelian prescription to fix $L'$ and retain its image on
+the larger field.
+
+Still three values of $J_1(\Frob)$ are available. Indeed
+$h,U$ are independent even on $G_{L'}$, by $\alpha\ne0$
+and the two signs of $w$ and $u,U$. The commutator of two
+elements of $G_{L'}$ with independent readings on $h,U$
+fixes the ray field over $L'$ and all abelian data over $K$,
+but changes $J_1$ by the nonzero determinant, up to sign.
+At the exceptional prime $h=U=0$, so $J_1$ there is
+conjugacy invariant over $K$.
+
+Each of these three choices has enough prime inputs for
+the finite list of searches required in Lemma~\ref{reverselower:rays}.
+Indeed Chebotarev gives $\gg X^{[K:\Q]}/\log X$ primes of
+norm comparable to $X^{[K:\Q]}$ with the required conjugacy
+class, discarding residue degrees greater than one. The ray
+over $K$ supplies a generator $v$ after multiplying the prime
+by the prescribed valuation ideal, and the units congruent to
+one at the fixed places make its infinite sizes comparable
+to $X$ by the unit theorem. This gives a compact set of
+directions. In Theorem~\ref{reverseprimes:main} one can use
+finitely many subboxes of inputs and, for each, a subbox of
+multipliers making the specified final signs hold: at every
+archimedean component of $K$ cubing is surjective, so one first
+moves any given direction to the desired open set.
+ The proof
+of that theorem uses the signs only for these final values,
+so the unrotated directions need not already have those signs.
+
+For two such searches write $\Delta$ for differences,
+and use a prime on a parameter when unambiguous. We need a
+global cochain on $G_K$ with
+\begin{equation}\label{reversedependent:E}
+                   dE_1=w\cup\Delta\gamma .
+\end{equation}
+Take the common ray over $L'$ deep enough to give an element
+$a\in L'$ with norm $(v'/v)^e$, $e\equiv1\bmod3$, close
+to one at the original places, and with no other prime
+support than the designated lifts of the two input primes.
+This uses the unit correction in the proof of
+Lemma~\ref{reverselower:rays}, now over $K$. For clarity
+the needed Kummer injection still holds over $K$:
+$\Gal(K(\bmu_{3^n})/K)$ is cyclic of order $3^{n-j}$
+where $3^j$ is the order of the $3$-power roots of unity
+in $K$ capped at $3^n$. For $j<n$ a generator acts by a unit
+of difference from $1$ of valuation $j$. The norm operator
+has valuation $n-j$ by the geometric sum, so its kernel on
+the coefficients equals the image of generator minus one.
+This proves the required vanishing of first cohomology.
+All unit-detecting places and their congruences are chosen
+before the input-prime prescriptions.
+Multiply $a$ by the corresponding $e$th power of the
+ratio of the small multipliers so its norm is $(F'/F)^e$.
+This does not change the weighted cochain away from changes
+of root choices: identical roots can be used for all three
+entries of a factor from $K$.
+
+Use the weighted cochains $V_a,V_{\bar a}$ defined after
+\eqref{reverselower:norm}, where bar acts trivially on
+$k(w)$. Take
+$E_1=-(V_a-V_{\bar a})/2$.
+ Use the product
+root conventions there with the corresponding roots of $F$ and
+$\bar F$. Equation~\eqref{reversedependent:E} follows.
+The cochain is unramified away from the fixed places and the
+exceptional primes and their conjugates. At the fixed places
+it equals $-j_\gamma w$, where as in
+Section~\ref{sec:reverselower} the $j$ denote offsets of
+global roots from the near-one comparisons, and now
+\[
+                 j_\gamma=(j_F-j_{\bar F})/2 .
+\]
+
+\paragraph{The comparison cocycle.}
+Take the second cochains $p,q'$ of \eqref{reversebridge:cochains}.
+Over $K$ form
+\[
+   \mathcal B_1=q'\cup\gamma+\tau p\cup w
+       -c\cup(\gamma^2+\tau w^2)/2-\tau U\cup(w\gamma)
+\]
+where products not marked as cups are pointwise.
+Its differential is $-\xi\cup w\cup\gamma$: use
+$d(w\gamma)=-w\cup\gamma-\gamma\cup w$ and
+$d(\gamma^2/2)=-\gamma\cup\gamma$. Thus
+\[
+                     \Delta\mathcal B_1-\xi\cup E_1
+\]
+is a global two-cocycle. Let $\mathcal B_{1,v}$ be the same
+formula with simultaneous local lifts at $v$. By reciprocity
+and \eqref{reverselower:functional}, twice the change in
+$\mathcal P(z_1)$ equals the sum over $K$ of the invariants of
+$\Delta\mathcal B_{1,v}-\xi\cup E_1$.
+Indeed the difference between the global and local expressions
+uses only differences of cocycles for the two lower entries,
+so reversing cup order changes the sign in cohomology.
+
+At a fixed place use $j_c,j_T$ computed with the input
+offsets now included, so
+$j_c=j_x+j_y-j_D+j_F+j_{\bar F}$ and
+$j_T=j_c+j_s-j_D$. The tangent root offsets on the two
+axes are $j_\gamma+j_c,j_\gamma-j_c$.
+ The same local
+calculation as for \eqref{reverselower:offsets} gives
+\[
+    \Delta k_*=j_T\gamma-j_c w-j_\gamma M .
+\]
+Indeed the additional term is $j_\gamma$ times
+$(M+w)+(M-w)=-M$. Reverse the effect of that term on
+\eqref{reversebridge:equal} by adding $-j_\gamma(U,c)$
+on the branch and $j_\gamma M_0$ on the omitted axis. Thus
+\[
+        \Delta p_v=j_c w-j_\gamma U,\qquad
+        \Delta q'_v=j_c\gamma-j_\gamma c
+\]
+in the comparison of lower entries. The invariant of
+$\Delta\mathcal B_{1,v}$ is that of
+$-j_\gamma(c\cup\gamma+\tau U\cup w)$, equal to that of
+$-j_\gamma\xi\cup w$ by $dq'_v=-h\cup w+c\cup\gamma$.
+It cancels the term from $E_1$.
+
+At the exceptional input prime read the component at
+which $F$ vanishes. There $w=u=U=h=0$ on the decomposition
+group. As in the exceptional-row calculation of
+Section~\ref{sec:reverseweak}, the contribution of this
+input to the local expression is that of
+\[
+                  (J_1-\kappa_9)\cup c .
+\]
+Indeed $z=(0,c)$, the lift $(-iV')_i$ still gives
+$q'_v=-J_1-c^2$, and $\gamma=-c$ in this component.
+The other component gives the same invariant by descent,
+and $\xi$ vanishes at both. The other search, when
+unramified there, gives zero. We take the three input
+primes distinct. At the moving linear outputs $\gamma$
+vanishes for the search using that output.
+At the three split types $w=U=h=0$, while at the inert
+type one has $c=0$, and unramified branch lifts can be
+taken as in Section~\ref{sec:reverselower}.
+ All
+remaining terms are unramified. Thus the three choices of
+$J_1$ yield all three values of $\mathcal P(z_1)$:
+the coefficient of $J_1(\Frob)$ is a unit since $c$ has
+valuation one and $\kappa_9$ is fixed on the chosen ray.
+Take the choice giving zero. The subsequent common-input
+variations do not change this value by
+Proposition~\ref{reverselower:variation}.
+
+\paragraph{The additional pairing.}
+In the constrained case the pair $z_1$ is locally Kummer.
+Fix the exceptional input from now on. A global second
+division for $z_1$ has lower entries
+\[
+           -q'-a_1,\qquad -\tau p+a_2,\qquad
+       da_1=\xi\cup w,\quad da_2=\xi\cup\gamma .
+\]
+Indeed their required differentials are
+$-c\cup\gamma-\tau U\cup w$ and
+$h\cup\gamma-\tau c\cup w$ by the two torsion columns.
+The two displayed fixed primitives exist by the local lifts
+of $z,z_1$ and Brauer injectivity into the local groups.
+They do not vary when $c$ changes with $\gamma$ held fixed.
+
+It follows that the change in $\CT_B(z_1,y_*)$ is the
+expression \eqref{reverselower:change}, up to a common unit,
+on the pair $(y_2,\tau y_1)$. We detail the local point here,
+since $y_*$ also has support where $\gamma$ is nonzero.
+For the comparison one may use the negative of the actual
+lower entries of $z$ in the same combination only for their
+\emph{changes}. At an old place in a common-input comparison
+the changes for $z$ are $(j_c w,j_c\gamma)$.
+Using the identical reindexing for $z_1$ gives
+$(-j_c\gamma,-j_c\tau w)$, as required.
+ At
+the split linear primes and $q_r$ both readings of $y_*$
+vanish. At the inert prime and away from these places take
+unramified local lifts for the unramified branch conditions.
+In the global comparison the fixed primitives cancel regardless
+of any further ramification. This verifies exactly the input
+for the change of $p,q'$ computed there.
+
+By \eqref{reversedependent:exchange} this variation is
+independent of the linear tests on $\mathcal D$. The
+companion variation remains independent, using the same
+arguments as in Theorem~\ref{reverseweak:main}: at the
+private type $x$ sites of the companion probes the newly
+adjoined pair vanishes. We may thus annul $\mathcal P$,
+make the companion pairing nondegenerate and, in the
+constrained case, make $\CT_B(z_1,y_*)$ nonzero.
+As at the end of the proof of Theorem~\ref{reverseweak:main},
+the kernel parity and the opposite torsion columns now give
+the actual Kummer classes, and
+Lemma~\ref{reverselower:obstruction} provides the simultaneous
+lifts needed in Proposition~\ref{reversebridge:target}.
+\end{proof}
+\endgroup

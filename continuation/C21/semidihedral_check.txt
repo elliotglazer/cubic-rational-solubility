@@ -1,0 +1,5 @@
+group sizes W,J,P,R,NJ,NR: 51840 3 16 48 1296 48
+Order-three elements by root trace Counter({0: 480, 3: 240, -3: 80})
+P-fixed places having nontrivial J decomposition for D=R: 1
+GL2(F3) orders Counter({2: 13, 8: 12, 6: 8, 3: 8, 4: 6, 1: 1})
+All checks passed.

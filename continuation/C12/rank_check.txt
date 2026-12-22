@@ -1,0 +1,4 @@
+sign 1 full 28 (158) 23 proper span checks 230 quadratic checks 184
+sign -1 full 220 (158) 85 proper span checks 850 quadratic checks 680
+two signed shared-matrix rank checks 40878
+geometric tangent and node discriminant checks 5760

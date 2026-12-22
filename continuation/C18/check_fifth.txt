@@ -1,0 +1,3 @@
+Global (2) holds, including d B_* = 0. 44 terms in Phi
+Local (3) holds modulo Kummer isotropy. Middle coefficient closed.
+66 independent F3 variables

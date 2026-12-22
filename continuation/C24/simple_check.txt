@@ -1,0 +1,12 @@
+a=3/2 r=3 c=2/13 j=-368484688 p=5 #E=3 trace=3
+a=3/2 r=3 c=2/13 j=-368484688 p=17 #E=21 trace=-3
+a=6 r=-3 c=-1/7 j=406749952 p=5 #E=9 trace=-3
+a=6 r=-3 c=-1/7 j=406749952 p=17 #E=21 trace=-3
+a=-3/2 r=1/3 c=-54/13 j=-208 p=5 #E=9 trace=-3
+a=-3/2 r=1/3 c=-54/13 j=-208 p=17 #E=15 trace=3
+a=-6 r=-1/3 c=-27/7 j=1792 p=5 #E=3 trace=3
+a=-6 r=-1/3 c=-27/7 j=1792 p=17 #E=15 trace=3
+Distinct quadratic algebras over Q_7 verified
+simple.tex 3452e82433f0
+exceptions.tex b0a4e9186591
+bounded.tex ff4aaa88c346

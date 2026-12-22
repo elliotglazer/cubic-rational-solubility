@@ -1,0 +1,10 @@
+2916 semilinear compositions
+18522 signed pairs of triples
+7 27 distinct regular fibres
+13 27 distinct regular fibres
+19 27 distinct regular fibres
+31 891 distinct regular fibres
+37 1755 distinct regular fibres
+43 891 distinct regular fibres
+67 6075 distinct regular fibres
+73 6075 distinct regular fibres

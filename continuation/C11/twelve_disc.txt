@@ -1,0 +1,6 @@
+disc 1 12 16 gcd 0
+disc 13 9 19 gcd 0
+disc 95 12 16 gcd 0
+disc 107 9 19 gcd 0
+Counter({('disc', 33): 6, ('disc', 19): 5, ('disc', 21): 5, ('disc', 31): 5, ('disc', 32): 5, ('disc', 22): 4, ('disc', 27): 4, ('disc', 16): 3, ('disc', 25): 3, ('disc', 30): 3, ('disc', 15): 3, ('disc', 20): 3, ('disc', 34): 3, ('disc', 38): 2, ('disc', 24): 2, ('disc', 40): 2, ('disc', 10): 1, ('disc', 9): 1, ('disc', 18): 1, ('disc', 37): 1, ('disc', 26): 1})
+elapsed 19.876867055892944

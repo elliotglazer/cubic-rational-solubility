@@ -1,0 +1,10 @@
+F9 critical residues checked
+p,s,1+s^3 61 39 28
+p,s,1+s^3 157 36 28
+p,s,1+s^3 30103 15824 625
+s=-487 mod 3^7, v3(b)=5, v3(x),v3(1-y)=6,9
+p,r,Y,s,x,y,d 97 83 47 5 38 10 79
+traces 12 -24 -777
+Frobenius polynomial, descending (1, -12, 84, -173, 8148, -112908, 912673)
+irreducible mod 53
+no eigenvalue ratios of torsion, certified mod 53

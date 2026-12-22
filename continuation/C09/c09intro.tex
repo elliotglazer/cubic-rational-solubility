@@ -1,0 +1,315 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\allowdisplaybreaks
+\emergencystretch=2em
+\newcommand{\F}{\mathbf F}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\Sha}{\operatorname{Sha}}
+\DeclareMathOperator{\Sel}{Sel}
+\DeclareMathOperator{\inv}{inv}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\cor}{cor}
+\DeclareMathOperator{\res}{res}
+\DeclareMathOperator{\Tr}{Tr}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{hypothesis}[theorem]{Hypothesis}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\begin{document}
+\begin{center}
+{\bfseries The wild additive Hesse branch at \(v_3(a)=2\)}\\[4pt]
+Conditional arithmetic argument, 22 December 2026
+\end{center}
+\begin{abstract}
+We construct the marked elliptic axes and the genus-two factor on the
+Hesse pencil, and a single scalar twist on which the line class of the
+fivefold is Kummer. The two signs of the local reference at three occur on
+different completions of a single number field. The ordered norm at the
+last step produces a point on one elliptic factor and retains the comparison
+through the third division. The hypotheses isolate the prime-ideal input and finiteness of the
+relevant Shafarevich--Tate groups.
+\end{abstract}
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+\section{Statement and order of construction}
+Let \(a\in\Q^\times,\ v_3(a)=2\), and put
+\[
+ D=2a(a^2+27),\qquad h_0=(a^2-9)/(a^2+27).
+\]
+We require a smooth cubic surface \(X/\Q\), everywhere locally soluble,
+whose Hesse equation over the positive field \(\Q(\zeta_3)\) is
+\begin{equation}\label{wild:hesse}
+ D x_0^3+D^2y_0^3+U^3-h_0 V^3+
+ \tfrac D4\big((a^2-9)V-(a^2+3)U\big)x_0y_0=0.
+\end{equation}
+We use the standard Fano surface results stated in
+Section~\ref{wild:actualaxes}. For each smooth cyclic cubic threefold
+the Albanese map \(j\) embeds the surface of its lines, the difference
+divisor \(\Theta\) gives a principal polarization and the cycle class
+of the embedded surface after translation is \(\Theta^3/3!\).
+We use the identification of line differences on \(X\) with first
+kernel elements via \(L_1-L_2\mapsto j(L_1)-j(L_2)\), valid for
+every smooth branch surface as recalled at the end.
+We also use prime-to-three closed-point descent for smooth cubic
+surfaces. The two additional inputs are as follows.
+\begin{enumerate}
+\renewcommand{\labelenumi}{(\roman{enumi})}
+\item Use the prime-ideal product assertion of
+Hypothesis~\ref{wild:product} with all its finite data fixed before
+invoking it.
+\item For every finite \(k/\Q\) of degree prime to six and
+every \(T\in k^\times/k^{\times3}\) in this family, assume
+\(\Sha(J_T/k(\zeta_3))[3^\infty]\) finite. Only the instance for
+the field and common twist constructed before
+Section~\ref{wild:endsection} is needed. Indeed restriction to
+the quadratic extension is injective on the three-primary groups
+for both signs by corestriction. Over that extension the two
+signs coincide. The isogeny to the product in
+Section~\ref{wild:lattice} transfers finiteness to the factors,
+since the kernel on Shafarevich--Tate groups of an isogeny in
+either direction is a quotient of a finite Selmer group.
+\end{enumerate}
+
+\begin{theorem}\label{wild:main}
+Let \(X\) be an everywhere locally soluble smooth cubic surface over
+\(\Q\), projectively equivalent over \(\Q(\zeta_3)\) to
+\eqref{wild:hesse} with \(a\in\Q^\times,\ v_3(a)=2\).
+Under the stated inputs there exist a number field \(k/\Q\) of
+odd degree prime to three disjoint from the line field and a
+single \(T\in k^\times\) such that the line cocycle
+\(\eta\in H^1(k,J_T[\lambda])\) is Kummer.
+In particular \(X(\Q)\ne\varnothing\). The Kummer assertion
+includes all cases in which \(D/9\) is a rational cube.
+\end{theorem}
+
+For a fixed initial equation \(X\colon \Phi=0\), the cyclic
+threefolds used here are \(\Phi=t_0 Z^3\). The parameter \(T\)
+in the theorem names the first elliptic twist, hence determines
+the class of \(t_0\) up to the fixed initial scalar and orientation.
+Propositions~\ref{wild:axesprop} and~\ref{wild:modelprop}
+supply the identifications in Section~\ref{wild:lattice} over
+every finite \(k/\Q\) of degree prime to six and every
+\(T\in k^\times/k^{\times3}\), compatibly with local restriction.
+No extra elliptic points, rank hypotheses, or generic marking
+are assumed. The arithmetic argument starting in
+Section~\ref{wild:local} can also be read independently, taking the
+realization of Section~\ref{wild:lattice} as its geometric input.
+
+If \(D=9z_0^3\) with \(z_0\in\Q\), substitution of
+\((-1,0,2a,3z_0)\) in \eqref{wild:hesse} gives zero, since
+\(-D+8a^3-3h_0D=0\). This includes \(a=\pm9\) and, for example,
+\(a=-9/37\), for which \(D=9(-42/37)^3\).
+A point over the quadratic field suffices by descent. This separate
+argument uses only the Hesse equation and descent. The proof below
+does not remove these parameters. In particular the single toric
+prime required at \(a=\pm9\) is \(2\), treated by the nonsplit
+construction of Section~\ref{wild:mark}.
+
+Here is the order of dependencies for the arithmetic assertion.
+First fix the field, its local profiles and signature as in
+Sections~\ref{wild:local} and~\ref{wild:dimsection}. Make the auxiliary class
+group enlargements there and in Section~\ref{wild:first}.
+Construct a single two-layer class on the resulting scalar.
+Use Section~\ref{wild:movesection} to reach the target first spaces of
+Section~\ref{wild:dimsection}. Next arrange the primary ranks and the projected
+third coordinate by Section~\ref{wild:rowsection}. Only now fix the finite list
+of tests and primitives needed in Section~\ref{wild:endsection}, and then the
+quotient for the norm of Section~\ref{wild:norm}.
+The last twist in that construction is used on every factor in
+Section~\ref{wild:endsection}. The intermediate scalars are auxiliary.
+
+We use local Tate duality, Poitou--Tate duality with restricted
+ramification, Kummer functoriality, and the compact-support description
+and adjunction of the Cassels--Tate pairing. For an isogeny the Selmer
+condition means the image of the local connecting map at every place.
+A genuine Kummer means the image of a global point. In the two signed
+systems, a primary row is the obstruction pairing for lifting a first
+Selmer class one more layer. Its radical is the image of the two-layer
+Selmer group by exactness and duality. A signed finite group below means
+the three-primary part of the corresponding Shafarevich--Tate group.
+
+\section{Marked lattices and projections}\label{wild:lattice}
+Fix \(\zeta=\zeta_3\) and write \(\ell=\zeta-\zeta^2\) as a
+ground-field scalar. For the deck generator \(\sigma\) write
+\(\lambda=\sigma-\sigma^2\), \(\lambda^2=-3\).
+We identify the abstract coefficient ring
+\(\mathcal O=\Z_3[\sigma]\) with \(\Z_3[\zeta]\) by
+\(\sigma\mapsto\zeta\), and also use \(\lambda\) for the
+corresponding uniformizer in scalar cube-class calculations.
+This formal identification does not prescribe the differential
+of the automorphism on an elliptic curve. Reversing the deck
+generator reverses the common digit convention.
+Write \(\chi\) for the mod-three cyclotomic sign, also used for its lift
+to \(\{\pm1\}\). The positive group is \(G_{k(\zeta)}\).
+The additive and odd scalar modules are \(\F_3\) and
+\(\F_3(\chi)=\mu_3\). On an elliptic \(E\) with additive
+\(E[\lambda]\), the additive first Kummers come from
+\(E^\chi(k)\) via \(\lambda:E\to E^\chi\), and the odd ones
+from \(E(k)\) via \(\lambda:E^\chi\to E\). The same convention
+applies to \(F\). In particular the reference additive elliptic
+point will be given explicitly over the quadratic field with its
+anti-invariant sign, and the terminal odd point will be constructed
+over \(k\). Write
+\[
+ d=\epsilon\kappa(D),\quad L=-\epsilon\kappa(h_0),\quad
+ \tau=\epsilon\kappa(T),\qquad \epsilon\in\{\pm1\}
+\]
+for the odd Kummer characters. Here \(\kappa\) uses the chosen \(\zeta\).
+The additive character \(\theta\) has radical
+\((a+3\ell)/(a-3\ell)\) or its inverse on the positive group,
+oriented by the marking below. Cocycles of odd sign are normalized to
+vanish at a chosen negative involution \(c\) in the finite quotients.
+All comparisons on the positive group descend by averaging.
+The line and sign field has group
+\(\Gamma=\langle d,\theta\rangle\rtimes\langle c\rangle\)
+with the positive subgroup elementary of order nine, and \(c\) reversing
+\(d\) and fixing \(\theta\).
+
+On a polarized factor \(V\) use the lattice \(\Lambda_V=\chi T_3V\)
+so its first quotient is \(V[\lambda]\). In interpreting a length \(n\)
+quotient as the actual kernel one uses the sign identifying its top
+with that first quotient. Successive coefficients alternate signs.
+Thus a first class of \(V\) with a two-layer lift has a lower correction
+in the first module of \(V^\chi\), and \(\lambda\) interchanges the two
+signs. All computations use the Hermitian pairing linear in its first
+argument, with \(\bar\lambda=-\lambda\). We use \(\partial x(g,h)
+=gx(h)-x(gh)+x(g)\) and left-module cups.
+
+Write \(J=J_T\) for the fivefold and \(M=J[\lambda]\).
+Its two successive neighbors have polarized splittings at three
+\[
+ J'=E_1\times E_2\times C,\qquad
+ Y=E_1\times E_2\times E_1\times F .
+\]
+The three orthogonal axes \(w_1,w_2,B\) have norm three. The first
+two correspond respectively to the first and second elliptics, and
+\(B\) to the repeated first elliptic. In the second neighbor put
+\[
+ e_1=w_1/\lambda,\quad e_2=w_2/\lambda,\quad
+ \beta_1=B/\lambda,\quad t=\lambda b^*+\beta_1 .
+\]
+All first kernels are additive. In the order \((e_1,e_2,\beta_1,t,e)\)
+the residual Gram matrix and the positive first action digit are
+\[
+     \operatorname{diag}(1,1,1,-1,1),\qquad
+                 \tau I+\operatorname{diag}(0,-d,0,0,d).
+\]
+The elliptics have models \(Y_0(Y_0+U)=X_0^3\), with
+\(U=T,T/D\) respectively, and odd Kummer reading \(Y_0\).
+The surface \(F\) is the Jacobian with marked model
+\begin{equation}\label{wild:genus}
+ T X_0^3=(z_0-r_1)(z_0-r_2)/z_0,\qquad
+ r_1=(1+a/3)^3,\quad r_2=(1-a/3)^3 .
+\end{equation}
+Its two odd readings on degree-zero divisors are \(z_0\) and
+\((z_0-r_1)/(z_0-r_2)\) modulo cubes, up to fixed signs. Values at
+branch points are regularized using the divisor of the function.
+The additive readings are the opposite eigenpart after adjoining \(\zeta\).
+
+The lattice on \(C\) has basis \((B,b^*,e)\) with
+\(B\cdot b^*=1\), \(e\) perpendicular to the other two and of residual
+norm one. The first matrix digit on the positive group is
+\[
+ A_C=\tau I+\begin{pmatrix}0&L&-\theta\\0&0&0\\0&-\theta&d\end{pmatrix}.
+\]
+The original lattice has basis
+\[
+ h=Q/\lambda,\quad Q=e_1+e_2+e,\qquad
+ b^*=(t-\beta_1)/\lambda,\quad y=e-e_2,\quad z=w_1,\quad b=B .
+\]
+We use the same names for their reductions. In particular
+\(\lambda e_i,\lambda e\) all reduce to \(z\).
+In \(M\), the nonzero products are \(\beta(h,z)=-1\),
+\(\beta(b,b^*)=1\), \(\beta(y,y)=-1\) and their transposes.
+Only \(y\) has additive sign. The positive action is
+\(\rho_g=\exp(d_g N_d+\theta_g N_\theta)\), where
+\[
+ N_d h=y,\quad N_d y=-z,\quad
+ N_\theta h=-b,\quad N_\theta b^*=-z
+\]
+and all omitted images vanish. The mark is
+\begin{equation}\label{wild:eta}
+ \eta=d(b+b^*)+\theta y-d\theta z
+\end{equation}
+on the positive group and vanishes at \(c\). Products without a cup
+between scalar functions are pointwise. The true elliptic ratio is a
+cubic twist, so on positive elements killing \(d\) the two elliptic
+actions agree to all orders. At a split place with \(d=0\)
+choose a local isomorphism \(\varphi:E_1\to E_2\) by the cube
+ratio. Multiplication by a deck unit and possibly a sign matches
+the two Tate generators modulo \(\lambda^2\), since
+\(\mu_6\to(\mathcal O/\lambda^2)^\times\) is onto.
+Thus \((w_2\varphi-w_1)/\lambda\) is a local homomorphism,
+as its numerator kills the first kernel. It reduces to \(y\),
+the reduction of \(e_2-e_1\). For higher prescribed precision
+one can approximate the same Tate multiplier in \(\Z[\sigma]\)
+before dividing. These are the lattice and model assertions
+proved in Sections~\ref{wild:actualaxes} and~\ref{wild:models}.
+
+\begin{lemma}\label{wild:projection}
+Let \(X_n\) be a length \(n\ge2\) Selmer lift on \(J\) with literal first
+representative \(\eta\). Write \(X_2=\eta+\lambda\xi\) in the indicated
+basis and \(s=\xi_h\). Put \(f=\lambda:J\to Y^\chi\),
+\(g=\lambda:Y^\chi\to J\). Then \(gf=-3\) and \(f^\dagger=-g\).
+The projections are
+\[
+\begin{array}{c|c|c}
+ \text{map}&\text{first class}&\text{length}\\ \hline
+ B^\dagger &d\text{ on }E_1^-&n\\
+ f&d(t-\beta_1)&n\\
+ -w_1^\dagger/\lambda&s\text{ on }E_1^+&n-1\\
+ -w_2^\dagger/\lambda&s-\theta\text{ on }E_2^+&n-1.
+\end{array}
+\]
+The \(\beta_1\) component of \(fX_n\) is exactly \(-B^\dagger X_n\).
+Its \(e\) component has second coefficient \(s+\theta\).
+\end{lemma}
+\begin{proof}
+The leading representative has no \(h\) entry. Read in \(J'\) its
+first entry is \(d(b+b^*)+\theta(e-e_2)+sQ\). An error of length \(n\)
+on \(J\) contributes only at length \(n-1\) in \(J'\), since
+\(\lambda\Lambda_J\subset\Lambda_{J'}\).
+The elliptic adjoints have coefficient \(-\lambda\) on their own
+unit lines, and \(B^\dagger b^*=1\). Furthermore \(\lambda b^*=t-\beta_1\).
+These give every stated coefficient. Shortening a cocycle whose
+first representative vanishes retains the Kummer condition by using
+the same cobounding division point. The two shortened projections need
+not be integral maps on the entire original lattice.
+\end{proof}
+
+There is also a useful comparison through the second action digit.
+Write \(R_B=1+\lambda\tau+\lambda^2 H_B\bmod\lambda^3\) for the true
+scalar of \(B\) on the positive group. If the translate of \(b^*\)
+is \(uB+v b^*+w e\), then \(v+3u=R_B\) by pairing with the true axis,
+and the translate of \(t\) is \(v t+\lambda w e\). Since
+\(u\equiv\lambda L,\ w\equiv-\lambda\theta\bmod\lambda^2\), the
+second action digit on \(t\) is \(H_Bt-\theta e\).
+The actual skew map
+\[
+ P=(w_1 w_1^\dagger-w_2 w_2^\dagger)/\lambda
+\]
+is integral since the numerator vanishes on the first kernel. With
+the chosen orientation its reduction is \(N_d\), as is seen by
+applying it to \(h,y\); a simultaneous change of sign in \(P\) and its
+residual formulas is harmless.
+
+At good split primes killing \(d,\theta\), let \(f_0\) be the old
+positive first action digit after removing the scalar. If the new
+scalar has residue one at inertia \(I\), and value \(t_0\) at an
+arithmetic Frobenius \(F_0\), the first Kummer condition is the graph
+\[
+          x(F_0)=(f_0(F_0)+t_0 I_{\rm mat})x(I).
+\]
+Indeed the torsion Kummers supply this graph, with invertible inertia
+digit, and local duality gives its full dimension. On \(Y\) one has
+\(f_0=0\). For a two-layer class with zero upper representative,
+its shortened class must satisfy precisely the same graph. At
+unchanged good places the corresponding condition is unramified.

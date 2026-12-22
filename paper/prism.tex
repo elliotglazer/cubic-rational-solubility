@@ -1,0 +1,1129 @@
+\section{Variation at three successive degrees}\label{master:switch}
+
+We give the variation argument for \eqref{master:aug}. It is important
+that in the first variation only the discrepancy is to be tested.
+A condition on the readings of the tester would use up information
+needed later. Write $G=\Gal(L/k)$, with $L$ as in
+Section~\ref{master:setup}. In particular $L$ need not be the minimal
+splitting field. In this section references are the designated
+scalar inertias $\delta_i$ only, with special Frobenii equal to the
+identity allowed at the initial step. We use the scalar sources,
+matrices and mixed differences of Section~\ref{sec:affineswitch}.
+
+\begin{proposition}[Marked induction]\label{master:tower}
+Suppose $X_m$ satisfies all pure conditions through $m$ and has
+the specified scalar references. We can extend it one step with
+the next pure conditions after varying the twist and the higher
+coordinates. The preserved data are the pointed geometric
+comparisons up to change of frame, the cocycle $\eta$, the
+geometric first centres at ordinary scalar sites and the designated
+references. In general $X_m$ itself changes.
+
+For $m\ge3$ the construction uses three successive collections of
+binary choices, of respective degrees $2m-3$, $2m-2$, $2m-1$.
+In each collection one may retain additional equations at their
+values at zero if they have strictly smaller degree, bounded
+coefficient groups and a bounded number of coordinates, independently
+of the number of copies used in that collection. The first collection
+uses only triple templates. All three use invertible residual
+matrices. When $m=2$ the degree-one stage is replaced by one
+preliminary choice of support of bounded size which may change
+residual dimensions. The two other stages have the same specifications
+as above.
+\end{proposition}
+
+
+\subsection{Continuation of pairs}
+Let $\mathcal T^0\subset\mathcal T_m$ be the pairs with
+$z(\delta_i)=0$ for all $i$, and $\mathcal T^I\subset\mathcal T^0$
+the inflated ones, i.e. with $\Delta|_{G_L}=0$.
+For the switches with invertible residual matrices there is a
+bijection on the groups of pairs. To see this, for each form include
+in the old Frobenius data \emph{all} old primitives of $-E$ on
+$G_{k,S}$, temporarily ignoring their local conditions. There are
+finitely many as their differences are residual cocycles. At every
+new site $E=0$ and $\mathbb C=0$ for the actual local action,
+by the choice of scalar Frobenii and inertia to the requisite
+precision. Thus the residue continuation equation is exactly that
+for a homogeneous test in the residual dual sign, with right hand
+side $z(\delta_i)$ at a place of type $i$. Add the corresponding
+global sources to $z$.
+
+Conversely, subtract the sources of the new residues. The remainder
+descends to the old group. Its coboundary is inflated from that
+group and it is zero on new inertia, hence also on its normal
+closure by the cochain identity. The same matrix equation now
+forces the removed sources to be balanced. Thus they affect no old
+local conditions. More particularly on the old splitting subgroup
+the changes at the old places are literal zero, since coboundaries
+there are zero. This proves the bijection. On $\mathcal T^0$ the
+continuation is the identity; in particular inflation of the
+discrepancy is unchanged. For $\mathcal T^I$ the same assertion
+holds without an inverse matrix if one restricts both sides to
+inflated pairs, since $z$ already factors through $G$ and vanishes
+at the new sites.
+
+
+\subsection{How to compute a highest difference}\label{master:weights}
+At length $m$ use the projected inverse of
+Section~\ref{sec:affineswitch}, starting with the actual solution
+at zero. Keep all the old local and strict degree-two errors.
+The cochains have expansions on the Boolean cube with the following
+property: a change of order $i\ge1$ uses at most $2i-1$ bits.
+This statement concerns expansions with integral coefficients
+filtered by powers of $\lambda$ before any conversion to digits.
+In maximal support the change in order $i\ge2$ is a sum of global
+sources from the final inverse block. At order one include both
+the scalar $\alpha$ and the affine column $U=(\alpha,p)\in D$.
+It acts on a lift of $\eta$ on the left by scalar $\sigma^\alpha$
+and translation $-\lambda p$ to first order. Thus its two-layer
+increment has second digit $\alpha\eta-p$.
+
+We specify the extension of the trace off the common zero locus
+of the retained errors. Work with a fixed finite ramification set
+including all switches in an experiment. Extend the trace additively
+from compact $3$-cocycles to the whole group of compact
+$3$-cochains, with target $\Q_3/\Z_3$, using divisibility. In
+particular this extension is zero on boundaries. It can be taken
+zero on the subcomplex of purely local unramified cochains at
+good places: on its intersection with the cocycles the trace is zero.
+Use the same extension for the whole experiment. Its values on
+bounded-exponent data have bounded exponent. We only compute an
+explicit value for a mixed difference after showing that it is a
+compact cocycle, or a sum of such cocycles modulo terms on which
+the extension is zero.
+
+
+At old pointed places take the fixed value plus the change computed
+by the prism of $D^\flat$. Specifically run the prism backwards,
+from the current global cochain to its old comparison, and subtract
+it. Use the global cochain values on the initial edges, even off
+the solution locus. The opposite edges are defined by transport
+through the given frame. This is a formula for a cochain without
+imposing the cocycle equation. For a genuine solution the formula is
+correct modulo coboundaries. At a maximal source term in the
+expansion use the actual local trivialization of the regular
+source for the corresponding coefficient of the frame. The remaining
+freedom at that order is a local invariant. It is permissible to
+make this choice: the frame is a variable, its current discrepancy
+is unchanged by a local invariant, and all higher discrepancies are
+retained as errors. On balanced maximal inputs these choices
+contribute zero old error. The frame convention is used also in
+the changes of any secondary terms in the calculation.
+
+At ordinary old scalar places $\mathbb C=0$ and $a=0$. For
+computing local terms one can use a centre lifted by dividing
+$X_m(\tau)$ by $1-\sigma$, specified through precision $m-1$,
+and then use the coboundary of that centre with the sign convention
+above. Use filtered lifts of the expansion in doing this.
+No maximal fresh source has inertia at an old place. Hence a
+centre digit in order $i\ge1$ through $m-2$ has support at most
+$2i$, obtained from the bound $2(i+1)-1$ with its maximal term
+removed. Higher lifts may be assigned support at most $2m-4$.
+The first centre is unchanged. The first term of
+\eqref{master:Fflat} is a coboundary locally and the $b$ term
+therefore costs at most $2m-4$ with $b$ fixed. One chooses no
+additional scalar movement on the split local groups, as the
+change of scalar character is literally zero there.
+
+
+For $\mathcal T^0$ use $b$ zero at the fresh sites, by lifting zero
+to zero. This is possible because both $\mathbb C$ and $z$ vanish
+on their decomposition groups, including the reading on Frobenius.
+All the forms are invariant there. For active sites use zero as
+the local term modulo coboundaries, and for inactive and other
+unramified sites use the unramified convention.
+
+The global term \eqref{master:Dflat} and its comparison prisms have
+degree at most $2m-2$ for pairs in $\mathcal T^0$. To see this,
+give an input of order $i$ cost $i$, and every change in a scalar
+transport cost one per distinct bit. The latter assertion follows
+by expanding a product of factors $1+(\sigma^\alpha-1)$, and the
+same for their inverses. This applies to the dual transport as
+well. A term of cost greater than $m$ is zero by the bounds on
+$\mathbb C$ and $b$. A single change of order $m$ in the
+translation coordinate is invisible by descent of
+\eqref{master:Dflat}. For $l$ positive inputs of total cost $c$,
+the support has size at most $2c-l$. Thus the possibilities are
+as follows.
+\begin{center}
+\begin{tabular}{@{}lp{10.9cm}@{}}
+\toprule
+Support & Terms that can contribute\\
+\midrule
+$2m-2$ & Two maximal inputs of orders adding to $m$ on disjoint supports.\\
+$2m-3$ & One maximal input of order $m-1$; two maximal inputs
+of total order $m$ sharing a single bit; one maximal and one
+next-to-maximal input of total order $m$ on disjoint supports;
+three maximal inputs of total order $m$ on disjoint supports.\\
+\bottomrule
+\end{tabular}
+\end{center}
+This count also works on the simplices of a change of frame, since
+a change in the scalar on the connecting edge starts in order one.
+
+
+\subsection{The polarizations of total order \texorpdfstring{$m$}{m}}
+\label{master:polar}
+
+First let $m\ge3$. The mixed coefficient with one translation $Z$
+of order $m-1$ has a particularly useful form. The calculation
+can be made on a group with a full additional translation cocycle,
+then reduced. In the part linear in $Z$, subtract
+$\tfrac12 d[\mathbb B_0(W_{01},Z_{01})]$ from the change of
+\eqref{master:Fflat}. The result is
+\[
+  \mathbb B_0(W_{01},Z_{12})+b_{01}(Z_{12})
+       -\tfrac12\mathbb C_{01}((W-a)_{12},Z_{12}).
+\]
+The last term is defined globally on $X_m$ and the residual value
+of $Z$ in order $m-1$. On deleting this global term and its
+differential, the change in $D^\flat$ is
+\begin{equation}\label{master:polarlinear}
+                    (\mathbb C\cup W+db)\cup Z .
+\end{equation}
+Here $\mathbb C\cup W$ means the cochain acting on the last input
+by $\mathbb C_{01}(W_{12},-)$. The coefficient kills the next
+layer by \eqref{master:T}. All identities thus descend to the
+required precision. They also hold on the comparison prisms, by
+the coboundary rule for the prism. When we delete a global
+two-cochain in this calculation its local restriction is subtracted
+as well. In particular one must check its restriction at the
+endpoint of the comparison. The displayed term vanishes there
+on the mixed inputs if either varying slot is zero, and at the
+fresh and ordinary scalar places $\mathbb C=0$.
+
+
+For an order-one change by the column $U=(\alpha,p)$, transport
+the coefficient in \eqref{master:polarlinear} to vertex one.
+On edges $g,h$ it is
+\[
+     (g^{-1}\mathbb C_g)(W_h,-)
+        +g^{-1}b_g+\sigma^{\alpha_h}(b_h-g^{-1}b_{gh}),
+\]
+where $g^{-1}$ uses the old action. The movement of transport
+on the input $Z$ does not matter after leading cancellation.
+Write $\widehat C_g=g^{-1} C_g$, $\widehat z_g=g^{-1}z_g$.
+In evaluating on the last coordinate in order $m-1$, the first
+term changes by $\widehat C_g(p_h-\alpha_h\eta_h)$ because
+$\lambda$ moves across the form with a minus sign. The remaining
+change is $-\alpha_h(z_h-g^{-1}z_{gh})$. Since
+$g^{-1}z_{gh}=\widehat z_g+z_h+\widehat C_g(\eta_h)$,
+their sum is $(g^{-1}\Delta_g)(\alpha_h,p_h)$. Thus the mixed term
+is precisely
+\begin{equation}\label{master:mixed}
+                          \Delta\cup U\cup Z .
+\end{equation}
+The identification of the last input with a vector uses its
+order-$m-1$ coefficient, the extra sign from $D=V\chi$ giving the
+sign for $U_m$. Similarly for two translations of orders $i,j\ge2$,
+$i+j=m$, one simply uses the two cup orders with $\mathbb C$ in
+front divided by two. The orders agree up to a pointwise tensor
+coboundary, by alternation of $\mathbb C$. One may keep both
+orders. These calculations are cochain identities with the
+indicated relative changes.
+
+
+\paragraph{Two scalar movements at $m=2$.}
+Here both slots are affine. Write $C_g(u,v)=C_g(u)(\lambda^2 v)$,
+and evaluate $z_g,N_g$ in the same coordinates. Set
+\begin{equation}\label{master:omega}
+  \Omega_g((i,u),(j,v))=C_g(u,v)+iN_g(v)-jN_g(u).
+\end{equation}
+This is a cocycle in alternating forms on $D$ with values in
+$\mu_3$. Restriction of its second argument to the translations
+gives $\Delta$; this is an equivariant isomorphism between the
+alternating module and $\mathcal R_2$. Indeed the quotient by
+translations is one-dimensional. For an affine change $U$ the
+quadratic part of \eqref{master:Dflat} is
+\begin{equation}\label{master:quadratic}
+           2(D^\flat)_{[2]}=-\Omega\cup U\cup U+dP.
+\end{equation}
+We check the identity, since an omitted term in the product of
+two scalar movements would affect the initial step.
+
+On a simplex transport $\eta$ and the two entries of $U$ by
+the old linear and sign actions, omitting the translation column
+until taking the final cup. Write $v=\eta_{12}$, $w=\eta_{23}$,
+let $p,q,r$ be the scalar movements on the three successive edges,
+and $l,n$ the second entries on the last two edges. In particular
+the second entry on $13$ is $l+n+rv$. For this calculation set
+$C=C_{01}$, $Z=z_{01}$, $B=l-qv$, $B'=n-rw$. Use
+\[
+                    P_{012}=-q\{Z+C(v,-)\}(l-qv).
+\]
+Here the quadratic term can be calculated by polarizing in
+independent inputs. There is no division by three.
+
+
+Subtract the differential of $b_{01}a_{12}$, which is independent
+of the moving scalar since the dual and direct transports cancel.
+In \eqref{master:Dflat} this puts $X-a$ in place of $X$ in
+the second and fourth terms, and leaves the total constant terms
+\[
+  \tfrac12\mathbb C_{01}(a_{12},a_{23})-
+  \tfrac12\mathbb C_{01}(a_{12}+a_{23},(k_a)_{123})
+             - b_{01}((k_a)_{123}).
+\]
+For the quadratic weight use
+$s_i=1+\lambda i+\tfrac12\lambda^2i^2$ (only the quadratic
+coefficient of the second digit is needed). The terms of
+$X-a$ to insert on $12,23,13$ are respectively
+$-\lambda s_p B,-\lambda s_{p+q}B',-\lambda s_p(B+B'-qw)$;
+use $s_p(1-s_q)w$ for $(k_a)_{123}$. In each term retain only
+the order and polynomial degree needed. The coefficient on a
+pair of order-one inputs is $-C$. The linear coefficient for
+the second term is given by $s_p(1-s_q)(Z+C(v,-))$ before
+pairing, by $dz=-E$. This gives the five contributions to
+$(D^\flat)_{[2]}$
+\[
+ \begin{gathered}
+ -\tfrac12 C(B,B'),\qquad -q\{Z+C(v,-)\}(B'),\qquad
+       -\tfrac12 q C(w,B+B'-q w),\\
+ \tfrac12 q^2 C(v,w),\qquad \tfrac12 q^2 Z(w).
+ \end{gathered}
+\]
+
+
+The affine transports of $l,n$ in $\Omega\cup U\cup U$ give
+$l+q\eta_{01},n+r(\eta_{01}+v)$, so its value is
+\[
+        C(l,n)+rC(l,v)+qZ(n)+qrZ(v)-rZ(l).
+\]
+Using $z_{02}=Z+z_{12}+C(v,-)$ gives
+\begin{align*}
+ dP={}&(q+r)C(l,w)-qC(v+w,n)+rC(l,v)+qrC(v,w)\\
+      &-qZ(n)-rZ(l)+(2qr+q^2)Z(w)+qrZ(v).
+\end{align*}
+These displays give \eqref{master:quadratic}. The correction $P$
+vanishes on the new decomposition groups for a normalized pair,
+and with the variable inputs trivialized at the old comparisons.
+It is legitimate to take the odd and even parts in the affine
+inputs. Translation lifts through one further layer have already
+cancelled. At this precision the expansion in the exponent uses
+only $1,i,\binom i2$. A carry in the exponent would cost at
+least three orders, and the purely linear variation, of order at
+least one in a level-three expression, has exponent three. Thus the
+pieces are ordinary linear and quadratic cochains in the residual
+columns. In particular there is no additional carry term in the
+linear part.
+
+
+\subsection{Primitives for an inflated discrepancy}
+For the next three subsections take a pair in $\mathcal T^I$.
+Use only the designated scalar inertia references for the baseline
+of a block. Its old scalar column is chosen supported at the
+single distinguished place above the reference site. Indeed the
+unramified local character dual to the indicated tame inertia
+reading has that property, and all such columns, with all translates,
+are isotropic. This choice is material for a highest input which
+is no longer balanced.
+
+\paragraph{One maximal input.}
+The coefficient in parentheses in \eqref{master:polarlinear}
+on the last translation layer of order $m-1$ is a $2$-cocycle
+on the fixed old data. This follows by differentiation using $dW=0$
+through two layers. On $G_L$ it is zero as a cochain: $W$ is
+divisible by $\lambda$, $\mathbb C$ has level at most $m$ there,
+and $b$ can be taken zero there. Project a regular input to the
+last layer by any chosen residue. The pulled-back coefficient has
+a primitive on the same finite quotient of the old group by
+Shapiro's lemma, using the regular representation of $G$ inflated
+to this quotient. Moreover the distinguished coordinate of the
+primitive on the kernel over $L$ can be taken zero. This coordinate
+is already a character, so subtract the cocycle corresponding to
+that character by Shapiro.
+
+Cup this primitive with the regular source. At a new prime only
+the distinguished component can meet the source inertia; it gives
+zero. At the old pointed places the source is locally trivial
+with the indicated comparison, so after the prism it contributes
+zero. At the old reference site any nonzero reading of the source
+is unramified and in the distinguished component alone. Our
+primitive has zero reading in that component. This argument works
+even for the last unbalanced output and shows that the single-input
+term at degree $2m-3$ has zero trace. At other places we use the
+unramified convention.
+
+
+At $m=2$ use the whole affine input, not just a translation.
+On $D\rtimes G_k$ the difference of $D^\flat$ from its old
+value, evaluated with the canonical change of the length-two
+solution, has degree at most two in the affine coordinates.
+Take its odd part. This is a linear $3$-cocycle $Z$ on the
+homogeneous vertices $(r_i,g_i)$, zero over $G_L$ even if the
+$r_i$ are arbitrary: there $\mathbb C$ has level at most two,
+$X$ is divisible by $\lambda$, and $a=b=0$. Use the prism $H_0$
+from $(0,g)$ to $(r,g)$ and evaluate $H_0Z$ at a common
+$r$ in all slots. This gives a $2$-cocycle $K$ in $D^*$,
+since $dH_0Z=Z$ and the common-translation evaluation of $Z$
+is zero. The cochain
+$H_0Z-K_{012}(r_2)$ is translation-invariant and has differential
+$Z-K\cup U$, where $U$ is the affine change. It is zero over
+$G_L$ and at the old endpoint of the prism. Use Shapiro on $K$
+as just above, since $K$ too vanishes over $G_L$.
+The same argument, or \eqref{master:polarlinear} at the higher
+levels, applies to the earlier pure requirements: for a form in
+$\mathcal B_m$ use $z=b=0$, and the linear coefficient kills the
+next layer and vanishes over $G_L$. All other terms in these
+earlier conditions have support at most $2m-4$ by the lower cost
+bound. Thus keeping the earlier pure requirements costs degree at
+most $2m-4$.
+
+
+\paragraph{Two regular inputs.}
+For \eqref{master:mixed} write $r_j$ for the \emph{actual} affine
+residue column at site $j$, and $a_i$ for the incoming translation
+residue of order $m-1$ at site $i$. Let $C_{ij,g}^{\rm raw}$ be
+the reading at the distinguished Frobenius of $i$ of the source
+at orientation $g$ of $j$. Write
+\[
+     h_{ij,g}=\chi(g) C_{ij,g}^{\rm raw}
+                        =C_{ji,g^{-1}}^{\rm raw}.
+\]
+Indices here range over physical sites, with the paired conventions
+of Section~\ref{sec:affineswitch}. Up to the common trace sign,
+the contraction is
+\begin{equation}\label{master:matrixedge}
+                    \sum_{i,j,g} h_{ij,g}\Delta_g(g r_j)(a_i).
+\end{equation}
+We suppress the identification of the last coordinate with the
+order-$m$ slot when evaluating the functional.
+
+Indeed after pulling the last input back to the regular module
+with projection $e_g\mapsto\chi(g)^{m-1}\rho_g a_i$, a primitive
+of the coefficient in \eqref{master:mixed} is the zero-cochain
+\[
+          P(u,e_g)=-\Delta_g(u)(\chi(g)^{m-1}\rho_g a_i).
+\]
+Here $u$ is the vector of the signed affine representation, read in
+$V$ after suppressing the twist. The identity for $dP$ follows by
+translating the index $g$ and using the cocycle identity for
+$\Delta$; the output sign cancels the extra sign on $u$. Cup $P$
+with the two sources. At the old pointed places trivialize the
+affine slot in the comparison. At a new site an inertia reading
+on the last input has zero coefficient by $P(u,e_1)=0$. The
+exchanged order uses
+
+\[
+       -\Delta_{g^{-1}}(r_j)(\chi(g)^{m-1}\rho_g^{-1}a_i)
+                       =\Delta_g(g r_j)(a_i).
+\]
+This proves \eqref{master:matrixedge}. There is no factor of $|G|$.
+For two translation slots the same formula holds with $\mathbb C$
+evaluated on the respective powers of $\lambda$ and with their
+respective signs. For two affine slots use
+\eqref{master:quadratic}, replacing $\Delta$ by $\Omega$ and the
+last slot by the full column, with the indicated half and sign.
+In each case distinct physical blocks do not interact if their
+cross readings are zero. When both inputs are in one block the
+formula includes possible self readings, with exactly the raw
+matrix on the paired diagonal.
+
+It follows in particular that the apparent degree $2m-2$ is absent
+for inflated pairs. The maximal sources on disjoint supports use
+distinct final blocks. The relative calculation also applies if
+one source has nonzero old unramified output at the references,
+as long as the other source is balanced. When both orders are below
+$m-1$, all sources used in the paths below are balanced. For $m=2$
+the first-order columns are balanced too. We next check the
+terms one degree lower that could otherwise interfere with the
+desired nonzero contraction.
+
+
+\subsection{Three disjoint inputs}\label{master:three}
+The terms with three disjoint inputs and those using a
+next-to-maximal input must be calculated together. Individually
+they need not be cocycles.
+
+\begin{lemma}[A prism with a chosen orientation]\label{master:anchor}
+Let $R_i$ be sums of regular modules of a finite group $G$, one
+sum for each of a list of labels. Take for $N$ their additive
+product, possibly enlarged by central coordinates in
+$R_i\otimes R_j$ for certain pairs. The central multiplication
+adds the two coordinates and an ordered bilinear tensor of the two
+corresponding inputs, with fixed signs. The action of $G$ is by
+left translation on all orientations, simultaneously on a tensor.
+Let $Z$ be a normalized homogeneous cocycle on $N\rtimes G$ with
+values in a module for $G$. Suppose its expression on vertices
+$(n,g)$ is multilinear in the labels, counting a tensor coordinate
+with both its labels, and $Z$ vanishes as a cochain if all
+horizontal coordinates $g$ agree. It has a multilinear normalized
+primitive $P$ with the following property. On vertices over
+$1\in G$, the coefficient in $P$ with every orientation equal to
+$1$ is zero.
+\end{lemma}
+\begin{proof}
+Use a regular basis for each summand. Select one orientation for
+each label, say $g_i$. Setting all other coordinates to zero in
+$N$, including tensor coordinates with either incorrect orientation,
+is an endomorphism of $N$, by the multiplication rule. Apply this
+projection on the vertices without changing their $G$ coordinates.
+The result is a closed homogeneous cochain invariant by simultaneous
+left multiplication by $N$. Indeed projection commutes with the face
+omissions and respects the action of $N$ through that endomorphism.
+It selects the indicated orientations. The sum over tuples is
+exactly $Z$, since every label occurs once.
+
+
+Fix one label $i_0$. For the summand just obtained use the prism
+between $(n,g)\mapsto(n,g_{i_0})$ and the identity. Its differential
+is that summand by vertical vanishing. The prism remains
+$N$-invariant; summing it over all tuples restores equivariance
+under $G$ because the chosen anchor is translated along with the
+tuple. Normalization is preserved. At vertices over $1$, if the
+anchor is $1$, every simplex in the prism has a repeated consecutive
+vertex. This proves the property. The projection was taken before
+the regular inputs or their tensor were mapped to smaller modules.
+\end{proof}
+
+\paragraph{Application to the cochain.}
+Take three labelled maximal inputs of positive orders $s_i$
+with $\sum s_i=m$, on disjoint supports. Each order-one label acts
+through $D$ and each later label through $M\chi^{s_i}$. Take a
+sum of regular modules for each label mapping to the corresponding
+space. We use the affine group of the length-$m$ lifts. A change of
+order one on the left has scalar $\sigma^\alpha$ and translation
+$-\lambda p$ to first order; changes of higher order are
+translations. Conjugation by the old affine section induces the
+$D$ action in the first grade and the linear actions indicated
+above in higher grades. Commutators of changes of orders $i,j$
+have order at least $i+j$. Their leading coefficients are bilinear,
+as seen by multiplying affine transformations: if the two changes
+have scalar and translation $(s,u),(t,v)$, their commutator has
+translation $(1-t)u+(s-1)v$.
+
+Choose a fixed order of labels. On each vertex of the enlarged
+group first form the ordered product of representatives of the
+three changes on the left of the old section. Include central
+translations of the pair orders using the leading commutator,
+with the tensor convention of Lemma~\ref{master:anchor} chosen by
+moving entries back into the chosen order. Take the coefficient
+of all three labels in the pullback of \eqref{master:Dflat}:
+
+
+activate a subset on every vertex, include a central translation
+only when both its labels are active, and take the alternating
+sum over subsets. Initially the horizontal vertices may be taken
+on a large finite quotient carrying the old solution. They need
+not map multiplicatively into the change group to obtain closedness,
+since the homogeneous differential omits vertices.
+
+Here are details of equivariance and of the precision used. A
+component using a set of labels costs at least the sum of their
+orders, for products and inverse transports alike. This follows
+by expansion of the scalar factors and linearity in each translation.
+All terms of cost greater than $m$ vanish in
+\eqref{master:Dflat}. Hence in the all-label coefficient one may
+drop every surplus order and every repetition of a label. A change
+in the lift of the sum in one slot has just such a surplus.
+On simultaneous left multiplication of the product representatives,
+the single slots therefore transform by their stated residual
+modules. Moving the factors back into order adds exactly the
+chosen leading pair commutators. Any remaining three-label
+commutator is a translation of order $m$ and invisible on
+$X_m$. This proves the required translation invariance and
+equivariance. The expression is multilinear: each occurrence uses
+only the leading linear term, or the corresponding bilinear
+tensor. In particular this procedure uses no exponential
+series at order three.
+
+All the cost is spent on the three inputs. Thus the remaining
+coefficients use only the residual actions, $\eta$, $C$ and $z$,
+including their residual transports. For an inflated pair these
+factor through $G$. If all horizontal vertices agree, the
+cochain vanishes, since $C$ and $z$ are zero on the splitting
+subgroup. We have therefore constructed a cocycle to which
+Lemma~\ref{master:anchor} applies.
+
+
+\paragraph{Comparison with the actual second coefficients.}
+A maximal change of order $s$ is a sum of terms, each on one
+final physical block, with $2s-1$ labels in its history. In a term
+of three disjoint inputs each such $s$ is at most $m-2$. The
+path argument in Section~\ref{sec:affineswitch} gives balanced
+arrays through these orders, also on the paths specified below.
+Split them into arrays for each reference type and coefficient
+coordinate, thus remembering their regular orientations. Each
+individual input is locally trivial at the old places, and it is
+zero at other fresh blocks on restriction to their chosen
+decomposition groups.
+
+For the three regular inputs, obtain central cochains on the
+absolute group satisfying the pair equations for $N$. Indeed,
+on the splitting field the requisite pair cup products vanish
+locally everywhere by balance and zero cross readings. The
+scalar degree-two injection after the class group enlargement,
+and Shapiro on the free tensor, give primitives unramified outside
+the old set and the two blocks involved. These are precisely
+the primitive choices allowed for the triple symbols. The
+resulting map to $N\rtimes G$ is a homomorphism. In the
+coordinate at a pair, changing between ordered multiplication and
+the half-commutator convention adds a pointwise product. This
+has no effect at a place where both single readings are zero.
+
+We justify that the terms thus collected exhaust the indicated
+coefficients of the actual variation. Consider a next-to-maximal
+input of order $j$ on $2j-2$ bits in the corrected cochain
+$X_m$. In this support its differential is obtained by multiplying
+the leading changes for disjoint inputs of total order $j$.
+More explicitly, there is one scalar bit and an order-$(j-1)$
+maximal input, or, for $j=2$, the full two-column product with
+the two scalar bits on the original mark. This follows by
+expanding the crossed law for the global equation: an error
+of order $j$ before inversion has support at most $2j-2$.
+
+
+All such products have genuine primitives by the preceding
+argument. The projected inverse therefore solves their actual
+differential. A lift of an earlier cochain at fixed support
+cannot contribute to $2j-2$ before a new input is used, since a
+maximal earlier cochain has only $2j-3$ bits. The inverse can also
+add a homogeneous solution; we treat that separately. The
+multiplication equation for each pair of maximal inputs is the
+one just used for the ordered products in $N$: collecting the
+two labels in the crossed multiplication law gives their ordered
+product on an edge and the correction by its central tensor.
+This verifies the comparison before adding any homogeneous
+solution. For example the mixed differential at $j=2$ on the
+original affine section comes from
+$\alpha_i\cup L_l+\alpha_l\cup L_i+(\alpha_i\alpha_l)\cup\eta$
+with $L_i=\alpha_i\eta-p_i$; the product of scalars in parentheses
+is pointwise. It is also obtained by multiplying the two first
+affine changes, collecting them in order and taking their
+commutator as above. Thus every partition into three labelled
+inputs contributes its three-slot expression together with the
+three choices of its paired slots whenever present. The calculation
+is by expansion in labelled inputs, so no factorial of the number
+of slots is introduced.
+
+The difference in order $j$ from the chosen second coefficients
+is an ordinary cocycle. It can be written as a sum of sources on
+the involved blocks and an old cocycle. Indeed the formal
+solution for the coefficient is unramified at any block absent
+from its support: in each evaluation defining the coefficient
+that block is inactive, and the inactive equation imposes zero
+tame reading. In this support the cocycle difference has no
+differential defect, so zero inertia suffices. Remove all its
+other new inertia by the available sources.
+
+
+Paired with the complementary maximal slot the fresh part gives
+zero by \eqref{master:matrixedge} and its translation analogue:
+the two inputs are on distinct blocks. For an old cocycle
+$\gamma$, cup $\Delta$ or the corresponding matrix with $\gamma$,
+leaving the regular slot free. The coefficient restricts to zero
+over $L$ and has a normalized Shapiro primitive as in the
+single-input calculation. Choose these primitives on the finite
+old data, before choosing any new primes, for a basis of the old
+cocycles. If needed exchange the two inputs first by the
+pointwise tensor coboundary. The regular input is trivialized at
+old places; at new ones the distinguished coordinate of the
+primitive over $L$ gives zero. At pointed comparisons an arbitrary
+change of the other frame is harmless since this regular input
+vanishes at the old endpoint. This disposes of the extra cocycle.
+
+\paragraph{Evaluation of the three-slot primitive.}
+Use the prism of Lemma~\ref{master:anchor} for the remaining
+three-input terms. At an old comparison the single regular
+coordinates at the endpoint of the backwards prism have been
+killed. Central coordinates may survive. Every multilinear
+monomial on three labels still needs a single coordinate, so
+the primitive there is zero. More explicitly, the given frames
+can be lifted on single slots by their regular local primitives
+and on pair slots by the corresponding central changes. Any
+difference on a pair slot can be retained as an extra earlier
+frame value as in the preceding paragraph. The identity
+$dH+Hd=f_1^*-f_0^*$ gives exactly the asserted cancellation
+with the old comparison, without requiring a central primitive
+to be cohomologically trivial there. At old split places the
+same argument uses literal zero for the single coordinates.
+
+
+At a new place take the distinguished orientation throughout.
+At most one single slot, say $i$, can be nonzero. Thus in the
+primitive only its product with the complementary pair coordinate
+can occur. On these two coordinates the group law is additive
+and the primitive is a closed bilinear cochain by vertical
+vanishing. Its symmetric part is a coboundary by taking a
+pointwise half-product. The complementary pair coordinate is
+unramified here. Hence the invariant is given by the inertia of
+$i$ and the Frobenius of that complementary pair, contracted
+with the alternating part. Summing over the sites gives the
+balanced triple symbols of Section~\ref{sec:affineswitch}, with the
+orientations still distinct. To see the balance required in that
+calculation, split each array first by type and then by basis
+coordinate, before applying the map out of the regular module.
+Within each resulting array the sum is zero, so any type-constant
+Frobenius reading disappears.
+
+In the triple templates used here only simultaneously equal
+orientations have been programmed. The distinguished inertia of
+$i$ has orientation $1$; all three orientations in a remaining
+term would therefore be $1$. By Lemma~\ref{master:anchor} this
+coefficient is zero too. This proves vanishing of the disjoint
+three-input terms, including their central corrections.
+
+
+\subsection{The first variation, for \texorpdfstring{$m\ge3$}{m at least 3}}
+Set $n=m-1$. Use paths with $n$ inverse blocks and $n-1$ scalar
+blocks, one variable per block, as in Section~\ref{sec:affineswitch}.
+The endpoints use differences of line centres and their transports,
+or a special terminal block defined below. Ordinary interior
+blocks have zero raw matrices on the paired diagonal and
+identity response. Use only the triple templates in the path,
+and prescribe zero between paths. Probes on inverse blocks have
+zero sums by type and interior probes have nonzero squared sum.
+The scalar weights in the triples have nonzero sum.
+
+\paragraph{The surviving overlap.}
+By the preceding calculations a top mixed difference on $2m-3$
+labels can still come from two maximal inputs of total order $m$
+sharing precisely one label. By \eqref{master:matrixedge} their
+last physical blocks must agree, so that last block is the
+shared label. At interior and scalar blocks the matrix on the
+paired diagonal is zero. On either ordinary endpoint the
+nonzero entries are sums of pairs of transposed rectangles, with
+one leg on a vector $u$ of zero sum on its type and zero squared
+sum. The same description applies to the special terminal block,
+with several mutually orthogonal such $u$'s. The responses to
+type-constant readings are type constants plus combinations of
+the $u$'s. Every such array is orthogonal to every $u$, also
+after transporting the vector entries. Two responses of this kind
+therefore give zero. Antidiagonal completion does not enter
+because the input arrays are paired.
+
+
+A nonconstant probe input before an endpoint inverse requires
+a chain from the opposite endpoint. Indeed at each interior
+inverse the only nonconstant input is the previous probe
+transmitted by the chosen triple. The scalar movement must use
+the scalar block of that triple, since at the other positions
+its type-constant array is killed by a zero-sum probe. A chain
+cannot revisit a bit. There must be $m-2$ transmissions to
+reach the other endpoint. Thus only a full traversal starting
+at order one can contribute; the other input at the terminal
+block is its own first-order affine answer. This proves at once the
+balance assertion used in Section~\ref{master:three} below the final
+order, and excludes all mixed differences crossing distinct paths.
+It also proves that the terminal old errors through order $m-1$
+in full degree can only be the unbalanced response at a terminal
+endpoint. The strict error has no full-degree contribution.
+
+\paragraph{A block imposing row and column equations.}
+Use disjoint row types $i$ and column types $j$ at the final
+block, with physical duplicates as usual. The rows all use the
+same reference. Choose vectors $a_i$ spanning $M$, the columns
+$r_j$ a spanning list of line columns. On each row type use paired
+weights $p_i,u_i$ satisfying
+\[
+         \sum p_i=\sum u_i=0,\qquad p_i^t u_i=1,\qquad u_i^t u_i=0.
+\]
+For instance let $u_i$ be one on three pairs and take a scaled
+difference on one such pair and a spare for $p_i$. On column
+type $j$ take a paired weight $b_j$ of sum one. Pad all type
+sizes to multiples of three. In the $h$ convention put entries
+$h_{ij,g}u_i b_j^t$ from columns to rows, with their signed
+transposes on reversal, subject to
+
+\begin{equation}\label{master:row}
+         \sum_{j,g}h_{ij,g}\,g r_j=0,\qquad
+         \sum_{i,g}h_{ij,g}\,\chi(g)^{m+1}\rho_g^{-1} a_i=0.
+\end{equation}
+The first equation and zero sums on rows leave all first
+centres unchanged and give the scalar normalization. The raw
+operator on this subspace has cube zero by the $u_i$ identities.
+Its response to any type constants differs from those constants
+only on the $u_i$'s. The second equation makes the incoming
+order-$(m-1)$ array $\sum_i p_i a_i$ unchanged by the inverse.
+In fact on reversal the raw coefficients are $h_{ij,g}$, with
+transport $\chi^{m-1}(g)\rho_g^{-1}$. The two exponents have
+the same parity. All the required inverse matrices thus exist.
+Use the same antidiagonal completion as before.
+
+To supply this array, use within the first block disjoint
+subblocks for the differences of line centres. These span $M$,
+so linear combinations of the probes give the $a_i$. Prescribe
+the sum of the corresponding triple tensors on every link,
+with the scalar weights in common, and disjoint interior probes
+of squared sum one for each row. Cross terms between rows at an
+interior block vanish by orthogonality. If $m=3$ there is just
+one triple and the assertion follows from linearity. The reverse
+traversal is zero because $p_i$ has sum zero on its type. This
+specifies a single path with $2m-3$ bits, regardless of the
+number of rows. All terminal errors for the old equations vanish
+in that degree by balance. The value from
+\eqref{master:matrixedge} is, up to a common unit,
+\begin{equation}\label{master:stress}
+                  \sum_{i,j,g}h_{ij,g}\Delta_g(g r_j)(a_i).
+\end{equation}
+
+
+If this vanishes on the kernel of \eqref{master:row}, dualizing
+the two equations gives
+\[
+       \Delta_g(g r_j)(a_i)
+        =\alpha_i(g r_j)+\chi(g)^{m+1}b'_j(\rho_g^{-1}a_i).
+\]
+At $g=1$ the left hand side is zero. Any linear relation on the
+$a_i$ is therefore the same relation on the $\alpha_i$, by
+spanning with the $r_j$. The reversed assertion follows in the
+same way. Thus the two lists are evaluations, with opposite signs,
+of one bilinear form on $M\times V$. Substitution proves
+$\Delta=dS$ in the unrestricted module $\Hom(V,U_m^*)$. Its
+primitive can still have the wrong matrix symmetry.
+
+\paragraph{Forcing the correct symmetry.}
+Consider joint linear combinations of the degree-$2m-3$ evaluations
+on inflated pairs and of the old error coordinates at level $m-1$.
+Suppose such a combination vanishes on all the possible templates.
+The block just constructed implies $\Delta=dS$ for the resulting
+pair. Write $S_1$ for the matrix part of $S$, using $\beta$ for
+the coordinates. Take also the ordinary two-ended paths for
+$n=m-1$, with endpoint differences and transports. Denote by
+$r_i^0,r_i$ the reference and actual columns at a terminal block,
+and by $a_i$ its answer to the input $p_i u$, where $p$ is the
+probe and $u$ the transmitted vector. Then
+\begin{align}
+   \sum_{i,j,g}h_{ij,g}(dS)_g(g r_j)(a_i)
+       &=-\sum_i p_i S(r_i)(u)+\sum_i S(r_i^0)(a_i).
+ \label{master:cobstress}
+\end{align}
+To check this, the term from $gS$ uses the transpose acting in
+grade $m-1$ on $a$. The raw action on $a$ gives $a-pu$ and
+the action on the affine columns gives $r-r^0$. Subtract.
+
+
+Every linear functional on the highest old errors is represented
+on these paths by a list of readings $v_i$ on the reference
+types. In fact the top response is a global source, with prescribed
+local trivializations at pointed places. Its only possible old
+output is its unramified reading at the designated references,
+one fixed linear function of the sum of its coefficients on each
+type. This description does not require the list to be a global
+Selmer class. Absorb the last term of \eqref{master:cobstress}
+into those readings. The first term is the contraction of $u$
+against $-S_1 d$, where $d$ is the displacement at that endpoint.
+Reversing the traversal exchanges the endpoints with sign
+$(-1)^{n-1}$, by reversing the $n-1$ triples.
+
+It follows that the two-ended expressions
+\[
+ \beta(d_A,e_B-S_1d_B)+(-1)^{n-1}\beta(d_B,e_A-S_1d_A)
+\]
+vanish for every pair of endpoints. Here $d,e$ are respectively
+the displacements and the outputs from the modified list of
+readings, namely
+\[
+ \begin{array}{c|cc}
+     &d&e\\ \hline
+  \text{difference}&w_i-w_j&v_i-v_j\\
+  \text{transport}&g*w_i-w_i&\chi(g)^n\rho_g v_i-v_i .
+ \end{array}
+\]
+Indeed these are the inverse and transpose-inverse readings of
+Section~\ref{sec:affineswitch}. Since the $d$'s span $M$, every
+linear relation among them holds also for the $e-S_1d$. Thus
+$e-S_1d=P d$ for a single matrix with $P^\dagger=(-1)^nP$.
+Using first the differences and then the transports gives
+\[
+        v_i=(P+S_1)w_i+c,\qquad
+        (P+S_1)(g*w_i)+c=\chi(g)^n\rho_g v_i .
+\]
+
+
+Consequently the homomorphism with matrix $P+S_1$ and constant
+column $c$ is equivariant from $V$ to $U_m^*$. Subtract it from
+$S$. This leaves $dS=\Delta$ and gives matrix part $-P$ of sign
+$(-1)^{m+1}$, as required. We have proved that a joint annihilator
+of the highest variations and errors can use only a pair already
+having zero trace at the initial solution by
+Lemma~\ref{master:deltazero}. This also explains why passing at the
+outset to all bilinear coboundaries without the symmetry calculation
+would not suffice.
+
+\subsection{Initial support in place of the first variation when
+\texorpdfstring{$m=2$}{m=2}}\label{master:depthtwo}
+
+At $m=2$ consider only the finite list of inflated pairs.
+Use two disjoint sets of new split sites, with distinguished
+Frobenii trivial on all fixed data, zero old scalar columns and
+spanning line columns $r_i$ in each set. Use paired duplicates
+and prescribe mixed matrix entries $h_{ij,g}$ between the two
+sets, with the usual transpose on reversal. Take the other
+paired-diagonal entries zero. Impose
+\begin{equation}\label{master:depth2eq}
+        \sum_{j,g}h_{ij,g}g r_j=0,\qquad
+        \sum_{i,g}\chi(g)h_{ij,g}g^{-1}r_i=0.
+\end{equation}
+Thus the scalar unit readings and the two-layer equations are
+satisfied at every new site, using the given geometric centres.
+This direct prescription uses the duplicate construction only to
+obtain the required paired diagonal; the response matrix need not
+be invertible. We calculate all the ordinary test spaces only
+after this step. In particular, we do not assume their dimensions
+are unchanged by \eqref{master:depth2eq}.
+
+
+The linear term of the variation is zero by the one-input
+calculation, as are all previous pure conditions. The quadratic
+term \eqref{master:quadratic} gives a unit times
+\[
+                     \sum_{i,j,g}h_{ij,g}\Omega_g(g r_j,r_i).
+\]
+Indeed on reversal $h$ acquires a sign $\chi(g)$, cancelled
+by transport on the target; inversion of the cocycle acquires a
+minus, cancelled by alternation. Thus the two contributions add,
+removing the half. The two copies in a physical pair give only
+units as well. A linear combination vanishing on the kernel of
+\eqref{master:depth2eq} has coefficients
+\[
+             \alpha_i(g r_j)+\chi(g)b'_j(g^{-1}r_i).
+\]
+Setting $g=1$ and using both spanning lists as in
+\eqref{master:stress} shows that $\Omega$ is a coboundary in
+bilinear forms. Antisymmetrizing its primitive gives a coboundary
+in alternating forms, the module in \eqref{master:omega}.
+Consequently the annihilator of the possible variations has
+zero initial value by Lemma~\ref{master:deltazero}. The values
+have exponent three on actual solutions. One choice of the mixed
+entries therefore sets all inflated values to zero.
+
+The profile of this support does not require a number of primes
+growing with $H$. Both the mixed space in
+\eqref{master:depth2eq} and the residual discrepancies factor
+through fixed finite data. Higher precision only affects which
+Chebotarev conditions are imposed, including any finite old
+primitives needed for single-input cancellation.
+For later use, a block of just one scalar reference with
+constant centre, balanced type count, and coupled paired
+entries only at orientation $1$, does not change the achieved
+vanishing so long as it satisfies the first-order equations.
+Indeed the linear calculation applies and $\Omega_1=0$.
+The same is true when the baseline is altered by a commutator
+trivial on the relevant old data.
+
+
+\subsection{The second variation, at degree \texorpdfstring{$2m-2$}{2m minus 2}}
+Consider $\mathcal T^0$, allowing an arbitrary restriction of
+$\Delta$ to $G_L$. Use $m-1$ inverse blocks $Q_1,\ldots,Q_{m-1}$
+with the $m-2$ scalar blocks joining them as in
+\eqref{affineswitch:path}. Start at $Q_1$ with a probe reading
+$d=w_i-w_j$ by Lemma~\ref{affineswitch:endblock}. Every other
+$Q$ is ordinary with a balanced probe of nonzero squared sum.
+Append a separate scalar block $P$ of a single reference
+$\delta_l$ with centre $w_l$, using a weight $b$ of total one.
+No triple involves $P$. The only prescribed pair entries, apart
+from the required exchanges and transports, are
+\[
+ T_{q,r}(z')=(p_{m-1})_q b_r z'(h),\qquad
+ q\in Q_{m-1},\quad r\in P,\qquad h\in G_L .
+\]
+Here $z'$ ranges over the coordinates on $G_L$ of all the
+discrepancies to be tested. These are old scalar characters zero
+on the designated references, including their conjugates, so
+Lemma~\ref{affineswitch:templates} applies. When $m=2$ use
+the probe of $Q_1$ directly and no triples.
+
+The only possible terms in degree $2m-2$ are two maximal
+inputs on disjoint supports, their orders adding to $m$.
+All maximal arrays to the requisite orders are balanced. In fact
+the path ends at an ordinary block with a balanced incoming probe
+when $m>2$, and no change propagates back to the starting block
+in maximal degree. We explain why the pairing of two such inputs
+is computed by the symbols just prescribed.
+
+
+For \eqref{master:mixed} take a primitive of the contraction
+of $\Delta$ with the first balanced source, keeping the second
+slot free. This is possible by taking the source in the induced
+module, using the projection formula and Shapiro. In the
+distinguished coordinate upstairs the cup is locally zero
+in cohomology everywhere, since the source is zero at the old
+places and the discrepancy at the new ones. Use the scalar
+injection of Section~\ref{sec:affineswitch}. The primitive can
+be taken unramified away from the old places and the first block.
+Cup with the other source. On the old pointed comparison prism
+the source slots are trivialized. To check cancellation, carry
+the chosen primitive across the prism by the extension rule
+$dP'=-\Delta\cup U$. On the opposite face the cup with the
+second source vanishes. The prism of its differential therefore
+equals its restriction, with the boundary sign, up to a
+coboundary. At the old ordinary places both source slots
+are zero. At the fresh places only the second block need be
+read. As in Lemma~\ref{affineswitch:terminal} this gives
+\eqref{affineswitch:symbols}, with the coefficient contractions
+on the two slots. Indeed the source in the second block is also
+induced and its inertia is supported at the distinguished
+orientations. There is no sum of identical copies over $G$.
+The same argument works with two translations, using the
+matrix part of $\Delta$, or with the two affine inputs of
+\eqref{master:quadratic}. In the last case skew exchange and
+alternation cancel the factor $1/2$.
+
+
+A nonzero contraction requires the separate block, which can
+supply only its first-order column $r_l$. Indeed there is
+no triple arriving there and a maximal higher term requires
+a transmission, apart from a possible type constant. In a
+full difference any additional labels would then have to feed
+a shorter chain into the last probe. This is impossible. The
+last probe kills all type constants and must be reached from
+$Q_1$ by the $m-2$ specified triples, or read at $Q_1$ itself
+when $m=2$. Their contractions multiply by units as in
+Proposition~\ref{affineswitch:pathvalue}. This leaves a common
+nonzero factor times
+\[
+                        \Delta_h(r_l)(\lambda^m d).
+\]
+The scalar component at the probed endpoint for $m=2$ is zero
+after contraction by the balanced probe. The formula therefore
+holds for that case also. Disjoint copies have zero mixed terms
+of this degree on the indicated groups of labels. The columns
+$r_l$ span $V$ and the differences $d$ span $M$. Hence the
+annihilator within $\mathcal T^0$ is exactly $\mathcal T^I$.
+All retained errors for a lift through $m$ have support at
+most $2m-3$.
+
+\subsection{The third variation, at degree \texorpdfstring{$2m-1$}{2m minus 1}}
+Now allow $z$ to move. Use the full path with $m$ inverse
+blocks and lines 1 and 2 of \eqref{affineswitch:endpoints},
+putting $v_i=z(\delta_i)$ in the coordinates of
+\eqref{master:affinerem}. We claim that the leading term of
+the augmented obstruction is, up to a fixed unit, exactly
+\eqref{affineswitch:span} with $n=m$ and these readings.
+
+
+Write the continued cochain as $z+\sum_j a_jY_j$ for the
+bits $a_j$, with $Y_j$ the homogeneous residual sources of
+\eqref{affineswitch:continue}. All further terms in
+\eqref{master:Dflat} are linear in these sources. Use separate
+cochain lifts $b_j$ of $Y_j$, to level $m+1$, zero when the
+corresponding edge value is zero. As in \eqref{master:Fflat}
+give them the additional scalar transport and write
+$b'=\sum_j a_j b'_j$. On any formal extra digit of $X_m$,
+denoted by $\widetilde X$, the added term is
+\[
+      (db')\cup\widetilde X
+           =d(b'\cup\widetilde X)+b'\cup d\widetilde X .
+\]
+Use lifts of the cochain expansion with unchanged support, at
+most $2m-3$. In both cup products on the right, transport by
+the additional scalar of the first edge cancels with that
+in $b'$. Thus the first summand costs at most $2m-2$ bits.
+In the second summand the sole possible term of degree $2m-1$
+uses $Y_j$ against the top coefficient of $d\widetilde X$ in
+order $m$. This is $A_i\cup Z$ on disjoint supports with $A_i$
+a first scalar movement and $Z$ a maximal term of order $m-1$,
+or the full expression \eqref{affineswitch:bracket} for $m=2$.
+Lower orders cost fewer bits and all these top inputs are
+actual cocycles.
+
+
+For the local terms, the $Y_j$ are zero at the ordinary
+old places and on every fresh block other than their own.
+At a fresh place take the centre by division of the inertia
+value as before, now with support at most $2m-3$, and choose
+higher lifts with the same support. All scalar movements on
+that local group and every nonzero new $b_j$ there use only
+the place's own bit. Thus the cost, including activation, is
+at most $2m-2$. This also bounds the cost of the old
+$b$ term there. The form is invariant at the place.
+
+For the pointed places take the prism on the larger group
+including one residual cocycle variable for each $Y_j$, with
+its specified primitive. Lift their edge values separately as
+above. The opposite face has all new variables zero. For
+genuine solutions this gives the required answer by the same
+differential identity as for \eqref{master:aug}. On arbitrary
+inputs the calculation with $\widetilde X$ applies on each
+simplex. In the highest mixed term all three slots are genuine
+cocycles with their trivializations. For the affine slot the
+cocycle includes its scalar component. Thus the leading
+comparison is the relative cup comparison of the three slots.
+
+To evaluate this relative cup take the global primitive of
+the second factor $A_i\cup Z$ (or the bracket) as in
+Lemma~\ref{affineswitch:reading}, and cup with $Y_j$.
+Transport the primitive on each comparison prism by its
+central extension. Its value at the opposite face is immaterial
+since $Y_j$ there is zero. This cancels the old comparison,
+leaving the unramified reading of that primitive on the
+block of $Y_j$ against the residues of $Y_j$. All incoming
+arrays are balanced through the orders in question by
+Proposition~\ref{affineswitch:pathvalue}.
+
+
+We have thus recovered the same triple contraction as in
+\eqref{affineswitch:span}: the end pairing is the continued
+residue array against the arriving probe. Reversing the path
+exchanges two inputs in each of $m-1$ triples. This proves the
+claimed formula and also rules out full-degree terms on labels
+in distinct copies. By Corollary~\ref{affineswitch:annihilator}
+its annihilator consists precisely of the pairs satisfying
+\eqref{master:affinerem}. For these pairs, Lemma~\ref{master:invisible}
+and the paragraph following it reduce their values to those
+for $\mathcal T^0$. This reduction is needed on actual
+solutions only. In particular we need not use a switch-independent
+formula for an invisible pair away from the solution locus.
+
+\subsection{Joint extraction}\label{master:join}
+\begin{proof}[Proof of Proposition~\ref{master:tower}]
+We detail the use of the extraction lemma so that no independence
+of the earlier and later obstructions is presumed. Regard all
+errors as taking values in a product $J_0$ of finite abelian
+three-groups. In addition to the retained equations of
+Section~\ref{affineswitch:elimination}, include the pure traces
+for $\mathcal B_m$ and the augmented evaluations required at the
+current step. Their values on genuine solutions of the cochain
+equations are additive in the tests.
+
+
+It suffices to record evaluations on generators, with their
+actual orders or larger exponent bounds. These can all be fixed
+before the number of copies is chosen. For the old equations this
+follows from the projected inverse. For the pairs it follows from
+continuation. The first collection at $m=2$ is performed before
+these bounds are needed. If a simultaneous, lower degree condition
+is to be retained, subtract its value at the origin.
+
+In each of the three applications take $J_*$ generated by the
+full-degree coefficients on the paths used for testing, including
+their error entries. These coefficients are elementary of
+exponent three. We check that the value at zero belongs to $J_*$.
+Equivalently check every character killing those coefficients.
+At the origin all retained errors and all preceding equations
+are zero. The component of a character on the new evaluations
+is given by an integral linear combination of the test pairs,
+since the coordinates lie in cyclic subgroups of $\Q_3/\Z_3$.
+The same combination computes the leading coefficient, by the
+formulas above, independently of choices of lifts. The conditions
+are as follows.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item For $m\ge3$ impose the evaluations on $\mathcal T^I$.
+Section~\ref{master:three} and the single-input calculation give
+degree at most $2m-4$ for the earlier pure conditions. The joint
+annihilator calculation following \eqref{master:cobstress} proves
+the assertion even with the last old errors present. For $m=2$
+use Section~\ref{master:depthtwo} instead.
+\item Impose the evaluations on $\mathcal T^0$. The annihilator
+combination gives an inflated pair, already of zero evaluation.
+\item Impose all evaluations. The annihilator combination can
+be made a member of $\mathcal T^0$ without changing its value
+at the origin, by the removal of the affine readings.
+\end{enumerate}
+
+
+For a character nontrivial on $J_*$ take arbitrarily many
+copies of a detecting path, with one group of bits per position.
+All summands meeting every group have exactly one label from
+each group. They are the indicated full-path terms, since the
+calculations exclude cross terms from distinct copies. Hence
+Lemma~\ref{affineswitch:extraction} applies simultaneously to
+all equations. It gives an actual solution at each step, so
+the pair groups and cochains for the next step can be computed
+afresh. At the end \eqref{master:aug} is zero for every pair.
+Proposition~\ref{master:duality} now extends the lift with all
+the required new pure conditions.
+\end{proof}
+

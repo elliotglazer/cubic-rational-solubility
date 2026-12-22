@@ -1,0 +1,195 @@
+\section{Nonisotropic axes and elliptic factors}\label{sec:ellipticaxis}
+
+Keep the notation of Section~\ref{fano:class}. We use the intersection
+pairing on $M$ for all numerical norms in this section. Vanishing and
+orthogonality are the same for $\beta$. An axis is a one-dimensional
+$\F_3$-subspace. We allow passage to any finite extension of degree
+prime to three, since a point obtained there descends in the sense of
+\href{https://arxiv.org/pdf/2609.15930v3}{Alexeev--Schreieder,
+Theorem~1.2}.
+
+\begin{lemma}\label{axis:labels}
+There are two kinds of nonisotropic axes in $M$.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item The $36$ axes of norm $1$ are labelled equivariantly by pairs
+$\{\alpha,-\alpha\}$ of roots in $R$. Each pair gives a double-six
+of lines.
+\item The $45$ axes of norm $2$ are labelled equivariantly by
+tritangent planes. The three lines of such a plane have all their
+pairwise differences on its axis. The perpendicular of the axis
+is a split four-space.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+The roots $\alpha_2,\ldots,\alpha_6$ of Section~\ref{fano:class} have
+Gram determinant $-4$ and hence give a basis modulo $3\Lambda$.
+The five-space has determinant $2$ in $\F_3$. Diagonalization gives
+the form $2\sum x_i^2$, since two entries $1,1$ can be replaced by
+$2,2$ using sum and difference. A vector of norm $1$ has two or five
+nonzero entries, and a vector of norm $2$ has one or four.
+Counting and dividing by two gives the stated numbers. A perpendicular
+of dimension four is split precisely when its determinant is a square,
+as one sees by diagonalizing again.
+
+In a marking the roots are
+\[
+ e_i-e_j\ (i\ne j),\qquad
+ \pm(h-e_i-e_j-e_l)\ (i<j<l),\qquad
+ \pm(2h-\textstyle\sum e_i).
+\]
+Indeed for $a h-\sum b_i e_i$ the equations are $\sum b_i=3a$,
+$\sum b_i^2=a^2+2$, giving $|a|\le2$ and this list.
+They are all Weyl conjugate, by permutations and reflections in
+the roots on the list. For example reflection of $2h-\sum e_i$ in
+$h-e_1-e_2-e_3$ gives $h-e_4-e_5-e_6$, which a reflection in
+$h-e_1-e_5-e_6$ takes to $e_1-e_4$. For $\alpha=2h-\sum e_i$
+the lines having intersection $\pm1$ with $\alpha$ are, respectively,
+the exceptional six and the six conics through five points. These
+give a double-six. Also $H-\alpha=h$ is the class of the contraction
+to the plane.
+
+Reduction is injective on the roots. The difference of two distinct
+roots has square among $-2,-4,-6,-8$. But a vector in $3\Lambda$ is
+of the form $3p(D')$ for $D'\in D$, so its square is
+$9(D')^2-3(H\cdot D')^2$, congruent to $0$ or $6$ modulo nine.
+Thus the $72$ roots give exactly the axes of norm $1$.
+
+Consider three lines $A,B,C$ with $A+B+C=H$. Their cyclic
+differences are congruent modulo $3\Lambda$, since, for example,
+$(B-C)-(A-B)=3B-H$. Their square is $-4$. To recover the triple
+from the axis, partition the $27$ lines according to the three
+residues of $(A-B)\cdot L$. This unordered partition depends only
+on the axis, since adding $3p(D')$ changes all residues by
+$-H\cdot D'$, and negating permutes the parts.
+
+A line outside the triple meets exactly one member, by intersection
+with $H$. The three parts therefore consist of each member with
+its eight other neighbours. Indeed each line meets ten lines, grouped
+into five intersecting pairs in the five tritangent planes through
+it, with no other intersections amongst those ten. One can check
+this for $e_1$ using the five pairs
+\[
+        h-e_1-e_j,\qquad 2h-\sum_{i\ne j}e_i,\qquad 2\le j\le6 .
+\]
+Every line can play this role by change of marking. In each part
+the line meeting all the others is unique. This recovers the triple,
+also when the three original lines are concurrent. There are
+$27\cdot5/3=45$ tritangent planes, proving (ii).
+\end{proof}
+
+\begin{proposition}\label{axis:point}
+Let $k$ be a number field, and suppose that over some extension
+$K/k$ of degree prime to three there is a $G_K$-stable nonisotropic
+axis $D_0\subset M$.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item If $D_0$ has norm $1$ and $X$ has points everywhere locally
+over $k$, then $X(k)\ne\varnothing$.
+\item If $D_0$ has norm $2$ and is the image under $\lambda$ of
+a $G_K$-stable free rank-one $\Z_3[\sigma]/(\lambda^2)$-submodule
+of $J_1[3]$, then $X(k)\ne\varnothing$.
+\end{enumerate}
+In particular the lift condition in (ii) holds if $D_0$ is the
+first kernel of a deck-stable elliptic subvariety of $J_1$
+defined over $K$. Neither assertion requires finiteness of a
+Tate--Shafarevich group.
+\end{proposition}
+
+\begin{proof}
+In (i), pass if necessary to a quadratic extension of $K$ on which
+the corresponding root $\alpha$ is fixed. The invariant geometric
+line bundle class $H-\alpha$ descends. Indeed its obstruction is
+a Brauer class of the ground field which pulls back to zero on $X$,
+by the Picard--Brauer exact sequence. Each completion has a point,
+so each local obstruction vanishes, and the global one vanishes by
+\href{https://webusers.imj-prg.fr/~christophe.cornut/M2/Ref/Milne_CFT.pdf\#page=221}{Brauer--Hasse--Noether}.
+By base change the complete linear system gives the birational
+contraction to $\Pj^2$ described in Lemma~\ref{axis:labels}. A
+rational point outside the centres of the inverse map suffices.
+
+In (ii), choose the line in the definition of $\eta$ to be a
+member of the corresponding tritangent triple. By Galois stability
+of the triple, $\eta$ takes values in $D_0$. Enlarge $K$ by degree
+dividing four so that it contains $\mu_3$ and $D_0$ is pointwise
+fixed. Take a generator $P$ of $D_0$ and a lift $B$ in the given
+module with $\lambda B=P$. Its kernel of $\lambda$ is $D_0$.
+Thus
+\[
+                 gB-B=b(g)P,\qquad \eta(g)=a(g)P ,
+\]
+with $a,b$ ordinary $\F_3$-valued characters.
+
+Write $\zeta^{c_t(g)}=g(\sqrt[3]{t})/\sqrt[3]{t}$.
+The identification of $Y_t$ with $Y_1$ by $z\mapsto\sqrt[3]{t}\,z$
+transports the action to $g_t=\sigma^{c_t(g)}g$. Since
+$\sigma-1=\sigma^2\lambda$ and $\sigma P=P$, we have
+\[
+                       g_t B-B=(b(g)+c_t(g))P.
+\]
+Choose $t$ with $c_t=a-b$ by Kummer theory. The class of $\eta$
+in $H^1(K,J_t)$ is zero, by this explicit coboundary. Apply
+Lemmas~\ref{fano:residual} and~\ref{fano:point}, and descend
+through the prime-to-three extension. For an elliptic subvariety
+as in the last assertion, use its three-torsion. Its Tate lattice
+is free of rank one over $\Z_3[\sigma]$, since the latter is a
+discrete valuation ring and $1+\sigma+\sigma^2=0$.
+\end{proof}
+
+\begin{corollary}\label{axis:plane}
+Suppose $X$ has points everywhere locally. Work over a finite
+extension of degree prime to three. A stable nondegenerate
+two-space in $M$ suffices for $X(k)\ne\varnothing$.
+More generally suppose that $M$ contains a stable irreducible
+two-space $U$, and that $J_1$ also has a deck-stable elliptic
+subvariety defined over that field. Then $X(k)\ne\varnothing$.
+\end{corollary}
+
+\begin{proof}
+A nondegenerate binary form over $\F_3$ represents $1$, and its
+isometry group has order four or eight. This follows at once by
+diagonalizing, with the two kinds represented by
+$x^2-y^2$ and $x^2+y^2$. After another prime-to-three extension
+a norm-one axis is fixed, so Proposition~\ref{axis:point}(i)
+applies.
+
+For the second assertion, irreducibility leaves only the case
+where $U$ is totally isotropic. The elliptic first kernel $D_0$
+pairs trivially with $U$, since the induced equivariant map
+$D_0\to U^\vee$ is zero by irreducibility. Also $D_0$ is not
+contained in $U$. Hence $D_0$ maps isomorphically to the
+nondegenerate line $U^\perp/U$, and its own perpendicular contains
+the totally isotropic plane $U$. Its norm is therefore $2$.
+Apply Proposition~\ref{axis:point}(ii).
+\end{proof}
+
+\begin{corollary}\label{axis:quaternion}
+Assume local solubility as above. Over an extension $K/k$ of
+degree prime to three containing $\mu_3$, suppose $J_1$ has a
+deck-stable elliptic subvariety and a deck-stable abelian surface
+$A$, both defined over $K$. Suppose on $V_3 A$ over
+$\Q_3(\zeta)$ the action is the product of a scalar character
+and a representation with finite image containing a subgroup
+isomorphic to the quaternion group of order eight. Then
+$X(k)\ne\varnothing$.
+\end{corollary}
+
+\begin{proof}
+The scalar character has values in $\Z_3[\zeta]^\times$ by
+compactness. Thus the finite part preserves the actual Tate
+lattice of $A$. Modulo $\lambda$ its quaternion subgroup still
+acts faithfully since the congruence kernel is pro-three. Its
+two-dimensional action is irreducible, since otherwise it would
+be a sum of characters by Maschke's theorem. Multiplication by
+the residual scalar does not change the invariant subspaces.
+Using the inclusion $A[\lambda]\subset J_1[\lambda]$ we obtain
+the required irreducible $U$ in Corollary~\ref{axis:plane}.
+
+In particular this applies when the surface is geometrically
+deck-isogenous to the square of an elliptic curve $E_0/K$ with
+the same deck type, and the image on
+$\Hom^0_{\rm deck}(E_0,A)$ contains that quaternion group.
+Indeed evaluation tensors this two-space over $\Q(\zeta)$,
+after extension of scalars, with the one-dimensional Tate
+representation of $E_0$ over $\Q_3(\zeta)$. The action on the
+geometric homomorphisms factors through a finite extension.
+\end{proof}

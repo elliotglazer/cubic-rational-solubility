@@ -1,0 +1,506 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Three prime-value hypotheses for norm-trace surfaces}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\FF}{\mathbf F_3}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\inv}{\operatorname{inv}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\disc}{\operatorname{disc}}
+\newcommand{\Br}{\operatorname{Br}}
+\newcommand{\BB}{\mathcal B}
+\newcommand{\cor}{\operatorname{Cor}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\nn}{\operatorname{N}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\res}{\operatorname{res}}
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\Large\bfseries Three prime-value hypotheses for cubic\\[4pt]
+norm--trace surfaces\par}
+\medskip
+Supplement to the two pencil manuscripts
+\enspace $\cdot$ \enspace 22 December 2026
+\end{center}
+\begin{abstract}
+For reducible \(H\) we use the binary parameter even when
+the fields of \(G\) and \(J\) coincide. In the remaining
+plane case we prescribe both conjugate coordinates by one
+prime ideal. The resulting conditional theorem for all
+smooth norm--trace surfaces over the rationals needs just
+the simultaneous prime degrees \((9,9),(2,3),(1,3,3,9)\)
+and elliptic three-primary finiteness. Over a number field
+multiply the degrees by its degree. In particular the larger
+list of four polynomials can be replaced by \((1,1,3)\)
+off one explicitly identifiable coincidence.
+\end{abstract}
+
+\section{Statement and notation}
+
+We write \textup{[P]} for \emph{A conditional solubility
+criterion for cubic norm--trace surfaces} and \textup{[R]}
+for \emph{Rational points on cubic norm--trace surfaces with
+a reducible cubic}. We use the geometry, duality and local
+computations of those two manuscripts. Put \(k\) a number
+field, \(n=[k:\QQ]\), and consider the smooth surface
+\[
+ \nn_{D/k}u=H(S,T),\qquad T=\Tr_{D/k}(u)/3,
+ \qquad H(s)=p s^3+cs+r,\quad p\ne0,\quad s=S/T,
+\]
+with \(D\) cubic \'etale. Put \(G=H-1\),
+\(J=H+\disc(H)/(27p^2)\) in affine notation. Denote the
+signs of \(D,H,G\) by \(\delta,h,g\) and the mod-three
+cyclotomic sign by \(\chi\).
+
+For a positive degree list \(d\), write \(P(d)\) for the
+following statement over \(\ZZ\). Every family of pairwise
+nonproportional irreducible integral polynomials of the
+specified degrees with positive leading coefficients, whose
+product has no fixed prime divisor, takes simultaneous
+prime values at arbitrarily large positive integers.
+Use \(nd\) to multiply each entry by \(n\).
+
+\begin{theorem}\label{thm:lists}
+Assume finiteness of the three-primary Tate--Shafarevich
+groups of elliptic curves over \(k\). The Brauer--Manin
+criterion of \textup{[P]} and \textup{[R]} suffices under
+\[
+             P\big(n(9,9)\big),\quad P\big(n(2,3)\big),
+                   \quad P\big(n(1,3,3,9)\big).
+\]
+On the class excluding
+\begin{equation}\label{eq:except}
+          H\text{ split},\quad D\simeq J
+            \text{ a field},\quad G\text{ irreducible},
+\end{equation}
+replace the last hypothesis by \(P\big(n(1,1,3)\big)\).
+For reducible \(H\) omit the first hypothesis on prime
+values. The finite decision test itself is unchanged.
+\end{theorem}
+
+The irreducible case is \textup{[P]}, including its number-field
+extension. Reducibility of \(D,G\) or \(J\) gives the elementary
+cases of \textup{[R]}. We assume for the rest of the proof that
+\(D\) is a field, \(H\) is reducible, and \(G,J\) are irreducible.
+
+Use the elliptic pencil over \(s\) and the notation of
+\textup{[R]}, Sections 2--4. Thus \(a=H(s)\),
+\[
+ A\xrightarrow{\phi} A'\xrightarrow{\nu} A,\qquad
+ A[\phi]=\FF(\delta),\quad A'[\nu]=\FF(\chi\delta),
+\]
+and \(w\) denotes the primary scalar class of the
+\(D\)-rotation. Let \(F\) contain the sign fields and cube
+roots of unity, of degree a power of two over \(k\). Use
+the old local parameters witnessing the test, with the initial
+cuts to
+\begin{equation}\label{eq:cut}
+              U=\langle w\rangle,\qquad
+              U^*=0\text{ or }\langle b_G\rangle,
+\end{equation}
+where \(b_G\) is the dual class of the \(G\)-rotation when
+\(g=\chi\delta\). Include all relevant fixed exceptions
+before the cuts. At added ordinary places take good scalar
+parameters. At a new \(H\)-prime the primary condition is
+zero, the dual one full, and at a new \(G\)-prime the two
+are reversed. The change at \(H\) is trivial if
+\(\delta\) is negative on Frobenius. The analogous sign
+at \(G\) is \(\chi\delta\).
+
+As in \textup{[P]}, Section 3, we aim for a primary quotient
+by Kummers of dimension at most one and a dual quotient of
+even dimension. They have the same parity by the elliptic
+finiteness assumption, giving the required primary Kummer
+condition on \(w\). We use the alternating form
+\(\BB^*\) that kills global dual Kummers. In particular a
+nondegenerate block of size four certifies an even dual
+quotient when we have an upper bound of four.
+
+\section{A dual pair and the one plane case}
+
+If \(b_G\) survives and \(J\not\simeq D\), use
+\textup{[R]}, Lemma 3.1, to add one dual
+class \(y\) at an \(H\)-prime and give the two classes
+\(b_G,y\) a nonzero pairing. We recall why this remains
+available. The prescribed place splits \(F,D\) and reads
+the \(J\)-rotation nontrivially. The two root choices
+change the local correction for \(b_G\) by that reading,
+and all later terms vanish. We may choose the successful
+root before fixing subsequent parameters, since the earlier
+terms are locally constant and later changes will retain
+both classes. This uses the reversed Hesse-plane lift
+of \textup{[P]}, Section 6.
+
+If \(b_G\) survives and \(D\simeq J\), the sign identity
+\(\sgn J=\chi h g\) gives \(h=1\), so \(H\) splits.
+Take the line class \(\beta\) on \(A\) from
+\textup{[R]}, Section 6. It maps to \(b_G Q'\) up to sign.
+Suppose first that \(\beta\) fails local solubility at
+one old choice. Use the shorter binary alternative of that
+section. Namely at this place there is a scalar correction
+\(k_v\) for \(\beta_v\), outside the primary Kummer space.
+By local duality choose a dual Kummer class pairing
+nontrivially with it. Prescribe this value for \(y\) at
+that place and zero at all the other old places and earlier
+controls, with one new ramification at an \(H\)-prime
+split in \(D,F\). The only forced primary reading is that
+of \(w\), and the prescription annihilates it. The
+Poitou--Tate construction of \textup{[R]}, Section 3, thus
+applies. The new class gives
+\(\BB^*(b_G,y)\ne0\), since the correction for \(\beta\)
+can be taken zero at every further place. This argument
+works over \(k\) also when \(\chi=1\). We treat the
+required final primary readings below without assuming
+\(J\not\simeq G\).
+
+In either of the preceding pair constructions, we may defer
+the insertion of \(y\) or omit it. All we need for the moment
+is the availability of that pair.
+
+The sole remaining case of this step is \eqref{eq:except}
+with \(b_G\) retained and \(\beta\) locally soluble at all
+old choices. We use the \emph{untwisted} plane of
+\textup{[R]}, Section 6. We can discard every construction
+with a privately ramified twist of this plane.
+For \(\delta=1\) use the two frozen linear coordinates of
+that section. When \(\chi=1,\ D\simeq G\simeq J\), use
+the last two alternatives of \textup{[R]}, Section 11,
+on that same plane. In its notation \(k_v=0\) is available
+everywhere and no preliminary binary comparison is required.
+The two remaining constructions there use either the extra
+primary row or the pair with \(y_j\), respectively.
+In all these cases the remaining degrees over \(k\) are
+\(1,3,3,9\).
+
+\subsection*{Freezing the conjugate coordinates}
+
+Let now \(\delta\ne1\) in this last plane case. Put \(M\)
+the quadratic field of \(\delta\). Write
+\[
+  S-t_0T=L_0 L_1 L_2,\qquad L_2=\overline{L_1},\qquad
+           R_i=S-t_iT\quad(i=1,2),
+\]
+where bar is conjugation in \(M/k\) and \(L_0\) is rational.
+The three \(L_i\) are independent. The two \(R_i\) are
+irreducible cubics over \(k\), and \(G(S,T)\) is irreducible
+of degree nine. The direction \(L_1=L_2=0\) is a vertex,
+hence lies on none of those other members of the pencil.
+It follows that as polynomials in \(L_0\) all three have
+constant nonzero leading coefficients. Include the exceptions
+of these coefficients and the coordinates among the
+prescribed places.
+
+Fix the two \(k\)-coordinates of \(L_1\in M\) and let \(L_0\)
+vary. As functions of these two coordinates, the remaining
+polynomials are generically irreducible in \(L_0\) by
+Gauss's lemma. As in \textup{[R]}, Lemma 3.2, finitely many
+further congruences on the two fixed coordinates ensure full
+specialization group over \(k\), preserving irreducibility and
+coprimality. One may require \(L_1,L_2\) to be units at all
+these new places. Indeed use an initial Hilbert specialization
+with \(L_1\ne0\) and choose sufficiently large good primes
+for all the conjugacy classes of its splitting group.
+One can complete the two coordinates to a unit product of
+all the forms at each such prime by the leading coefficients
+and the degree bound.
+
+Realize the specified balls for \(L_1\) at all prescribed
+finite places of \(M\), integrally elsewhere, by some
+\(\alpha\in M^\times\). Let \(\mathfrak a\) be the outside
+part of its principal ideal. In the ray class of \(\mathfrak a\),
+for a sufficiently deep modulus on the prescribed places,
+choose a large prime ideal \(\mathfrak l\) of absolute
+residue degree one, unramified over \(\QQ\).
+This is possible by Chebotarev, since higher residue degrees
+have density zero. Write
+\(\mathfrak l\mathfrak a^{-1}=(z)\) with \(z\) congruent
+to one as required. Set \(L_1=\alpha z\) and
+\(L_2=\overline{\alpha z}\). If needed one uses the narrow
+ray class. Real places impose no cohomological constraints.
+Thus \(L_1 L_2\) has one new prime of \(k\), of order one,
+split in \(M\). At all places over its rational prime choose
+\(L_0\) to avoid every remaining zero modulo the place.
+This is possible by the fixed leading coefficients, taking
+the rational prime large.
+
+The single prime of \(L_1L_2\) now plays exactly the role of the
+quadratic terminal in \textup{[R]}, Section 6. In particular
+\(L_1/L_2\) has opposite valuations \(1,-1\) above that prime.
+The tritangent comparison and the private primary reading give
+respectively zero on \(w\) and a nonzero reading on the private
+class, by the same reciprocity computation there. At every
+other unprescribed place the ratio is a unit. Use the usual
+negative signs for \(L_0,R_1,R_2\), and for \(G(S,T)\) when
+\(\chi\delta\ne1\). These four remaining degrees are
+\(1,3,3,9\), all odd over \(k\). The sign adjustments and
+prime values on the last line are as in \textup{[R]},
+Section 11. This proves the desired bound for the plane case.
+
+\section{A binary parameter for the reversed coincidence}
+
+All further cases have the binary parameter. The dual part in
+\eqref{eq:cut} is zero or can be enlarged to the pair
+\(b_G,y\) with nonzero entry. If
+\begin{equation}\label{eq:reversed}
+                 \delta=h=\chi,\qquad J\simeq G
+\end{equation}
+does not hold, use the ordinary binary argument of \textup{[R]},
+Section 4, with that pair if present. To verify the exact scope,
+the only uses of \(J\not\simeq G\) there are the quadratic
+terminal when \(\delta=h\ne1\), and the three rational
+\(H\)-roots when \(\delta=1\). Equality \(J\simeq G\)
+forces \(h=\chi\). Thus these exceptions are exactly covered
+by \eqref{eq:reversed}. Even if \(D\simeq J\), the private
+row argument in Section 4 uses just \(J\not\simeq G\) in
+these two situations.
+
+Assume henceforth \eqref{eq:reversed}. The primary module
+is \(\mu_3\) and the dual module is constant. Use the reversed
+line class \(\beta'\) on \(A'\) from \textup{[R]}, Section 5,
+and write the scalar lift there as \(Y(s)\). With
+\(M=k(\zeta_3)\), it satisfies
+\begin{equation}\label{eq:ratio}
+     Y(s)|_M=\pm\kappa\left(\frac{s-t_1}{s-t_2}\right)+c_0,
+                   \qquad c_0\in H^1(M,\FF).
+\end{equation}
+Here \(t_0\in k\) and \(t_1,t_2\in M\) are the \(H\)-roots.
+We allow \(Y_j=Y+j b_G\) for \(j\in\FF\) if \(g=1\), and
+only \(j=0\) otherwise. The class of \(Y_j\) on \(A'\) is
+the corresponding translation \(\beta'_j\).
+
+At any subsequent ordinary place, \(Y_j\) is locally dual
+Kummer. At \(H\) this follows from the full condition, and
+at good parameters or poles from \eqref{eq:ratio} and
+unramifiedness. In particular
+\begin{equation}\label{eq:Gzero}
+                   Y_j=0\qquad\text{at a new }G\text{-prime}.
+\end{equation}
+Indeed a local \(G\)-root makes the line cocycle trivial
+after an extension of degree prime to three, since the
+\(G,J\) fields coincide. Its dual scalar representative is
+therefore in the zero dual condition. This includes any
+auxiliary \(G\)-prime for a private primary row.
+
+\subsection*{No translation is soluble at all old choices}
+
+Let \(L_v\) be the old primary local space. There exist
+\(x_v\in L_v\) such that
+\begin{equation}\label{eq:old}
+  \sum_v\inv_v(x_v\cup Y(s_v))\ne0,\qquad
+  \sum_v\inv_v(x_v\cup b_{G,v})=0\quad\text{if }g=1.
+\end{equation}
+Otherwise local duality puts some \(Y_j\) in the dual local
+spaces simultaneously, contrary to the hypothesis. Insert the pair
+of Section 2 if \(b_G\) survives, taking zero for \(x_v\)
+at all earlier added controls, including this pair's prime.
+Introduce the primary class \(x\)
+with these old values, and one nonzero ramification at a
+\(G\)-prime split in \(F,G\). Indeed the only possible
+compatibility condition on the relaxed dual readings is the
+one against \(b_G\) when \(g=1\), exactly the second condition
+of \eqref{eq:old}. For \(g\ne1\) this rotation has a different
+sign from the dual scalar module. Every current dual class pairs
+to zero with the old prescriptions by local duality, so is zero
+at the new prime. We have added just \(x\).
+
+When \(\chi\ne1\), arrange negative \(\chi\)-sign at the
+linear \(H\)-terminal. The quadratic terminal splits \(M\).
+As in \textup{[R]}, Section 4, it retains \(w\) by
+reciprocity against the ratio in \eqref{eq:ratio} and the
+vertical condition. It cuts \(x\) by reciprocity against
+\(Y(s)\), since the old total \eqref{eq:old} is nonzero,
+the \(G\)-terms vanish by \eqref{eq:Gzero}, the ratio is a unit
+at \(t_0\) and poles, and the two orders at the quadratic
+terminal are opposite units modulo three. Earlier \(H\)-controls
+have \(x_v=0\).
+
+When \(\chi=1\), the roots \(t_i\) are rational over \(k\).
+Use the ordinary binary scaling of \textup{[R]}, Section 2,
+to make the three \(w\)-sums zero separately, which retains
+\(w\) at the three \(H\)-terminals. Insert one further
+private primary generator at a \(G\)-test, with zero
+previous values, splitting also all radicals of \(r_0-t_i\)
+for a \(G\)-root \(r_0\). Prescribe \(T\) a noncube unit
+as in \textup{[R]}, Section 4. Its row at the three terminals
+is a nonzero all-equal row by reciprocity. The row of \(x\)
+has distinct entries at \(t_1,t_2\), by \eqref{eq:old},
+\eqref{eq:Gzero} and reciprocity against \eqref{eq:ratio}.
+An unramified \(x\) at this further test still pairs to zero
+by \eqref{eq:Gzero}. The two rows have rank two, so both
+primary additions are cut. The one new dual line is the
+torsion boundary \([a]\), with terminal valuations
+\((1,1,1)\).
+
+In both cases the \(G\)-terminal adds only the primary torsion
+line \([1-a]\) by its fresh valuation, without dual loss.
+The dual quotient has dimension zero or two by the initial
+pair, so the parity argument applies.
+
+\subsection*{A translation soluble at all old choices}
+
+Take a single such \(j\). We will retain \(Y_j\) as a dual
+Selmer class, without requiring it to be globally Kummer.
+This is the point of using two simultaneous pairings.
+
+The constant obstruction to lifting \(\beta'_j\) through
+\(\phi\) vanishes by \textup{[P]}, Section 8. Indeed use
+the soluble old choices and an independent good parameter
+at each ordinary place, then apply Brauer--Hasse--Noether.
+Include any new constant exceptions with good choices.
+The reversed second functional of \textup{[P]}, Section 9,
+uses the corrected radical
+\[
+                         d'(S-r_i T)
+\]
+over the splitting field of \(G\) and the signs. The relevant constants are now fixed.
+
+If \(b_G\) survives, first fix the old binary representatives,
+using the separate zero \(w\)-sums when \(\chi=1\). For any
+of the ensuing specializations the value
+\[
+                      e=\BB^*(Y_j,b_G)
+\]
+is fixed by these old choices. Indeed the second functional
+of \textup{[P]}, Section 9, computes this entry up to a fixed
+nonzero factor from the local lift corrections. Use the
+same old balls, shrinking to preserve the local terms. At all
+new places keep the coordinates primitive. The class \(b_G\)
+is unramified there, so all these terms vanish by the reversed
+scaling corollary of \textup{[P]}, Section 8, including at
+\(H\)-tests and poles. At \(G\)-primes one has \(b_G=0\).
+Any additional exceptional places of the fixed lift have been
+included before this choice.
+
+When \(e\ne0\), use just \(b_G,Y_j\) and omit both
+\(y,z\). The terminal count below is unchanged apart from
+those omitted classes. It gives a dual quotient of dimension
+two directly. When \(e=0\), insert \(y\) by Section 2 before
+the following construction. Its new place is ordinary for
+the fixed lift and does not change \(e\). When \(b_G\) is
+absent, no such distinction is needed.
+
+Except in the completed alternative \(e\ne0\), take a fresh
+\(H\)-prime \(q\). Require
+complete splitting of \(D,F,G,J\), the relaxed primary classes,
+and all cube roots of the conjugates of \(d'(t-r_i)\) for
+\(H\)-roots \(t\) and \(G\)-roots \(r_i\).
+If the pair \(b_G,y\) arose from the Hesse-plane construction,
+require splitting also of its line rotations at every
+\(H\)-root. These are fixed finite conditions. Introduce a
+dual class \(z\) ramified at \(q\), zero at every earlier
+place, by Poitou--Tate. Choose \(H\) of order one at a
+root \(t\) and the binary coordinate \(T\) a noncube unit
+there. This is free scaling, since \(w_q=0\).
+
+Once the classes are retained to the final parameter, we have
+\begin{equation}\label{eq:block}
+       \BB^*(Y_j,z)\ne0,\qquad
+       \BB^*(b_G,z)=0\quad\text{if the initial pair is present}.
+\end{equation}
+For the first assertion use that \(Y_j\) represents
+\(\beta'_j\) on \(A'\). Thus the second functional is a
+nonzero multiple of the indicated row of the alternating
+form, by the lift comparison of \textup{[P]}, Section 9.
+At \(q\) the line cocycle vanishes, and the corrected radical
+pairs the noncube unit \(T\) with the ramified class \(z\).
+The contributions over \(q\) agree because \(A[\phi]=\mu_3\)
+over \(k\) and the comparison field of signs has degree
+prime to three. The earlier terms are zero by construction.
+At subsequent \(G\)-tests and the \(G\)-terminal, \(z\) is
+locally zero. At all remaining new places the unramified
+calculation of \textup{[P]}, Section 8, applies to the
+primitive binary pair, including at poles. For the second
+assertion, the Hesse-plane correction at \(q\) is zero by
+the extra splitting. In the alternative using \(\beta\)
+the correction is zero there because \(D\) splits.
+The earlier and remaining terms vanish as in Section 2
+above. This proves \eqref{eq:block}.
+
+Here is the terminal count justifying retention.
+When \(\chi\ne1\) make the linear terminal harmless as
+before. The quadratic terminal retains \(w\) and adds a dual
+line, represented by \(Y_j\) thanks to its new ramification
+in \eqref{eq:ratio}. When \(\chi=1\) retain \(w\) at
+all three terminals as before and insert only the nonzero
+all-equal primary row at a \(G\)-test, splitting all the
+previous dual classes including \(z\). These terminals
+cut that primary row and add two dual lines, namely
+\([a],Y_j\) by the independent terminal patterns
+\((1,1,1)\) and \(\pm(0,1,-1)\).
+Again \(G\) adds the primary torsion line without losing
+any dual class. Thus, modulo the known dual torsion line
+when present, the list is either \(Y_j,z\) or
+\(b_G,y,Y_j,z\). In the omitted-pair alternative it is \(b_G,Y_j\).
+The four-dimensional alternating matrix has Pfaffian
+\[
+ \BB^*(b_G,y)\BB^*(Y_j,z)
+ -\BB^*(b_G,Y_j)\BB^*(y,z).
+\]
+
+The second product vanishes by \(e=0\), while the first
+is nonzero by construction. The two-dimensional matrices are
+also nondegenerate. Thus the dual quotient has dimension
+two or four in this branch, and the primary one has dimension
+at most one. This completes the binary argument.
+
+\section{The exact prime hypotheses}
+
+For the binary argument always freeze one rational \(H\)-factor
+by a prime progression, as in \textup{[R]}, Section 4, using
+the narrow ray class theorem over \(k\). Here are details that
+apply also to the exceptional reversed cases just treated.
+With \(U_0=S-t_0T\), fix \(U_0\) with all its old contents and
+residues and one large new prime of order one. If a negative
+\(\delta\)-sign is required, use the harmless auxiliary prime
+of that sign for a sign adjustment as in \textup{[R]},
+Sections 3 and 11. All fixed coordinates have the prescribed
+local values, up to the selected open balls. At each new prime
+of \(U_0\) take \(T\) a unit. The remaining polynomials in
+\(T\) have nonzero constant leading coefficients up to fixed
+scalars, since \(t_0\) is not a root of any of them. The
+map \(s=t_0+U_0/T\) preserves their root fields and degrees.
+Consequently, after the rational norm construction of
+\textup{[P]}, Section 11, their simultaneous degrees are
+\[
+                            n(2,3)\quad\text{or}\quad n(1,1,3).
+\]
+These and all preceding choices use one common parameter.
+The plane case instead gave \(n(1,3,3,9)\).
+
+For clarity \(P\big(n(1,3,3,9)\big)\) implies
+\(P\big(n(1,1,3)\big)\). For any admissible list of degrees
+\(n,n,3n\), compose all three polynomials with \(X^3+B\)
+to get degrees \(3n,3n,9n\). Choose \(B\) so that all three
+original values at \(B\) are units at every prime up to \(16n\).
+At three distinct larger primes, one per original polynomial,
+take \(B\) near a simple degree-one root of the corresponding
+polynomial, to exact order one. Such primes exist by Chebotarev.
+If \(\alpha\) is that root in its number field, then
+\(X^3+B-\alpha\) is Eisenstein at the chosen degree-one place.
+Hence the composition is irreducible by the tower law. Append
+\(X^n+q\) with \(q>16n\) any prime. This polynomial is
+irreducible, coprime to the others by degree, and a unit at
+zero at each of the small primes. The composed polynomials
+remain primitive since substitution by a monic nonconstant
+polynomial is injective over each residue field. At primes
+above \(16n\) the nonzero product has degree below the prime.
+This proves admissibility and the implication. The identical
+composition without an extra factor reduces \(n(3,3)\) to
+\(n(9,9)\), using the small-prime cutoff \(18n\).
+This completes the proof of Theorem~\ref{thm:lists}.
+\end{document}

@@ -1,0 +1,4 @@
+Local CRT checked 18 coupled patterns, one active k'=0, and individual local cubes
+CRT sample fails the global cube condition at 19
+Independent affine control matrices 648
+Independent fifth control matrices 2304

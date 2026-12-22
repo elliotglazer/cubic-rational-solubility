@@ -1,0 +1,28 @@
+Contact coefficients and Hesse discriminants exact over Q(t).
+199-double 7
+2-even-1-1 191
+2-even-2-2 156
+2-even-3-0 5
+2-even-3-1 27
+2-even-3-2 10
+2-even-4-0 114
+2-odd-1-1 168
+2-odd-2-2 36
+2-odd-3-0 5
+2-odd-3-1 16
+2-odd-3-2 9
+2-odd-4-0 101
+2-pole 168
+3-deep pole 192
+3-minus 448
+3-plus 447
+3-simple pole 32
+3-zero 224
+5-double 267
+C-pole 37
+D-fail 195
+D-scaled 78
+L-zero 29
+double 754
+smooth 3810
+Total 7526

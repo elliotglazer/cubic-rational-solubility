@@ -1,0 +1,197 @@
+\section{The twisted Weil cup on the all-negative profile}
+\label{add:twisted}
+
+Take \(s=0\) and the projected local letter \(A_{1,v}=0\) of
+Section~\ref{wildext:fixed}. Use the scalar \(\tau\) of the current
+twist. Write \(X_2=\eta+\lambda\xi\), and set
+\[
+ u=\xi_{b^*},\qquad x=\xi_y,\qquad j=\xi_z,\qquad a_2=d\theta-x.
+\]
+The letter \(x\) here denotes a cochain, independently of the name
+of any additive first class. The relevant two-layer Selmer classes are
+\[
+       D_2=(d,u)\text{ on }E_1,\qquad
+       Y_2=(-\theta,a_2)\text{ on }E_2.
+\]
+The first is \(B^\dagger X_2\). The second is the shortened second
+elliptic projection of the prescribed local continuations, since
+\(A_{1,v}=0\). Its global cocycle condition is checked below. We use
+this construction when \(d\) is a first class on both elliptics and
+\(\theta\) is an additive first class on both, as in
+Sections~\ref{add:profilesactive} and~\ref{add:profilesinactive}.
+
+Work on the positive group, summing local invariants upstairs divided
+by two. Products in a single slot denote pointwise products.
+Write \(m\) for the coefficient of \(\lambda^2\) in the \(e\) entry
+of \(gb^*\) in the neighbour at the reference scalar \(-d\).
+Thus \(m\) is the reference coordinate used in
+Section~\ref{wildext:equal}. Multiplication of the matrices at this
+reference by the scalar with first digit \(\tau+d\) gives, modulo
+\(\lambda^2\) on \(J\),
+\[
+\begin{aligned}
+ g b^*&=b^*-\theta_g z+
+    \lambda\big(\tau_g b^*+L_gb+\theta_g y+
+               (m_g-(\tau_g+d_g)\theta_g)z\big),\\
+ g y&=y-d_gz+\lambda(\tau_g y-\theta_g b-\tau_g d_g z),\\
+ g z&=z+\lambda\tau_gz,\qquad gb=b+\lambda\tau_gb .
+\end{aligned}
+\]
+Composition in the \(b^*\)-to-\(z\) entry gives
+\(\partial m=-\theta\cup d\).
+Equivalently the digit at \(d\) has differential
+\(\theta\cup d-d\cup\theta\), and the change to \(-d\) subtracts
+\(d\theta\). Since
+\(\eta=d(b+b^*)+\theta y-d\theta z\), we have
+\begin{equation}\label{add:twistedletters}
+\begin{aligned}
+ \partial u&=-\tau\cup d,\qquad
+ \partial x=-\tau\cup\theta-\theta\cup d,\qquad
+ \partial a_2=(\tau-d)\cup\theta,\\
+ \partial j&=\theta\cup u+d\cup x-
+          (m-(\tau+d)\theta)\cup d+(\tau d)\cup\theta+\tau\cup(d\theta).
+\end{aligned}
+\end{equation}
+In particular, writing
+\[
+                      q=m,\qquad w=j-d(q-x),
+\]
+we have \(\partial q=-\theta\cup d\) and
+\(\partial(q-x)=\tau\cup\theta\).
+
+Take absolute cocycle continuations \(D_3=(d,u,r)\),
+\(Y_3=(-\theta,a_2,R)\), without a Selmer condition at the last
+digit. They exist by the scalar degree-two injection, since the
+two-layer classes admit local Kummer continuations. Equivalently on
+the unrestricted positive groups this follows by the local-global
+injection for the Brauer group in degree two. Use the corresponding
+signs by restriction and trace. For local Kummer continuations of
+the very same two-layer representatives denote the last digits by
+\(r_v,R_v\). Define the two global-minus-local sums
+\[
+ B_A=\sum_v\inv_v((R-R_v)\cup d),\qquad
+ B_D=\sum_v\inv_v((r-r_v)\cup\theta).
+\]
+
+\begin{lemma}\label{add:twistedlemma}
+There is a local invariant \(I_v\), computed below from the two
+local continuations and \(q,w\), such that
+\begin{equation}\label{add:twistedsum}
+                         \sum_v I_v=-B_A-B_D .
+\end{equation}
+It is zero wherever \(d=0\) and at unramified places with unramified
+data. At a split negative tame ramification of \(d\), changing \(j\)
+by an unramified character \(z_0\) changes \(I_v\) by
+\(\inv_v(d\cup z_0)\). This permits any value.
+If \(D_3\) is a genuine global continuation then the vanishing of the
+sum is equivalent to vanishing of the secondary comparison of \(Y_2\)
+against \(d\).
+\end{lemma}
+
+\begin{proof}
+Use integer representatives in \(\mathcal O/\lambda^3\), where
+\(\lambda^2=-3\). The two action scalars through this precision are
+\[
+ \sigma_T=1+\lambda\tau+\lambda^2(\mu+\tau^2/2),\qquad
+ \sigma_{T/D}=1+\lambda(\tau-d)+\lambda^2(\mu+(\tau-d)^2/2).
+\]
+Their product with conjugation on the first is
+\(\nu=\sigma_{T/D}\overline{\sigma_T}
+       =1-\lambda d+\lambda^2(2\mu+d^2/2)\).
+The two-cochain \(C=Y_3\cup\overline{D_3}\) is closed with target
+action \(\nu\). Transporting the second argument in the cup gives
+\[
+ C_0=-\theta\cup d,\qquad
+ C_1=a_2\cup d+\theta\cup u+(\tau\theta)\cup d .
+\]
+Equation~\eqref{add:twistedletters} implies
+\[
+\begin{aligned}
+ C_1+d\cup q-\partial j
+   &=(q-x)\cup d+d\cup(q-x)-(\tau d)\cup\theta-\tau\cup(d\theta)\\
+   &=-\partial\big(d(q-x)\big).
+\end{aligned}
+\]
+The last equality uses the pointwise product rule and
+\(\partial(q-x)=\tau\cup\theta\). Therefore the following expression is
+defined and closed with scalar coefficients.
+\begin{equation}\label{add:twistedcochain}
+          \mathcal I=
+          \frac{C-\partial_\nu(\widehat q+\lambda\widehat w)}
+               {\lambda^2}\pmod\lambda .
+\end{equation}
+Indeed the two lower digits of the numerator vanish, and the positive
+group acts trivially on its last layer. Hats denote arbitrary integer
+representatives. Changing the representative of \(q\) adds a scalar
+coboundary and the lift of \(w\) has no effect. Using the full twisted
+coboundary includes the carry of \(q\). The resulting sign is the
+\(\mu_3\) sign, since \(d,q\) are odd and the upper entry of \(Y_2\)
+and \(w\) are additive.
+
+Define \(I_v\) by the local invariant of
+\eqref{add:twistedcochain} using \(r_v,R_v\) and the same \(q,w\).
+Its cochain differs from the global one by
+\[
+                     (R_v-R)\cup d-\theta\cup(r_v-r).
+\]
+This follows since conjugation fixes \(\lambda^2\) and no first-digit
+action correction can affect the last displacement. Reciprocity and
+graded commutativity of the scalar discrepancy cups give
+\eqref{add:twistedsum}. Local orthogonality with \(d\in K_2\) and
+\(\theta\in D_1\) gives independence of the local last digits. If
+\(D_3\) is genuine it gives \(B_D=0\), and \(B_A\) is the secondary
+comparison in the convention of the statement.
+
+If \(d=0\) locally, \(q\) is an ordinary cocycle and
+\(\nu=1+2\lambda^2\mu\) is cyclotomic. The even coefficients are
+integer constants modulo nine. The Kummer map
+\(H^1(k_v^+,\mu_9)\to H^1(k_v^+,\mu_3)\) is onto, being reduction
+from ninth to third power classes. Lift \(q\) by this map. It gives
+a permitted integer representative with zero twisted coboundary.
+Here \(k_v^+\) denotes a positive completion and the residual target
+has trivial action, so the lifted representative has exactly the
+given reduction. The term \(\partial_\nu(\lambda\widehat w)\) has no
+even part in this precision. Since
+\(D_{3,v}=\lambda D_{2,v}^{\mathrm{short}}\), its shortening is a
+two-layer Kummer on the same elliptic as \(Y_{2,v}\). Conjugation
+negates \(\lambda\), so the even part of the local \(C\), divided by
+\(\lambda^2\), is up to sign the first digit of their two-layer
+Hermitian cup. This is the Weil cup and has zero invariant by local
+Kummer orthogonality. The argument includes ramified auxiliary sites.
+
+At unramified good places take unramified representatives. At a split
+negative ramification of \(d\), adding \(z_0\) to \(j\) increases
+\(w\) by \(z_0\) while \(q,x,u,a_2\) are unchanged. The only new
+even entry of the twisted coboundary is \(-d\cup z_0\). This gives
+the indicated change of \(I_v\), which is surjective by local duality.
+The local change of \(X_2\) by \(\lambda z z_0\) is available from
+the pure unramified \(e\) direction on the surface. The map
+\(\lambda F\to J\) has first image \(z\) on that axis, and its
+composition with \(f\) is divisible by \(\lambda^2\). The change
+preserves \(A_{1,v}=0,D_2,a_2\). The scalar local continuations may
+be kept, since the invariant uses only their separate local Kummer
+properties.
+\end{proof}
+
+\subsection{Frames and further corrections}
+At an old place where the scalar is locally matched, a common
+norm-one frame of first digit \(-c_v\) acts by
+\[
+ u\longmapsto u-c_vd,\qquad
+ x\longmapsto x-c_v\theta,\qquad
+ j\longmapsto j+c_vd\theta.
+\]
+The last two changes cancel in \(w\), and \(q\) is unchanged. The
+two elliptic classes transform by the same frame. Taking the
+corresponding local third continuations leaves their cup unchanged.
+A lower coboundary on \(b,b^*,y,z\) changes \(j\) on the positive
+group only by a linear combination of \(d,\theta\), contributing
+zero since \([d\cup\theta]=0\). These are the old changes in the
+restricted interpolation and the three-prime graph movements.
+New sites have \(d=0\) and contribute zero. The ordered comparison
+with the extra dual coordinate is made in
+Section~\ref{wildext:equal}, using the dual pair \((d^2,d)\) to
+account for the allowed \(K_z\) shifts. In particular
+\eqref{add:twistedsum} on its own only controls the sum of the two
+comparisons. The additional argument there simultaneously ensures
+\(B_D=0\) before the norm.

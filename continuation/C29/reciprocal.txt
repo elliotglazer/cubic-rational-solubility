@@ -1,0 +1,2 @@
+Local residue cases 23613 {('border', False): 7449, ('opposition', False): 10311, ('Dpole', False): 906, ('overlap', False): 1545, ('opposition', True): 2718, ('unit', False): 441, ('single', False): 243}
+Exploratory symbol system 58 pivots / 90 symbols, solution: None

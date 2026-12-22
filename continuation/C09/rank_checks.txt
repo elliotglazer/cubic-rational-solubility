@@ -1,0 +1,12 @@
+Tested 2048 rational ordered norm identities, both elliptic models and the first reading.
+F: possible (rank,Sha-corank) under these bounds [(0, 1), (1, 0)]; Selmer corank 1.
+E1 mixed or V: possible (rank,Sha-corank) under these bounds [(1, 1), (2, 0)]; Selmer corank 2.
+E2 mixed, V, A11.3: possible (rank,Sha-corank) under these bounds [(0, 1), (1, 0)]; Selmer corank 1.
+E2 active: possible (rank,Sha-corank) under these bounds [(0, 1), (1, 0)]; Selmer corank 1.
+E2 inactive: possible (rank,Sha-corank) under these bounds [(0, 1), (1, 0)]; Selmer corank 1.
+wild 6a19e278f64991bb0939f91deb6b1d7abb271b58fd7a56d7b9a45c7f26302d0f
+additive 48199967b66acaa567a1df39e6f3e93e78a2e7bd211c3d0397af55528631fb5c
+degrees d9d7eb4cd7df858bd168821d6143f0c6fa33cf4497b90580656626409ca76b16
+elliptic-input c0a327609120e988e0bbe5e825b7fb00136bca97ad81ef83f8a82ed17ff53ac3
+rank-input 9908eabe0b7f4fe36787cdb2dbe95f169d50c28ea828291210626f8c1b725af1
+All five TeX logs and output checks passed.

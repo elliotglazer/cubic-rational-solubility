@@ -1,0 +1,592 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern,amsmath,amssymb,amsthm}
+\usepackage[margin=1.1in]{geometry}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\F}{\mathbf F_3}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\Gm}{\mathbf G_m}
+\newcommand{\Sha}{\mathop{\rm Sha}\nolimits}
+\newcommand{\A}{\mathcal A}
+\newcommand{\B}{\mathcal B}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\Res}{Res}
+\DeclareMathOperator{\inv}{inv}
+\DeclareMathOperator{\Nm}{N}
+\DeclareMathOperator{\Tr}{Tr}
+\title{Paired scalar points}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We construct an odd scalar point and an additive scalar point on one
+cubic twist, with both first divisions ordered locally.  Their common
+twist parameter has degree nine.  Removing one prescribed negative
+prime and introducing one prescribed positive prime lets us use
+Schinzel's conjecture for a single polynomial.  The remaining prime
+has negative sign automatically.  This preserves the first Selmer
+conditions in a signed graph, including its additive tests for the
+middle coordinate.  We separate this conditional transfer from the
+local comparison and graph hypotheses needed to apply it.
+\end{abstract}
+
+\section{The transfer statement}
+
+Let $k$ be a number field with $\zeta=\zeta_3\notin k$.  Write
+$\lambda=\zeta-\zeta^2$, $\chi$ for the quadratic character of
+$k(\zeta)/k$, and
+\[
+ \A=\F,\qquad \B=\F(\chi)=\mu_3 .
+\]
+We identify $\B$ with the exponents of $\zeta$.  Classes with these
+coefficients will be called additive and odd, respectively.  All
+cohomology is continuous Galois cohomology.  A prime away from three
+is positive or negative according as its residue cardinality is
+$1$ or $-1$ modulo three.  At a negative prime the local additive group
+is the unramified line and the local odd group is a ramified line.
+We use the perfect local cup pairing of the two groups.
+
+\paragraph{Scalar conventions.}
+On $E_t$ with equation $y_0^2=x_0^3+t^2$, $t\in k^\times$, put
+$T=(0,t)$.  Use the automorphism $\zeta(x_0,y_0)=(\zeta x_0,y_0)$.
+Then $\lambda^2=[-3]$, and $\lambda$ interchanges $E_t$ and its
+quadratic twist $E_t^\chi$, viewed on the same geometric curve.
+The additive Kummer map has target points on $E_t^\chi$, with first
+divisions on $E_t$.  The odd map has target points on $E_t$, with
+first divisions on $E_t^\chi$.  The translations of an ordered
+division give the first cocycle.  More precisely for an odd point
+$P_*$ and an additive point $P$ we write
+\begin{equation}\label{pair:order}
+ \begin{split}
+ \lambda Q=P_*,\qquad &hQ=\chi(h)\bigl(Q+y(h)T\bigr),\\
+ \lambda R=P,\qquad &hR=R+\delta(h)T.
+ \end{split}
+\end{equation}
+Use fixed representatives for the first cocycles, also at the
+completions.  The second letters $Z,\Delta$ are those of
+$y+\lambda Z,\delta+\lambda\Delta$ obtained by one further division.
+In the signed convention the first digit $\tau$ of the scalar action
+is odd.  Its change on replacing $t$ by $t'$ is the cube class of
+$t'/t$ up to a fixed sign.  Indeed the transport is
+$(x_0,y_0)\mapsto(c^2x_0,c^3y_0)$ for $c^3=t'/t$.
+The additive and odd first local Kummer spaces $D_v,D_v^\perp$
+are exact annihilators by isogeny duality.  Denote the corresponding
+global first Selmer spaces by $A_E,B_E$.
+
+\paragraph{The other first conditions.}
+We use a finite collection of first groups on direct sums of copies
+of $\A,\B$, with arbitrary joint local linear constraints at the old
+places.  Assign to each coordinate a torsion character
+$\tau_i=\tau+\rho_i$, with $\rho_i$ odd and unchanged by twisting.
+Include $\rho_i=0$ for the scalar coordinates.  At a place of direct
+conditions the odd condition is the line of the local torsion
+character and the additive condition is its annihilator.  The line
+of zero means the zero subspace.  At a good unramified place the
+conditions are unramified in both signs.
+
+The principal example uses the threefold with middle character
+$\tau+\rho$ and two plane characters $\tau$.  It includes both grades
+and the additive test group
+\[
+ \mathcal U=\{\mu:\mu_v\in E_{0,v}^{\perp}\ \text{for every }v\},
+ \qquad E_{0,v}=\{c:(c,0)\in L_v\},
+\]
+where $L_v$ is the first local condition with odd middle.  Direct
+conditions are needed only at the three places of the transfer.
+In the signed graph with line action cut out by additive characters,
+we assume that a ramified scalar twist at a good tame place with
+trivial line action gives these direct conditions.  This is the
+first-kernel division rule of the graph.  For the scalar it follows
+by dividing $T$ and using duality.  In particular the argument below
+does not replace any calculation at an old, coupled place.
+
+\paragraph{Old data.}
+Let $S$ be a finite set containing the places over three, all bad
+places, the supports of the given characters and all sites of special
+local conditions.  Let $H_0,H_1$ be the groups of additive and odd
+classes unramified outside $S$.  Archimedean terms are zero.  Require
+the following data.
+\begin{enumerate}
+\item Choose nonzero classes $y\in B_E$ and $\delta\in A_E$.
+At every prescribed place specify actual local points with first
+divisions as in \eqref{pair:order}, on the old twist.
+\item Reserve a negative $r\in S$ at which the underlying normalized
+data are good, all line characters vanish, $\tau_r$ is ramified,
+and all $\rho_{i,r}=0$.  The old conditions there are direct.
+Removing the scalar ramification gives good unramified conditions.
+Require $y_r=0$ and use zero local targets up to sufficiently
+divisible translations on the new good twist at $r$.
+\item Fix any additional odd rows to be kept literally.  All must
+vanish at $r$.  Assume that $\tau$ is independent of the span of
+these rows, $y$ and the $\rho_i$.  The fixed line characters are
+additive and zero at $r$.  At any good place where particular
+additional readings are needed, include the corresponding classes
+in these lists.
+\end{enumerate}
+An enlargement of $S$ by good places with their ordinary conditions
+is permitted before choosing the positive prime.  The old constrained
+groups are unchanged under such an enlargement.
+
+\begin{theorem}[Paired terminal transfer]\label{pair:transfer}
+Under the old data above assume Schinzel's conjecture for a single
+irreducible integer polynomial of degree $9[k:\Q]$ with positive
+leading coefficient and no fixed prime divisor.  There is one twist
+$t'$ and there are two primes $p,q$ outside $S$, positive and negative
+respectively, with the following properties.
+\begin{enumerate}
+\item The change $\xi=\tau'-\tau$ vanishes on $S\setminus\{r\}$,
+equals $-\tau_r$ at $r$, is ramified at $p,q$ and is unramified
+at every other prime outside $S$.
+\item Both $y,\delta$ are realized by points on the new pair of
+scalar curves.  Their ordered first divisions approximate the
+specified local divisions off $r$ after compatible transport, to
+any prescribed finite accuracy.  At $p,r$ use sufficiently
+divisible targets over zero.  The second letters $Z,\Delta$ agree
+with the prescribed ones on the local sign kernel up to the
+\emph{same} change of frame
+\[
+              (Z_v,\Delta_v)\longmapsto
+              (Z_v+c_v y,\Delta_v+c_v\delta).
+\]
+At a nonsplit place use the corresponding signed components.
+\item All the first groups above are carried isomorphically to the
+new groups, with the same localizations on $S\setminus\{r\}$.
+Every admissible additive coordinate is unchanged globally and
+vanishes at $r,p,q$.  In particular $\mathcal U$ is literally
+unchanged.  Each $\tau_i$ as an odd coordinate goes to $\tau_i+\xi$,
+while $y$ and the additional specified odd rows are unchanged.
+\end{enumerate}
+There is no prime-value condition involving a prescribed nonabelian
+Frobenius.  The theorem does not assume finiteness of a
+Tate--Shafarevich group.
+\end{theorem}
+
+\section{Ordering two points}
+
+Take $\theta^3=d\in k^\times$ with $h\theta=\zeta^{y(h)}\theta$.
+Put $L=k(\theta)$, $K_0=k(\zeta)$ and $K=LK_0$.  Then
+$\Gal(K/k)=S_3$ with generators
+\[
+ s\theta=\zeta\theta,\quad s\zeta=\zeta,\qquad
+ \iota\theta=\theta,\quad\iota\zeta=\zeta^{-1}.
+\]
+Indeed $d$ is a noncube, and adjoining $\zeta$ has degree two.
+For an element of $L$ use subscripts $i=0,1,2$ for its conjugates
+under $s^i$, with cyclic indexing.  Over a completion use the
+corresponding ordered embeddings of the local algebra.
+
+\subsection{The two ordered triples}
+
+For a division $Q$ as in \eqref{pair:order}, put
+$w_i=2t/x_0(Q+iT)$.  The transformation law of these entries is
+the permutation $i\mapsto y(h)+\chi(h)i$.  They have polynomial
+\[
+                  w^3+3x_0(P_*)w+2t.
+\]
+In fact $x_0(\lambda Q)=-(x_0(Q)^3+4t^2)/(3x_0(Q)^2)$, and
+$Q+iT$ have the same image under $\lambda$.  Conversely, on the
+open set with distinct nonzero entries, a trace-zero triple of
+this permutation type gives the scalar $t=-\Nm_{L/k}(w)/2$
+and recovers $Q$ uniquely.  To see this, start with a geometric
+point of abscissa $2t/w_0$.  Its two choices of ordinate exchange
+the other two indexed entries, since
+\[
+         x_0(Q+T)-x_0(Q-T)=-4t\,y_0(Q)/x_0(Q)^2.
+\]
+The polynomial gives exactly the prescribed unordered set.  This
+proves the inverse formula and, by equivariance, the required
+descent law for $Q$.  Multiplication of all entries by $c\in k^\times$
+is the transport by $(c^2,c^3)$ from $t$ to $c^3t$.
+
+Now use the two divisions $Q,Q'=Q+P$.  The point $P$ lies in the
+opposite grade and satisfies $hP=\chi(h)P$, so $Q'$ has the same
+affine law as $Q$.  We obtain two trace-zero triples $w,w'$ of
+the same norm.  Set $q_i=w'_i/w_i$.  Then $\prod q_i=1$.
+Conversely, given $q$ of norm one with distinct conjugates, the
+two trace equations
+\[
+           \sum_i w_i=\sum_i q_i w_i=0
+\]
+determine $w$ up to simultaneous scaling of $w,w'$.  A descended
+choice is
+\begin{equation}\label{pair:base}
+ \bar w_i=\lambda(q_{i+1}-q_{i+2}),\qquad
+ \bar w'_i=q_i\bar w_i .
+\end{equation}
+Here $\iota$ interchanges indices $1,2$ and negates $\lambda$.
+On the open set where the two inverse formulas apply,
+\eqref{pair:base} defines the point $P=Q'-Q$ in the opposite grade.
+
+\subsection{The extra ordering is a torus lift}
+
+Consider the isogeny of $k$-tori
+\begin{equation}\label{pair:phi}
+ S_L=(\Res_{L/k}\Gm)/\Gm
+       \xrightarrow{\ \Phi\ } T_L=\ker(\Nm_{L/k}:\Res_{L/k}\Gm\to\Gm),
+ \qquad \Phi([a])=a^3/\Nm_{L/k}(a).
+\end{equation}
+Its kernel is constant of order three, generated by $[\theta]$.
+Over a splitting field the kernel consists of
+$[1:\zeta^j:\zeta^{-j}]$, as follows by setting the first coordinate
+equal to one.  The dimensions are equal, so this also proves
+geometric surjectivity.  A point of $S_L$ over any field extension
+is a vector in the corresponding cubic algebra up to a base scalar,
+since $S_L$ is the open set of nonzero norm in $\mathbf P(L)$.
+
+\begin{lemma}\label{pair:torsor}
+After one fixed choice of the generator of $\ker\Phi$, the
+$\Phi$-torsor above the open set of \eqref{pair:base} is isomorphic
+to the torsor of divisions $R$ with $\lambda R=Q'-Q$.
+In particular their connecting characters agree over every
+completion.
+\end{lemma}
+\begin{proof}
+Over $K$ an inverse of $\Phi$ gives
+$(a_1/a_2)^3=q_1/q_2$, with the three values permuted freely
+by its kernel.  On the curve one has
+\[
+          \frac{w_1}{w_2}
+        =-\frac{y_0(Q)+t}{y_0(Q)-t}.
+\]
+The rational function on the right has divisor
+$3[-T]-3[T]$.  Its cube root gives the $\lambda$-division
+cover over $K$ up to a constant twist and inversion.  Indeed
+$[-T]-[T]$ represents the nonzero kernel class $-2T$ in
+$\operatorname{Pic}^0$, killed by the dual isogeny.  Its pullback is
+principal over the ground field, so the pulled-back function is a
+constant times a cube.  The function itself is not a geometric cube
+because the class is nonzero.  Hence its cube-root extension has
+degree three and, after removal of the constant, gives the full
+division cover.  Taking the ratio at $Q'$ and $Q$ cancels the
+constant and gives the division class of $Q'-Q$ by additivity.
+The resulting ratio is $q_1/q_2$.
+
+Apply this calculation over the generic field of $T_L$ after
+adjoining $K$.  The base is geometrically integral, so the constant
+Galois group is still $S_3$.  Restriction of additive characters
+is injective because $\operatorname{Hom}(S_3,\F)=0$.  The generic
+torsors therefore agree over $k(T_L)$ with the indicated choice of
+generator.  Both are finite \'etale over the open in question.
+The generic isomorphism extends there by normalization, since the
+base is smooth.  In particular this identification specializes even
+where restriction to a local splitting field could lose a character.
+\end{proof}
+
+\subsection{A common polynomial of degree nine}
+
+Let $J/k$ be the cyclic cubic extension of $\delta$.
+Since $y,\delta$ satisfy dual local Kummer conditions, their cup
+vanishes everywhere locally and hence globally by Brauer injection.
+Choose $c\in K_0^\times$ representing $\delta|_{K_0}$ in Kummer
+coordinates, with the sign of Lemma~\ref{pair:torsor}.  Thus
+$[\iota c]=-[c]$.  The vanishing cup over $K_0$ says that $c$ is
+a norm from $K/K_0$.  Indeed the associated cyclic algebra with
+generator $s$ and scalar $c$ splits.  Its three-dimensional
+representation has rank one over $K$, and the operator implementing
+$s$ is $v s$ with $(vs)^3=\Nm_{K/K_0}(v)=c$.
+
+Take such a $v$, set $p_0=s(v)/v$, and put
+$q_*=p_0\iota(p_0)\in L^\times$.  It has norm one.  Moreover
+\[
+ \frac{s p_0}{s^2p_0}=\frac{(s^2v)^3}{c},\qquad
+ \left[\frac{s q_*}{s^2q_*}\right]=-[c]+[\iota c]=[c].
+\]
+Thus the connecting character of $q_*$ for \eqref{pair:phi} is
+$\delta$ by the kernel computation and injectivity of restriction.
+For a variable $a\in L^\times$ put
+\begin{equation}\label{pair:polynomial}
+ \begin{gathered}
+ Q_i^*=(s^i q_*)a_i^3,\quad q_i=Q_i^*/\Nm_{L/k}(a),\\
+ w_i=\lambda(Q_{i+1}^*-Q_{i+2}^*),\qquad w'_i=q_iw_i,\\
+ F(a)=\Nm_{L/k}(w)
+     =\lambda^3\prod_{i=0}^2(Q_{i+1}^*-Q_{i+2}^*).
+ \end{gathered}
+\end{equation}
+These are \eqref{pair:base} scaled by $\Nm_{L/k}(a)$.
+They give the twist $t'=-F(a)/2$ and the prescribed characters.
+
+The three $a_i$ are independent linear coordinates over $K$.
+Each difference of two cubics in \eqref{pair:polynomial} splits
+into three distinct linear factors over $KJ$.  In fact a cube root
+of the relevant coefficient ratio generates $KJ/K$ by the
+calculation of the connecting character.  The extension has degree
+three since $S_3$ has no cubic quotient.  The three pairs of
+coordinates give different supports.  Hence the nine factors are
+pairwise nonproportional and form one Galois orbit, by the cyclic
+group over $K$ on each triple and the cycle of the three supports.
+
+\subsection{Local approximation with both divisions}
+
+Given local targets as in \eqref{pair:order}, use $Q,Q+P$ to
+obtain $q$ in \eqref{pair:base}.  One can first make arbitrarily
+small divisible translations to avoid all exceptional fibres.
+For fixed ordinary $Q$, equality of two conjugates of $q$ forces
+all three equal by the two trace equations and nonzero $w_i$.
+Then $w'$ differs from $w$ by a cube root of unity, allowing only
+finitely many $P$.  Other exceptional entries are avoided by the
+same open choice of $Q$ and $P$.
+
+By Lemma~\ref{pair:torsor} the connecting character of $q$ is
+$\delta$, so $q=q_*\Phi([a])$ locally.  The two trace equations
+recover the desired triples up to common base scaling.  Fix once
+and for all $\widetilde q_*\in S_L(\bar k)$ above $q_*$.
+It is defined over $J$, with translation character $\delta$.
+The lift $\widetilde q_*[a]$ therefore defines a distinguished
+$R$ via Lemma~\ref{pair:torsor}, transported by the common scaling
+in \eqref{pair:polynomial}.  Multiplying $a$ by $\theta^j$ fixes
+$q$, scales both triples by $d^j$, and cycles the three choices of
+$R$ freely.  Thus, with fixed embeddings at each prescribed place,
+we can choose the desired $R$ independently while keeping $Q$.
+Do this before recording the individual local orders of the
+polynomial.  Subsequent base scaling of $a$ fixes $[a]$.
+
+The inverse formulas and the torsor identification are continuous
+on these local opens.  In sufficiently small balls, after identifying
+the curves by a compatible local cube root, both first divisions
+are as close as desired to the targets.  Differences of matching
+divisions satisfy the corresponding linear descent law, and near
+zero are divisible by $\lambda$ on the appropriate local grade by
+openness of the isogeny.  One can therefore match one further
+division up to a point in $\langle T\rangle$.  Such a translation
+does not change the second letter on the sign kernel.  A common
+change of the scalar frame acts through $1+c_v\lambda$ modulo
+$\lambda^2$, giving exactly the simultaneous change in
+Theorem~\ref{pair:transfer}.  At nonsplit places one restricts to
+the sign field and projects to the two components, using transfer
+divided by two.  This is legitimate since the coefficient prime is
+three.
+
+In particular at a positive tame place with both first classes
+zero and $\tau$ ramified, the second letters can independently be
+set to any two multiples of $\tau$.  Start with sufficiently
+divisible small points and translate the respective first divisions
+by multiples of $T$.  Division of $T$ gives the scalar torsion
+character up to a unit.  Here the frame change on both letters is
+zero.  This freedom applies also when $\delta$ is globally nonzero
+but vanishes at the place in question.
+
+\section{Choosing the two new primes}
+
+\subsection{The positive prime and a prescribed odd class}
+
+Enlarge $S$ before choosing $p$ as follows.  Fix a full $\Z$-lattice
+$\Lambda$ of $L$ on which the coefficients of $F$ in lattice
+coordinates belong to the ring of integers of $k$.  This is possible
+by shrinking an initial lattice by an integer factor.  Include the
+places supporting $2t$, all rational primes up to $D=9[k:\Q]$, and
+the prime divisors of $\Nm_{k/\Q} F(a^*)$ for one fixed
+$a^*\in\Lambda$ of nonzero value.  Include the entire fibre above
+each controlled rational prime.
+
+Choose a positive prime $p$ outside $S$ at which $H_0$ has zero
+evaluation, $\tau(p)\ne0$, and $y$, the $\rho_i$ and the other
+specified odd rows have zero evaluation.  This is possible by
+Chebotarev.  Indeed on restriction to $K_0$ the additive and odd
+spaces are injective and of opposite signs for $\Gal(K_0/k)$.
+The required functional exists on their sum by the independence
+hypothesis.  It is an element of the corresponding elementary
+abelian quotient over $K_0$.  Its conjugate changes the signs of
+the odd readings together, which preserves the requirements.
+
+There exists $Y_p$ odd, zero at $S$, unramified off $p$, with any
+specified nonzero inertia reading at $p$.  In fact the obstruction
+by Poitou--Tate duality, for zero conditions at $S$ and unramified
+conditions elsewhere, pairs this residue with the localizations
+at $p$ of the dual group $H_0$.  They all vanish.  Choose the
+residue for a valuation of $t'/t$ equal to one modulo three.
+Prescribe the whole local class $\xi_p=(Y_p)_p$, including its
+unramified component.  On this twist both first classes are zero
+at $p$, so choose sufficiently divisible points.  At $r$ prescribe
+$\xi_r=-\tau_r$ and use the good twist.  The first classes vanish
+there since $y_r=0$ and the old additive condition is zero.
+Prescribe the original twist and local targets everywhere else
+above the controlled rational primes, including the other places
+above the rational prime below $p$.  At extra good places take any
+allowed old local points.  These last prescriptions do not enlarge
+the $H_0$ used to choose $p$.
+
+\subsection{One irreducible polynomial}
+
+Take the ordered local vectors of \eqref{pair:polynomial} with
+these prescriptions.  Choose small finite balls on which all local
+orders, cube classes and required finite precision data are fixed.
+At $r$ keep two alternatives, the original vector and that vector
+multiplied by a local uniformizer.  This scales $F$ by a ninth power,
+preserving all prescribed data under transport.  Clear denominators
+at the controlled primes by a common positive rational integer,
+the same for both alternatives, so the local balls are in the
+completed lattices.  This again scales $F$ by a ninth power.
+
+Write $G(a)=\Nm_{k/\Q}F(a)$, an integral homogeneous polynomial of
+degree $D$ in coordinates on $\Lambda$.  Let $\mathcal C$ be the
+controlled rational primes, now including the prime below $p$.
+Choose $a_0\in\Lambda$ in these balls by approximation.  In
+particular $G(a_0)\ne0$.  Write
+\[
+          e_\ell=v_\ell(G(a_0)),\qquad
+          C=\prod_{\ell\in\mathcal C}\ell^{e_\ell}.
+\]
+Choose $a_1$ sufficiently divisible in $\Lambda$ at the controlled
+primes so that $a_0+n a_1$ stays in the balls for every $n\in\Z$,
+and every coefficient of positive degree of $G(a_0+n a_1)$ is
+divisible by $\ell^{e_\ell+1}$ at each such $\ell$.
+At each uncontrolled rational prime dividing $G(a_0)$ take
+$a_1\equiv a^*-a_0$ modulo that prime in $\Lambda$.  These conditions
+define a coset of a full lattice.
+
+Over $\overline{\Q}$, $G$ is a product of $D$ pairwise
+nonproportional linear forms in a single Galois orbit, up to
+constant.  Indeed the factors over each embedding of $k$ are
+the nine already found, and different embeddings give disjoint
+coordinate summands after extending the underlying $\Q$-space
+to $\overline{\Q}$.  For any two factors $l_1,l_2$, the equality
+\[
+         l_1(a_0)l_2(a_1)=l_2(a_0)l_1(a_1)
+\]
+excludes a proper linear condition on $a_1$ since $G(a_0)\ne0$.
+Avoid all these equalities and take $G(a_1)\ne0$ with a fixed sign
+for both alternatives at $r$.  This is possible in the lattice
+coset by choosing a nonempty open real cone of the desired sign
+and avoiding the finitely many subspaces.  The roots of
+$G(a_0+n a_1)$ are then distinct and form one orbit.  Hence this
+polynomial is irreducible up to a constant over $\Q$.
+
+With $\epsilon=\operatorname{sgn}(G(a_1))$, the polynomial
+\begin{equation}\label{pair:integer}
+             g(n)=\epsilon\,G(a_0+n a_1)/C
+\end{equation}
+has integral coefficients and positive leading coefficient.
+It has no fixed prime divisor.  At controlled primes its constant
+term is a unit.  Elsewhere either $n=0$ or $n=1$ gives a unit
+by the choice of $a_1$.
+
+\subsection{The negative sign}
+
+The polynomial \eqref{pair:integer} is a constant unit modulo
+three.  We may and do choose the initial balls over three small
+enough to fix $G(a_0)/3^{e_3}$ modulo three.  This unit and
+$\epsilon$ are the same for both alternatives at $r$.  If $\ell$
+is the rational prime below $r$ and $f_r$ its residue degree, the
+other alternative increases $e_\ell$ by $9 f_r$ and changes no
+other controlled order.  As $\ell^{f_r}\equiv-1\pmod 3$, the two
+values of $g$ modulo three are opposite.  Take the alternative
+giving $-1$.
+
+Apply the prime-value hypothesis to \eqref{pair:integer}.  Take a
+prime value outside $\mathcal C$.  The resulting $F(a_0+n a_1)$
+is integral and away from $\mathcal C$ its ideal has precisely one
+prime $q$, of residue degree one and order one, by the absolute
+norm.  Its residue cardinality is $-1$ modulo three.  The vector
+lies in the required geometric open since this was imposed at the
+controlled places.  The twist $t'=-F(a_0+n a_1)/2$ and the ordered
+points therefore have the first two properties of
+Theorem~\ref{pair:transfer}.  In particular $\xi$ is ramified at
+the single new negative prime $q$.
+
+\section{All first conditions}
+
+For $X\in H_0$, reciprocity with $\xi$ gives
+\begin{equation}\label{pair:compare}
+     \inv_q(X_q\cup\xi_q)=\inv_r(X_r\cup\tau_r).
+\end{equation}
+Indeed the evaluation at $p$ vanishes, the other old terms are
+zero, and unramified cups contribute zero.  Each displayed local
+functional on the one-dimensional additive space is nonzero.
+Consequently $X_q=0$ if and only if $X_r=0$.  In particular the
+fixed line characters vanish at $q$, and they also vanish at $p$.
+The old odd classes are unramified at $q$ and hence locally zero.
+Thus at the two new primes we can impose precisely the direct
+conditions of the statement.  For each coordinate these are the
+lines of $\tau_i+\xi$ or their annihilators.  At $r$ the new
+conditions are unramified.
+
+First ignore every constraint in $S\setminus\{r\}$.  The old
+admissible additive classes on each coordinate are
+$\{X\in H_0:X_r=0\}$.  A new admissible additive class is zero
+at $q$ and can have new ramification only at $p$.  Pair it with
+$Y_p$ by reciprocity.  All terms except at $p$ vanish, so there
+it annihilates both $(Y_p)_p$ and $(Y_p)_p+\tau_i(p)$, which are
+independent since $\tau_i(p)=\tau(p)\ne0$ is unramified.
+It therefore vanishes at $p$ and lies in $H_0$.  Now
+\eqref{pair:compare} proves equality in both directions.
+
+For an odd coordinate the old relaxed group is $H_1$.
+The new group is obtained by the following bijection, using a
+fixed identification of the unramified readings at $p$ with $\F$:
+\begin{equation}\label{pair:odd}
+ Y\longmapsto Y+c\xi+
+       \left(\frac{Y(p)}{\tau_i(p)}-c\right)Y_p,\qquad
+                         c=Y_r/\tau_r.
+\end{equation}
+The ratio at $r$ is in the one-dimensional odd space.  To prove
+the formula, match the two new inertia readings uniquely by
+$c\xi+dY_p$, first at $q$ and then at $p$.  The remaining class
+$Y$ belongs to $H_1$.  The condition at $r$ is now zero and forces
+$c$ as displayed.  The odd line at $p$ determines $d$ by comparing
+the unramified part after subtracting $(c+d)(\tau_i(p)+(Y_p)_p)$.
+The line at $q$ is the full odd space.  These steps are reversible.
+Formula \eqref{pair:odd} sends $\tau_i$ to $\tau_i+\xi$ and fixes
+every $Y$ vanishing at $r,p$.
+
+Both transformations preserve every localization in
+$S\setminus\{r\}$.  Imposing the original joint constraints there
+therefore preserves the bijections, even when they mix coordinates
+of different signs.  Applying the same additive calculation to the
+pure middle annihilators gives the assertion for $\mathcal U$.
+This proves Theorem~\ref{pair:transfer}.
+\hfill$\square$
+
+\section{A consequence for the scalar obstruction}
+
+\begin{corollary}\label{pair:genuine}
+Suppose in addition that
+\[
+        A_E=\langle\alpha,\beta\rangle,\qquad
+        B_E=\langle\tau,y\rangle,\qquad \delta=\beta-u\alpha,
+        \quad u\in\F,
+\]
+with both displayed pairs independent.  Assume finiteness of
+$\Sha(E_{t'}^\chi/k)[3^\infty]$ on the terminal twist, with the
+usual perfect alternating pairing there.  Then every class in the
+two terminal scalar first groups is genuine.
+\end{corollary}
+\begin{proof}
+Let $K_A,K_B$ be the kernels of $\lambda$ on the two obstruction
+groups, with $K_A$ on $E_{t'}^\chi$ and $K_B$ on $E_{t'}$.
+The first Selmer exact sequences and the theorem give $K_B=0$
+since the torsion row $\tau'$ and $y$ are genuine.  They also give
+$\dim_{\F}K_A\le1$ since $\delta$ is genuine.  As $\lambda^2=[-3]$,
+$\lambda$ maps $\Sha(E_{t'}^\chi/k)[3]$ into $K_B$.  Thus this
+three-torsion equals $K_A$.  In a finite three-primary group with
+a perfect alternating pairing, cyclic factors occur in equal
+pairs.  Indeed an element of maximal order pairs primitively with
+another of the same order, splitting off a nondegenerate plane,
+and one continues on its orthogonal complement.  Hence
+$\dim_{\F} K_A$ is even and must be zero.
+\end{proof}
+
+\paragraph{Use in a middle equation.}
+For a prescribed old cochain $\kappa$ with
+$d\kappa=C_0=-\rho\cup\beta+b\cup\alpha+\alpha\cup y$, take any
+actual additive continuation $\alpha+\lambda Y+\cdots$ after the
+corollary.  The ordered $\delta+\lambda\Delta$ gives
+\[
+       m^0=\kappa+\Delta+uY,\qquad
+       dm^0=C_0-\tau'\cup\beta,
+\]
+because $d\Delta=-\tau'\cup\delta$ and $dY=-\tau'\cup\alpha$.
+For an admissible local middle $m_v$, the Poitou--Tate test against
+$\mu\in\mathcal U$ is the sum of the local pairings of $\mu_v$
+with $m_v-m^0_v$ modulo $E_{0,v}$.  All three terms at $r,p,q$
+vanish.  In particular no evaluation of a primitive of
+$\mu\cup\beta$ at the unspecified prime is needed.  The changes
+$c_v\beta,c_v\delta,c_v\alpha$ in $m_v,\Delta_v,Y_v$ cancel.
+This reduction still requires local comparisons for the
+\emph{unordered} continuation over $\alpha$ and an argument for
+the remaining old tests.  The transfer alone does not assert these
+conditions.
+
+\end{document}

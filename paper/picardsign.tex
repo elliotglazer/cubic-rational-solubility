@@ -1,0 +1,833 @@
+\section{A curve bound with the residual sign}
+\label{sec:picardsign}
+
+This section handles a sign in the monodromy on the Picard surface.
+We use two different degree estimates. One comes from four elliptic
+maps on a cover of a configuration space. The other comes from
+adjunction on its complete-intersection model. It is important to
+apply adjunction to the image and to retain an integral deficit in a
+Schwarz inequality on that image.
+
+\begin{theorem}\label{picardsign:main}
+Let $B$ be a smooth projective connected complex curve. On a
+nonempty open of $B$ consider a principally polarized abelian
+fivefold with Eisenstein action as in Section~\ref{sec:deepexchange}.
+Assume a decomposition up to isogeny into $W$ of signature $(2,1)$,
+geometrically simple among Eisenstein-stable subvarieties, and its
+orthogonal complement $C$ with two individually marked orthogonal
+elliptic directions. Monodromy may act on each direction by units.
+Assume that the lattice of $C$ is
+\[
+ L=\Z[\zeta]w_1+\Z[\zeta](w_1-w_2)/\lambda,\qquad
+ H(w_i,w_j)=m_*\delta_{ij},\qquad m_*=3^d c,
+\]
+where $\lambda=\zeta-\zeta^2$, $d\ge3$, $3\nmid c$ and $c$ is a norm
+from $\Z[\zeta]$. In particular $m_*=27,81$ are allowed.
+If $g(B)\le1$, the period is constant. For $g(B)=2$ the area of
+the period, with the ball metric of holomorphic sectional curvature
+$-1$, is bounded by an absolute constant.
+\end{theorem}
+
+In this section the letters for curves, maps and counts are local.
+All maps of open curves to projective varieties are extended on
+smooth compactifications when taking degrees. We work by contradiction
+with a nonconstant period.
+
+\subsection{The ordered cover and the phases}
+
+Let $K$ denote the lattice of $W$. The gluing identifies
+$L^\#/L$ with $K^\#/K$ by an anti-isometry $I$. We enlarge $K$ to
+a self-dual lattice $K'$ by transporting the following self-dual
+enlargement of $L$. Away from three use separate divisions of the
+$w_i$ by an Eisenstein integer of norm $c$. At three use
+$E_i=w_i/\lambda^d$. These choices are stable under monodromy.
+Equivalently we quotient the mixed threefold by the corresponding
+maximal isotropic subgroup of its polarization kernel. This gives
+a principal polarization over the function field since the subgroup
+of the finite local system is monodromy invariant. The operation
+does not change the period metric.
+
+At three write $\OO=\Z_3[\zeta]$. Here $K$ has elementary lengths
+$0,2d-2,2d$, by the Gram matrix of $L$ and the anti-isometry.
+Split off a unit vector $e_0$ in $K$. Lift
+$I(E_i/\lambda^{d-1})$ to $z_i\in K^\#$ orthogonal to $e_0$ and
+write $f_i=\lambda^{d-1}z_i$. Then $e_0,f_1,f_2$ are a basis of
+$K'$ at three, since
+\[
+             H(f_i,f_j)\equiv-c\delta_{ij}\pmod{\lambda^{2d-2}}.
+\]
+All three residual norms are $-1$. Indeed $c\equiv1\bmod3$ and
+the determinant class of $K'$ at three is $-1$ since the global
+self-dual lattice has signature $(2,1)$. In fact
+\begin{equation}\label{picardsign:ker}
+ K\cap e_0^\perp=
+   \lambda^{d-1}\OO(f_1-f_2)+\lambda^d\OO(f_1+f_2).
+\end{equation}
+Indeed both indicated generators belong to $K$ since their
+partners $\lambda^{d-1}(E_1-E_2),\lambda^d(E_1+E_2)$ belong to
+$L$. The index agrees by the elementary lengths.
+If the action on $w_i$ is by $\alpha_i$, its action $R$ on $W$
+satisfies
+\begin{equation}\label{picardsign:glue}
+              Rf_i-\alpha_i f_i\in\lambda^{d-1} K .
+\end{equation}
+We can in addition take $z_1+z_2=\lambda z'$ with $z'$ a lift
+perpendicular to $e_0$ of $I((E_1+E_2)/\lambda^d)$, since
+$(E_1+E_2)/\lambda^d\in L^\#$ and one can subtract the discrepancy
+in $K$ from $z_1$. Thus
+\begin{equation}\label{picardsign:deep}
+       R(f_1+f_2)-\alpha_1 f_1-\alpha_2 f_2\in\lambda^d K .
+\end{equation}
+The two units $\alpha_i$ agree modulo $\lambda$ since the
+primitive $w_i$ have equal nonzero reductions in the ambient lattice.
+After removing a common scalar unit we may take
+$\alpha_i\in\mu_3$. Thus the residual action in this basis is
+$\operatorname{diag}(\pm1,1,1)$, and the action modulo $\lambda^2$
+is diagonal by unitarity and \eqref{picardsign:glue}.
+
+Use the Picard model \eqref{picardrestriction:picard} and the
+residual representation in Section~\ref{sec:picardrestriction}.
+The three norm-$-1$ lines are the partitions represented by
+\[
+ d_0=(1,1,-1,-1),\qquad d_1=(1,-1,1,-1),\qquad d_2=(1,-1,-1,1).
+\]
+Order the labels to identify these lines with the reductions of
+$e_0,f_1,f_2$ respectively. Arrange also that $f_1-f_2$ reduces
+to the line of $d_1+d_2$, the within-pair difference $12$, so
+$f_1+f_2$ gives $34$. This is possible by interchanging the
+two pairs if necessary. The only possible nontrivial permutation
+is $(12)(34)$. Hence on an ordering cover $Z\to B$ of degree at
+most two we have $t_1=x,t_2=y,t_3=0,t_4=1$. In degree two the
+involution $\tau$ sends $(x,y)$ to $(1-y,1-x)$. None of
+$x+y=1$, $x-y=\pm1$ can hold identically. In each case a reflection
+of the affine line interchanges two pairs of labels. Its lift fixing
+$Y$ gives an elliptic quotient by writing the Picard equation as
+a quadratic in the square of a translated coordinate. This
+contradicts the hypothesis on $W$.
+
+Let $D$ be the connected root cover defined over $Z$ by
+\[
+ u^3=x,\quad v^3=y,\quad p^3=x-1,\quad q^3=y-1,\quad w^3=x-y .
+\]
+By \eqref{picardrestriction:first}, diagonality of the first digit
+says
+\[
+       [x]=[y-1],\qquad [y]=[x-1],\qquad [x-y]=0
+              \quad\text{in }\C(Z)^\times/\C(Z)^{\times3}.
+\]
+Indeed each off-diagonal entry, up to a nonzero factor, is the
+difference of the winding numbers for two opposite edges.
+Consequently $P=u/q$, $Q=v/p$ and $w$ belong to $\C(Z)$.
+
+There are three types of cubic ramification on $Z$. In terms of
+the valuations of $[x],[y]$ they have profiles $(i,i),(i,0),(0,i)$
+with $i\ne0$ in $\F_3$. Call these types $0,1,2$ respectively.
+At type 0 both $x,y$ have poles with $y/x\to1$ by the three
+relations. At type 1 we have $(x,y)\to(0,1)$ and at type 2 we have
+$(x,y)\to(1,0)$. In fact a pole with order prime to three forces
+the same residue for the other pole and then cancellation in $x-y$.
+In the absence of such poles the unit and zero alternatives give
+the two finite types. In each case there are two disjoint colliding
+pairs, with respective small parameters
+\[
+       (1/x,(x-y)/x),\qquad(x,y-1),\qquad(x-1,y).
+\]
+Both orders are positive and equal modulo three. The two inner
+homology summands of Section~\ref{sec:picardrestriction} undergo
+the same rotation. Their common perpendicular is the simple
+eigenline, reducing to $d_j$ at type $j$. Its eigenvalue differs
+from the other by a uniformizer times a unit. We show that its transport
+along any path in the ordered base is parallel to the indicated
+basis line modulo $\lambda^2$.
+
+Indeed, the actual eigenvalues on $K'$ are two cube roots of
+unity after scalar normalization, since the projective action has
+this form and the ordered reduction is trivial. Each $\alpha_i$
+occurs on $K'$, by \eqref{picardsign:glue}, since the difference
+of distinct eigenvalues is exactly divisible by $\lambda$.
+For type 0 both $\alpha_i$ are the double eigenvalue. In the
+ambient unimodular lattice the projector to the simple eigenline
+has denominator at most $\lambda$. Thus a primitive vector on
+that line has unit norm, since the valuation of a norm is even.
+It lies in $K$ and is parallel to $e_0$ modulo $\lambda^2$ in
+$K'$ by \eqref{picardsign:ker}.
+
+At type $i=1,2$, the simple eigenvalue on $K'$ is $\alpha_i$ and
+the other is $\alpha_{3-i}$, again by the first digit. In the
+ambient unimodular lattice choose a vector pairing to one with
+$w_i$ and apply $\lambda$ times the projector onto the
+$\alpha_i$-eigenspace. This yields an integral vector
+$u_0=(\lambda/m_*)(w_i+v_*)$, where $v_*$ lies on the simple
+line in the mixed factor. The gluing gives
+\[
+           v_*/\lambda^d\equiv f_i\pmod{\lambda^{d-1}K}.
+\]
+Indeed $\lambda/m_*$ is a unit times $1/\lambda^{2d-1}$ at
+three, so the congruence follows directly by multiplying the
+identity of the two gluing classes by $\lambda^{d-1}$ after
+removing that unit. This proves the asserted parallelism also
+in these two cases. In particular lines of different types are
+orthogonal modulo $\lambda^2$.
+
+We may choose the root constants simultaneously so that
+\begin{equation}\label{picardsign:phases}
+        P_0=Q_0=w_2=1,\qquad Q_1=P_2=w_1=-1 ,
+\end{equation}
+where subscripts denote limits and unused types are omitted.
+For two approaches to one type, close the path by a short connector
+in the punctured corner bidisk. Parallelism of the two lines modulo
+$\lambda^2$ forces zero first-digit entries involving this partition
+and either other partition. Thus the two opposite-edge ratios which
+are units at the corner have zero winding modulo three on the loop,
+and their chosen cube roots have the same limits.
+
+For types 0 and 1 the $(0,1)$ entry measures the winding of
+$Q^3=(t_2-t_3)/(t_1-t_4)$. A reference connector can be made by
+starting from two small real pairs in order $1,2,3,4$ and exchanging
+the two middle points by three half twists in the disk on their
+common diameter. The unlabeled endpoint is unchanged. The ratio
+undergoes three half turns. The operator on homology before affine
+normalization has a lift that is a unitary involution, since its
+square is the cube of a full twist of two points and we can fix
+the exterior of the disk. It is self-adjoint. The pairing of a
+central generator with its transform is therefore in $\Z_3$ and
+vanishes modulo $\lambda$, hence modulo $\lambda^2$. One can
+join the ends within the respective corner bidisks without affecting
+this orthogonality or the limiting root comparison. Affine
+normalization affects transport only by scalars. Comparing the
+actual connector with the reference gives a pure loop with
+$(0,1)$ first-digit entry zero, since both transported pairings
+vanish modulo $\lambda^2$. Thus $Q_1=-Q_0$. Relabeling gives
+$P_2=-P_0$ and $w_1=-w_2$ by the same argument. This proves
+\eqref{picardsign:phases}.
+
+The degree $n=[D:B]$ is at most 18. In the quadratic ordering case
+$\tau$ fixes both cube classes, so $D/B$ is Galois with group a
+product of the cubic deck group and an involution. We again denote
+the involution by $\tau$. We have
+\[
+              \tau(u,v,p,q,w)=(-q,-p,-v,-u,w).
+\]
+Indeed $\tau(P)=1/P$ and $\tau(Q)=1/Q$ by the prescribed limits
+where applicable, with the multiplier adjustable by rescaling in
+the absence of any such limit. Then the displayed action follows
+by squaring the involution.
+
+\subsection{Elliptic divisibility on the root cover}
+
+With origin $O=(1:-1:0)$ on $E_0:X^3+Y^3=Z^3$ put
+\[
+ F_1=(u:-p:1),\qquad F_2=(v:-q:1),\qquad
+ F_3=(w:v:u),\qquad F_4=(w:q:p).
+\]
+Use the group law on $E_0$ to form
+\[
+ \begin{array}{ll}
+ U=F_1+F_2, & V=F_3+F_4,\\
+ \Phi=-F_1+F_2-F_3+F_4, & \Psi=-F_1+F_2+F_3-F_4 .
+ \end{array}
+\]
+
+\begin{lemma}\label{picardsign:lambda}
+The map $U$ lifts on $D$ through $\lambda:E_0\to E_0$.
+\end{lemma}
+
+\begin{proof}
+Compute first on the full configuration space of $(x,y)$ with
+the four labels distinct and finite, and on its full root cover.
+On the fundamental group of the latter the monodromy on $K'$ is
+projectively $1+\lambda^2 S$ modulo $\lambda^3$. The off-diagonal
+entries of $S$ in the residual partition basis are additive and
+invariant under conjugation by the fundamental group downstairs.
+The same is true of the four obstruction characters $\kappa_i$
+for lifting $F_i$ by $\lambda$, valued in $E_0[\lambda]\simeq\F_3$.
+Indeed the deck transformations of the root cover act on each
+Fermat map by affine automorphisms with linear part in $\mu_3$,
+which acts trivially on the kernel.
+
+Here is the character calculation. Use the symbols $u,v,p,q,w$
+also for the winding coordinates downstairs corresponding to
+$13,23,14,24,12$, respectively. It suffices to compare on the
+cubes of five meridians and on their pairwise commutators. In fact
+the five meridians can be chosen to generate, by moving $y$ over
+the twice punctured plane and then $x$ over the thrice punctured
+plane with $y$ fixed. Quotienting by the normal subgroup generated
+by those cubes and commutators gives precisely the full group
+$\F_3^5$ of root changes. On the cubes all the characters vanish.
+A pair twist has projective order three. For each $F_i$ a single
+meridian either acts trivially on the target coordinates or rotates
+one of the three projective coordinates by a primitive cube root.
+A lift of the latter affine action still has cube one, since its
+linear part is primitive. In the trivial case a lift is translation
+by an element of $E_0[\lambda]$.
+
+On commutators the four $\kappa_i$ are, up to one common nonzero
+factor, the four exterior products
+\[
+ u\wedge p,\quad v\wedge q,\quad
+ (w-u)\wedge(v-u),\quad (w-p)\wedge(q-p).
+\]
+Indeed on the Fermat chart with $Z=1$ the two coordinate rotations
+both multiply $dX/Y^2$ by $\zeta$. Their ratio is translation by
+a nonzero element of $E_0[\lambda]$, since it commutes with the
+rotations. After lifting through $\lambda$ their commutator is
+translation by a nonzero element of this kernel, as
+$(1-\zeta)/\lambda$ is a unit. Bilinearity gives the displayed
+products. For $S$ one takes the commutator of the first-digit
+matrices in \eqref{picardrestriction:first}. Explicitly the five
+column vectors for those rank-one matrices in the same winding
+order, up to signs, are
+\[
+ (-1,0,-1),\ (-1,1,0),\ (-1,-1,0),\ (-1,0,1),\ (0,-1,-1).
+\]
+Using $[aa^t,bb^t]=(a^tb)(ab^t-ba^t)$ gives, up to one common unit,
+\[
+ S_{01}=\kappa_1+\kappa_2+\kappa_3+\kappa_4,\qquad
+ S_{02}=-\kappa_1-\kappa_2+\kappa_3+\kappa_4.
+\]
+On $D$ the first digit is projectively zero. By
+\eqref{picardsign:glue} the $\alpha_i$ must be equal, so we may
+take both to be one. Then $R$ is the identity modulo $\lambda^2$,
+and \eqref{picardsign:deep} shows that $S$ kills the line of
+$d_1-d_2$ modulo scalars. Thus $S_{01}-S_{02}=0$, so
+$\kappa_1+\kappa_2=0$. The lift extends over the punctures by
+finiteness.
+\end{proof}
+
+\subsection{Area and the integral deficit}
+
+Write $h$ for the degree of the hyperplane bundle on $D$ given by
+the morphism
+\[
+                       (u:v:p:q:w:z),\qquad z=1
+\]
+in the function field. The configuration $(x:y:1)$ has degree
+$3h$, since $(u^3:v^3:z^3)$ has no common zero.
+The area divided by $2\pi$ on $D$ is
+\begin{equation}\label{picardsign:area}
+                               2h .
+\end{equation}
+To check the normalization, the minority differential $dT/Y$ in
+the Picard model has squared norm up to a fixed factor
+\[
+                  I=\int_{\C}\prod_i|T-t_i|^{-2/3}\,dA(T).
+\]
+In a local chart scale all four finite points to be regular and
+not all equal at the limit. Scaling by $b$ multiplies $I$ by
+$|b|^{-2/3}$. This is the metric for the cube root of the
+configuration hyperplane bundle. Equivalently the cubed frames
+give an ordinary bundle of degree $3h$. In each chart the norm
+is bounded below by a positive constant, using an exterior
+annulus, and above by a constant times $1+|\log|\pi||$ for a
+local parameter $\pi$. Indeed infinity is integrable, and in
+the region closest to a given finite point there are at most
+two other nearby points. Down to half the minimum separation the
+integrand is bounded by a constant times inverse squared distance.
+Inside that radius bound the two other factors by the same radius
+to power $-4/3$ together and integrate the remaining inverse
+two-thirds power. The minimum separation decays at worst by a fixed
+power of $|\pi|$. In negative-line ball coordinates the area form
+divided by $2\pi$ is $-2dd^c\log I$, with
+$dd^c=(i/2\pi)\partial\bar\partial$. The subharmonic potentials
+extend without atoms by the sublogarithmic estimate. Integration
+proves \eqref{picardsign:area}.
+
+Call a point a cusp if three of the four scaled finite labels
+coincide at the limit. Other missing points have finite
+monodromy killed projectively on $D$, since a disjoint pair
+collision has order three and all pair differences, after the
+common scaling, have orders divisible by three. The period then
+extends by boundedness. At a cusp let $e$ be the minimum order of
+the three small pair differences after scaling. We claim
+\begin{equation}\label{picardsign:width}
+                     3^{d-1}\mid e .
+\end{equation}
+The local braid is an $e$-fold full twist of the triple, with a
+possible finer pair twist of exponent divisible by three. Indeed
+divide the three differences by a parameter to power $e$ and
+there is at most one colliding pair left. The finer twist acts
+trivially. A full triple twist lifts, up to deck, to the three
+Dehn twists on the components above its bounding circle, since
+the total exponent is zero modulo three. These circles are
+disjoint. Their classes span a module of Eisenstein rank at most
+one, being permuted with sum zero. Thus the action is $1+N$ with
+$N^2=0$ and $\rank N\le1$. The first digit is nonscalar by
+\eqref{picardrestriction:first}, as the sum of the three edge
+matrices on the triple is minus the outer square of its indicator
+modulo three. Moreover $N$ is zero modulo $\lambda$ by the ordered
+residual action and unipotence. Hence its minimum entry valuation
+on $K'$ is exactly one.
+
+We compare $1+eN$ with the monodromy on $K$. The scalar difference
+is a unit $\xi\in\mu_6$ by the Picard description. On the ambient
+lattice $(R-\xi)^2$ is zero on $K$ and takes $L^\#$ into $L$
+by the gluing. Applying it to $w_i/\lambda^{2d-1}$ gives
+$\alpha_i=\xi$, by primitivity. Thus after removing this scalar,
+$eN$ takes $K^\#$ into $K$. Its image is isotropic and its kernel
+the perpendicular hyperplane by unitarity. Write
+$eN(x)=bH(x,f)f$ with a primitive $f\in K$ at three, using the
+form linear in the first variable. Then $b\in\OO$ and
+$b+\bar b=0$, so $b\in\lambda\Z_3$. By \eqref{picardsign:ker}
+and isotropy all coordinates of $f$ in $K'$ are divisible by
+$\lambda^{d-1}$. Comparing minimum valuations proves
+\eqref{picardsign:width}.
+
+For triples containing labels 1 and 2 we have the stronger
+divisibility $3^d\mid e$. Indeed the isotropic direction after
+division to a primitive vector in $K'$ reduces to the indicator
+of the triple. This also follows directly from the first digit
+of the rank-one operator $N$ above. For these triples the indicator
+has nonzero component on $d_1-d_2$, so \eqref{picardsign:ker}
+forces all coordinates of $f$ to be divisible by $\lambda^d$.
+This gives the extra factor of three. Let $C_1$ count cusps on
+$D$ involving $134$ or $234$ and $C_2$ those involving $123$ or
+$124$. Each cusp in the first group gives base multiplicity
+at least three in the coordinates defining $F_1$ or $F_2$,
+and one in the second group gives at least nine for $F_3$ or
+$F_4$. These multiplicities are $e/3$ by the cubic equations.
+For ordinary degrees of maps to $E_0$ we thus have
+\begin{equation}\label{picardsign:deg}
+ \deg F_1+\deg F_2\le 2h/3-C_1,\qquad
+ \deg F_3+\deg F_4\le 2h/3-3 C_2 .
+\end{equation}
+
+Let $P_j,M_j$ count points on $D$ of type $j$ with inertia
+order three and six respectively. Let $S_0$ count points with
+inertia two. Write
+\[
+ a=P_0+M_0,\quad b=P_1+P_2,\quad l=M_1+M_2,\quad s=S_0+C_0,
+\qquad J_0=5a+2b+5l+s-3P_0 .
+\]
+Here $C_0=C_1+C_2$. All counts are of points upstairs.
+Schwarz--Pick with the cusps omitted and Riemann--Hurwitz give
+\begin{equation}\label{picardsign:schwarz}
+                2h\le 2g(D)-2+C_0\le n(2g(B)-2)+J_0 .
+\end{equation}
+For a nonconstant period the punctured domain is hyperbolic by
+boundedness on the universal cover.
+
+We need a stronger statement if $a>0$, $b+l>0$ and the ordering
+has degree two. The distinct inertia directions force a full
+rank-two Kummer group, so $n=18$. Let $D_*$ be the normalization
+of the image of $D$ in the projective root coordinates, and put
+$\rho=[D:D_*]$, $h_*=h/\rho$. Then
+\begin{equation}\label{picardsign:deficit}
+               2h+6\rho\le n(2g(B)-2)+J_0 .
+\end{equation}
+Indeed on $D_*$ the same period calculation gives $2h_*$.
+Its Schwarz bound is strict. Equality would make the period on
+the universal disk a totally geodesic isometric disk, by the
+equality case of the ball Schwarz lemma. For instance, moving a
+point to zero, the scalar projection onto its unit tangent already
+gives equality in the disk Schwarz lemma and the ball bound then
+forces the transverse coordinate to vanish. The orthogonal
+positive line would be the unique invariant complex line of
+projective monodromy, since its action on the disk is a cofinite
+Fuchsian group and has no common fixed point in the disk or on
+its boundary. The line is defined over $\Q(\zeta)$ by uniqueness
+and the Eisenstein homology action. It gives a constant rational
+Hodge summand after finite cover, contrary to the hypothesis on
+$W$. More explicitly the action on this positive lattice is
+finite, and the rational orthogonal projector is a flat Hodge
+endomorphism giving an isogeny factor of the generic abelian
+variety.
+
+The group of order 18 acts faithfully on $D_*$, as is seen on
+the coordinates, including $x+y\ne1$. The degree $3h_*$ of the
+configuration is divisible by nine from its cubic deck group.
+Riemann--Hurwitz for the full group gives $6\mid 2g(D_*)-2$,
+since the inertia orders divide six and the degree is 18.
+Here the contributions for orders two and six are 9 and 15,
+both divisible by three, and the left hand side is even.
+The number of cusps on $D_*$ is divisible by 18. No double
+transposition fixes a triple and no nonidentity cubic element
+fixes a triple collision, since the three nonvanishing edge
+coordinates there have three distinct characters. Thus the strict
+area deficit is at least six. Pulling back multiplies it by at
+least $\rho$, by Riemann--Hurwitz with the cusps omitted. This
+proves \eqref{picardsign:deficit}.
+
+\subsection{An estimate from the elliptic maps}
+
+Let $r$ count the points contributing to $l$ at which the two
+vanishing root coordinates have common order at least two.
+Their orders agree since the involution exchanges them.
+For a map $F$ to $E_0$ denote its degree by $d(F)$,
+taking zero for a constant map. The degree form satisfies the
+parallelogram law by integrating the squared norm of the
+pullback differential.
+
+We first claim that
+\begin{equation}\label{picardsign:ellbasic}
+                    d(U)\ge3(M_0+l+S_0).
+\end{equation}
+This is vacuous without fixed points of $\tau$. Otherwise $\tau$
+sends $U$ to $-U$, since inversion interchanges the first two
+Fermat coordinates. At each fixed point $U$ has value $O$.
+Indeed the fixed projective coordinates either have
+$u=-q,v=-p$ or have $u=q,v=p,w=z=0$, and in both cases
+$F_1=-F_2$. No fixed point is a cusp. The map $U$ cannot be
+identically $O$ since that would force $x+y=1$. Its lift by
+$\lambda$ from Lemma~\ref{picardsign:lambda} transforms by
+negation plus a constant. All values of this lift at the fixed
+points agree since their differences are killed by both two and
+$\lambda$. This proves \eqref{picardsign:ellbasic}.
+
+Put $A_*=F_2-F_1$. If $b+l>0$ and $C_2>0$, this map is
+nonconstant. Indeed at a cusp of the second group $F_1,F_2$
+are both on $X=0$ or both on $Y=0$ in Fermat coordinates.
+Thus $A_*$ takes a value in $\langle T\rangle=E_0[\lambda]$,
+where $T$ is translation by $(X,Y,Z)\mapsto
+(\zeta X,\zeta^{-1}Y,Z)$. Here and below we identify a
+translation with the translating point. The map has this
+value with multiplicity at least nine if nonconstant, because
+the corresponding two numerator coordinates vanish to that
+order. At a point of type 1 or 2 the two maps are on different
+coordinate axes so $A_*$ is outside this subgroup. Hence
+$d(A_*)\ge3C_2$ whenever $b+l>0$.
+
+Suppose now both type 0 and at least one other type occur. The
+cubic deck group has rank two. Its element multiplying $u,q$
+by $\zeta$ and $v,p$ by $\zeta^{-1}$ translates the four maps
+respectively by $T,-T,-T,T$, where $T\ne O$ has order three.
+Indeed $(X,Y,Z)\mapsto(\zeta X,\zeta^{-1}Y,Z)$ acts by such a
+translation. The same calculation shows that $A_*$ is nonconstant. In particular $\Psi$ is nonconstant. By
+\eqref{picardsign:phases} all the corner values of $\Phi$ are
+$O$, and all the type-0 values of $\Psi$ lie in $\langle T\rangle$.
+For a direct check, in coordinate order $(u,v,p,q,w,z)$ the three
+representatives are
+\[
+ (1,1,1,1,0,0),\qquad(0,1,-1,0,-1,1),\qquad(1,0,0,-1,1,1).
+\]
+The translates by the element just used exhaust the phases
+at each type.
+
+We verify that $\Phi$ cannot vanish identically. One may suppose
+type 1 present, by replacing $(x,y)$ by $(y,x)$ and
+$(u,v,p,q,w)$ by $(v,u,q,p,-w)$. Under this change $\Phi$
+is negated up to translation, as follows from inversion and
+permutation of the last two Fermat coordinates. Use the four maps
+\[
+ G_1=(u:-p:1),\quad G_2=(q:1:v),\quad
+ G_3=(u:-w:v),\quad G_4=(-q:p:w).
+\]
+They differ from the $F_i$ by translations and all take the
+value $Q_*=(0:1:1)$ at the indicated representative of type 1. Thus
+constancy of $\Phi$ gives $G_2-G_1=G_3-G_4$. Use now $Q_*$ as
+origin, so inversion is $(X:Y:Z)\mapsto(-X:Z:Y)$. Put
+\[
+           j=\frac{p+v}{u+q},\qquad
+           A_0=\frac{pq-uv}{u+q},\qquad A_1=\frac{up-qv}{u+q}.
+\]
+The chords through $G_2,-G_1$ and $G_4,-G_3$ are respectively
+\[
+                jX=A_0Y+Z,\qquad wjX=-wY+A_1Z .
+\]
+Their endpoints are generically distinct and $j$ is defined and
+nonzero by $x+y\ne1$. The third intersection points are inverses,
+and specialize to $Q_*$, so their $Y,Z$ coordinates are generically
+nonzero. Hence $w A_0=-A_1$, or
+\[
+                       P+w=Q(1+wP).
+\]
+But $Q^3(1+w^3P^3)=P^3+w^3$. Substitution gives
+\[
+                  3Pw(P^2-1)(P+w)(w^2-1)(Pw+1)=0 ,
+\]
+contradicting the distinct labels and the three excluded
+reflections.
+
+Here are the needed local multiplicities. In the chart $z=1$
+the differentials of the four $F_i$ for $dX/Y^2$ on $Z=1$ are
+\[
+ \begin{array}{ll}
+  \omega_1=du/p^2=dp/u^2,&
+  \omega_2=dv/q^2=dq/v^2,\\
+  \omega_3=(u\,dw-w\,du)/v^2=(v\,du-u\,dv)/w^2,&
+  \omega_4=(p\,dw-w\,dp)/q^2=(q\,dp-p\,dq)/w^2 .
+ \end{array}
+\]
+At type 0 both $\omega_1-\omega_2$ and $\omega_3-\omega_4$
+vanish to order at least three. Indeed use small coordinates
+$1/u,w/u$. The ratios $v/u,p/u,q/u$ are their limiting units
+up to errors of order at least three, by the cubic equations.
+The limiting units are $(\epsilon,\epsilon,1)$ respectively
+with $\epsilon^3=1$. Writing
+$\omega_1=-(u/p)^2 d(1/u)$ and similarly for $\omega_2$, or
+using $(w/u,v/u)$ and $(w/p,q/p)$ for the other pair, shows
+agreement of each pair through order two, including the terms
+where a unit is differentiated. At a simple mixed point of
+type 1 the two small roots are $u,q$ of order one. Their first
+coefficients agree since the involution sends $u$ to $-q$ and
+negates a local parameter. Moreover $u-q$ has order at least
+four since cubic inertia allows only exponents congruent to
+one modulo three in an eigenparameter. The other roots satisfy
+$(v,p,w)=(\epsilon,-\epsilon,-1)$ up to order-three errors.
+Thus $\omega_1,\omega_3$ agree with $\epsilon\,du$, and
+$\omega_2,\omega_4$ with $\epsilon\,dq$, through order two.
+It follows that the differential of $\Phi$ vanishes to order at
+least three. At a nonsimple mixed point the two small roots
+have orders at least two, so the local degree of $\Phi$ is at
+least two. Interchanging labels gives the same conclusions at
+type 2. At each type-0 point $A_*$ takes a value in
+$\langle T\rangle$ with multiplicity at least four. Indeed the
+two maps are both on the line at infinity and the differential
+calculation gives the multiplicity. Counting fibres yields
+\begin{equation}\label{picardsign:ell}
+       d(\Phi)\ge4a+b+4l-2r,\qquad d(A_*)\ge4a/3+3C_2 .
+\end{equation}
+
+\subsection{A sextic contact estimate}
+
+The next two inequalities hold for $g(B)\le2$:
+\begin{equation}\label{picardsign:contacts}
+      h\ge 2a+\tfrac32 b+3l,\qquad
+      h\ge 3a+\tfrac12 b+2l-r .
+\end{equation}
+For the second one take the two linear sections $u-q,v-p$.
+Neither vanishes identically by the reflection exclusions.
+Both have order at least three at type 0 by cubing. At type 1
+the first has order at least one, at least four at a simple
+mixed point and at least two at any other mixed point. Use the
+second at type 2 and add.
+
+For the first inequality use the sextic
+\[
+ \mathcal H=A B_1+A C_1-B_1 D_1,\qquad
+ A=(u-q)^3,\quad B_1=(v-p)^3,\quad
+ C_1=(w-z)^3,\quad D_1=(w+z)^3 .
+\]
+At type 0 it vanishes to order at least twelve. At type 1 use
+$z=1$ and write $m$ for the lesser order of $u,q$. Then
+$B_1+C_1=O(\pi^{6m})$ for a local parameter $\pi$. Indeed in
+the power series for $v-p$ around $2\epsilon$ and $w-1$ around
+$-2$ the terms of degree three in $u,q$ cancel after multiplying
+the latter series by $\epsilon$. Also
+$w+1=O(u^3-q^3)$ in the sense of divisibility. The sextic thus
+has order at least nine. At a mixed point with $m=1$ use
+$\operatorname{ord}(u-q)\ge4$ to obtain order at least 18,
+which also follows directly for $m\ge2$. Interchanging $x,y$
+preserves the sextic. This proves the first bound provided the
+section does not vanish identically.
+
+To exclude that identity work in $z=1$ and put
+\[
+       t=(w+1)^3/A,\qquad 1-t=(1-w)^3/B_1 .
+\]
+Here the second equality uses the putative identity. Both $t,w$
+are functions on $B$, since the differences in $A,B_1$ are
+fixed by the ordering involution. They cannot both be constant.
+In fact
+\[
+ k=\frac{4(w^3+1)/A-1}{3}=\frac{(u+q)^2}{(u-q)^2},
+ \qquad
+ j=\frac{4(1-w^3)/B_1-1}{3}=\frac{(v+p)^2}{(v-p)^2}
+\]
+would then also be constant, forcing constant configuration.
+By squaring $u^3+q^3=v^3+p^3$ one obtains
+\[
+ G(t,w)=\frac{27t^2(1-t)^2}{64}
+       \left(k(k+3)^2 A^2-j(j+3)^2 B_1^2\right)=0,
+ \qquad
+ A=\frac{(w+1)^3}{t},\quad B_1=\frac{(1-w)^3}{1-t}.
+\]
+This quintic in $t$ has normalization of genus at least four.
+For clarity, its leading and constant terms are
+$2(w^2+1)(w^4+5w^2+1)$ and $-(w+1)^6$, which are coprime.
+At $w=5$ modulo 17 it is the irreducible polynomial
+$3t^5-8t^4-5t^3+4t^2-4t-8$. This can be checked by the
+finite-field irreducibility test, raising $t$ to powers $17,17^5$
+modulo the polynomial. Thus it is irreducible over $\Q$, and
+the smooth rational point $(t,w)=(1/2,0)$ with $G_t=5/8$ gives
+geometric irreducibility. The discriminant in $t$ is
+\[
+ (w^2-1)^{12}(5w^4+17w^2+5)^2 R(w),
+\]
+where
+\[
+ \begin{split}
+ R(w)={}&125(w^{16}+1)+5750(w^{14}+w^2)
+       +113903(w^{12}+w^4)\\
+       &+1262108(w^{10}+w^6)+2019197w^8 .
+ \end{split}
+\]
+The degree-sixteen factor is squarefree and coprime to the other
+factors and the leading coefficient, by Euclidean division.
+Each of these sixteen simple discriminant zeros contributes
+ramification to the normalized degree-five projection. For
+example over the local discrete valuation ring the discriminant
+of the order differs from that of its normalization by the
+square of the index, so valuation one survives. Riemann--Hurwitz
+proves the genus bound. This contradicts $g(B)\le2$, proving
+\eqref{picardsign:contacts}.
+
+\subsection{Six orthogonal classes and adjunction}
+
+First observe $3C_1\le h-a$ and $9C_2\le h-a$ by the vanishing
+of $z$ and $w$ respectively, also at type 0.
+If $a=0$ and $b+l>0$, use
+\[
+   3(l+S_0+C_2)\le d(U)+d(A_*)
+                  =2d(F_1)+2d(F_2)\le4h/3-2C_1 .
+\]
+By the first bound in \eqref{picardsign:contacts} we obtain
+$J_0\le4h/3+l+s\le17h/9$. If $b+l=0$, use $a\le h/3$
+from the second bound and
+$3(M_0+S_0)\le4h/3-2C_1$. Thus
+\[
+       J_0\le4a+M_0+s\le4a+4h/9+2(h-a)/9\le52h/27 .
+\]
+Without an ordering involution all cubic inertia is pure, so
+$J_0=2(a+b)+C_1+C_2\le4h/3+4h/9$. These cases follow from
+\eqref{picardsign:schwarz}. We are left with the situation
+of \eqref{picardsign:deficit}.
+
+The root surface in $\Pj^5$ is the complete intersection
+\[
+                u^3-p^3=z^3,\qquad v^3-q^3=z^3,\qquad
+                u^3-v^3=w^3 .
+\]
+It is integral. Indeed its finite map by the cubed coordinates
+to the configuration plane has connected generic cover by the
+independent edge windings, and the complete intersection has
+no embedded components. It is smooth except at triple collisions.
+Locally the vanishing edge coordinates are independent parameters
+at a single or double pair collision, by extracting roots of the
+other, invertible differences. At a triple collision the local
+equation is the cone on a smooth plane cubic in the three
+vanishing edges, again by extracting units. Blow up these vertices.
+The resulting surface is smooth, with canonical divisor
+$3H-\sum E_i$ for $H$ the pullback of the hyperplane class and
+$E_i$ the exceptional curves. Indeed adjunction gives $3H$ on
+the original surface and the local discrepancy is $2-3=-1$.
+Also $H^2=27$.
+
+
+On the resolved surface let $X_i$ be the class of a fibre of
+$F_i$. These maps extend to morphisms since their base ideals
+are the vertex ideals of the respective cones. In particular
+$3X_i=H-\sum E_j$, summing over the vertices of its triple.
+Thus $X_iX_j=3$ for distinct indices and $X_i^2=0$. Use the
+six classes
+\[
+        T_{ij}=(F_i+F_j)^*[O]-X_i-X_j,\qquad 1\le i<j\le4 .
+\]
+Each is perpendicular to all the exceptional curves, because
+at most one of the maps is nonconstant on any such curve.
+It is also perpendicular to $H$ since it pairs to zero with
+$X_i$, by restricting to a fibre. Its square is $-6$, by
+expanding the square of $X_i+X_j+T_{ij}$.
+
+These classes are mutually orthogonal. In the cohomology of
+$E_0\times E_0$ the corresponding difference class has only the
+two mixed terms of Hodge type $(1,1)$, by restriction to the two
+factors. On pullback the two terms have the opposite characters
+$\pm(\chi_i-\chi_j)$ of the full root-change group, in additive
+notation. Indeed the holomorphic differentials of the four maps
+transform by the respective characters
+\[
+ \chi_1=u+p,\quad \chi_2=v+q,\quad
+ \chi_3=w+v+u,\quad \chi_4=w+q+p
+\]
+in winding coordinates. Their six differences are distinct up
+to sign. The full group acts on the resolved surface, so this
+proves orthogonality even though the curve itself has a smaller
+group. The same cohomology calculation shows that the fibre class
+of $\sum n_i F_i$ is
+$\sum n_i^2 X_i+\sum_{i<j}n_i n_j T_{ij}$ for integers $n_i$.
+
+Use normalized counts and correlation numbers
+\[
+\begin{aligned}
+ (X,Y,Z,R,S,C,D',P')&=(a,b,l,r,S_0,C_1,C_2,P_0)/h,\\
+ (p_{ij})&=(D_*\cdot T_{ij})/h_* ,\\
+ p'&=p_{12},\quad q'=p_{34},\quad
+ L'=p_{13}-p_{14}-p_{23}+p_{24}.
+\end{aligned}
+\]
+Here $D_*$ in an intersection number means the strict transform
+of its image on the resolved surface. By Hodge index, projecting
+off the six classes gives
+\[
+ \frac{D_*^2}{h_*^2}\le\frac1{27}-\frac16\sum p_{ij}^2
+     \le\frac1{27}-\frac{(p')^2+(q')^2}{6}-\frac{(L')^2}{24}.
+\]
+Take the nine corners of \eqref{picardsign:phases} on the
+surface, three phases for each type. All are smooth points of
+the surface. Write $m_j$ for the multiplicity of $D_*$ at each,
+allowing zero. Its intersection with $\sum E_i$ is at least the
+number of cusps on its normalization. Thus blowing up the
+corners and using arithmetic genus to bound geometric genus
+gives
+\[
+         \sum_j m_j(m_j-1)\le D_*^2+h_* ,
+\]
+since the canonical divisor before these blowups is
+$3H-\sum E_i$ and $2g(D_*)-2+\#\{\text{cusps}\}\ge2h_*$.
+The sum of multiplicities at the three type-0 corners is at
+least $Xh_*$, and at the six other corners at least
+$(Y+Z+R)h_*$. Indeed the local coordinates are the two small
+roots, so multiplicity along a branch is their lesser order.
+On $D$ this multiplies by the corresponding ramification index
+over $D_*$. The extra $R$ therefore counts genuine additional
+multiplicity. For a set of $j$ corners of combined multiplicity
+at least $u$ one has the lower bound $u^2/j-u$ for the sum of
+$m_i(m_i-1)$ by Cauchy--Schwarz, or nonnegativity if $u<j$.
+Consequently
+\[
+ Q_0:=\frac{X^2}3+\frac{(Y+Z+R)^2}6+
+       \frac{(p')^2+(q')^2}6+\frac{(L')^2}{24}
+ \le\frac1{27}+\frac{1+X+Y+Z+R}{h_*}.
+\]
+Since $R\le Z$ and $2X+3Y/2+3Z\le1$,
+$1+X+Y+Z+R\le5/3$. Put
+\[
+                  J'=J_0/h=5(X+Z)+2Y+S+C+D'-3P' .
+\]
+Equation \eqref{picardsign:deficit} gives the upper bound
+\begin{equation}\label{picardsign:upper}
+      Q_0-\frac1{27}-\frac5{18}(J'-2)
+           \le\frac{5n}{18h}(2g(B)-2).
+\end{equation}
+
+\subsection{A rational inequality}
+
+For completeness the final numerical comparison can be certified
+by a single tangent plane to the quadratic function above. Write
+\[
+\begin{aligned}
+ B_1'&=1-2X-3Y/2-3Z,\\
+ B_2'&=2/3-C+p'-3(X+Z+S-P'),\\
+ B_3'&=2/3-C-p'-4X/3-3D',\\
+ B_4'&=4/3-C-3D'-p'-q'+L'-4X-Y-4Z+2R,\\
+ (B_5',B_6',B_7',B_8',B_9')&=(Z-R,R,S,P',D').
+\end{aligned}
+\]
+These nine quantities are nonnegative. For the first use
+\eqref{picardsign:contacts}. For the next three, the fibre class
+calculation and \eqref{picardsign:deg} give upper bounds for
+$d(U)/h,d(A_*)/h,d(\Phi)/h$ respectively by the first terms
+through $p',-p',L'$. Subtract the lower bounds in
+\eqref{picardsign:ellbasic} and \eqref{picardsign:ell}.
+Explicitly, with
+\[
+    \mathbf m=(12796,7905,4242,888,6468,10680,10680,15390,2355),
+\]
+one has
+\[
+       Q_0-\frac1{27}-\frac5{18}(J'-2)
+         =\frac{107}{187704}+
+           \frac{\sum_i m_i B_i'}{46926}+Q_0(\mathbf v-\mathbf v_0).
+\]
+Here $Q_0$ on the right denotes the same homogeneous quadratic
+form in the vector
+$\mathbf v=(X,Y,Z,R,S,C,D',p',q',L',P')$, and
+\[
+ \mathbf v_0=(1110,1996,0,0,0,1071,0,925,-296,1184,0)/5214 .
+\]
+The identity follows by expansion. All terms after the strictly
+positive constant are nonnegative. This contradicts
+\eqref{picardsign:upper} when $g(B)\le1$. For genus two it gives
+$h\le 10\cdot187704/107$ since $n\le18$, which also bounds the
+period area by \eqref{picardsign:area}. This proves
+Theorem~\ref{picardsign:main}.

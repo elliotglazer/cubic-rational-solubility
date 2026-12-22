@@ -1,0 +1,73 @@
+# A mixed terminal argument with a single unprescribed prime
+
+For the mixed first spaces with $j=0$ and $\dim\mathcal U=3$, the prime assumption in [paired-terminal.md](paired-terminal.md) can be replaced by **ordinary Schinzel for a single irreducible integer polynomial**. No Frobenius requirement is placed on that prime in the conjecture. This uses the simultaneous ordered points of [two-points.md](two-points.md), the last-letter correction of [balance.md](balance.md) and the ability to remove one old negative uniformizer place. The proof does not establish Schinzel, nor does it assert the first-space hypotheses for every surface.
+
+## 1. Moving a negative place
+
+Let $S$ contain all old finite supports, including earlier graph auxiliaries, with the notation of $\texttt{frozensplit.tex:1–27}$. Write $H_0,H_1$ for the full additive and odd groups unramified outside $S$. All statements below concern finite components, with the usual zero archimedean cohomology in the background. Suppose $r\in S$ is a negative place away from three with good normalized action and trivial line action. At $r$ the scalar $\tau$ is ramified. For each torsion character $\tau_i$ used for the local lines suppose $\tau_{i,r}=\tau_r$. The two choices needed are $\tau$ and $\tau+\rho$.
+
+Choose a positive prime $p$ outside $S$ with $H_0(p)=0$ and $\tau_i(p)\ne0$ for all $i$. Obtain an odd $Y_p$ ramified with prescribed nonzero residue at $p$, unramified away from $p$ and trivial at $S$. The Poitou–Tate condition is exactly $H_0(p)=0$ as in $\texttt{frozen:split}$. Suppose an odd switch $\xi$ has
+$$
+           \xi_{S\setminus\{r\}}=0,\qquad \xi_r=-\tau_r,
+                         \qquad \xi_p=Y_p .
+$$
+Allow exactly one further prime $q$, negative and outside $S,p$, with nonzero residue of $\xi$. Do not prescribe its Frobenius. Use the odd lines of $\tau_i+\xi$ and their additive annihilators at the three places. An odd line at a negative site means the full odd cohomology for nonzero ramified coefficient and zero for good coefficient.
+
+**Claim.** Imposing these three sites gives exactly the same additive characters as before imposing the old site $r$ with its old condition. More explicitly the group in either case is $\{X\in H_0:X_r=0\}$. The new relaxed odd characters are in bijection with $H_1$, preserving all localizations at $S\setminus\{r\}$. The formula for each line is
+$$
+ Y\longmapsto Y+c\,\xi+
+                   \left(\frac{Y(p)}{\tau_i(p)}-c\right)Y_p,
+                  \qquad c=Y_r/\tau_r.                         \tag{1}
+$$
+The character $\tau_i$ goes to $\tau_i+\xi$. Every $Y$ vanishing at $r$ and $p$ is literally unchanged.
+
+Indeed a new additive class can have new ramification only at $p$, since at $q$ its condition is zero. Pair with $Y_p$. All other terms vanish by construction and unramifiedness. At $p$ the additive class must annihilate both $Y_p$ and $Y_p+\tau_i(p)$, which are independent. Thus it vanishes there and is in $H_0$. Conversely all of $H_0$ already vanishes at $p$. For each $X\in H_0$ reciprocity against $\xi$ gives
+$$
+           \operatorname{inv}_q(X_q\cup\xi_q)=
+                     \operatorname{inv}_r(X_r\cup\tau_r).
+$$
+Both right and left functionals on the one-dimensional local additive spaces are nonzero. Hence $X_q=0$ if and only if $X_r=0$, as required. In particular any additive line characters zero at $r$ vanish automatically at $q$. For the odd group a new class can be written uniquely as $Y+c\xi+dY_p$ with $Y\in H_1$ by matching the two new inertia readings. Killing the reading at $r$ gives $c$, and the line at $p$ then gives $d$ as in (1). The odd condition at $q$ is automatic. This proves the claim.
+
+In the signed scalar and threefold problem the old conditions at $r$ are direct sums because the normalized action is good and the scalar ramified. At $q$ all additive lines vanish as just proved, and the unramified odd data vanish in cohomology since the sign is negative. At $p$ the lines vanish by choice and the old opposition is taken zero there. Thus the new ramified places have the direct scalar lines by division of first-kernel points. At $r$ after removing the ramification the conditions are unramified. This proves the hypotheses of the claim for both scalar lines in the threefold, with no constraint on the other Frobenius readings of $q$. In particular (1) transfers the full old first-space graph and preserves the additive middle tests. The old mixed row $w=(h,g\beta)$ and $v_*=(0,gy)$ stay literal if $h,y$ vanish at $r,p$.
+
+## 2. Obtaining the switch on one paired norm
+
+Assume the old local comparisons and paired scalar feasibility of [paired-terminal.md](paired-terminal.md). Take $r$ to have $\alpha=\beta=y=h=\rho=b=0$ locally, with the zero local comparisons. Such an $r$ can be reserved among the good negative equal decrements of $\texttt{tamebalance.tex:461–475}$ if the graph is built with those data and zero prescribed special rows there. The earlier auxiliary switches keep $r$ in their old set. Choose $p$ by Chebotarev as above, also killing $\rho,y,h$ and the line action. These are compatible with detecting $\tau$ by independence of the signs and of the indicated odd classes.
+
+At $r$ take the new good twist and zero local comparison, and at $p$ take the prescribed ramified scalar ratio $Y_p$ and zero local comparison. In both cases take sufficiently divisible actual scalar points to avoid exceptional ordered fibres. All other old places keep their prescribed scalar points, including $\alpha,Y,W$ and $y,Z$. Use [two-points.md](two-points.md), including the ordering of the first division of the difference, to obtain the corresponding local vectors in $U\subset M=LJ$, where $J$ cuts out $\alpha$, $L$ is the ordered odd cubic and $[M:k]=9$. Choose the kernel multiple of each local $u_v$ first and record the norm orders afterwards. The actual twist is $\kappa N_{M/k}z$ up to cubes for a fixed $\kappa\in k^\times$. A common scaling of the ordered scalar entries amounts to compatible scalar identifications. The scalar character changes by the cube class of this twist ratio up to a fixed sign. Choose the residue of $Y_p$ so that it corresponds to valuation one modulo three of the new norm. Allow any exact order in this class there, since $p$ was prescribed and the ordered letters were chosen directly.
+
+Enlarge the old set before choosing $p$ to contain the fixed bad coordinates and primes below a fixed nonzero integral vector of $U$ whose norm will be used to guarantee good unit choices. Include full fibres over the relevant rational primes. Newly included good sites have their old unramified conditions. They do not enlarge the actual constrained first spaces. Include also the full fibre over the rational prime below $p$ if necessary, prescribing the old twist at its other factors. The calculation of §1 still uses the original $H_0$ at which $p$ was chosen. At any good added place the old scalar choices and the two local points exist by local Kummer membership. In particular it is sufficient to include bad coordinates for $M,U$ after the auxiliary switches and before choosing $p$.
+
+### A polynomial of degree $9[k:\mathbf Q]$
+
+Put $D=[M:\mathbf Q]$. We now construct an integral polynomial for which a prime value supplies the only remaining prime $q$. Choose local target vectors at all components above the controlled rational primes, including three and all primes at most $D$. In these balls the orders of all the individual factors of $z$ and the desired scalar data are constant. Use a fixed positive rational denominator if necessary to work with integral vectors in $U$. Its contribution to $N_{M/k}$ is a ninth power, hence harmless for the scalar classes.
+
+Choose an integral $z_0\in U$ in the prescribed finite balls. Choose $z_1\in U$ integral and sufficiently small at these places for $z_0+n z_1$ to stay in the same balls for integral $n$. At any further rational prime dividing $N_{M/\mathbf Q}z_0$ choose $z_1$ so that $z_0+z_1$ is a unit at every factor, using the fixed integral vector mentioned above. The simultaneous congruences are on a full lattice of $U$ and admit arbitrary open archimedean cones for $z_1$.
+
+Arrange that the $D$ ratios $\sigma z_0/\sigma z_1$, for embeddings $\sigma:M\to\overline{\mathbf Q}$, are distinct. This avoids finitely many proper linear subspaces for $z_1$. In fact the restrictions of two distinct embeddings to $U$ are never proportional over $\overline{\mathbf Q}$. For embeddings over the same embedding of $k$ this is the distinctness of the nine linear factors in [two-points.md](two-points.md). Over different embeddings of $k$ they have disjoint supports on $U\otimes_{\mathbf Q}\overline{\mathbf Q}$. It follows by Galois transitivity that
+$$
+                  N_{M/\mathbf Q}(z_0+n z_1)
+$$
+is irreducible over $\mathbf Q$ up to constant, of degree $D$. Divide out the constant attained valuations at the controlled rational primes. They divide every integral value by construction. One may take $z_1$ sufficiently divisible there that those powers divide every coefficient, by expanding the norm in integral coordinates. Give the resulting polynomial positive leading coefficient. It has no fixed prime divisor. At the controlled primes this is true by the attained valuations, and at every other prime either $n=0$ or $n=1$ gives a unit.
+
+### Forcing the unknown sign
+
+Keep the sign of the leading coefficient of the raw norm fixed by the archimedean cone for $z_1$. The residue modulo three after dividing out the controlled factors is fixed by the old data when the balls above three are sufficiently small. There are two permitted choices at $r$. Multiplying the parameter there by a uniformizer scales $z_r$ by that uniformizer and its local norm by a ninth power. This preserves all local scalar data up to the allowed scaling. The rational norm order at the prime below $r$ changes by $9f_r$, where $f_r$ is the residue degree over the rational prime $\ell$. Since $\ell^{f_r}\equiv-1\bmod3$, the two normalized polynomial residues modulo three are opposite. No other controlled order or three-adic target is changed. A common integral denominator may be fixed for both choices before this comparison.
+
+Select the alternative with residue $-1$. Ordinary Schinzel for this one polynomial now gives a sufficiently large prime value. Outside the controlled places the ideal of $z_0+n z_1$ has exactly one prime of absolute degree one, with order one. Its restriction $q$ to $k$ has the same residue field and is negative. Thus the actual scalar ratio is exactly of the type in §1. This proof uses only ordinary prime values, together with Chebotarev for $p$ **before** choosing the polynomial. It asks for no distribution of prime values in nonabelian extensions.
+
+## 3. Mixed conclusion
+
+Take the hypotheses of $\texttt{aone:mixed}$ with $j=0$ and the stated $\mathcal U$-condition below, keeping the other pairing, auxiliary switch, finiteness and descent inputs. At any supplementary place where $gD$ is missing, require the prescribed marked comparison and the old pure $V_{2,v}$, and use both ordered first divisions in [two-points.md](two-points.md). This matches $W$ up to the common frame and a possible multiple of $\tau$ on the local sign group. The multiple is harmless by $t_g$ at split places and vanishes under projection at nonsplit places. The first local $gD$ change hypothesis is unnecessary at such sites. Assume $f\beta$ projects locally everywhere, its cost annihilates $\alpha,\beta$ and
+$$
+                          \dim\mathcal U=3.
+$$
+The required nonzero functional modulo $\alpha,\beta$ follows from the exclusion of a global row over $f\beta$ by the first spaces, as in [balance.md](balance.md). These are genuine graph requirements, in addition to the place $r$ of §2.
+
+Pay the $\beta$ gauge and arrange the nonzero mixed charge by the two auxiliary switches of $\texttt{aone.tex:928–1048}$, as in [paired-terminal.md](paired-terminal.md). Use §§1–2 for the terminal operation. At all unchanged old sites the simultaneous ordered points prescribe the second letters and allow the harmless third shift by a multiple of $\tau$ described above. At $p,r$ the chosen scalar points are divisible to this precision. At $q$, $\alpha=\beta=y=h=0$ locally. The ramified scalar condition has additive space zero, so the second scalar letter $Z$ over zero is zero in a compatible frame. The letter $Y$ over zero can only be on the odd torsion line. The scalar and plane actions through two digits agree after sign restriction at $q$, since the normalized second plane digit and the line action vanish. As in $\texttt{aone.tex:448–457}$ the scalar torsion division supplies the corresponding plane through the third letter, and any remaining pure last-letter additive correction is zero. This gives the local marked comparison, the pure second trial on $gy$ and leaves no middle constraint from a nonzero additive row at $q$. The same holds at $p,r$ with the zero comparisons.
+
+The genuine difference point gives $\alpha$, and the torsion and the ordered point span the odd scalar space. The additive first kernel on $\mathrm{Sha}$ has dimension at most one and is even, so $\beta$ is genuine as proved in [paired-terminal.md](paired-terminal.md). For the middle equation the $\alpha$ test is zero by the torsion argument of $\texttt{aone.tex:468–475}$. The $\beta$ test and $\mathcal N$ retain their old values. Indeed $\beta,h$ vanish locally at $p,r,q$ after sign restriction, and $z_\beta=-\beta^2/2$ also vanishes there. Fixed old primitive terms at $r$ are unchanged and at the new primes are unramified. The remaining test, unique modulo $\alpha,\beta$, is paid by adding $\lambda^2 f\beta$ times a suitable scalar to both planes as in [balance.md](balance.md). This does not affect the two-letter lift or the charge. Poitou–Tate now gives the last middle letter.
+
+There is no private alternating block when $j=0$. All the remaining steps in $\texttt{aone.tex:1067–1084}$ therefore use the same nonzero secondary charge, the merged three-letter lift and the genuine scalar points just obtained. In particular the final $\lambda^2 w$ subtraction is allowed because $\beta$ is genuine. This gives the mixed conclusion under the additional hypotheses stated here.
+
+The outstanding issues for this route are the original mixed local and graph conditions, especially the dimension of $\mathcal U$ and the availability of the removable $r$ with the specified zero data, as well as the ordinary prime-value conjecture. The degree-nine product-prime input of [paired-terminal.md](paired-terminal.md) is not needed in this restricted case.

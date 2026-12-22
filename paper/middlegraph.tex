@@ -1,0 +1,324 @@
+\section{Allowing defects in the local plane projections}
+\label{sec:middlegraph}
+
+This section removes the local inclusions
+\eqref{middlelocal:two} from the graph argument. There is
+a new condition on the dimensions of two explicit spaces and
+on the dimensions seen by the four axes. When it holds, one
+still has to solve the nonzero odd rows of
+\eqref{middlelocal:criterion}. All the linear choices here
+precede the choice of the terminal norm primes.
+
+\subsection{Two spaces measuring the failures of the inclusions}
+
+Keep the notation $U,D,K_0,R_1,E_0,G,T,L$ of
+Section~\ref{sec:middlelocal}, in particular $R_1$ is the
+space spanned by the two entries of $r$. Put $\mathcal W=U/D$,
+write $FD=F\otimes D$ and use the analogous notation for
+other subspaces. Define
+\[
+ \Pi=\pi_F L,\qquad \Xi=L\cap(0\oplus FU),\qquad
+ X=\im(\Xi\longrightarrow F\mathcal W),\qquad
+ Z=FD/\big((\Pi\cap FD)+F R_1\big),
+\]
+identifying pure plane subspaces with their plane components.
+Write $h=\dim X$, $z=\dim Z$, $z_0=\dim FD/(\Pi\cap FD)$
+and $g=\dim G/E_0$, $p=\dim\im(\Pi\to F\mathcal W)$.
+For each line $a\subset F$ put
+\[
+        h_a=\dim(X\cap a\mathcal W),\qquad
+        z_a=\dim\im(aD\longrightarrow Z).
+\]
+By plane torsion in $L^\perp$ we have
+$X\subset F\mathcal W_0$, where $\mathcal W_0=\ker(\tau\mid\mathcal W)$.
+Choose a splitting of $U\to\mathcal W$ and write $u_D$ for the
+$FD$ coordinate of $u\in FU$. A map
+$M\colon\mathcal W_0\to D/R_1$ determines a graph $H$ modulo
+$R_1$. Consider the map
+\begin{equation}\label{middlegraph:delta}
+ \delta_M\colon\ol\Pi_0\longrightarrow Z,\qquad
+       x\longmapsto (1\otimes M)x-u_D\pmod{(\Pi\cap FD)+FR_1},
+\end{equation}
+where $\ol\Pi_0=\im(\Pi\to F\mathcal W)\cap F\mathcal W_0$
+and $u\in\Pi$ projects to $x$. This is independent of the lift.
+
+\begin{lemma}\label{middlegraph:random}
+One can choose $M$ with $\delta_M$ injective on $X$ if
+\begin{equation}\label{middlegraph:test}
+           3^{h-z}+\sum_a(3^{h_a}-1)3^{-z_a}<2 .
+\end{equation}
+More generally it suffices to replace $3^h$ in the numerator
+of the first term by $3^h-1-\sum_a(3^{h_a}-1)$.
+\end{lemma}
+\begin{proof}
+For a uniform map $M$, the probability of a zero at a fixed
+rank-two tensor of $X$ is $3^{-z}$ by independence of its
+two input vectors. At a nonzero rank-one tensor on $a$ this
+probability is at most $3^{-z_a}$. A nontrivial kernel would
+contain at least two nonzero vectors.
+\end{proof}
+
+\begin{lemma}\label{middlegraph:exact}
+The weaker numerical conditions
+\[
+                       h\le z,\qquad h_a\le z_a
+                    \quad\text{for every }\F_3\text{-line }a
+\]
+suffice for the same conclusion.
+\end{lemma}
+\begin{proof}
+First omit the translation $-u_D$ in \eqref{middlegraph:delta}.
+Work over the algebraic closure. For an axis not defined over
+$\F_3$, use its distinct Frobenius conjugate. The two subspaces
+contributing to $h_a$ are disjoint, and the two images contributing
+to $z_a$ together span $Z$. Consequently $2h_a\le h$ and
+$2z_a\ge z$. Thus $h_a\le z_a$ on \emph{all} geometric axes.
+
+Consider the incidence of $M$ and a projective kernel vector.
+Over a rank-two vector the codimension in $M$ is $z$, whereas
+the projective parameter has dimension at most $h-1$. On each
+fixed axis the analogous numbers are $z_a$ and $h_a-1$.
+The two axis dimensions are constant off a finite subset of
+the projective line, by taking minors. If the generic inequality
+$h_a<z_a$ is strict, the one-dimensional parameter for the
+remaining axes still leaves a proper incidence. Projection
+to the space of matrices therefore omits a nonempty open set.
+
+Otherwise $h=z=2h_a=2z_a$ generically. Choose three distinct
+generic axes. Using the first two as coordinate lines gives
+$X=(a_1\otimes W_1)\oplus(a_2\otimes W_2)$, and the third
+shows $W_1=W_2$. Dually, the kernels of the maps
+$D/R_1\to Z$ on the two axes coincide. Indeed the images
+are complementary, so the kernel for the third axis is the
+intersection of the first two. Therefore $X=F\otimes W_1$
+and $Z$ is a tensor quotient $F\otimes D_1$. A map inducing
+an isomorphism $W_1\to D_1$ works.
+
+In either case some maximal column minor is a nonzero
+polynomial. Adding back $-u_D$ preserves its leading
+homogeneous part. In coordinates for $M$ each variable has
+coefficient matrix of rank at most two, since it comes from
+a rank-one map tensored with $1_F$. The determinant therefore
+has degree at most two in each variable separately. Successive
+univariate interpolation gives a nonzero evaluation over
+$\F_3$ itself.
+\end{proof}
+
+For testing the hypothesis locally, first omit $F R_1$ from
+$Z$. The resulting dimensions $z_0,z_{0,a}$ and the dimensions
+$h,h_a$ are sums of local dimensions. Passing to $Z$ costs at
+most four dimensions, or at most two when the two independent
+torsion and marked matrices project into $\Pi$.
+At a split place with anisotropic metric on $F$ the local
+contributions satisfy
+\[
+                     h=z_0,\qquad
+           h_a=z_0-z_{0,a^\perp}\le z_{0,a}.
+\]
+Indeed $\Xi=\Pi^\perp$ in the symplectic plane coordinates,
+and $X$ identifies with the annihilator of $\Pi\cap FD$
+under the perfect pairing of $F\mathcal W$ with $FD$.
+The same argument on its intersection with $a\mathcal W$
+gives the line formula. The inequality uses
+$F=a\oplus a^\perp$. In particular, the split copies may
+improve the proper-axis inequalities even though they do
+not improve $h-z_0$.
+
+\subsection{Two kinds of additional places}
+
+For the next result assume the following additions are
+available in arbitrary finite multiplicity, without changing
+the previous recorded places.
+\begin{enumerate}
+\item Split coupled places of the type at the end of
+Section~\ref{sec:middlelocal}, with two independent directions
+$u_1,u_2$ in the $F$ coordinate. Use two or more copies of
+each type. At such a place the scalar character $\tau$ pairs
+nontrivially with the unramified coordinate. The unramified
+projection of $\Pi$ is $u_i$ times that coordinate and a pure
+plane row has zero unramified coordinate.
+\item Split places with the lines trivial, the scalar character
+ramified and $\rho$ unramified nonzero. The plane condition is
+exactly $FD$ there, and $E_0=G=T$ is locally a line distinct
+from the scalar line in $U^*$.
+\end{enumerate}
+Here and below the two coupled directions are taken also to
+give rank two on $T\to R_1^*$. Neither kind of addition changes
+$h,z,h_a,z_a$ or $d_B$. To see the assertion about $Z$, the
+new local summands contribute zero to $FD/(\Pi\cap FD)$, so
+the image of $FR_1$ there is unchanged as well.
+
+\begin{proposition}\label{middlegraph:selection}
+Assume $\delta_M$ can be made injective on $X$, for example by
+Lemma~\ref{middlegraph:exact}. Assume
+\[
+                         n=2-d_B+h-z_0\ge0 .
+\]
+With sufficiently many of both kinds of additions there is
+a choice of $H$ with $\dim H=N-d+1$ and
+\[
+ H\cap D=R_1,\qquad H^\perp\cap K_0=\langle\tau\rangle,\qquad
+ H^\perp\cap T=\widehat G ,
+\]
+where $\widehat G$ lifts $G/E_0$ and contains $\tau+\rho$.
+For this choice,
+\begin{align*}
+ B_P&=\{(e_S,Sr):Sr\in\Pi,\ e_S\in\widehat G
+                 \text{ is the unique lift with }(e_S,Sr)\in L\},\\
+ A_P&\longrightarrow H\quad\text{is injective on the middle coordinate}.
+\end{align*}
+The pure middle part of $A_P$ has dimension $n$ and can be
+taken to be spanned by the private tests. Also
+$H\cap E_0^\perp\subset G^\perp$.
+\end{proposition}
+
+\begin{proof}
+First enlarge by the coupled places. Extend the map $M$ so
+that $\delta_M$ on $\ol\Pi_0$ is surjective while keeping its
+chosen restriction to $X$. For each of the two directions use
+pairs of equal copies. An unramified vector in that direction
+on one copy, minus the corresponding vector on the other,
+is in $\ol\Pi_0$. Choose the normalizations so the two
+$\tau$ readings agree. The images of the two input coordinates
+under $M$ have an arbitrary difference. Thus one can prescribe
+on this tensor an arbitrary image from $u_iD$ in $Z$, since
+its lift to $\Pi$ can be taken supported on the copies and
+their $D$ coordinates disappear in $Z$. These two families
+span $Z$, and none of their inputs occur in $X$. The same
+two directions give
+\[
+            \im\big(\Pi\to F\otimes(U/\ker\tau)\big)
+                       = F\otimes(U/\ker\tau).
+\]
+Together these statements say $\Pi+FH=FU$. In fact one
+first subtracts an element of $\Pi$ to kill the two $\tau$
+readings, then subtracts a graph element to get into $FD$.
+The choices remaining there give exactly the image in
+\eqref{middlegraph:delta}, together with $\Pi\cap FD$ and $FR_1$.
+
+Call the present space $U_{\rm old}$, and now add $m$
+places of the second kind. The new summands of $U$ have the
+form $A\oplus B$, each of dimension $m$, with $A$ the new
+part of $D$ and $A^*$ the new part of $E_0=G=T$ in these
+summands. This is possible because the two local lines in
+the dual are distinct.  Use the middle line of $\tau+\rho$
+to define $A^*$, so the new part of $\tau$ lies in $B^*$
+and is nonzero in every coordinate. This leaves $G/E_0$
+unchanged.
+
+Write $\mathcal W_{\rm old}=U_{\rm old}/D_{\rm old}$.
+The new domain of the graph is
+$\mathcal W_{\rm old}\oplus B_0$, where $B_0=\ker(\tau|_B)$:
+lift $x\in\mathcal W_{\rm old}$ by adding
+$-\tau(x)b_0$ for a fixed $b_0\in B$ with $\tau(b_0)=1$.
+Extend the old $D_{\rm old}/R_1$ component of $M$ arbitrarily
+to the extra direction of $\mathcal W_{\rm old}$.
+Reserve in $B_0$ the $n$ disjoint pairs giving the $\mu_i$,
+each vector supported in two coordinates and perpendicular to
+$\tau$. Set the entire graph map to zero there.
+On a complement in $B_0$ let its $D_{\rm old}/R_1$ component
+be onto, taking $m$ sufficiently large. These choices preserve
+the two properties of $\delta_M$ just established because
+the extra places have zero projected plane in $\mathcal W$.
+
+It remains to choose the $A$ component of $M$. Let
+$g=\dim G/E_0$ for the present space. Fix a lift
+$\widehat G\subset G$ using $g$ independent coordinates
+in $A^*$, one of them giving the new part of $\tau+\rho$,
+as in Proposition~\ref{middlelocal:graph}.  This space
+annihilates $R_1$ by the torsion formulas. Set the corresponding
+$g$ coordinates of the $A$ component to make the graph
+annihilate $\widehat G$.  On the reserved pairs this requires
+zero, as prescribed.
+
+By the definition of $X$ we have
+\[
+              \dim T=e_0+g+p-h,\qquad
+              d_B=e_0+p-z_0-(N-d)+1 .
+\]
+For the first formula the kernel of the induced map
+$\im(\Pi\to F\mathcal W)\to T/G$ is exactly $X$.
+To ensure $H^\perp\cap T=\widehat G$ it suffices to have the
+graph map onto the dual of
+\[
+       (T\cap R_1^\perp)/\widehat G
+              \ \simeq\ 
+          (T_{\rm old}\cap R_1^\perp)\oplus\F_3^{m-g}.
+\]
+Here $R_1^\perp$ in the right hand side means the old
+annihilator. The isomorphism just eliminates the $g$
+coordinates already used. The dimension is
+$e_0+p-h-2=N-d-1-n$, using the rank-two hypothesis.
+The graph already surjects onto the dual of the first summand:
+its old projections cover $U_{\rm old}/R_1$ by the choices
+on $\mathcal W_{\rm old}$ and $B_0$.
+The domain of the graph modulo the reserved pairs has
+precisely that total dimension. Choose the last $m-g$
+coordinates to complete an isomorphism. This gives the
+required middle intersection, and the two scalar assertions
+follow from the graph description. It also gives
+$H\cap E_0^\perp\subset G^\perp$.
+
+For a row of $B_P$ the middle projection belongs to
+$\widehat G$. Subtracting a row with the same middle
+projection and with plane part in $FD$ shows that its plane
+projection in $F\mathcal W$ belongs to $X$. The graph condition
+puts that projection in the kernel of $\delta_M$, hence it is
+zero. Thus the plane part is $Sr$, and the converse and the
+uniqueness of the lift follow as in
+Proposition~\ref{middlelocal:graph}. Finally a pure odd plane
+row in $A_P$ annihilates both $\Pi$ and $FH$, hence vanishes by
+surjectivity above. The pure middle space is $H\cap T^\perp$,
+of dimension
+\[
+     N-\dim H^\perp-\dim T+g=2-d_B+h-z_0=n .
+\]
+We already reserved that many independent pure tests.
+\end{proof}
+
+\subsection{Consequences for the remaining tests}
+
+Since $H\cap E_0^\perp\subset G^\perp$, every test in
+\eqref{middlelocal:test} is a sum of one with zero odd row
+and one with zero middle coordinate. Modulo the former, the
+latter identify exactly with
+\[
+                         Z^* .
+\]
+Indeed a pure plane functional must annihilate $\Pi$ and
+$FR_1$. Only its restriction to $FD$ matters, and any
+functional on $Z$ extends to such a functional. In using
+this description one changes coordinates by the fixed
+invertible matrix $J$ as in Lemma~\ref{middlelocal:PT}.
+
+Suppose $\dim B_P$ is even, the map $S\mapsto e_S$ on the
+admissible rows has kernel the marked line, and $d_B$ is
+even.  Then the primary pairings can be arranged with only
+the marked line and torsion remaining, under the same terminal
+and local hypotheses as in Corollary~\ref{middlelocal:three}.
+For $B_P$ the argument there applies directly, with no
+complementary pair to treat when $\dim B_P=2$. For $A_P$
+the middle projections are independent modulo the two
+torsion projections after passing to a complement. At $p$
+make the odd components zero using the two torsion classes
+and their independent $\tau$ coordinates. They are already
+zero at $q,o$. This makes the entire classes zero at the
+three sites by Lemma~\ref{frozen:split}.
+Choose positive elements dual to the middle characters,
+zero on $r$ and on all the odd coordinates. Their pairwise
+commutators control the entries by Lemma~\ref{gen:change}
+because the first coordinate is nondegenerate. The changes
+fix the low-letter tests with one input from $r$. In the
+other direction, the low-letter changes using $g_\beta$
+may be made before setting the primary entries. The last
+degree-three operations for the zero odd row tests preserve
+these primary entries.
+
+The rank hypothesis on $S\mapsto e_S$ holds, in particular,
+with three projective coupled directions as in
+Section~\ref{sec:middlelocal}, by restriction to the admissible
+matrices.  The hypotheses on the parity of the two first
+groups are genuine conditions here. So is control of the
+$z$ residual functionals. A count of the size of $Z$ gives
+no vanishing theorem for those functionals.
+

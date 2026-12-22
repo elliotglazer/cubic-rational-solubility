@@ -1,0 +1,9 @@
+p,r,Y,s,x,y,d 43 10 6 32 26 24 41
+traces -6 66 114
+Frobenius polynomial, descending (1, 6, -15, -200, -645, 11094, 79507)
+irreducible mod 5
+irreducible mod 17
+irreducible mod 23
+irreducible mod 47
+irreducible mod 71
+no eigenvalue ratios of torsion, certified mod 71

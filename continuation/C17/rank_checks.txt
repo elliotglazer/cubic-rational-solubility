@@ -1,0 +1,2 @@
+quartic coefficients, invariants, discriminant 31 parameters and 651 substitutions
+2-adic torsion exclusions mod 8 64

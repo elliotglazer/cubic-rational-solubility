@@ -1,0 +1,10 @@
+Triadic Eisenstein norm units 972
+Triadic unit parameters with horizontal contents −1,+1 54
+Small negative orders −n by n {2: 162, 3: 162, 4: 162}
+Ordered tritangent and trace identities 852
+Cone evaluation surjections, by q mod 3 {2: 36, 1: 33}
+B=100 primitive=6087 local=1006 BM=133 local/primitive=0.165270 BM*B/(Y*primitive)=0.546246
+B=1000 primitive=608383 local=101216 BM=3037 local/primitive=0.166369 BM*B/(Y*primitive)=0.499192
+B=10000 primitive=60794971 local=10131191 BM=64042 local/primitive=0.166645 BM*B/(Y*primitive)=0.501624
+B=100000 primitive=6079301507 local=1013207984 BM=1401930 local/primitive=0.166665 BM*B/(Y*primitive)=0.501320
+B=1000000 primitive=607927104783 local=101321074833 BM=30285293 local/primitive=0.166666 BM*B/(Y*primitive)=0.498173

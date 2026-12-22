@@ -1,0 +1,46 @@
+
+\section{Application to the cubic surface}
+
+\begin{proof}[Proof of the proposed Theorem~\ref{master:main}]
+Suppose we have a Brauer--Manin adelic point of $X$. Use
+Proposition~\ref{basejoint:main} with the additional finite
+requirements of Section~\ref{sec:finalpacket}. In particular the
+quadratic field of the local directions still has nontrivial
+cyclotomic sign and the rational span is unchanged. With the
+marked induction of Proposition~\ref{master:tower}, apply
+Theorem~\ref{packet:main} over that field. The fivefold on the
+resulting twist is principally polarized by the difference
+divisor, so the finiteness assumption applies. Consequently
+$\eta$ maps to zero in the Weil--Ch\^atelet group there.
+The class of the Albanese torsor is this image, by
+Section~\ref{fano:class}. Lemma~\ref{fano:point} now gives a
+point of $X$ over a quadratic field. Joining it to its
+conjugate gives a rational point over $k$ by the third point
+construction, unless it was already rational or the joining
+line lies on $X$. In the latter case the line descends and
+supplies a point as well.
+\end{proof}
+
+\paragraph{From a criterion to a decision.}
+On the promised class one can search for a rational point and
+in parallel test for a Brauer--Manin obstruction. For smooth
+cubic surfaces the latter test is effective, by
+\href{https://math.nyu.edu/~tschinke/papers/yuri/08br/br.pdf}{Kresch--Tschinkel,
+Theorem 3.4}. All geometric Brauer classes vanish since the
+surface is geometrically rational. If the proof above holds,
+one search terminates. In particular no numerical bound on
+the depth of the descent or on the order of any
+Tate--Shafarevich group is needed in the algorithm.
+
+
+\paragraph{What remains.}
+The method needs a way to finish on one twist when there are
+additional endomorphisms over the sign field. Already a
+decomposition into two orthogonal rational summands constrains
+the couplings in Section~\ref{packet:eliminate}. Total parity
+can leave a line on a summand that does not carry the marked
+class. Neither the marked induction alone nor the finiteness
+input gives a reason for that difficulty to go away. A general
+solution for cubic surfaces would require a separate argument
+for such cases, as well as verification of this draft.
+

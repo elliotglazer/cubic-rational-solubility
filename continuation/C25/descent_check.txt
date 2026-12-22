@@ -1,0 +1,5 @@
+Fermat cases, first and second family checks [738, 3834, 1404]
+Trace, cube-root trace and M ratio: 11950/343 25/7 45/8
+109 (98, 78, 84, 91) b,gamma,psi 0 0 2
+193 (20, 106, 160, 158) b,gamma,psi 0 1 1
+367 (165, 107, 93, 178) b,gamma,psi 2 0 0

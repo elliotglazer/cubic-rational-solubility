@@ -1,0 +1,192 @@
+\subsection{Keeping the cyclic subextension unramified}
+
+We impose conditions ensuring
+\begin{equation}\label{eq:special-local}
+ H^1(J,E(L))\longrightarrow H^1(K,E)
+             \quad\text{has locally trivial image},\qquad K=L^J,
+\end{equation}
+for the subgroup in Lemma~\ref{lem:normalizer}. We will arrange
+that \(L/k\) splits completely at a prescribed finite set of
+finite places including those of residue characteristic at most
+three and those of bad reduction for \(E\). At the other places
+our cubic surface will have smooth reduction or a single ordinary
+node.
+
+Local splitting at any given finite place \(v\) is possible.
+Indeed \(C(k_v)\) is infinite by local solubility, as is
+\(\Pic^3(C)(k_v)\). The construction by blowing up six points
+therefore produces a marked surface over \(k_v\).
+The scheme of markings is \'etale over the smooth locus, so this
+is a nonempty open prescription in the local parameters.
+
+At a place of smooth reduction inertia fixes the lines.
+For a reduction with a unique ordinary node, we need only that
+inertia fixes one line. To see this work first over the algebraic
+closure of the residue field. Put the node at \((1:0:0:0)\)
+and write the cubic as \(x_0 Q_2+Q_3\) with \(Q_2,Q_3\) in
+the last three coordinates. The conic \(Q_2=0\) is smooth.
+It meets \(Q_3=0\) in six distinct points. Indeed a common
+point of tangency would yield a second singular point by choosing
+\(x_0\) to cancel the derivatives. Each intersection gives a
+line through the node. In the plane spanned by two such lines the
+residual line avoids the node since the restriction of \(Q_2\)
+to the corresponding chord is nonzero. This residual line lies
+entirely in the smooth locus and lifts uniquely over an unramified
+extension. In detail the normal sequence of the line in the
+surface and in projective space has last map
+\(\mathcal O(1)^2\to\mathcal O(3)\) surjective, with kernel
+\(\mathcal O(-1)\). The induced map on sections is invertible,
+so the four equations for a line in a Grassmannian chart have
+invertible derivative. Apply Hensel's lemma. The same calculation
+applies to every line in the smooth reduction case.
+
+Neither \(g\) nor \(g^2\) fixes any line class since it would
+then fix a nonzero vector \(3\ell-(-K_X)\) in \(V\).
+The inertia group of \(L/K\), the intersection with \(J\), is
+therefore trivial everywhere. At each finite place where the local
+extension \(L/K\) is nontrivial, \(E\) has good reduction and the
+residue characteristic differs from three. Its local first
+cohomology for this extension vanishes. Indeed multiplication by
+three is invertible on the formal group, and on reduction the
+finite-field assertion follows from surjectivity of \(F-1\)
+on the geometric elliptic curve for residue Frobenius \(F\).
+If a point \(P\) is killed by \(1+F+F^2\), any solution of
+\((F-1)Q=P\) is fixed by \(F^3\). Good reduction gives a
+surjective reduction map on points. This proves
+\eqref{eq:special-local}, the archimedean extensions being trivial.
+
+\subsection{Specialization with the reduction conditions}
+
+In the affine ten-space of \(Q\)'s the reductions we want to
+exclude lie in codimension at least two, away from a fixed finite
+set of primes. Here is the geometric verification.
+In characteristic zero singular points must have \(w\ne0\)
+since the section \(C\) is smooth. In \(w=1\) the perturbation
+is an arbitrary quadratic in three variables, including its
+linear and constant terms. Specifying a singular point imposes
+four independent conditions. The incidence is irreducible of
+dimension nine and the Hessian in the three variables at that
+point is arbitrary. Its image is closed by projectivity in the
+point coordinates, and is a hypersurface since the projection
+has rank nine at a nondegenerate critical point.
+At a general smooth point of the image the tangent hyperplane
+in the parameters is given by evaluation of the perturbation
+at the singular point. This recovers the singular point from
+the constant and linear terms. Thus the generic singular member
+has a unique ordinary node. Enclose the remaining bad locus
+in a closed subset of codimension at least two. After excluding
+finitely many primes this suffices also in finite characteristic,
+by spreading out the incidence and the open conditions, or by
+constructibility of the images recording a degenerate point or
+two distinct singular points.
+
+Independently we need finitely many Hilbert irreducibility
+conditions. Choose \(n\) such that \(3^n\) kills
+\(E(k)[3^\infty]\), and a prime \(l>3\) not dividing the order
+of \(E(k)_{\rm tors}\). Include \(k(E[3^{n+1}],E[l])\) in
+the prescribed finite Galois extension. Form a simultaneous
+Galois closure over the parameter field with these constants,
+the generic marking field and the following division covers over
+the latter field.
+\begin{enumerate}
+\item Divide by \(l\) each nonzero direction modulo \(l\) of
+the six roots.
+\item Divide by three each nonzero direction modulo three outside
+the exceptional line, and also the exceptional directions when
+\(C(k)=\varnothing\). Include for each of these all translations
+by \(T\in E(k)[3^\infty]\).
+\end{enumerate}
+All these division fibres have no fixed point under the stabilizer
+of the marking, by the preceding calculation.
+
+Preservation of the full simultaneous group can be ensured by
+congruences at finitely many further good places. First use
+Hilbert irreducibility to get one specialization with full group,
+off the discriminant and exceptional loci of the covers.
+For each conjugacy class of maximal proper subgroups of the full
+group choose a prime with Frobenius a derangement on the cosets
+of that subgroup. Such an element exists by transitivity and
+the orbit counting formula, and the prime is supplied by
+Chebotarev. Avoid all previous primes and the finite exceptions
+of the specialized models, including all primes where the
+specialized surface fails to have smooth reduction.
+Imposing the same reduction at these primes preserves the
+corresponding Frobenius actions on the finite \'etale covers.
+Any proper specialized subgroup would then be contained in a
+conjugate of some maximal subgroup, a contradiction.
+
+We detail compatibility of these conditions with the simultaneous
+sieve over all other primes. Put \(n_0=[k:\QQ]\) and use integral
+basis coordinates for the ten parameters with a fixed common
+denominator \(m_0\). Away from the denominator and a fixed finite
+set of rational primes, the bad reductions above are contained
+in a closed subset of codimension at least two in
+\(\mathbf A^{10n_0}_{\QQ}\), with the same codimension bound on
+reduction. Indeed over an algebraic closure the integral basis
+coordinates split into the \(n_0\) conjugate blocks. Take the
+union of the inverse images of the bad locus in each block.
+This union descends to the rationals, and spreading out excludes
+all failures at any place over a good rational prime.
+
+At the initial finite set of rational primes, including all
+small primes, impose local splitting at every place above them.
+Choose \(m_0\) supported on this set large enough to realize all
+these opens by congruences. At the further primes chosen for the
+Hilbert conditions impose reduction of the fixed Hilbert example
+at all places over each rational prime, choosing those primes
+away from any denominator of the example or bad reduction above
+the same rational prime. This is compatible by the Chinese
+remainder theorem. Outside the initial primes the common
+denominator acts by invertible scaling, so the residue counts
+for the sieve do not depend on its choice.
+
+In a box of radius \(B\) in the \(10n_0\) integral coordinates
+the excluded proportion for \(p\le B\) is \(O(p^{-2})\) at
+each remaining prime \(p\). The product of the local densities
+is therefore positive after moving all small primes into the
+initial set. For \(p>B\) the resultant argument of
+Lemma~\ref{lem:many} applies verbatim in \(10n_0\) variables.
+Indeed the codimension bound gives two coprime integral
+polynomials in the ideal of the bad set, taking a general linear
+combination of generators to avoid the finitely many factors of
+the first polynomial. An integral unimodular change makes the
+leading coefficient in the last variable of the first polynomial
+a nonzero constant. Its resultant with the second polynomial
+leaves \(O(B^{10n_0-1})\) excluded vectors as before.
+Taking a fixed sieve cutoff and then making it large gives positive
+lower density. Removing any remaining proper closed exceptional
+sets in characteristic zero leaves this conclusion unchanged.
+
+\subsection{Consequences of specialization}
+
+The specialized line field \(L\) is disjoint from the given
+constants by regularity of the generic marking field and
+preservation of the full simultaneous group. Thus \(E(L)[l]=0\)
+and \(E(L)[3^\infty]=E(k)[3^\infty]\), since any point of
+order \(3^{n+1}\) over \(L\) would already be defined over \(k\).
+The stabilizer of a chosen marking still has no fixed point
+on any of the indicated division fibres.
+Independence modulo \(l\) proves that \(V\to E(L)\) is
+injective, by dividing out any common power of \(l\) from a
+putative relation. Write \(U=E(L)/V\). The exact sequence
+\[
+  E(L)[3]\longrightarrow U[3]\longrightarrow V/3V
+                            \longrightarrow E(L)/3E(L)
+\]
+shows that \(a\) acts trivially on \(U[3]\). Indeed it acts
+trivially on the outside contributions, the rational torsion
+and the possible exceptional line, and has order two.
+Each line gives a point on \(C\) over its field of definition.
+Lemma~\ref{lem:normalizer} now applies by
+\eqref{eq:special-local}, and \(V^G=0\) gives the rank gain
+of at least six.
+
+When \(C(k)=\varnothing\), division by three is excluded even
+modulo torsion in all directions since all three-primary
+torsion is rational and prime-to-three torsion is divisible
+by three. This gives the lattice hypothesis of
+Lemma~\ref{lem:strong}. The local hypothesis follows from
+Lemma~\ref{lem:localcontrol} and the splitting at three.
+This proves the stronger alternative when \(\overline S\ne0\).
+For the sequence of extensions include all preceding line fields
+among the prescribed constants at each step.

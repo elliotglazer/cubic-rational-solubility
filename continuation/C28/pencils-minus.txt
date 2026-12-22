@@ -1,0 +1,1 @@
+Counter({'examined': 27108, 'shifted pairs': 4824, 'satisfy three cubes': 804, 'paired pencils': 804})

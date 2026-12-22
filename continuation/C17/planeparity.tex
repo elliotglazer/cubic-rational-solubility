@@ -1,0 +1,100 @@
+\section{The three-primary Selmer corank}
+
+For a number field \(F\supset k\) write \(s_3(F)\) for the
+\(\ZZ_3\)-corank of the three-primary Selmer group of \(E/F\).
+
+\begin{theorem}\label{thm:corank24}
+The fields in Theorems~\ref{thm:three} and~\ref{thm:zero} may
+simultaneously be chosen to have
+\[
+                       s_3(L)-s_3(k)\ge24 .
+\]
+More precisely the rank gain is at least 24 or the rational
+Tate module of the divisible part of \(\Sha(E/L)[3^\infty]\)
+has at least six noninvariant dimensions.
+In particular finiteness of this three-primary group gives the
+rank gain of 24. The unconditional rank gain of eighteen needs
+no such hypothesis. For composita of \(m\) of these fields
+the unconditional Selmer corank gain is at least \(24m\).
+\end{theorem}
+
+\begin{proof}
+We use Theorem~2 of the companion note
+\emph{Rank and Selmer corank over the fields of the lines of
+cubic surfaces}. For an odd number \(n\) of independent copies
+of the rational reflection representation in \(E(L)\otimes\QQ\),
+it gives rank gain at least \(6(n+1)\) or at least six
+noninvariant dimensions in the rational Tate module just
+described, subject to conditions at each \(v\mid6\).
+The needed number of copies here is \(n=3\) by
+Lemma~\ref{lem:action}. The local condition is satisfied if
+the local group fixes a line, since then it cannot contain the
+element with no fixed vector on the reflection representation.
+It is also satisfied if the local degree is not divisible by 48.
+
+For Theorem~\ref{thm:three} the marked-line incidence is
+birational to \(E^3\), which has Zariski-dense \(k_v\)-points.
+Hence one can choose local parameters giving a smooth surface
+with a local line. This persists in a nonempty open set, as the
+scheme of lines is \'etale.
+
+For Theorem~\ref{thm:zero} take \(\lambda=\tau^{-3}\)
+with \(\tau\in k_v^\times\) close to zero. In the pencil
+\eqref{eq:zero-pencil} replace \(x,z\) by \(\tau^{-1}x,\tau^{-1}z\)
+and multiply the equation by \(\tau^3\). The limiting surface is
+\[
+                   x^3+Bz^3+yw(y-w)=0 .
+\]
+It is smooth since both binary cubics are squarefree.
+Let \(\alpha\ne\beta\) be roots of \(X^3=-B\).
+Lines given by
+\[
+        (x,z)=(\alpha,1)c y+(\beta,1)d w
+\]
+on this limiting surface require
+\[
+      3(\alpha^2\beta+B)c^2d=-1,\qquad
+      3(\alpha\beta^2+B)cd^2=1 .
+\]
+The coefficients are nonzero because the roots are distinct.
+The ratio \(c/d\) is determined, and extracting one cube root
+then gives three lines for each of the six ordered pairs.
+They are distinct since the coefficients of \(y,w\) on a line
+recover the pair and \(c,d\). Consequently eighteen lines split
+over a single extension of degree twice a power of three or a
+power of three. Indeed first adjoin the cube roots of unity
+and the roots of \(X^3=-B\), then the finitely many required
+cube roots.
+
+These eighteen lines already determine the full line action.
+To see this use the blowup basis \(h,e_i\) of the geometric
+Picard lattice and suppose \(D=d_0h-\sum_i d_i e_i\) is
+orthogonal to the hyperplane and all eighteen lines. Then
+\(\sum_i d_i=3d_0\). Among the 27 lines, the number orthogonal
+to \(D\) is
+\[
+  \#\{i:d_i=0\}+\#\{i:d_i=d_0\}+
+                   \#\{i<j:d_i+d_j=d_0\}.
+\]
+For \(d_0\ne0\), if the first two terms are \(a,b\), this
+sum is at most
+\(a+b+ab+\binom{6-a-b}{2}\le15\).
+If \(d_0=0\) but \(D\ne0\), at most four entries vanish.
+Writing \(a\) for their number gives the upper bound
+\(2a+\binom a2+\lfloor(6-a)^2/4\rfloor\le15\).
+Thus \(D=0\). The eighteen classes and the hyperplane span,
+so fixing these lines fixes the entire action.
+By the local implicit function theorem on the scheme of lines,
+the same eighteen lines lift over the chosen local extension
+for all sufficiently small nonzero \(\tau\). The local splitting
+degree therefore has two-part at most two. This holds on a
+nonempty open set of \(\lambda\)'s.
+
+Use Hilbert irreducibility with simultaneous weak approximation
+in Lemma~\ref{lem:spec} to meet these open conditions.
+For the compositum, the noninvariant dimensions in each
+Mordell--Weil space and each rational Tate module are independent
+by averaging over the separate factors. Restriction is injective
+on the latter modules after tensoring with \(\QQ_3\), by
+corestriction. This gives the final bound.
+\end{proof}

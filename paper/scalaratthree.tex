@@ -1,0 +1,190 @@
+\section{The two-character completion at three}
+\label{sec:scalaratthree}
+
+We give a case where no unspecified odd-row test comes from
+the prime three. Here the base completion is $\Q_3$ itself.
+In particular this is a condition on the local choices,
+not a statement that it survives all auxiliary extensions.
+
+\subsection{The signed parameters}
+
+Write $K=\Q_3(\zeta)$, $\lambda^2=-3$ and write a bar
+for conjugation. Use the Picard coordinates of
+Lemma~\ref{scalarzero:opposition}. Suppose the ordered data
+are defined over $K$ and the nontrivial Galois operation
+permutes the four labels as $(12)(34)$. This is the
+permutation in the projective first-kernel model with sign on
+$e=(1,1,-1,-1)$ opposite to that on the two axes
+\[
+                    (1,-1,0,0),\qquad (0,0,1,-1).
+\]
+Indeed the permutation fixes the first vector and negates both
+axes. In the normalization $x,y,0,1$ we therefore have
+$\bar x=1-y$. Since a cube in $K$ lying in $\Q_3$ is a cube
+there as well, we have $s,b,v\in\Q_3$ with
+\[
+ x=(1+s^3+\lambda v)/2,\quad
+ y=(1-s^3+\lambda v)/2,\quad
+ b^3=\frac{x(y-1)}{y(x-1)}
+     =\frac{x\bar x}{y\bar y}.
+\]
+Use brackets for classes modulo cubes in $K$. In these
+coordinates the two first characters up to units are
+\[
+                  p=[x/y],\qquad q=[x/(x-1)] .
+\]
+Both are anti-invariant by the cube condition.
+
+
+\begin{lemma}\label{scalaratthree:rank}
+Suppose $p,q$ are independent. Then, interchanging $x,y$ if
+necessary,
+\[
+     s\equiv1\bmod3,\qquad
+     v_3(1-s^3)=2,\qquad v_3(v)=1 .
+\]
+In particular the opposition $\rho$ vanishes locally.
+\end{lemma}
+\begin{proof}
+With the valuation of $\lambda$ normalized to one, the units
+of depth four are cubes, by logarithms on units of depth
+two. At positive $v_3(s)$ the element $y$ has valuation at
+most zero and $p=0$. At negative $v_3(s)$ the valuation of
+$x$ is at most $-6$, giving $q=0$. Thus we can take
+$s\equiv1\bmod3$ by the permitted interchange, which negates
+$p$ and preserves $q$. Put $d=v_3(1-s^3)\ge2$ with infinity
+allowed. Modulo cubes
+\[
+       [x/\bar x]=p+q,\qquad [y/\bar y]=q-p.
+\]
+This follows by subtracting $[\bar x]+[x]=[\bar y]+[y]$.
+If $v_3(v)<0$ the second class is zero by comparison to $-1$.
+If $v_3(v)\ge2$ the first class is zero. If $v_3(v)=0$ the
+norm of $y$ has valuation one and that of $x$ is a unit,
+contrary to the condition on $b$. Therefore $v_3(v)=1$.
+The first class then has a representative of depth three,
+and if $d\ge3$ the second does also, up to sign. That space
+has dimension one. This leaves only $d=2$.
+
+Now $x\bar x=((1+s^3)^2+3v^2)/4$ is one modulo nine
+and hence a cube. The same is true of the class of $y\bar y$,
+so the formula of Lemma~\ref{scalarzero:opposition} gives
+$\rho=0$.
+\end{proof}
+
+\subsection{The full plane image}
+
+Take the local graph setting of Section~\ref{sec:middlegraph},
+with $P$ in grade $B$ and the scalar matching of its first
+plane block with the elliptic digit $\tau$. Use the Picard
+model above with its prime-to-three identification of Kummer
+groups. The first two characters on the plane, denoted by $r$
+in the graph setting, are independent exactly when $p,q$
+are. Indeed the evaluations on the middle column give
+$(-p,q)$ up to a common convention, as we verify below.
+
+\begin{proposition}\label{scalaratthree:plane}
+Assume the rank condition of Lemma~\ref{scalaratthree:rank},
+and that the local scalar elliptic condition contains both
+characters of $r$. Then in the notation of the graph test
+\[
+       D=U=H^1(\Q_3,\F_3),\qquad
+       L_B=0\oplus(F\otimes U).
+\]
+In particular $h=z_0=0$. The scalar and threefold local
+indices in these directions are $1$ and $2$.
+\end{proposition}
+
+\begin{proof}
+The additive cohomology has dimension two, so the assertion on
+$D$ is immediate. The opposite scalar torsion Kummer
+$\tau$ vanishes by duality. The compression to the plane of the
+first Picard digit is therefore zero. In the model
+\[
+             W^3=c\,T(T-1)(T-x)(T-y)
+\]
+we may take $c=1$. To see this, evaluate at the ramification
+points using the leading coefficients as in the proof of
+Lemma~\ref{scalarzero:opposition}.
+
+With $t_i=x,y,0,1$ the off-diagonals of the symmetric
+evaluation matrix are $[t_i-t_j]+[c]$ and the row sums are
+zero. In fact infinity has leading coefficient $1/c$ for
+$T$ using the parameter $T/W$. The matrix contributions
+from $[c]$ act on the zero-sum space by a nonzero multiple
+of $[c]$. On each of the two axes the diagonal compression
+from the other terms is zero, since $x-y,1$ and
+$xy(x-1)(y-1)$ are cubes. Hence $[c]=0$.
+The evaluations of the $e$ column on the axes are
+\[
+  -2\big([x]+[x-1]-[y]-[y-1]\big)=-p,\qquad
+  -2\big([x]+[y]-[x-1]-[y-1]\big)=q .
+\]
+The two independent torsion rows on the opposite grade
+thus have zero plane entries and middle entries spanning
+the full additive space. In particular the middle entry
+of $L_B$ vanishes by duality.
+
+It remains to span both copies of $U$. Restriction to $K$
+identifies $U$ with the anti-invariant cube classes, using
+a choice of $\zeta$. For a divisor class on the Picard
+curve over $K$ use the two evaluations
+\[
+              f_1=\frac{T-x}{T-y},\qquad f_2=\frac{T}{T-1}.
+\]
+Taking anti-invariant components of their cube classes gives
+a plane row over the base. Indeed under the identification of
+first kernels the plane in grade $B$ is the trivial module,
+so restriction followed by the idempotent for descent is
+exactly this operation on cube classes. The degree of $K$ over
+the base is two and the Kummer map commutes with norm.
+
+
+For a unit use coordinates $(i,j,k)$ from its expression
+\[
+       \pm\zeta^i(1+3j+3\lambda k)\pmod{9},
+             \qquad \zeta=(-1+\lambda)/2,
+             \qquad i,j,k\in\F_3.
+\]
+These give the three unit coordinates, since the principal
+units of depth two map onto those of depth four by cubing.
+The anti-invariant projection keeps $(i,k)$.
+By conjugating we may arrange $x\equiv1+3\lambda$,
+$y\equiv 3\lambda\bmod9$, using the rank lemma. Take the
+following points less infinity. The third column gives the
+unit coordinates of the right hand side, and the last gives
+$(i_1,k_1,i_2,k_2)$:
+\[
+\begin{array}{cc|c|c}
+ (T+\bar T)/2& (T-\bar T)/(2\lambda)&
+        T(T-1)(T-x)(T-y)&(f_1,f_2)_{\rm anti}\\\hline
+ -4&-4&(0,0,0)&(2,1,1,0)\\
+ -4&-2&(0,0,0)&(1,0,2,1)\\
+ -4&-1&(0,0,0)&(2,0,1,1)
+\end{array}
+\]
+The table follows by multiplication modulo nine. In particular
+the points exist over $K$. These rows span $i_1+i_2=0$.
+For the row $(-p,q)$ from the middle column, that sum is
+the first coordinate of $[y/\bar y]$, which is nonzero:
+$y$ is a sum of terms of valuations four and three, so
+$-y/\bar y$ has depth exactly one. This proves full rank.
+Subtracting the respective kernel dimensions one and two
+gives the indices stated.
+\end{proof}
+
+
+There is also a short rank-one test. If $\tau\ne0$, the
+plane of characters $r$ has local rank one, and its two
+plane rows from torsion and the mark are independent over
+this local character line, then $h=z_0=0$. Indeed the
+scalar local space $D$ is now the full annihilator of
+$\tau$, of dimension one. The two specified rows put $FD$
+in the projection of $L_B$. A pure plane row annihilates
+the plane parts of the opposite torsion rows, hence lies
+in $FD$. Independence holds, for example, in the dual
+Witt coordinates with anisotropic residual plane where the
+two projections are $r$ and $Jr$ with $J$ skew and invertible:
+the two vectors would be dependent only on an isotropic
+direction.
+

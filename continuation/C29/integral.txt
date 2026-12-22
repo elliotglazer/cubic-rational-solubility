@@ -1,0 +1,3 @@
+integral comparisons, cubes (49612, 0)
+2-adic valuation cases 1824
+first four admissible primes [61, 67, 73, 103]

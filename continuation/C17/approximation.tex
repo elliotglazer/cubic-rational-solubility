@@ -1,0 +1,223 @@
+\subsection{Unconditional approximation of rational parameters}
+
+There is also an unconditional result for rational parameters,
+including nonintegral local targets. We approximate \(d\) here.
+The argument does not establish approximation of prescribed points
+on one fixed surface.
+
+\begin{theorem}\label{thm:approx}
+Prescribe nonempty open subsets \(U_q\subset\QQ_q\) for finitely
+many places of \(\QQ\), possibly including the real place. If three
+is among them, assume \(U_3\) contains a nonzero element of order
+different from \(-1\). Then for every \(\epsilon>0\) there are
+\[
+                 \gg_{U,\epsilon} B^{1-\epsilon}
+\]
+distinct rational parameters \(d\) of height at most \(B\) in the
+specified sets, with \(V^3-V+d\) irreducible and
+\(X_d(\QQ)\ne\varnothing\).
+\end{theorem}
+
+\begin{proof}
+Choose nonzero rational targets separately in the given local opens,
+preserving the condition at three. Include an integral unit target
+at three if there was no prescription. Include a fresh prime
+\(q_0\ge5\) with a target of order \(-1\), to force irreducibility by
+the Newton polygon. We exhibit two rational maps from the plane to
+the parameter line. The same map will be used at all places, chosen
+according to the target at three.
+
+Write \(X=3S\) and \(u=A+bv+cv^2\). Multiplication in the basis
+\(1,v,v^2\) gives
+\begin{align*}
+ \Tr u&=3A+2c,\\
+ \nn_Du&= A((A+c)^2-b^2)+d(3Abc+bc^2-b^3)+d^2c^3 .
+\end{align*}
+In this notation the equation is
+\(4\nn_Du=d(X^3-X(3A+2c)^2)\).
+
+\paragraph{First map.}
+Suppose the order of the target at three is nonnegative or at most
+\(-3\). Set \(A=1,\ c=0\), so that
+\begin{equation}\label{eq:firstmap}
+                 d=\frac{4(1-b^2)}{X^3-9X+4b^3}.
+\end{equation}
+For each target we give a smooth local point on the plane cubic
+obtained by cross multiplication. The numerator and denominator
+have only finitely many common zeros, so we can avoid them by local
+density.
+
+At three for integral \(d\) take \(X=-1,\ b=1\) modulo three.
+The equation holds and the derivative in \(b\) is a unit. For
+\(\ord_3 d\le-3\) put \(X=3x,\ b=3z\). The equation becomes
+\[
+          x^3-x+4z^3=4(1-9z^2)/(27d).
+\]
+Choose \(z\) to solve it modulo three and lift in \(x\).
+At any finite place where \(D\) has a linear factor with root
+\(\rho\) take \(b=-1/\rho,\ X=0\). In particular this works for
+positive order of \(d\) by lifting the root zero of \(V^3-V+d\).
+At two when \(\ord_2d\le0\), and at \(q\ge5\) when \(\ord_qd<0\),
+put \(b=0\) and solve \(X^3-9X=4/d\) near zero. For the real
+place the same cubic has a simple real root.
+
+For \(q\ge5\) and \(d\) a unit the reduced cubic is absolutely
+irreducible. Any line would have \(X=kb+l\); comparing coefficients
+gives
+\[
+       k^3=-4,\quad 3dk^2l=-4,\quad l^2=3,\quad -6dl=4.
+\]
+These force \(k^2=2\), then \(k=-2\), a contradiction.
+The normalization argument of Theorem~\ref{thm:positive} gives a
+smooth affine point, since at five and seven there are respectively
+one and zero rational points at infinity. Lifting proves the claim.
+
+\paragraph{Second map.}
+Suppose the target at three has order \(-2\). Put \(X=1\) and
+\(A=-9d/4\). The cubic terms in \(d\) cancel and division by
+\(d\ne0\) now gives \(P_1+dP_2=0\), where
+\begin{align*}
+ P_1&=-5c^2+9b^2+4bc^2-4b^3-1,\\
+ P_2&=27c/2-27bc+4c^3 .
+\end{align*}
+Thus \(d=-P_1/P_2\). Again there are only finitely many common
+zeros over characteristic zero. Indeed \(P_1\) is nonzero on the
+generic point of \(c=0\) and on \(b=1/2+4c^2/27\), the latter
+by its value at \(c=0\).
+
+At three write \(d=e/9\) with \(e\) a unit, \(c=3z\) and
+\(b=-1+3y\). The equation modulo nine is \(3+3ez^3=0\).
+Fix such a \(z\), divide the polynomial in \(y\) by nine, and
+reduce modulo three. It is linear with coefficient \(-4\) modulo
+three, so lifts. At the real place \(c=0\) gives a simple real
+root of \(-4b^3+9b^2-1\). At two with \(\ord_2d\le0\) use
+\(2P_1/d+2P_2\), which reduces to \(c\), and at \(q\ge5\) with
+negative order use \(P_1/d+P_2\) at \(b=c=0\).
+
+If \(V^3-V+d\) has a local root \(\rho\), take
+\[
+          c_\pm=(\pm1-3A)/2,\qquad
+          b_\pm=-(A+c_\pm\rho^2)/\rho .
+\]
+Both sides of the norm equation vanish. At least one point has
+nonzero derivative in \(b\). Otherwise for both choices a second
+root of \(V^3-V+d\) would annul \(A+b_\pm V+c_\pm V^2\).
+Writing the other two roots as \(\rho_1,\rho_2\), the two distinct
+\(c_\pm\) would therefore be \(A/(\rho\rho_i)\) in some order.
+Taking their sum gives \(-3A=A\rho/d\), forcing \(4-27d^2=0\),
+impossible for our rational targets.
+
+It remains to treat \(q\ge5\) with integral unit target and no
+local root. The reduction of \(V^3-V+d\) is irreducible, since a
+reducible reduction has a simple root in these characteristics.
+In particular every point at infinity of the plane cubic has degree
+three. We verify absolute irreducibility. A line must have
+\(b=kc+l\) with \(k^3-k=d\). Its quadratic coefficient gives
+\[
+      Rl=W,\qquad R=4(3k^2-1),\qquad W=9k^2-27dk-5 .
+\]
+Here \(R\ne0\). For the coefficient of \(c\) multiply by \(2R^2\)
+and substitute \(Rl=W\). Reducing modulo \(k^3-k-d\) yields
+\[
+ -24W^2k+36WkR-54dWR+27dR^2=96k(8-81d^2).
+\]
+Hence \(81d^2=8\). But then the constant coefficient times \(R^3\)
+reduces to
+\[
+             -4W^3+9W^2R-R^3=-144k^2-432dk-80/3 ,
+\]
+which cannot vanish for \(k\) of degree three. This rules out all
+lines. The normalization argument again gives a smooth affine point.
+These computations establish local approximation by the second map.
+
+\paragraph{Counting distinct values.}
+In either case choose small local neighborhoods of the inputs where
+the parameter remains in the prescribed opens. Homogenize to
+coprime integral cubic forms \(P,Q\), so that \(d=P/Q\). Use
+\[
+ (P,Q)=
+ \begin{cases}
+ (4A(A^2-b^2),X^3-9A^2X+4b^3) &\text{in the first case},\\
+ (-2P_1^{\mathrm{hom}},c(27z^2-54bz+8c^2)) &\text{in the second},
+ \end{cases}
+\]
+where \(z\) homogenizes \(P_1\). At each finite place the
+homogeneous inputs can be scaled to an integral ball and restricted
+to congruences. At infinity take a bounded open box with nonempty
+interior satisfying all real constraints, avoiding \(PQ=0\) and,
+in the second case, \(z(z-2b)=0\).
+
+We give details ensuring that a positive proportion of triples in
+the box dilated by \(L\) have \(\gcd(P,Q)\) bounded independently
+of \(L\). After a fixed integral unimodular change of coordinates,
+\(P\) has nonzero coefficient of the cube of the last variable.
+The resultant of \(P,Q\) in this variable is a nonzero polynomial
+in the first two variables, since the forms are coprime. Outside
+finitely many primes, the number of common zero triples modulo a
+prime \(p\) is \(O(p)\), by counting roots first of the resultant
+and then of \(P\). Add any exceptional primes to the finite
+prescriptions, choosing small congruence balls with fixed orders of
+\(P,Q\), and do the same for all small primes where the common
+zeros might exhaust all triples. Sieving out the common zeros at
+all other primes up to a fixed cutoff \(K\) leaves a limiting
+positive proportion bounded below independently of \(K\), by
+the Chinese remainder theorem and convergence of
+\(\sum_p p^{-2}\).
+
+For \(K<p\le L\) the excluded triples number
+\(O(L^3\sum_{p>K}p^{-2})\). For \(p>L\), only \(O(L)\) pairs
+of first coordinates annul the resultant over the integers.
+Their contribution is \(O(L^2)\). At every other pair the
+nonzero resultant has size \(O(L^{O(1)})\), so has only \(O(1)\)
+prime factors greater than \(L\). For each such prime the last
+coordinate has only \(O(1)\) possible values in the box by
+reduction of \(P\). Thus this range also excludes \(O(L^2)\)
+triples. Taking \(K\) large proves the positive proportion claim.
+
+For any output in lowest terms \(P,Q\) are now determined up to
+boundedly many possible signed common factors. In the first case
+\(A\) divides \(P\), after which \(b^2\) and then \(X\) have
+boundedly many choices. In the second \(c\) divides \(Q\) and \(z\)
+divides the nonzero integer \(Q/c-8c^2\), after which \(b\) is
+determined. The divisor bound gives \(O_\eta(L^\eta)\) triples
+per output in both cases. Taking \(L\) a sufficiently small fixed
+multiple of \(B^{1/3}\) proves the theorem.
+\end{proof}
+
+\begin{corollary}\label{cor:thin}
+Both unconditional lower bounds in Theorems~\ref{thm:positive}
+and~\ref{thm:approx} hold after removing any fixed thin subset
+of the parameter line over \(\QQ\), with constants allowed to
+depend on it. The same removal leaves \(\gg B\) everywhere
+locally soluble but Brauer--Manin obstructed positive integral
+parameters up to \(B\), and \(\gg B^{4/3}\) such positive rational
+parameters of height up to \(B\).
+\end{corollary}
+
+\begin{proof}
+Remove finitely many parameter values and shrink the affine line so
+that the thin set is covered by images of finitely many integral
+finite \'{e}tale covers of degree at least two. By Hilbert
+irreducibility pick a rational parameter with irreducible fibre in
+each cover. The permutation group of each fibre is transitive and
+has a derangement, by averaging the number of fixed letters.
+Chebotarev supplies a distinct fresh good prime for each cover
+with this Frobenius on its fibre. Take the primes outside the
+previous congruences and prescriptions and different from three,
+with good integral models for these covers and this parameter.
+The residue class of the parameter at each such prime avoids the
+corresponding image, since its fibre has no residue point.
+Finite morphisms are proper, so a local lift would give a residue
+point. The extra congruences preserve the hypotheses in both
+theorems.
+
+For the negative cases impose the same congruences and \(d\equiv1\)
+modulo three. This gives an integral progression of positive density.
+For rational parameters require \(t\equiv1\) modulo the product of
+these primes and three, and take \(d=a/t^3\) with \(a\) in the
+integral progression. Primitive pairs in
+\(1\le a\le B,\ 1\le t\le B^{1/3}\) have cardinality
+\(\gg B^{4/3}\) by the same M\"obius inversion as in
+Corollary~\ref{cor:count}. Their polynomials are irreducible at
+three, and Theorem~\ref{thm:explicit} gives the obstruction.
+\end{proof}

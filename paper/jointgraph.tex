@@ -1,0 +1,388 @@
+\section{Simultaneous selection of additive and cyclotomic subspaces}
+\label{sec:jointgraph}
+
+This section gives a finite linear algebra criterion for a scalar
+elliptic curve and a threefold with two equal scalar directions.
+The choice is simultaneous. The same global subspace occurs in
+two copies and its annihilator occurs in the third. In particular
+an argument that chooses the three intersections independently
+would not suffice.
+
+\subsection{The two local sums}
+
+Write $U$ for the sum of the additive $H^1$ at the recorded
+places and $U^*$ for the sum with coefficients $\F_3(\chi)$.
+Use the sum of the local Tate pairings to identify them as duals.
+All dimensions in this section are over $\F_3$. Write $D\subset U$
+for the additive elliptic condition. Its opposite condition is
+$D^\perp$. Put
+\[
+                    n=\dim U,\qquad d=\dim D .
+\]
+Let $F$ be a two-dimensional vector space. The threefold has
+residual coefficient spaces $\chi\oplus F$ and
+$1\oplus (\chi\otimes F^*)$ in grades $B$ and $A$ respectively.
+Here a character in a direct sum denotes its one-dimensional
+representation. Use the duality coming from a polarization prime
+to three to identify the local conditions as
+\[
+ L\subset U^*\oplus(F\otimes U),\qquad
+ L^\perp\subset U\oplus(F^*\otimes U^*).
+\]
+We assume the following global setup for this calculation.
+The relaxed global scalar spaces inject into the local sums
+with images $H$ and $H^\perp$. Outside the recorded set their
+conditions give the corresponding direct sums on the threefold.
+Thus the global threefold spaces are
+\begin{align}
+ B_P&=L\cap\big(H^\perp\oplus(F\otimes H)\big),\notag\\
+ A_P&=L^\perp\cap\big(H\oplus(F^*\otimes H^\perp)\big).
+ \label{jointgraph:global}
+\end{align}
+The problem is to choose $H$ of dimension $n-d+1$. We give
+conditions on the allowable $H$ explicitly. Arithmetic realization
+of the choice is a separate step.
+
+Fix subspaces $R\subset U$ and $C\subset U^*$ of dimensions $r,s$
+such that
+\begin{equation}\label{jointgraph:reserved}
+ C\subset R^\perp,\qquad
+ R\cap D=\langle\alpha,\beta\rangle,\qquad
+ C\cap D^\perp=\langle\tau\rangle
+\end{equation}
+with the last two spaces of dimensions two and one. In particular
+$R$ can include reserved tests outside $D$. Put
+\[
+ U'=C^\perp/R=V\oplus W,\qquad
+ V=\im(D\cap C^\perp\longrightarrow U').
+\]
+Choose the complement $W$ arbitrarily. The dimensions are
+\[
+ v=\dim V=d-s-1,\qquad w=\dim W=n-d-r+1 .
+\]
+For a linear map $M\colon W\to V$ take $H$ to be the preimage
+of its graph $Q$ in $C^\perp$. Then
+\[
+       \dim H=n-d+1,\qquad H\cap D=R\cap D,\qquad
+                         H^\perp\cap D^\perp=\langle\tau\rangle .
+\]
+Indeed the first intersection follows from $Q\cap V=0$
+and the other from dimensions.
+
+Define
+\begin{align*}
+ A_0&=R\oplus(F^*\otimes C),&
+ B_0&=C\oplus(F\otimes R),\\
+ a_0&=\dim(L^\perp\cap A_0),&
+ b_0&=\dim(L\cap B_0).
+\end{align*}
+The fixed space $L\cap B_0$ lies in $B_P$ for every choice.
+Take the image $\mathscr L$ of $L\cap A_0^\perp$ in
+\[
+       A_0^\perp/B_0=(U')^*\oplus(F\otimes U').
+\]
+Its dimension is
+$\ell=\dim L-r-2s+a_0-b_0$ by duality. With
+$d_B=\dim B_P-\dim A_P$ we have
+\begin{equation}\label{jointgraph:excess}
+ d_B=\dim L-n-d+1,\qquad
+ \ell-2v-w=d_B+a_0-b_0 .
+\end{equation}
+The first equality follows by taking the dimensions of the
+two annihilator intersections in \eqref{jointgraph:global}.
+
+Write the coordinates of $\mathscr L$ as
+\[
+ (c,z,x,y)\in V^*\oplus W^*\oplus(F\otimes V)\oplus(F\otimes W).
+\]
+In a basis of $F$ write $x=(x_1,x_2)$ and $y=(y_1,y_2)$.
+Then $B_P/(L\cap B_0)$ is identified with the solutions in
+$\mathscr L$ of
+\begin{equation}\label{jointgraph:system}
+                    z=-cM,\qquad x_i=My_i .
+\end{equation}
+There is no further condition on lifting from the quotient,
+since $B_0$ is contained in the relaxed space before intersecting
+with $L$.
+
+\subsection{A quantitative criterion}
+
+For proper subspaces $I$ of $F$ and nonzero subspaces $J$ of
+$F$, respectively, put
+\begin{align*}
+ \ell_I&=\dim\bigl(\mathscr L\cap((U')^*\oplus(I\otimes U'))\bigr),\\
+ m_J&=\dim\bigl(\mathscr L\cap(0\oplus(J\otimes U'))\bigr).
+\end{align*}
+Let $h$ be a lower bound for the ranks on $\mathscr L$ of
+all eight nonzero linear combinations of the two quadratic forms
+\begin{equation}\label{jointgraph:quadratics}
+                 q_i(c,z,x,y)=c x_i+z y_i,\quad i=1,2.
+\end{equation}
+Ranks here mean ranks of the associated symmetric bilinear forms.
+
+\begin{proposition}\label{jointgraph:criterion}
+There is a choice of $M$ giving $B_P=L\cap B_0$ if
+\begin{equation}\label{jointgraph:count}
+ (1+8\cdot 3^{-h/2})3^{d_B+a_0-b_0}
+ +\sum_{I\subsetneq F}3^{\ell_I-(\dim I)v-w+\dim I}
+ +\sum_{0\ne J\subseteq F}3^{m_J-(\dim J)v}<2 .
+\end{equation}
+In particular $d_B+a_0-b_0\le0$, $h\ge6$ and all the
+exponents in the two sums at most $-3$ suffice.
+\end{proposition}
+
+\begin{proof}
+Choose $M$ uniformly. For a fixed vector in \eqref{jointgraph:system}
+let $j$ be the rank of $y$ as a map $F^*\to W$ and let $I$ be
+the image of the transpose in $F$. Then $x$ is also supported
+on $I$ if a solution exists. The prescribed images under $M$,
+if consistent, have probability $3^{-jv}$. When $c=0$ we need
+$z=0$, and $j>0$ for a nonzero solution. These give the second
+sum in \eqref{jointgraph:count}. When $c\ne0$, the extension
+of $M$ from the prescribed $j$-space is subject to $w-j$
+further independent scalar conditions. When $j<2$ this gives
+the first sum.
+
+For $c\ne0$ and $j=2$ both quadratic forms must vanish.
+The number of simultaneous zeros in $\mathscr L$ is at most
+\[
+                 3^{\ell-2}(1+8\cdot3^{-h/2}).
+\]
+Indeed, expand the two zero tests in additive characters. The
+zero frequency gives $3^{\ell-2}$ and diagonalizing each nonzero
+combination gives a factor $3^{-1/2}$ per rank by the absolute
+value of the one-variable Gaussian sum. Multiplying by
+$3^{-2v-w+2}$ and using \eqref{jointgraph:excess} gives the
+remaining term. Thus the expected number of nonzero solutions
+is less than two. Any nonzero solution space contains at least
+two such vectors.
+\end{proof}
+
+The estimates can be made on the local summands. In fact
+\begin{align*}
+ \ell_I&\le\dim\big(L\cap(U^*\oplus(I\otimes U))\big)+2r,\\
+ m_J&\le\dim\big(L\cap(0\oplus(J\otimes U))\big)+s+2r .
+\end{align*}
+The discarded $F\otimes R$ has dimension $2r$, and $C$ has
+dimension $s$. The quadratic forms come from evaluating the odd
+component on the two additive components. They descend because
+the discarded terms annihilate the surviving ones. Restricting
+from $L$ to $L\cap A_0^\perp$ loses at most $2(r+2s)$ in each
+rank. The subsequent quotient is by a subspace of the radical.
+
+\subsection{Copies after splitting the sign}
+
+Suppose that $F$ has anisotropic metric. Assume that at each
+recorded place we can also use copies of the same local variety and
+twist after extending the ground field to split the sign. A place
+already split can simply be repeated. In the assertions concerning
+large multiplicities, first fix the original places, $r$ and $s$,
+then make the multiplicities of all these split copies large.
+The reserved spaces have bounded dimension. The following argument
+does not require choices of matrix entries varying freely on a
+single local field.
+
+On a split copy the scalar space $U_0$ has a perfect alternating
+pairing $\omega$ after identifying the signs. Write $\dim U_0=2d_0$.
+The local scalar Kummer space is Lagrangian, of dimension $d_0$.
+The two threefold grades also coincide, and local duality gives
+a Lagrangian $\Lambda$ in
+\[
+            (\langle e\rangle\perp F)\otimes U_0
+\]
+for the tensor product of the residual metric and $\omega$.
+Throughout this argument an axis means $\langle e\rangle$
+or a line in $F$.
+
+\begin{proposition}\label{jointgraph:copies}
+Suppose no axis has its orthogonal projection preserving the
+Lagrangian on every type of split copy, and $d_B+a_0-b_0\le0$.
+Then for sufficiently large multiplicities some choice gives
+$B_P=L\cap B_0$.
+\end{proposition}
+
+\begin{proof}
+For a nondegenerate summand $N$ of $\langle e\rangle\perp F$,
+\[
+        \dim\big(\Lambda\cap(N\otimes U_0)\big)\le d_0\dim N.
+\]
+Equality means precisely that $\Lambda$ splits along
+$N\perp N^\perp$. Indeed the intersection is then Lagrangian in
+the first summand and contains the projection of $\Lambda$.
+On each copy $v$ and $w$ increase by $d_0$ each. The local
+contributions to each proper excess in the two sums of
+\eqref{jointgraph:count} are nonpositive, with equality only for
+the indicated splitting. Thus each exponent tends to minus
+infinity under the hypotheses.
+
+For a nonzero functional $u$ on $F$, the corresponding quadratic
+form from \eqref{jointgraph:quadratics} is, up to scalar,
+$\omega(x_e,u(x_F))$ on this copy. Its vanishing on $\Lambda$
+means, by polarization and the Lagrangian property, that
+$\Lambda$ is stable under
+\[
+          \begin{pmatrix}0&g_e\inv u\\-G\inv u^t&0\end{pmatrix}
+          \otimes1 ,
+\]
+where $\operatorname{diag}(g_e,G)$ is the metric. Its square is a
+nonzero scalar multiple of projection onto
+$\langle e,G\inv u^t\rangle$, by anisotropy. Hence each nonzero
+combination has positive rank on at least one copy, and $h$ can
+be taken arbitrarily large. Apply Proposition~\ref{jointgraph:criterion}.
+\end{proof}
+
+For an explicit example of a coupled place, take a split place away
+from three with ramified elliptic digit. Use scalar unramified and
+ramified coordinates in which the elliptic condition is the
+ramified axis. Suppose the threefold Frobenius digit vanishes
+on this lift and the inertia digit is self-adjoint of the form
+\[
+               \begin{pmatrix} a&b\\c&tI_2\end{pmatrix}
+               \quad (b,c,t\ne0).
+\]
+Dividing the rational first-kernel points supplies the image of
+this matrix as pure ramified vectors. If the image has dimension
+three or $\Lambda$ is entirely ramified, the local space splits
+along all axes. Otherwise the image is a plane, and orthogonality
+forces the unramified projection onto its perpendicular line.
+Writing $(c',z)$ for the unramified and ramified $e$ coordinates
+and $(y,x)$ for the corresponding $F$ coordinates, one obtains
+\[
+               y=-c' c/t,\qquad z=b x/t+h_0c'
+\]
+for some scalar $h_0$. In this case the $e$ projection does
+not preserve the local space. Any projection onto an $F$ axis
+which does preserve it must kill $c$ by the unramified relation.
+Consequently two such examples with independent $c$ rule out
+all common splittings. The rank of the inertia digit alone does
+not prove that the coupled alternative occurs.
+
+\subsection{Common splittings}
+
+A splitting along an axis over a sign extension holds downstairs
+as well. The indicated projections commute with the signs, and a
+class Kummer after restriction is Kummer by corestriction since
+the extension degree is at most two. Choose a finest simultaneous
+orthogonal splitting along axes on the split copies. The original
+local spaces, both baseline spaces, and the reduced intersection
+then split into the corresponding blocks. The same $M$ must be
+used on every block.
+
+For a block with $m$ axes in $F$ and $\epsilon$ copies of the
+middle direction, with $\epsilon=0$ or $1$, write $l$ for its
+part of $\dim\mathscr L$. A necessary condition for avoiding
+the block is
+\begin{equation}\label{jointgraph:block}
+                         l\le m v+\epsilon w .
+\end{equation}
+
+\begin{proposition}\label{jointgraph:split}
+Suppose a common splitting occurs and \eqref{jointgraph:block}
+holds on every block. With sufficiently many split copies these
+conditions suffice for a choice with $B_P=L\cap B_0$, subject
+to the two qualifications below.
+\begin{enumerate}
+\item
+In a mixed two-axis block where $l=v+w$ and the associated
+quadratic form vanishes on every type of split copy, let $P_0$
+be the projection of the reduced block onto the additive $U'$.
+Require $v-\dim P_0$ even.
+\item
+If all three axes split separately, form four $v$-planes in
+$U'$ by taking $V$, extending each of the two reduced additive
+blocks to dimension $v$, and taking the annihilator of an extension
+of the reduced odd block to dimension $w$. Require a choice of
+extensions for which the four planes are not the distinct
+members of a pencil, meaning all four contain a common
+$(v-1)$-plane and lie in a common $(v+1)$-plane.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+A scalar block has failure probability below $0.45$ under
+\eqref{jointgraph:block}. Indeed, for an additive block
+$L_1\subset U'$ let $t_1$ be the dimension of its projection
+to $W$. Avoidance by the graph asks that the difference from
+a fixed map on this projection to $V/(L_1\cap V)$ be injective.
+The difference is uniform and the target dimension is at least
+$t_1$. The probability of injectivity is bounded below by
+\[
+   \prod_{j\ge1}(1-3^{-j})
+   \ge (1-1/3)(1-1/9)(1-1/18)>0.55 .
+\]
+The odd case uses the dual graph.
+
+For a two-axis additive block, a rank-one term in the count
+would require all entries on the same axis. The argument with
+split copies shows that all such contributions tend to zero,
+since otherwise there is a further common splitting. The full
+rank contribution to the expected count of nonzero vectors is
+at most $3^{l-2v}$. Thus the failure probability is at most
+$1/2+o(1)$, sufficiently small in conjunction with the scalar
+block.
+
+For a mixed two-axis block repeat \eqref{jointgraph:system}
+with just one additive component. The same proof using one
+quadratic gives an expected count at most
+\[
+                (1+2\cdot3^{-h/2})3^{l-v-w}+o(1),
+\]
+where now $h$ refers to the rank of this quadratic. Again the
+terms of deficient type tend to zero, by the absence of further
+common splittings. This proves the assertion if the quadratic
+has positive rank on any split copy or if
+\eqref{jointgraph:block} is strict.
+
+In the remaining mixed case the quadratic vanishes on all
+original local spaces as well, since restriction multiplies the
+invariant by the extension degree. The reduced block is maximal
+totally singular for the evaluation form on $(U')^*\oplus U'$.
+Its intersection with $\operatorname{Ann}(Q)\oplus Q$ has
+dimension of fixed parity. Indeed the kernel over its projection
+$P_0$ is $\operatorname{Ann}(P_0)$, by dimension and singularity.
+The block is thus specified by an alternating form on $P_0$.
+The projected intersection consists of the radical of this form
+on $P_0\cap Q$, and the kernel of the projection of the intersection
+is $\operatorname{Ann}(P_0+Q)$. The resulting dimension is
+congruent to $v-\dim P_0$ modulo two. In the required even case
+failure supplies at least eight nonzero vectors. The bound on the
+expectation gives failure probability at most $3/8+o(1)$.
+
+Finally consider three scalar blocks. It suffices to take $Q$ a
+common complement of the four $v$-planes described in the
+statement. We prove that any four $v$-planes in dimension $v+w$
+admit such a complement unless they are the distinct members of
+a pencil. In that exception their union covers a $(v+1)$-space.
+
+Argue by induction on $v+w$. A zero dimension is immediate.
+For $w=1$, failure would mean four hyperplanes cover the space.
+They must be distinct and form a pencil. Indeed outside the first
+hyperplane the other three must cover with no overlap by counting,
+so their pairwise intersections lie in the first. Use duality
+for $v=1$. If all pairwise intersections have codimension at most
+one inside the planes, either all the planes contain a common
+$(v-1)$-plane or all lie in a $(v+1)$-plane. To see this for a
+pair of distinct planes, every other plane either contains their
+intersection or lies in their sum, by intersecting with both.
+A plane of the first kind outside the sum and one of the second
+kind missing the intersection would meet in dimension at most
+$v-2$. Quotienting by the common intersection or using duality
+now reduces to the preceding cases.
+
+Otherwise choose two planes whose intersection has codimension
+$j\ge2$ in each. If $j>2$, quotient by any line outside all four,
+which exists by counting. Their images still differ by at least
+two dimensions. If $j=2$ and $w>2$, one can also avoid their
+sum by counting, preserving this difference. Apply induction
+and lift the complement. In case $j=2$, $w=2$, $v>2$, first
+use duality.
+
+It remains that $v=w=2$ and the chosen two planes are
+complementary. A uniform graph of an invertible map from the
+first to the second misses them both. Every third plane meets
+the graph with probability less than one half. Each of its four
+lines lies in the graph with probability zero on a coordinate
+plane and $1/8$ otherwise. If all four probabilities are $1/8$,
+the third plane itself is one of the graphs, making the union
+bound strict. Thus a graph can miss both remaining planes.
+\end{proof}

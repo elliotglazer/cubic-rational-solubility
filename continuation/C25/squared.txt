@@ -1,0 +1,5 @@
+Distance identities 1331
+Class equations 0 0 729
+Class equations -1 1 729
+Primitive bound 60 totals [4, 4] nondegenerate 0
+[]

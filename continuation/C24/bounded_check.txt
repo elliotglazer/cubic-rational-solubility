@@ -1,0 +1,60 @@
+U2 {6: 100, 3: 8, 1: 1}
+U3 {18: 24, 9: 16, 3: 8, 6: 4, 1: 1}
+tame {3: 200, 1: 25}
+e=2. 9: 81 residues, 6 unit cubes, 9 Kummer classes, dimension 2.
+e=2. 1/9: 81 residues, 6 unit cubes, 9 Kummer classes, dimension 2.
+e=2. 6/9: 81 residues, 6 unit cubes, 9 Kummer classes, dimension 2.
+e=2. 54: 81 residues, 6 unit cubes, 3 Kummer classes, dimension 1.
+e=3. pi: 729 residues, 18 unit cubes, 27 Kummer classes, dimension 3.
+e=3. 6*pi: 729 residues, 18 unit cubes, 27 Kummer classes, dimension 3.
+e=3. 6/pi: 729 residues, 18 unit cubes, 9 Kummer classes, dimension 2.
+e=3. 1: 729 residues, 18 unit cubes, 9 Kummer classes, dimension 2.
+e=3. 6: 729 residues, 18 unit cubes, 9 Kummer classes, dimension 2.
+f 1 unit (1, 0, 0) 9 classes
+f 1 unit (2, 0, 0) 3 classes
+f 1 unit (4, 0, 0) 3 classes
+f 1 unit (1, 0, 1) 9 classes
+f 1 unit (1, 0, 2) 27 classes
+f 2 unit (1, 0, 0) 27 classes
+f 2 unit (2, 0, 0) 9 classes
+f 2 unit (4, 0, 0) 27 classes
+Degree-nine unit norms mod 9 [7, 4, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+B unit representing 3 depths [1]
+B unit representing 9 depths [1, 4]
+P nonunit parameters, theta values [0, 0, 0, 0, 0] [1, 0, 0, 0]
+P unit parameters, generated depths [5, 8, 13]
+P unit parameters, generated depths [5, 8, 11, 13]
+A11.3 r=0 or A11.5 k1-h=k2-h, kF-2h, aux-h 0 3 1
+A11.3 r=1 k1-h=k2-h, kF-2h, aux-h 0 1 1
+A11.4 k1-h=k2-h, kF-2h, aux-h 2 3 1
+negative r,ct 0 0 P 8 6 13 5 0 inert 0 6 0
+negative r,ct 1 0 P 8 6 12 6 0 inert 0 4 1
+negative r,ct 2 0 P 8 6 11 7 0 inert 0 2 2
+nonunit r,ct 0 0 P 8 6 11 5 2 inert 0 3 1
+nonunit r,ct 1 0 P 8 6 10 6 2 inert 0 1 2
+V8-1 r,ct 0 0 P 3 0 8 4 17 inert 0 1 1
+V8-1 r,ct 0 6 P 3 0 6 8 15 inert 5 0 2
+V8-5 r,ct 0 0 P 3 0 13 1 15 inert 0 5 2
+V8-5 r,ct 0 6 P 3 0 9 3 17 inert 1 0 1
+D2 r,ct 0 0 P 8 6 13 4 1 inert 0 4 1
+D2 r,ct 1 0 P 8 6 12 5 1 inert 0 2 2
+D4 r,ct 0 0 P 8 6 12 5 1 inert 0 3 1
+D4 r,ct 1 0 P 8 6 11 6 1 inert 0 1 2
+D1 r,ct 0 0 P 8 6 10 5 3 inert 0 2 0
+D1 r,ct 1 0 P 8 6 9 6 3 inert 0 0 1
+D1-active r,ct 0 0 P 8 6 8 7 3 inert 0 0 2
+D1-active r,ct 1 0 P 8 6 7 8 3 inert 2 0 1
+17 schedules, all four indices pass.
+Margins and conditioned incidence inequalities verified.
+Permutation identity on all 36 elements, degrees and real places verified.
+Verified wild.tex 204f120fb5a8
+Verified additive.tex d9a3e043675f
+Verified degrees.tex d9d7eb4cd7df
+Verified elliptic-input.tex c0a327609120
+Verified rank-input.tex 9908eabe0b7f
+Verified rational.tex 578be73e6483
+Verified inverse.tex 83614b9f8322
+Output written on bounded.xdv (17 pages, 464848 bytes).
+SHA256 bounded.tex ff4aaa88c346354a28ada930ddf76c834c72d43dd5306028aaf07a3289a7c0d7
+SHA256 bounded.pdf 2a56e539d37f4173c1b83e0fbaa0b79160b534d2856371ada804b50b3dc0513b
+Finite checks passed.

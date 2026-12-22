@@ -1,0 +1,399 @@
+\documentclass[11pt]{article}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\F}{\mathbf F}
+\newcommand{\K}{\mathcal K}
+\newcommand{\cU}{\mathcal U}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\val}{\operatorname{ord}}
+\newcommand{\inv}{\operatorname{inv}}
+\allowdisplaybreaks
+\title{A reciprocity obstruction to the pure readings\\
+in a tangent family of the additive Hesse pencil}
+\author{Research note C15, with local calculations of C09}
+\date{22 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give an explicit sum over rational primes which must vanish for
+a proposed pair of elliptic readings, even if the second can use a
+pure coordinate of a genus-two Jacobian. The sum is independent of
+the specialization and remains an obstruction over every number
+field of degree prime to three. Three soluble examples have nonzero
+sum. In one of them a single divisor does give the two required
+coordinates together. This distinction matters in using the test.
+\end{abstract}
+
+\section{The test}
+
+Let \(a\in\Q^\times\), \(a\ne\pm3\), and put
+\[
+ \ell^2=-3,\quad K=\Q(\ell),\quad \zeta=(-1+\ell)/2,\quad
+ \Theta=\frac{a+3\ell}{a-3\ell},\quad H=a^2+27,\quad D=2aH .
+\]
+Use \(\sim\) for equality modulo cubes. Introduce
+\[
+ \begin{gathered}
+ p=(a^2-9)^3/D^2,\qquad q=18(a^2+3)/D,\\
+ A_0=ax+3,\quad A_1=(a+3)x-3(a-1),\quad A_2=(3-a)x-3(a+1),\\
+ H_a(x)=ax(x^2-9)+27(x^2-1).
+ \end{gathered}
+\]
+The specialization is a point \((x,v)\) of the curve
+\begin{equation}\label{eq:base}
+          p^2v^3=\frac{A_0A_1A_2}{x^2-1}
+\end{equation}
+with scalar and target readings
+\begin{equation}\label{eq:target}
+ T\sim D^2a^2 H_a(x),\qquad
+ U=2(x^2-1),\qquad W=\frac{A_2(x+1)}{A_1(x-1)} .
+\end{equation}
+We work on the open set where all these expressions are defined
+and nonzero and \(v(p^2v^3+Dq)\ne0\). All equations are in the
+parameter convention of the tangent construction of C09.
+
+Over any field containing \(\zeta\) let \(\K(B)\) be the first
+Kummer readings of \(E(B):Y(Y+B)=X^3\), i.e. the ordinate classes
+with the torsion values regularized. The corresponding isogeny is
+multiplication by \(\ell\) up to a unit. Write \(F_T\) for the
+Jacobian of the smooth projective model of
+\[
+        T X^3=\frac{(z-r_1)(z-r_2)}z,\qquad
+        r_1=(a+3)^3/27,\qquad r_2=(3-a)^3/27 .
+\]
+Its two readings are \(z\) and \(q_z=(z-r_1)/(z-r_2)\) on
+degree-zero divisors. The rational point at infinity permits
+representing rational Jacobian classes by rational divisors.
+One can move off the four special fibres by Riemann--Roch.
+The readings are unchanged modulo cubes by this operation, by
+reciprocity for rational functions and the divisors divisible by
+three of the two functions.
+
+The pure version asks for \(U\) on \(E(T)\), with \(W\) obtainable
+on the two elliptics \(E(T), E(T/D)\), possibly using a second
+surface coordinate whose first coordinate has been cleared.
+A genuinely mixed version instead uses \((U,1/W)\) together on
+\(F_T\). We bound only the pure version.
+
+\begin{theorem}\label{thm:obstruction}
+Let
+\[
+           \Sigma(a)=\sum_{\substack{P\ge5\ {\rm prime}\\
+                                   \val_P(H)>0}}
+                        \val_P(H)\frac{P-1}{3}\pmod3 .
+\]
+All displayed primes split in \(K\). If \(\Sigma(a)\ne0\),
+then over any number field \(k\) of degree prime to three there is
+no specialization \eqref{eq:base} in the stated open set such that,
+over \(L=kK\), one has
+\begin{equation}\label{eq:pure}
+ W\in e\,\K(T)\K(T/D)\langle D,T\rangle,\qquad
+ (t_0,e)\text{ a reading of }F_T,\quad t_0\in\langle D,T\rangle.
+\end{equation}
+In particular the condition on \(W\) fails even before requiring
+the elliptic reading \(U\).
+\end{theorem}
+
+\section{Two identities and local conventions}
+
+Write \(h=(a-3)^3/D,\ j=(a+3)^3/D\), so \(h+j=1,\ hj=p\)
+and \(j-h=q\). Use the following tangent identities of C09:
+\[
+ \begin{gathered}
+ M=p^2v^3+Dq,\quad A=-3Dpv,\qquad S=DM^3-A^3,\\
+ L_0=(a-3)(M-3Dj),\quad N=(a+3)(M+3Dh),\quad
+ \Lambda=\zeta N+\zeta^2 L_0.
+ \end{gathered}
+\]
+Expansion gives \(S=L_0^3+N^3=(L_0+N)\Lambda\bar\Lambda\).
+Here conjugation acts on coefficients and fixes \(x,v\). In
+particular with \(c=(3+a\ell)^3\), multiplying out \eqref{eq:base}
+gives
+\[
+ \begin{aligned}
+ p^2v^3&=\frac{c(x+\ell)^3-\bar c(x-\ell)^3}{6\ell(x^2-1)},\\
+ L_0+N&=\frac{-2a(a^2-9)H_a(x)}{x^2-1},\\
+ \Lambda\bar\Lambda&=H\,a^2(a^2-9)^2\frac{(x^2+3)^3}{(x^2-1)^2}.
+ \end{aligned}
+\]
+Indeed the factors \(\Lambda,\bar\Lambda\) are the two linear
+factors in \(p^2v^3\) with roots \(c,\bar c\) and leading
+coefficients \(-a\pm3\ell\). Their ratio \(\bar\Lambda/\Lambda\)
+is \(\Theta\) times a cube by the first identity. We may therefore
+take \(T=DS\). On \(E(S)\) the point
+\[
+      \left(-S/(L_0+N),\ S\Lambda/(L_0+N)\right)
+\]
+has reading \(\bar\Lambda/\Lambda\), proving
+\begin{equation}\label{eq:theta}
+                  \Theta\in\K(T/D).
+\end{equation}
+
+Use \(\zeta\) to identify the two factors of the cubic Hilbert
+symbol and take its local invariant in \(\F_3\).
+The local space \(\K(B)\) is isotropic by local duality for
+the isogeny, which is self-dual up to a unit. It contains \(B\)
+by the branch values. Since \(\Theta D\sim1+\Theta^{-1}\), the
+Steinberg relation and \eqref{eq:theta} show
+\begin{equation}\label{eq:orth}
+                  (\Theta,D)=(\Theta,T)=0 .
+\end{equation}
+Our proof sums \((\Theta,e)\) over \(L\).
+
+\section{Finite places away from wild ramification}
+
+First suppose \(\Theta\) defines a nontrivial unramified cubic
+extension of a completion of \(L\). We include the places over
+three in this argument when \(\val_3(a)\notin\{1,2\}\).
+For the integral local valuation \(w\),
+\begin{equation}\label{eq:units}
+       w(a),\quad w(D),\quad w((a-3\ell)/2)
+                         \quad\text{are divisible by three}.
+\end{equation}
+Indeed at primes \(P\ge5\), \(a\) must be a unit since otherwise
+\(\Theta\) is congruent to \(1\) or \(-1\). At most one of
+\(a\pm3\ell\) has positive valuation, and their difference of
+valuations is divisible by three. At two \(a\) must again be a unit,
+and each of \(a\pm3\ell\) has original valuation one since both
+reduce to zero and \(\val_2(H)=2\).
+
+At three use the depth convention \(v_3(3)=1\). If \(v_3(a)<0\)
+or \(v_3(a)>3\), then \(\pm\Theta\) has distance from one of
+depth greater than \(3/2\), hence is a cube. For \(v_3(a)=0,3\)
+this depth is \(3/2\) and the character is unramified. Indeed,
+writing the signed unit as \(1+3\ell b\), the equation for a
+cube root \(1+\ell y\) is \(y-y^3+\ell y^2=b\), separable in
+the residue field. The three valuations in \eqref{eq:units} are
+then either all zero, or \(3,6,3/2\) in the depth convention and
+thus divisible by three in the integral valuation over \(K\).
+
+Now
+\[
+ H_a(x)=\frac{a-3\ell}{2}\big((x+\ell)^3+
+                                     \Theta(x-\ell)^3\big).
+\]
+The parenthesis is a norm from an unramified cubic extension, so
+\(3\mid w(T)\). We claim \(3\mid w(e)\). Scale \(z,r_1,r_2\)
+by a common cube so that one \(r_i\) is a unit and the other
+integral. Their difference still has valuation divisible by three
+since \(r_1-r_2=D/27\) before scaling. At a curve point over any
+further finite extension use its integral valuations
+\(A'=w(z), B'=w(z-r_1), C'=w(z-r_2)\). The curve equation gives
+\(B'+C'\equiv A'\bmod3\).
+If both \(r_i\) are units, then \(B'-C'\equiv0\bmod3\).
+Indeed unequal valuations require \(A'=0\), and the smaller one
+is the valuation of the difference of the \(r_i\).
+If only \(r_2\) is a unit, then \(B'-C'\equiv A'\bmod3\).
+For \(A'>0\) use \(C'=0\), for \(A'=0\) use \(B'=0\), and for
+\(A'<0\) use \(B'=C'=A'\equiv0\bmod3\).
+Interchanging the roots reverses this last sign. Taking norms
+and sums, the first coordinate in \eqref{eq:pure} has valuation
+divisible by three, hence so does \(e\). The invariant vanishes
+by the unramified norm criterion.
+
+Next fix \(P\ge5\) with \(n=\val_P(H)>0\) and \(3\nmid n\).
+At a place of local degree \(d\) with ramification index \(e_P\),
+if \(3\mid e_P\) the character is unramified or trivial, so the
+preceding contribution is zero. Otherwise the right side of
+\eqref{eq:base} must reduce to a zero or pole, since
+\(w(p)=-2e_P n\). Its six residue points are distinct. In fact
+\(\sigma x=(x-3)/(x+1)\) permutes the poles and transforms
+\((A_0,A_1,A_2)\) to \((A_1,2A_2,-4A_0)/(x+1)\); at \(-3/a\)
+the last two original forms have the common unit value
+\(-3(a^2+3)/a\). Substitution gives
+\[
+      T(\sigma x)\sim T(x),\qquad
+      \frac{W(\sigma x)}{W(x)}
+             =p^2\left(\frac{v(x-1)}{A_2}\right)^3\sim D^2 .
+\]
+It suffices to work near \(-3/a\) or infinity.
+At the first, \(a^2H_a(-3/a)=216\), and at infinity the leading
+term of \(a^2H_a(x)\) is \((ax)^3\). Thus in both cases
+\[
+                   T\sim D^2,\quad
+       W\sim (3-a)/(a+3)\pmod{\langle D\rangle}.
+\]
+The elliptic readings of both factors are in \(\langle D\rangle\).
+Indeed if \(3\nmid w(B)\), compare \(w(Y)\) with \(w(B)\) in
+\(Y(Y+B)=X^3\). If smaller, \(Y+B\sim Y\); if greater,
+\(Y+B\sim B\); and in case of equality \(Y/B\) must reduce to
+\(-1\). Here principal units are cubes. By \eqref{eq:pure}
+and \eqref{eq:orth} the desired invariant equals that of
+\(\Theta\) with \((3-a)/(a+3)\). At the split place where
+\(a\equiv3\ell\) the two classes are \(D^{-1}\) and
+\(\zeta^{-1}\), using \(\Theta D=2a(a+3\ell)^2\). At the other
+split place they are \(D\) and \(\zeta\).
+At either place the invariant therefore equals
+\begin{equation}\label{eq:tame}
+                         \pm d\, n(P-1)/3 .
+\end{equation}
+The sign is common to all places by the tame formula, or directly
+by the action of arithmetic Frobenius on a cube root of \(\zeta\).
+This includes the zero contribution when \(3\mid e_P\).
+
+\section{The remaining places over three}
+
+Write \(v_3\) throughout for normalized depth. Two principal units
+of depths adding to more than \(3/2\) pair trivially. Indeed apply
+the Steinberg relation to \(-A(1+B)\) and subtract the relation
+for \(-A\). The symbol of \(1+B\) with \(1+A\) is then given by
+a symbol involving \(1+AB/(1+A)\), a cube when the depths add to
+more than \(3/2\).
+
+If \(v_3(a)=1\), one root \(r_i\) is a unit cube and the other has
+depth at least three. Suppose the latter is \(r_2\), interchanging
+them and inverting the second reading if needed. In this case
+\(\Theta\) has a representative of depth at least \(1/2\).
+On a point over any finite extension use
+\[
+           q_z z\sim T(1-r_2/z),\qquad
+           q_z z=(z-r_1)^2/(T X^3).
+\]
+For \(v_3(z)\le1\) the first expression pairs trivially with
+\(\Theta\) by \eqref{eq:orth}. For \(v_3(z)>1\) use the second
+and \(z-r_1\sim1-z/r_1\). Norms and sums prove the assertion
+since \(t_0\) pairs trivially as well.
+
+The following argument for \(v_3(a)=2\) uses the comparison of
+C09. First the second surface reading lies in \(\K(TD)\).
+To see this put \(h'=r_1-r_2\) of depth two, with both \(r_i\)
+unit cubes. At a curve point one has
+\[
+         (T/(h')^2) X^3
+                =\frac{q_z}{(1-q_z)(r_1-r_2q_z)} .
+\]
+If \(v_3(1-q_z)\le0\), replace \(r_1-r_2q_z\) by \(r_2(1-q_z)\)
+modulo cubes. If \(v_3(1-q_z)>3/2\) the reading is trivial.
+Otherwise put
+\[
+           q'=1-(1-q_z)\sqrt{1+\frac{h'}{r_2(1-q_z)}} ,
+\]
+choosing the square root congruent to one. The change has depth
+two so preserves the class. Now
+\(r_2(1-q')^2=(1-q_z)(r_1-r_2q_z)\). In both nontrivial cases,
+using \(q'=q_z\) in the first, \(q'(1-q')\sim T/(h')^2\).
+This gives a point with ordinate \(-(T/(h')^2)q'\).
+Removing the torsion value and taking traces gives the assertion
+as \(T/(h')^2\sim TD\).
+
+\begin{lemma}\label{lem:depth}
+Suppose a character kills \(2,B\), all units of depth \(>m\) and
+\(\K(B')\), where \(m\ge0\) and
+\(\delta=v_3(B'/B-1)>2m\). Then it kills \(\K(B)\).
+\end{lemma}
+\begin{proof}
+Take \(Y(Y+B)=X^3\) with \(X\ne0\).
+If \(j=v_3((2Y+B)/B)>m\), then \(Y\) is \(-B/2\) times
+a unit of depth \(>m\). Otherwise keep \(X\) and replace
+\(2Y+B\) by the nearby square root of \((2Y+B)^2+B'^2-B^2\),
+whose ratio to it differs from one by a term of depth at least
+\(\delta-2j>0\). Of the ordinates \(Y,-Y-B\), choose the one of
+smaller valuation, at most \(v_3(B)+\min(0,j)\). Its change has
+valuation at least \(v_3(B)+\min(\delta,\delta-j)\), so its ratio
+changes by a unit of depth \(>m\). The two ordinates give inverse
+cube classes. Torsion is covered by the hypothesis on \(B\).
+\end{proof}
+
+Write \(b=a/9\) and
+\[
+       t=-\frac{p^2v^3}{Dq},\qquad
+       G=-\frac{27p}{q^2}\frac{t}{(t-1)^3}
+         =\frac{A^3}{DM^3},\qquad B=1-G .
+\]
+Then \(T\sim D^2B\), \(TD\sim B\).
+Since \(v_3(p)=-4,\ v_3(q)=-2,\ Dq\sim2\), we have
+\[
+             t\sim D^2/2\sim(3/2)b^2,\qquad D\sim4t^2.
+\]
+Here \(D=2\cdot3^5 b(1+3b^2)\) and \(2(1+3b^2)\) is a cube
+since it is \(-1\bmod9\).
+
+If \(v_3(t)\ne0\), or \(v_3(t)=0\) and \(v_3(t-1)<1/2\), then
+\(v_3(G)>3/2\), so \(B\) is a cube. In this case
+\(\Theta\in\K(1)\) already over \(\Q_3(\zeta)\).
+Indeed rational readings of \(E(1)\) over \(\Q_3\) are trivial.
+If \(v_3(Y)\ne0\), its valuation is a nonzero multiple of three,
+and the adjacent factor or ratio is a cube. If \(Y\equiv-1\bmod3\)
+the same argument applies to \(Y+1\), and if \(Y\equiv1\bmod3\)
+the product is \(2\bmod9\), impossible. Thus the local Kummer space
+over the sign field has zero invariant part by trace. Local duality
+gives dimension two, the full anti-invariant part of the cube
+classes. This contains \(\Theta\) and gives the assertion over
+extensions by restriction.
+
+Finally let \(r=v_3(t-1)\ge1/2\), \(c_1=\min(r,1)\) and
+\(m=\max(1-r,1/3)\). The local degree over \(\Q_3(\zeta)\) is
+divisible by three because \(t\sim(3/2)b^2\) is a unit locally.
+Thus \(\Theta\) kills \(2\) by restriction. It kills \(B\)
+by \eqref{eq:orth}. The class of \(D\) has depth at least \(c_1\)
+since \(D\sim4t^2\). The class of \(\Theta\) has depth at least
+\(\min(1/2+c_1,7/6)=3/2-m\). Indeed take \(\xi\) with
+\(3/\xi^3\) congruent to one to depth \(c_1\), using
+\(t\sim(3/2)b^2\), \(b^2\equiv1\bmod3\) and \(-2\equiv1\bmod3\).
+Set \(\pi=\ell/\xi\), of depth \(1/6\). Then
+\(\pi^3=-\ell(3/\xi^3)\). After changing its sign, \(\Theta\)
+has expansion \(1+b_1\ell+b_2\ell^2+O(\ell^3)\) with coefficients
+in \(\mathbf Z_3\). Divide by \((1+d_1\pi+d_2\pi^2)^3\), where
+\(d_1^3\equiv-b_1,\ d_2^3\equiv b_2\bmod3\).
+Every cross term has depth at least \(7/6\), and replacing
+\(\pi^3\) by \(-\ell\) costs depth at least \(1/2+c_1\).
+This proves the claim and hence the annihilation of units deeper
+than \(m\).
+
+For \(1/2\le r\le2/3\), use Lemma~\ref{lem:depth} with \(B'=1\),
+since \(v_3(G)=3(1-r)>2m\). For \(r>2/3\), take \(B'=BD'\)
+where \(D'\sim D\) has depth at least \(c_1>2m\). This scalar
+has class \(T/D\), so \eqref{eq:theta} gives the hypothesis of
+the lemma. In either case \(\Theta\) kills \(\K(B)\), as required.
+
+\medskip
+\noindent\emph{Conclusion of Theorem~\ref{thm:obstruction}.}
+All nonzero contributions to the cup of \(\Theta\) with \(e\)
+are accounted for by \eqref{eq:tame}. The local degrees above
+each place of \(K\) sum to \([L:K]\), which is prime to three.
+Summing over both split places gives \(\pm2[L:K]\Sigma(a)\ne0\),
+contradicting reciprocity. \hfill\(\square\)
+
+\section{Examples and the genuinely mixed distinction}
+
+For \(h_0=(a^2-9)/H\), consider the Hesse form
+\[
+      D X^3+D^2Y^3+Z^3-h_0V^3+
+            \frac D4\big((a^2-9)V-(a^2+3)Z\big)XY=0.
+\]
+In the following table the displayed \(P\) is the only prime
+entering \(\Sigma(a)\). Direct substitution verifies the points.
+\[
+\begin{array}{c|c|c|c|c}
+ a & D & h_0 & P & (X,Y,Z,V)\\ \hline
+ 1/3 & (2/3)^3\,61 & -20/61 &61 &(0,81/244,11,-16)\\
+ 24 &216\cdot134 & 63/67 &67 &(0,-1/2412,1,1)\\
+ 9/10 &25029/500 &-91/309 &103 &(206,20,-927,-927)
+\end{array}
+\]
+In each case \(D,\Theta\) are independent over \(K\) by their
+valuation vectors \((1,1)\) and \(\pm(1,-1)\) at the two places
+above \(P\). The class of \(h_0\) is outside their span by
+valuation at \(5\) in the first example and at \(7\) in the others.
+
+For \(a=24\) the genuinely mixed pair is obtained by C09 at
+the boundary parameter \(x=-3/a,\ v=0\), with \(T=D^2\).
+Here \(U=-63/32\) and \(W=-7/9\). On the genus-two curve,
+\(z=126,\ X=-1/72\) gives both sides equal to \(-67^2/2\).
+The divisor relative to infinity has readings
+\((126/T,-9/7)\). The first regularized value at infinity is \(T\),
+by the limit of \(z/X^3\). Adding the torsion adjustment \((T,1)\)
+therefore gives precisely \((U,1/W)\) since \(126/U=-64\).
+Its first coordinate is outside \(\langle D,T\rangle\) by the
+valuation at seven. It is also unavailable as an elliptic reading
+there, since \(T\) is a unit at seven and every reading of either
+elliptic must have valuation divisible by three. Thus this single
+surface class exhibits the distinction between the two tests.
+The theorem does not require the boundary parameter to be among its
+good specializations.
+
+\end{document}

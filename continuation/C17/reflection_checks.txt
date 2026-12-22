@@ -1,0 +1,58 @@
+Group order and number of irreducible characters: 51840 25
+Split class reversed by inversion, size in W and order: 1440 6
+Split class reversed by inversion, size in W and order: 4320 12
+Split class reversed by inversion, size in W and order: 5760 9
+Split class reversed by inversion, size in W and order: 720 6
+Split class reversed by inversion, size in W and order: 80 3
+dim, sign-fixed, gain27, gain36, gain40, char(single)-char(double)
+1 0 0 0 0 0
+6 0 1 0 0 3
+10 1 0 0 0 -6
+15 0 0 0 1 3
+15 0 0 1 0 -3
+20 0 1 1 0 6
+20 1 0 0 0 0
+24 0 0 0 1 -3
+30 0 0 0 0 0
+60 0 0 0 0 0
+60 1 0 0 0 -6
+64 0 0 0 0 6
+80 1 0 0 0 -6
+81 0 0 0 0 0
+90 1 0 0 0 0
+Order, rotation trace, centralizer and normalizer: 25920 3 6 36
+Order, rotation trace, centralizer and normalizer: 25920 0 6 36
+Order, rotation trace, centralizer and normalizer: 51840 3 12 72
+Order, rotation trace, centralizer and normalizer: 51840 0 12 72
+All Weyl parity checks passed.
+Index in W+, order, normalized by s_1: 36 720 True
+Index in W+, order, normalized by s_1: 72 360 True
+Index in W+, order, normalized by s_1: 40 648 True
+Index in W+, order, normalized by s_1: 80 324 True
+dim, V multiplicity over W+, four invariant dimensions
+1 0 1 1 1 1
+1 0 1 1 1 1
+6 1 0 1 0 0
+6 1 0 1 0 0
+10 0 0 0 0 2
+15 0 1 1 1 1
+15 0 0 0 0 0
+15 0 1 1 1 1
+15 0 0 0 0 0
+20 0 1 1 0 0
+20 0 0 0 0 0
+20 0 1 1 0 0
+24 0 0 0 1 1
+24 0 0 0 1 1
+30 0 0 1 0 1
+30 0 0 1 0 1
+60 0 0 0 0 0
+60 0 0 0 0 0
+60 0 0 0 0 0
+64 0 0 0 0 0
+64 0 0 0 0 0
+80 0 0 0 0 0
+81 0 0 0 0 0
+81 0 0 0 0 0
+90 0 0 0 0 0
+All four subgroup indices and 25 parity identities verified.

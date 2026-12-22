@@ -1,0 +1,5 @@
+dual dimensions 5 7 old term 1, fresh residues (0, 1)
+all six residue subspaces covered by two commutators
+pivots 3 2 2 13 spaces 12 targets max distance 2
+pivots 4 2 3 130 spaces 117 targets max distance 2
+pivots 4 3 2 40 spaces 36 targets max distance 2

@@ -1,0 +1,6 @@
+X(0) orders and independent classes
+1+π^1 False False
+1+π^2 True False
+1+π^3 True True
+1+π^4 True True
+X(0), X(π), meet, X(π*4^j) for j=0,1,2: 9 27 3 [True, True, True]

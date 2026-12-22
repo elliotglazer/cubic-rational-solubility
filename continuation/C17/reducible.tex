@@ -1,0 +1,1314 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Rational points on cubic norm-trace surfaces with a reducible cubic}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\FF}{\mathbf F_3}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\inv}{\operatorname{inv}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\disc}{\operatorname{disc}}
+\newcommand{\Br}{\operatorname{Br}}
+\newcommand{\BB}{\mathcal B}
+\newcommand{\cor}{\operatorname{Cor}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\nn}{\operatorname{N}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\res}{\operatorname{res}}
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\Large\bfseries Rational points on cubic norm--trace surfaces\\[4pt]
+with a reducible cubic\par}
+\medskip
+Supplement to \emph{A conditional solubility criterion for cubic norm--trace surfaces}\\
+Working manuscript \enspace $\cdot$ \enspace 22 December 2026
+\end{center}
+\begin{abstract}
+We extend the criterion of the companion manuscript to the case when
+the first cubic has a rational root. We give explicit cyclic algebras
+and prove their sufficiency under two arithmetic assumptions over
+\(\QQ\). The simultaneous prime values required involve at most four
+polynomials of degrees at most nine and total degree at most eighteen.
+The extension uses the elliptic pencil and the two lifting forms
+of the companion manuscript. The extra obstruction in one collision of
+cubic fields is detected by a tritangent plane on the original surface.
+For a one-parameter family we determine the local and Brauer--Manin
+obstructions unconditionally. Among its positive integral parameters
+the proportion of everywhere locally soluble surfaces obstructed by
+the tritangent class tends to \(2/3\). Every progression admitting
+multiples of three also contains infinitely many parameters for
+which we construct rational points unconditionally. Soluble rational
+parameters satisfy weak approximation subject to the local test at
+three.
+We also extend the conditional
+criterion to every fixed number field with corresponding hypotheses.
+\end{abstract}
+\tableofcontents
+
+\section{Criterion}\label{sec:main}
+
+We refer to the companion manuscript by \textup{[P]} throughout.
+In Section 8 of that manuscript we use the proof by contraction of six
+skew lines, also supplied separately in \texttt{line-plane.tex}.
+Let \(D/\QQ\) be a cubic field. Write
+\[
+ H(X)=pX^3+cX+r,\qquad G=H-1,\qquad
+ J=H+\frac{\disc H}{27p^2},\qquad p,c,r\in\QQ,\quad p\ne0,
+\]
+and use the same letters for the homogenizations of these cubics.
+Consider
+\begin{equation}\label{eq:X}
+ X_D:\quad \nn_{D/\QQ}u=H(S,T),\qquad T=\Tr_{D/\QQ}(u)/3,
+           \qquad [u:S]\in\PP(D\oplus\QQ).
+\end{equation}
+Assume that \(H,G\) are separable, \(H\) is reducible and \(G,J\)
+are irreducible. The remaining cases are recalled in
+Section~\ref{sec:scope}. Translating \(S\) by a multiple of \(T\)
+gives the same scope for an arbitrary cubic of degree three.
+We allow \(c=0\).
+Put
+\[
+ \delta=\sgn D,\quad h=\sgn H,\quad g=\sgn G,\quad
+ \chi=\text{the cyclotomic character modulo three}.
+\]
+The sign is the character of the permutation of the three embeddings
+or roots. Then \(\sgn J=\chi h g\), by
+\(\disc J=-\disc H\,\disc G/(27p^2)\).
+The notation \(D\simeq J\) means that \(D\) is isomorphic to the
+cubic root field of \(J\), or equivalently that their splitting fields
+agree. We use this convention for any two irreducible cubics.
+
+Let \(M\) be the sign field of \(\delta\), so \(M=\QQ\) if
+\(\delta=1\). Let \(L/M\) be the cyclic cubic splitting \(D\).
+Choose its rotation character \(w\). Thus \(w\) over \(\QQ\)
+is the class of the three embeddings in
+\(H^1(\QQ,\FF(\delta))\), obtained by writing their permutation
+as an affine map on \(\FF\). A change of orientation negates it.
+We specify at most two Brauer classes.
+\begin{enumerate}
+\item If \(\delta=h\), write \(t_0,t_1,t_2\) for the roots of \(H\),
+with \(t_0\) rational and \(t_1,t_2\in M\). Use
+\begin{equation}\label{eq:vertical}
+       \mathcal A=\cor_{M/\QQ}
+         \left(w,\frac{S-t_1T}{S-t_2T}\right).
+\end{equation}
+\item If \(H\) splits completely and \(D\simeq J\), use also
+\begin{equation}\label{eq:horizontal}
+       \mathcal C=\cor_{M/\QQ}\left(w,\frac{F_X}{S-t_0T}\right).
+\end{equation}
+Here \(F_X\) is a linear form over \(M\) cutting out a particular
+tritangent plane. To define it, use split coordinates \(z_i\) on the
+norm in \eqref{eq:X}, indexed so that the affine descent on
+\(E_{H(s)}\) for a generator \(\sigma\) of \(\Gal(L/M)\)
+is \(Z\mapsto \sigma Z+Q\), with \(Q\) the coordinate rotation
+in \textup{[P]}, Section 8. Write \(u_i\) for the roots of \(J\)
+with \(\sigma u_i=u_{i+1}\), and set
+\begin{equation}\label{eq:P}
+      (P_i)_j=\frac{3(u_i-t_j)(s-t_j)}{3t_j^2+c/p},
+                  \qquad s=S/T .
+\end{equation}
+The plane contains the three lines with generic sections
+\(P_0,P_1+Q,P_2+2Q\).
+Section~\ref{sec:Brauer} verifies the construction and the two classes.
+\end{enumerate}
+A condition not triggered by these clauses imposes no test.
+The classes in the formulas are cyclic algebras, with corestriction
+from the indicated constant field.
+
+We use two arithmetic assumptions.
+\begin{description}
+\item[\textup{(E)}] Every elliptic curve over \(\QQ\)
+has finite three-primary Tate--Shafarevich group.
+\item[\textup{(P\(_4\))}] Let \(f_1,\ldots,f_n\in\ZZ[N]\)
+be pairwise nonproportional irreducible polynomials of positive
+degree with positive leading coefficients, \(n\le4\),
+\(\max\deg f_i\le9\), \(\sum\deg f_i\le18\).
+If no prime divides \(\prod_i f_i(m)\) for all \(m\in\ZZ\), there are
+arbitrarily large positive integers at which all the values are prime.
+\end{description}
+
+\begin{theorem}\label{thm:main}
+The condition that \(X_D\) have local points everywhere orthogonal
+to the indicated classes \(\mathcal A,\mathcal C\) is an effective
+finite test. A rational point implies this condition unconditionally.
+Under \textup{(E)} and \textup{(P\(_4\))} it implies a rational point.
+\end{theorem}
+
+The basis calculation in \textup{[P]}, Appendix C, also shows that
+this finite condition is unconditionally equivalent to nonemptiness
+of the Brauer--Manin set. In particular the Brauer--Manin condition
+suffices under the two assumptions. The proof uses no assumption on Tate--Shafarevich groups
+over the sign fields. It uses only ordinary prime values over \(\QQ\)
+and does not prescribe nonabelian Frobenius elements at output primes.
+Here are all the degrees used in this supplement. The first row also
+covers a preliminary comparison of local pairings.
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Construction & Simultaneous degrees\\
+\midrule
+Binary parameters & \(1,2,3\) or \(1,1,1,3\)\\
+Reversed plane with \(h=\delta=\chi,\ J\simeq G\) & \(3,6,9\)\\
+Plane with \(H\) split and \(D\simeq J\), ramified twist & \(3,3,3,9\)\\
+Same plane, untwisted, \(\delta=1\) & \(1,3,3,9\)\\
+Same plane, untwisted, \(\delta\ne1\) & \(2,3,3,9\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Local choices and Selmer spaces}\label{sec:local}
+
+\paragraph{Local points.}
+Separability of \(H,G\) gives smoothness as in \textup{[P]},
+Section 8. Work on the open \(T\ne0,\ H(s)G(s)\ne0\), further
+excluding the lines used in our ratios. Local density and local
+constancy allow restriction to this open. Take a finite set \(\Sigma\)
+of old places including infinity, all primes at most 50, the ramification
+of the fields used, bad primes of the displayed data, and a finite place
+where \(w\ne0\). Enlarge it as needed for fixed constants, models and
+the reductions in Section~\ref{sec:Brauer}.
+At every further place choose a residue parameter with \(HG\ne0\).
+The smooth genus-one fibre has a point by the Weil bound and smooth
+lifting. Both evaluations vanish there on all local points by
+Section~\ref{sec:Brauer}.
+The test on the old places is finite. For instance one can express a
+specified cyclic invariant by membership in a local norm coset,
+including the finitely many extensions of completions as finite
+dimensional algebras. A disjunction over the possible invariants and
+the decision procedures for the real and \(p\)-adic fields decide the
+existence of simultaneous local points. Only fixed algebraic numbers
+and their local embeddings enter these formulas.
+
+Choose accepting old local points and small balls preserving their
+conditions. For a character \(x\) and local elements \(C\)
+write \((x,C)_{\Sigma,K}\) for the sum of the cyclic invariants
+at all places of \(K\) above \(\Sigma\). We use this over fields
+killing the sign of \(x\). The vertical condition reads
+\begin{equation}\label{eq:old}
+              (w,(s-t_1)/(s-t_2))_{\Sigma,M}=0
+                         \qquad(\delta=h).
+\end{equation}
+When \(\delta=1\), let \(H_i\) be the monic rational irreducible
+factors of \(H\), homogenized. Choose local binary representatives
+\(s_v=S_v/T_v\) and put
+\[
+                   W_i=(w,H_i(S_v,T_v))_{\Sigma,\QQ}.
+\]
+Their sum is zero. Indeed \(H(s_v)\) is a norm, the scalar
+\(p\) contributes zero in total by reciprocity, and \(T_v^3\)
+is a cube. Multiplication of the local pairs by scalars
+\(\theta_v\) changes \(W_i\) by
+\((\deg H_i)(w,\theta)_{\Sigma,\QQ}\). For degrees \(1,2\) this
+makes both \(W_i\) zero by local duality. For degrees \(1,1,1\)
+equation~\eqref{eq:old} and the sum relation make all \(W_i\)
+equal, so the same holds. This freedom is used only on the binary
+line. We check the sums separately on the planes.
+
+\paragraph{The two scalar groups.}
+We use \textup{[P]}, Sections 2 and 3. In its notation
+\[
+ a=H(s),\quad A=E_a^\delta,\quad A'=E_{1-a}^{\chi\delta},\quad
+ \phi:A\to A',\quad \nu=\widehat\phi,\quad
+ V=\FF(\delta),\quad V^*=\FF(\chi\delta).
+\]
+Here \(E_a\) has equation \(z_0z_1z_2=a(\sum z_i/3)^3\) with
+origin \((0:1:-1)\). The primary and dual spaces \(U,U^*\)
+use \(\ker\phi=V,\ \ker\nu=V^*\). At prescribed places take
+the local Kummer conditions and elsewhere the unramified ones.
+Membership of \(w\) in the primary Kummer image on a smooth
+fibre is exactly solubility of that fibre of \(X_D\).
+The local table, the duality calculations and the lifting forms
+\(\BB,\BB^*\) depend only on the two isogenous curves and the
+separability assumptions. In particular they apply to reducible
+\(H\). At good places use primitive binary coordinates.
+An \(H\)-prime gives the zero primary and full dual conditions, a
+\(G\)-prime gives the reverse, and all other primes including poles
+give the unramified pair. The \(H\)-change has no effect when
+\(\delta(q)=-1\). Otherwise it lowers \(\dim U-\dim U^*\) by one.
+The \(G\)-change has no effect when \((\chi\delta)(q)=-1\) and
+otherwise increases that difference by one.
+
+Let \(F\) be a multiquadratic field containing all the sign fields
+and \(\zeta=\zeta_3\). Restriction on first cohomology is injective.
+The restricted scalar characters on \(G_F\) transform by their
+respective signs. Two nonzero proportional root characters there
+give isomorphic cubic fields by descent, since their signs agree.
+The roots of \(H\) are all in \(F\), so its rotation vanishes.
+Applying the initial reductions of \textup{[P]}, Section 3, gives
+\begin{equation}\label{eq:cuts}
+           U=\langle w\rangle,\qquad
+           U^*=0\ \text{or}\ \langle b_G\rangle .
+\end{equation}
+Indeed every other primary class is detected at a place split in
+\(D,F\), using an \(H\)-root. On the other side use a place split
+in \(G,F\). The possible survivor \(b_G\) is the \(G\)-rotation and
+requires \(g=\chi\delta\). At the added \(H\)-primes \(w=0\).
+At the added \(G\)-primes the vertical ratios are units. Use
+primitive coordinates there. Hence the old totals above persist.
+
+We recall two consequences of \textup{[P]}, Section 3.
+A nonzero entry of either alternating lifting form gives a quotient
+of the corresponding Selmer space by global Kummers of dimension at
+least two. Under \textup{(E)} the two dimensions of these quotients
+have the same parity. Thus it suffices to obtain a primary quotient
+of dimension at most one and a dual quotient of dimension zero or
+two. We will identify all Kummer lines used in these counts.
+
+
+\section{Control primes and prime values}\label{sec:control}
+
+\paragraph{Private ramification.}
+To add a primary generator \(x\) at a \(G\)-prime, choose a prime
+\(\ell\) splitting \(F,G\) and every relaxed dual class, meaning
+a \(V^*\)-class unramified off the current prescribed set with
+no conditions there. By Poitou--Tate as in \textup{[P]}, Section 3,
+there is an \(x\) ramified at \(\ell\), zero at every earlier
+prescribed place, and unramified elsewhere. The local obstruction
+is exactly pairing with those relaxed classes. The change adds
+just \(x\), because the opposite Selmer space is among the relaxed
+classes. Interchanging primary and dual gives the analogous assertion.
+We also use the version with nonzero prescribed old values.
+Fix a nonzero local ramification generator at a prime split in \(F\).
+The required functional on the relaxed opposite is read by a single
+Frobenius in its elementary abelian character quotient over \(F\).
+When that Frobenius must also kill a prescribed set of rotation
+characters, the necessary and sufficient compatibility is vanishing
+on their span intersected with the relaxed opposite. One can impose
+additional splitting conditions when the functional is zero.
+The local unramified part at the new place may vary freely in this
+Poitou--Tate argument.
+
+\begin{lemma}\label{lem:readings}
+The following two choices are available.
+\begin{enumerate}
+\item If \(b_G\) survives and \(J\not\simeq D\), one additional
+\(H\)-prime preserves \(w\) and adds a dual generator \(y\).
+There are two choices of the local \(H\)-root with the same
+abstract groups, such that the two eventual values of
+\(\BB^*(b_G,y)\) differ by a nonzero scalar. Here all earlier
+choices are fixed, and the pair must survive every subsequent change.
+\item Suppose \(J\not\simeq G\). At a new prime split in \(F,G\)
+one can prescribe the cubic residue character of
+\[
+                      \frac{r_0-t_i}{r_0-t_j}
+\]
+for any specified distinct \(H\)-roots and a fixed \(G\)-root \(r_0\),
+without changing any compatible finite list of additive readings
+over \(F\).
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Use the identity in \textup{[P]}, Section 6, including the
+zero-linear-coefficient calculation at the end of Section 9.
+For the first part take the reversed Hesse plane for \(b_G\).
+The fixed norm element required there exists by the argument of
+\textup{[P]}, Section 4. Indeed \(b_G\) is locally Kummer at the
+old choices and at good parameters everywhere else. Thus the leading
+coefficient in that orientation is locally a norm after passing to
+the sign fields, where each linear factor is a norm from the cubic
+root extension. The cyclic Hasse norm theorem there, followed by the
+norm down to the original cubic field and a rational scalar power,
+gives the required element, since the sign extension has degree prime
+to three. Include its exceptions before the cuts, choosing good
+parameters at additional ordinary places.
+
+At the two \(H\)-roots the difference of the line rotations of the
+reversed plane over \(F\) is \(\pm b_J\). This identity uses only
+the distinct roots in the Fourier calculation. No transitivity on
+the \(H\)-roots is needed for the difference. Choose a Frobenius over
+\(F\) killing \(w\) and reading \(b_J\) nontrivially. This is possible
+by the asserted field inequality. The \(H\)-change adds a ramified
+\(y\). It need not vanish at the earlier places. At either \(H\)-root
+the local correction for the reversed plane can be taken unramified
+with reading, up to a common sign, the line rotation. Indeed one
+cancels the rotation to split the triangle, and a smooth point of
+the reduction lifts. The unramified correction is unique by the
+strict primary condition. Its pairing with the ramified \(y\)
+therefore changes by a nonzero amount. The old contributions stay
+fixed. At later \(G\)-primes \(y=0\), and at later \(H\)-primes
+both the correction and \(y\) are unramified. At all remaining
+ordinary places the same vanishing follows from \textup{[P]},
+Section 4. This proves the first assertion, comparing the two
+specializations only after all the required classes are retained.
+
+For the second part apply the same difference formula over
+\(F_G\), the splitting field of \(G\) over \(F\). All the \(H\)-roots
+belong to \(F\), so there is no correction for permuting their indices.
+The difference of the two Kummer characters of these ratios at
+two \(G\)-roots is \(\pm b_J|_{G_{F_G}}\), which is nonzero.
+A commutator with an element of \(G_F\) moving one \(G\)-root to
+the other gives a nonzero reading of the indicated ratio and zero
+on every additive character of \(G_F\). Multiplying a prescribed
+element fixing \(F_G\) by powers of this commutator gives all three
+values. Chebotarev on the finite quotient recording these data
+supplies the prime and a place above it with the chosen labeling.
+\end{proof}
+
+\paragraph{The terminal primes.}
+We recall the prime construction of \textup{[P]}, Section 5, with
+the number of factors made explicit. For the ordinary applications
+take the distinct rational irreducible homogeneous factors of the
+two binary or ternary forms \(H(S,T),G(S,T)\). Fix the model
+exceptions among the prescribed places. Away from those places the
+product is nonzero somewhere modulo each prime, by the degree bound.
+Use a line \(v=v_0+Nv_1\), first choosing an integral \(v_0\)
+in the finite local balls after clearing denominators.
+At every further prime dividing the product at \(v_0\), prescribe
+\(v_1\) to give unit product at \(N=1\). Take \(v_1\) sufficiently
+small at the old places to preserve all the balls. Integral Hilbert
+irreducibility gives the original degrees and irreducibility on
+this line. Indeed after inverting \(N\) one can make \(v_0+Nv_1\)
+the free coordinates, and the product at \(v_0\) is nonzero.
+Require the univariate factors pairwise coprime as well.
+Real cohomology contributes nothing.
+
+After stripping the prescribed contents, an output of odd degree
+may be forced to have negative value of a given nontrivial quadratic
+character. If its predicted sign is positive, choose an auxiliary
+prime of negative sign where that factor has a simple root avoiding
+all other factors. Such a prime exists by Chebotarev because the root
+stabilizer has odd index. Prescribe exact order one there. This
+toggles the output sign, and the auxiliary prime itself has harmless
+local conditions in every use below. The same procedure works for
+an even degree when its root field does not contain the quadratic
+field. The predicted sign is computed from the old residues and real
+sign of the polynomial after stripping the contents. An additional
+congruence does not create a fixed prime divisor elsewhere.
+
+After these adjustments use \textup{(P\(_4\))} whenever at most
+four factors remain. It gives one further large prime of order one
+per factor, called its terminal prime. They are distinct by avoiding
+the finitely many primes of the resultants. There are no other common
+contents of \(S,T\) at the output, since a common content would divide
+both forms. For a pair of conjugate factors over a quadratic field,
+a terminal prime of the product splits that field. Otherwise it
+divides both conjugates, excluded by order one at large primes.
+All local requirements hold on a single final specialization.
+
+\begin{lemma}[Fixing two plane coordinates]\label{lem:freeze}
+Suppose rational coordinates \(U_0,U_1,N\) have been chosen on a
+plane. One or both of \(U_0,U_1\) are among the required linear
+factors, and each remaining homogeneous irreducible factor is
+nonzero at \((0:0:1)\). Suppose their total degree, including the
+linear factors to be fixed, is at most eighteen. Then one may first
+fix \(U_0,U_1\) using separate progression primes for the required
+linear factors. The remaining factors in \(N\) retain their degrees
+and irreducibility, and admit the preceding prime construction with
+the original local balls. Any prescribed harmless negative sign on a
+fixed linear factor is allowed. The assumption on simultaneous
+primes is needed only for the remaining factors.
+\end{lemma}
+
+\begin{proof}
+Include primes of denominators and of the leading coefficients in
+\(N\) among the initial exceptions. These leading coefficients are
+nonzero constants by hypothesis. Let \(\Gamma\) be the Galois group
+of the simultaneous splitting field of the remaining polynomials
+over \(\QQ(U_0,U_1)\). They are irreducible over this field by
+Gauss's lemma. On a nonempty open subset of the coefficient plane
+the splitting extension gives a finite \'etale \(\Gamma\)-torsor
+with its labeled root sets. By Hilbert irreducibility there is a
+rational specialization with group \(\Gamma\), both coordinates
+nonzero, away from all exceptional loci.
+
+Choose a different large good prime for every conjugacy class of
+\(\Gamma\), realizing that class in this specialization by Chebotarev.
+Take both coordinates to be units there. Prescribe their residues
+from this specialization. For any rational pair satisfying these
+congruences the specialized image in \(\Gamma\) meets every one of
+the prescribed classes. Indeed the torsor has the same reduction at
+each of these primes, including its \(\Gamma\)-action, hence the same
+Frobenius conjugacy class in \(\Gamma\). A proper subgroup cannot
+meet every conjugacy class. In the transitive action on its cosets
+the average number of fixed points is one and the identity has more
+than one. The specialized image is therefore all of \(\Gamma\).
+In particular each remaining polynomial stays irreducible. These
+extra primes allow unit values of every factor by choosing \(N\)
+outside the zero set, using the constant leading coefficients.
+Use such residues there, so all old sums and groups are unchanged.
+
+Fix the required \(U_i\) as their prescribed integral contents times
+large distinct primes in progressions. The progressions are obtained
+by dividing the old values by the contents, leaving units at every
+prescribed prime. Dirichlet's theorem applies to each independently.
+If a negative sign is needed, one additional prime of that sign in
+the content toggles the predicted output sign as above. It may be
+chosen before the progression primes, prescribing the other
+coordinate to be a unit and avoiding every other factor by a choice
+of \(N\). Any coordinate not itself a required factor is chosen by
+ordinary congruences. At the new progression primes choose \(N\)
+so the remaining factors are units, again by the leading coefficients
+and degree bound. These finitely many congruences on \(N\) and all the
+previous balls are compatible. Away from them no prime can divide
+the product for all \(N\), by the same bound. The discriminant and
+resultant exceptions for terminal values can be avoided by requiring
+large outputs. This proves the lemma.
+\end{proof}
+
+\paragraph{Residue choices on a nodal member.}
+We will prescribe cubic residue classes on a plane cubic with an
+ordinary node at a large prime containing \(\mu_3\) in its residue
+field. The following observation covers the uses below. On its
+normalization, a form of degree three can be divided by the cube of
+a linear form. If the resulting function has a simple zero modulo
+three, adjoining its cube root gives a geometrically integral cover.
+For two functions the same holds with degree nine if their divisor
+orders give two independent rows modulo three. This remains true
+for any nonzero scalar twists. The genera are bounded by tame
+Riemann--Hurwitz since the divisors have bounded degree. The Weil
+bound gives residue points off the bounded exceptional locus on all
+such covers for sufficiently large primes. They prescribe the desired
+unit cube classes. At a smooth point of the plane member off the
+base locus a transverse variation lifts to exact order one while
+preserving the residues.
+
+
+\section{The binary parameter}\label{sec:binary}
+
+This argument covers every case except
+\begin{align}
+ &\delta=h=\chi,\qquad J\simeq G, \label{eq:JG}\\
+ &H\text{ split},\quad D\simeq J,\quad b_G\text{ retained}.
+                                                        \label{eq:JD}
+\end{align}
+Indeed if \(b_G\) survives, then \(g=\chi\delta\) and
+\(\sgn J=h\delta\). Thus \(D\simeq J\) would force \(h=1\).
+If \(\delta=h\ne1\) and \(J\simeq G\), then \(h=\chi\).
+Outside the two displayed cases, apply the first part of
+Lemma~\ref{lem:readings} when \(b_G\) survives, retaining its two
+possible root choices until the end.
+
+\paragraph{Nontrivial \(\delta\).}
+Choose negative \(\delta\)-sign for every linear \(H\)-output.
+If there is a quadratic factor with \(h\ne\delta\), also choose
+negative \(\delta\)-sign for it. This is possible since an invertible
+rational binary substitution preserves its quadratic root field,
+which is different from the field of \(\delta\).
+The only remaining possibility is \(\delta=h\ne1\). The quadratic
+terminal then splits \(M\). Insert one private primary class \(x\)
+at a new \(G\)-prime \(\ell\) before specializing, as in
+Section~\ref{sec:control}. Use Lemma~\ref{lem:readings} to make
+\((r_0-t_1)/(r_0-t_2)\) a noncube there. Take \(s\) near \(r_0\)
+and write \(C=(s-t_1)/(s-t_2)\).
+
+At the two places of \(M\) over \(\ell\), \(x\) is ramified and \(C\)
+a noncube unit. The two pairings are equal because conjugation
+negates \(x\) and inverts \(C\). The total pairing with \(w\) over
+the old places is zero by~\eqref{eq:old}. Other than the quadratic
+terminal all further contributions vanish. Indeed \(C\) is a unit
+at a pole and at the rational \(H\)-root, and at prior \(H\)-tests
+\(w=0\) and \(x=0\). At the quadratic terminal the orders of \(C\)
+at the two places are \(1,-1\). Reciprocity over \(M\) forces \(w\)
+zero and \(x\) nonzero at this prime. Thus this \(H\)-change cuts
+exactly \(x\), with no dual growth.
+
+\paragraph{Trivial \(\delta\).}
+Here we give a counting argument also used on planes. Write
+\(R_1,\ldots,R_d\) for the distinct rational irreducible factors of
+\(H(S,T)\) up to a scalar, in this section the \(H_i\) of
+Section~\ref{sec:local}. Their old \(w\)-sums are all zero by that
+section. We will add \(d-1\) private primary classes \(x_j\) at
+\(G\)-primes split in \(F,G\) and the relaxed opposite classes,
+using primitive coordinates with all \(R_i\) units there.
+Then \(w\) vanishes at every \(H\)-terminal by separate reciprocity
+against each \(R_i\). For each \(x_j\) the row of readings on those
+terminals is, up to a nonzero scalar, the negative of the cubic residue
+readings of \(R_i\) at its private prime. This follows by the same
+reciprocity, since \(x_j\) vanishes at every previous prescribed
+place, is unramified elsewhere and all \(R_i\) are units at the
+other private primes. In taking the sum over \(i\) the leading scalar
+contributes zero by reciprocity against \(x_j\). Moreover \(H(s)\)
+reduces to one at that \(G\)-prime. The row sum is therefore zero.
+
+For \(d=2\) or \(3\) choose the first prime also splitting all radicals
+of the nonzero \(H_i(r_0,1)\). Scaling the local binary representative
+by a noncube gives a nonzero row \((\deg H_i)_i\), up to scalar.
+For \(d=3\) use a second prime with two readings unequal by
+Lemma~\ref{lem:readings}. This is possible since \(h=1\) implies
+\(\sgn J=\chi g\ne g\). The rows have rank \(d-1\).
+These choices precede the line specialization. If there are two
+possible earlier detector roots, the new characters are zero at the
+detector place and the choices work for either root.
+
+The \(d\) changes therefore cut all \(d-1\) private classes, retain
+\(w\), and enlarge the dual group by exactly one. The additional
+line is the torsion boundary \([a]\) by its fresh terminal valuation,
+as in \textup{[P]}, Section 5. In particular no later changes remove
+the pair of Lemma~\ref{lem:readings} at an \(H\)-prime.
+
+\paragraph{The \(G\)-terminal.}
+When \(\chi\delta\ne1\), take negative sign for this odd-degree
+output. Otherwise \(\delta=\chi\) and the primary torsion class
+\([1-a]\) of fresh valuation forces primary growth by one with no
+dual loss. One may count the \(H\)-changes before the \(G\)-change
+since the primes are distinct. Consequently the primary Sha kernel
+has dimension at most one. The dual one has dimension zero or two,
+the latter because the pair of Lemma~\ref{lem:readings} has nonzero
+entry for at least one of the two specializations. The parity argument
+of Section~\ref{sec:local} proves that \(w\) is Kummer on one smooth
+fibre, as required.
+
+\section{A quadratic factor and a coincident cubic field}\label{sec:JG}
+
+Assume \eqref{eq:JG} and use the reversed plane of \textup{[P]},
+Sections 8 and 9. The geometry of the reversed construction uses
+the common irreducible field of \(G,J\). It requires only separability
+of \(H\) for its three nodal members. We detail the differences
+caused by the rational root and its quadratic complement.
+
+\subsection{A scalar lift}
+
+Here \(M=\QQ(\zeta)\). The primary module is \(\mu_3\) and the
+dual module is constant. Let \(r_i\) be the \(G\)-roots and
+\(u_i\) the \(J\)-roots, numbered in equivariant correspondence.
+Write \(P_i\) for the sections of \(A\) in~\eqref{eq:P} and
+\[
+        (P'_i)_j=\frac{3(-u_i-r_j)(s-r_j)}{3r_j^2+c/p}
+\]
+for their companions on \(A'\).
+The affine cocycle on \(A'\) adds \(P'_0\) to the linear action
+of a rotation and also to that of a reflection when present.
+Call its class \(\beta_0\). We may add \(j b_G Q'\) if \(g=1\),
+obtaining \(\beta_j\), and otherwise use only \(j=0\).
+The line calculation of \textup{[P]}, Section 8, gives
+\(\nu\beta_0=0\) because the \(H\)-rotation vanishes. Over the
+multiquadratic field this follows by the coboundary of a signed
+\(P_1\), since \(\nu P'_i=-\epsilon(P_{i+1}-P_{i-1})\).
+Restriction and corestriction detect the three-torsion class.
+
+There is consequently a lift \(y(s)\in H^1(\QQ(s),\FF)\)
+of \(\beta_0\) through \(\ker\nu\) with
+\begin{equation}\label{eq:ys}
+        y(s)|_M=\pm\left[\frac{s-t_1}{s-t_2}\right]+c_0,
+                 \qquad c_0\in M^\times/M^{\times3}.
+\end{equation}
+To check this, over the sign fields subtract from the line cocycle
+the coboundary of a preimage through \(\nu\) of that signed \(P_1\).
+Over the further splitting field of \(G\) the line cocycle itself
+vanishes, leaving the isogeny boundary of the signed section up to
+sign. This boundary is the Kummer class of \(z_1/z_2\) on the split
+coordinate cubic, up to sign, by the radical formula in \textup{[P]},
+Section 8. Its only moving factors at \(P_1\) give the ratio
+in~\eqref{eq:ys}. To descend, average this scalar lift over the sign
+extension. Its geometric character is unchanged by that operation,
+because interchange of the conjugate \(H\)-roots and inversion of
+\(\zeta\) occur together. The averaged lift still represents
+\(\beta_0\) by restriction and corestriction. Its difference from the
+stated ratio over \(M\) is constant by restriction to the geometric
+function field. Include the exceptions of these formulas and constants
+in the old data. The same calculation specializes on the smooth
+open where the formulas are defined.
+
+At the old places choose \(k_v\in H^1(\QQ_v,\FF)\) cancelling
+\(\beta_{0,v}\) on \(A'\), for instance \(-y(s_v)\).
+The sum of their pairings with \(w\) vanishes. Indeed this follows
+after restriction to \(M\) from~\eqref{eq:old} and~\eqref{eq:ys},
+using reciprocity for the constant and the fact that
+\([M:\QQ]=2\). The sum is independent of the cancelling choices by
+local duality. At all further controls the original line torsor
+is locally trivial by \textup{[P]}, Section 8. The proof there uses
+the trivial \(G\)-rotation at a \(G\)-root and the smooth locus of
+the nodal member at an \(H\)-root. It does not require transitivity
+on the \(H\)-roots.
+
+\subsection{One ramified twist in every branch}
+
+Start with~\eqref{eq:cuts}. We use the reversed plane of
+\(\beta_j+kQ'\) with an ordinary cyclic \(k\) ramified at a new
+\(H\)-prime outside the \(G\)-closure. Its two forms have factors
+of degrees
+\[
+                  H(S,T)\colon 3,6,\qquad G(S,T)\colon 9 .
+\]
+Indeed the nodal members at \(t_0,t_1,t_2\) give a rational cubic
+and a conjugate pair. The private ramification is transitive on
+the three lines of each \(G\)-triangle. The nine-base-point descent
+and the splitting of the plane by Brauer--Hasse--Noether are those
+of \textup{[P]}, Section 8. We verify that the required local points
+and the dual groups are compatible.
+
+\paragraph{No allowed \(\beta_j\) is everywhere soluble at the old choices.}
+Take \(j=0\). Prescribe the \(k_v\) above, using zero at earlier
+controls. Poitou--Tate realizes them by a cyclic \(k\) with one
+further ramification, at a prime splitting \(D,F\).
+The sole relation on relaxed primary readings when \(D\) is fixed
+is \(w\). Its pairing has just been checked.
+Use this prime as an \(H\)-test. The dual condition is full,
+so the twist has a local point. The new dual class \(z\)
+is independent of \(k\) modulo the \(G\)-rotation over \(F\).
+Otherwise \(z=\alpha k+\rho b_G\) there with \(\alpha\ne0\)
+by ramification. If \(g\ne1\), then \(\rho=0\) by signs.
+The relation descends over \(\QQ\), and the local Kummer condition
+on \(z\) would make an allowed \(\beta_j\) soluble at all old places.
+Thus a \(G\)-test split in \(G,k,F\) cuts \(z\). The original groups
+remain and the twisted plane has a local point there. At other
+places one may take good scalar parameters, so the plane splits.
+Include any new coordinate exceptions using good parameters.
+If \(b_G\) survives, apply Lemma~\ref{lem:readings} now. Its two
+\(H\)-choices admit local points of the plane since the dual
+condition is full. Here \(J\not\simeq D\), since survival requires
+\(g=1\) whereas \(\delta=\chi\).
+
+\paragraph{An allowed \(\beta_j\) is soluble at all old choices.}
+Fix that \(j\) and include the exceptions of its second lift
+in \textup{[P]}, Section 8, before selecting further primes.
+If \(b_G\) survives choose the new class of
+Lemma~\ref{lem:readings} as \(k\). It can be taken zero at all
+earlier places. Indeed \(b_J\) has sign one and the relaxed
+primary characters have sign \(\chi\). Hence a Frobenius killing all
+these characters and reading \(b_J\) nontrivially exists. The
+nonzero pairing for one root is unaffected by the later plane
+construction. If \(b_G\) does not survive, choose a private \(k\)
+at an \(H\)-prime splitting all root and sign fields and relaxed
+primary classes. In either case we have local points of the twist
+as above and the plane splits. Include its new coordinate exceptions
+before any further choices.
+
+When the dual space is now just \(\langle k\rangle\), choose a further
+private dual character \(z\) at a large \(H\)-prime \(q\) split in
+all the root and sign fields, \(k\), and the previous relaxed primary
+classes. Use also splitting in the cube roots of all the nonzero
+\(d'(t-r_i)\) and their conjugates for the second lift radical
+\(d'(S-r_iT)\) of \textup{[P]}, Section 8. These are fixed constants.
+On the split plane the form \(T\) at a chosen nodal \(H\)-member
+has nine simple base zeros, all smooth. The residue construction in
+Section~\ref{sec:control} permits a noncube unit \(T\) at \(q\)
+and order one on \(H\).
+On the eventual specialization \(\beta_j+kQ'=0\).
+The reversed second functional of \textup{[P]}, Section 9, therefore
+computes \(\BB^*(k,z)\) up to a nonzero scalar. Its proof applies
+even when the class mapped to by \(\nu\) is zero. Indeed the lift
+of \(\beta_j\) through \(\phi\) can then be compared with a lift of
+\(-kQ'\) through \(A[3]\) exactly as there. Earlier contributions
+vanish since \(z\) is zero there. At \(q\) the local radical gives
+the pairing of the prescribed noncube \(T\) with the ramified \(z\).
+The conjugate contributions agree since \(A[\phi]=\mu_3\) over
+\(\QQ\). The corrected radical is unramified at other unprescribed
+places away from \(G\), including poles of \(s\), and \(z=0\)
+at the \(G\)-terminal by the next paragraph. Thus
+\(\BB^*(k,z)\ne0\).
+
+\subsection{The two terminal primes above the first cubic}
+
+Specialize the chosen split plane using Section~\ref{sec:control}.
+The degree-three \(H\)-terminal has negative cyclotomic sign.
+The degree-six terminal splits \(M\) and retains \(w\) by
+\eqref{eq:old}. Indeed the ratio has opposite orders one at the
+two places over this last prime. At auxiliary \(H\)-primes \(w=0\),
+and at the rational \(H\)-root the ratio is a unit.
+Hence the second terminal adds one dual line.
+It is the actual global Kummer class
+\[
+                         y(s)+j b_G+k ,
+\]
+omitting the middle term when \(g\ne1\). The plane point proves
+its Kummer membership, and~\eqref{eq:ys} gives its new ramification
+at the degree-six terminal. The single \(G\)-terminal gives primary
+growth by one through \([1-a]\), so every previously designated
+dual class survives. The dual Sha kernel has dimension zero or two
+by the identified Kummer line and the nonzero pair when present.
+The primary one has dimension at most one. This finishes
+\eqref{eq:JG} by parity.
+
+
+\section{Three rational roots and a coincident cubic field}\label{sec:JD}
+
+Assume \eqref{eq:JD}. Thus \(g=\chi\delta\) and
+\(U=\langle w\rangle,\ U^*=\langle b_G\rangle\).
+Here the first part of Lemma~\ref{lem:readings} cannot be used.
+Instead we will make \(b_G\) globally Kummer.
+
+\subsection{A different affine action}\label{sec:beta}
+
+Use \eqref{eq:P} on \(A\) and a generator \(\sigma\) advancing the
+\(J\)-indices by one. If there is a reflection \(\tau\), choose it
+fixing index zero. Since the \(H\)-indices are now rational, the
+linear twisted actions give
+\[
+ \sigma P_i=P_{i+1},\quad \sigma Q=Q,\qquad
+ \tau P_i=-P_{-i},\quad \tau Q=-Q.
+\]
+Add \(P_0\) to the images under each of \(\sigma,\tau\).
+These affine maps satisfy the group relations. The rotation has
+cube one by \(P_0+P_1+P_2=0\), the reflection has square one, and
+the conjugate rotation and inverse rotation both have translation
+\(-P_2\). Call this torsor \(\beta\). It is killed by three by
+restriction to the reflection subgroup, whose cocycle is a
+coboundary since \(P_0=\tau P_1-P_1\). In the cyclic case restrict to
+the trivial subgroup instead. Its image under \(\phi\) is the class
+of \(b_G Q'\) up to sign. Over the sign fields this follows by
+subtracting the coboundary of \(-\epsilon P'_1\) from the image of
+the cocycle, using \(\phi P_i=\epsilon(P'_{i+1}-P'_{i-1})\).
+The remaining term is \(-\epsilon b_GQ'\). Restriction detects this
+equality.
+
+For any scalar \(k\in H^1(\QQ,V)\) add also the translation by \(kQ\).
+The nine sections
+\[
+          A_n=nQ,\qquad B_n=P_0+nQ,\qquad C_n=-P_2+nQ
+              \qquad(n\in\FF)
+\]
+are stable. Before adding \(k\), the affine rotation cycles the three
+letters at fixed \(n\), and the reflection exchanges \(A,B\),
+fixes \(C\), and negates \(n\). Contract the six skew lines
+\(B_n,C_n\) on the split surface and retain the three coordinate
+flexes, as in \textup{[P]}, Section 8. The geometric proof of
+skewness uses only distinct roots and the nonzero constant
+difference of the monic \(H,J\), so gives the same plane pencil here.
+The component \(l\) of the triangle at \(t_i\) contains precisely
+\(A_l,B_{l-i},C_{l+i}\). The affine rotation sends it to \(l+i\)
+and the reflection to \(i-l\). Translation by \(kQ\) adds the reading
+of \(k\) to the component index. These permutations preserve the
+hyperplane class on the generic cubic and hence descend the plane
+pencil, since the induced projectivity acts on a constant frame among
+the nine base points. Reindexing \(l\) by a constant to remove the
+reflection translation, the affine class on the three lines of
+triangle \(i\) is
+\begin{equation}\label{eq:line}
+                              k+i w.
+\end{equation}
+The \(G\)-members are three conjugate irreducible nodal cubics,
+so their product after splitting the plane is irreducible of
+degree nine.
+
+At every good place outside the fixed set, \(\beta\) is locally
+trivial at a smooth parameter where \(w\) is primary Kummer.
+At good reduction and at poles use unramifiedness, Lang's theorem
+and smooth lifting. At a \(G\)-prime the line sections reduce to
+the smooth locus of the nodal member, so the same argument applies
+on the identity component, as in \textup{[P]}, Section 8.
+At an \(H\)-prime \(w=0\), so over the sign fields the entire
+rotation cocycle vanishes. Include all fixed model exceptions among
+the initial old places.
+
+If \(\beta\) is soluble at every old choice, use \(k=0\).
+Its plane splits by Brauer--Hasse--Noether. Write \(s=S/T\)
+on the plane using rational cubic forms and let \(L_n\) be the
+linear form over \(M\) of the component at \(t_0\) containing \(A_n\).
+Take \(L_2\) conjugate to \(L_1\) if \(\delta\ne1\). For local
+points \(p_v\) on these old smooth plane fibres we need
+\begin{equation}\label{eq:lineold}
+                  (w,L_1(p_v)/L_2(p_v))_{\Sigma,M}=0 .
+\end{equation}
+Section~\ref{sec:Brauer} proves this from the indicated Brauer
+conditions on \(X_D\). The plane with \(k=0\) is fixed by the original
+data. Its coordinate exceptions when split may be included from the
+start. The lines and any finitely many exceptional parameters in the
+comparison can be avoided by density. Added control primes preserve
+the sum by the same argument as in Section~\ref{sec:Brauer}.
+
+\subsection{An old fibre with no local point on the auxiliary torsor}\label{sec:k}
+
+Choose local \(k_v\in H^1(\QQ_v,V)\) cancelling \(\beta_v\).
+This is possible by the old dual Kummer condition on \(b_G\).
+Use zero at all the added controls. Then
+\begin{equation}\label{eq:compat}
+                \sum_{v\in\Sigma}\inv_v(k_v\cup b_G)=0 .
+\end{equation}
+To see this without assuming solubility of the plane we are about
+to construct, use a preliminary binary specialization in the old
+balls retaining \(w\) at every new \(H\)-prime. This part of
+Section~\ref{sec:binary} needs only the individual old \(w\)-sums
+if \(\delta=1\), and the negative signs otherwise. It needs no dual
+pair. The class \(b_G\) is dual Selmer there since it is zero at
+every \(G\)-prime and unramified at good places. Lift the
+three-torsion \(\beta\) through \(A[3]\) and adjust by a global
+Kummer boundary so that it projects to \(b_G\) up to sign.
+Its local corrections in the alternating lifting formula for
+\(\BB^*(b_G,b_G)\) represent \(\beta_v\) modulo primary Kummers.
+All unprescribed ones contribute zero by the local argument of
+Section~\ref{sec:beta}. Alternation proves~\eqref{eq:compat}.
+
+Now realize the prescribed \(k_v\) by a \(V\)-class \(k\) with one
+new ramification, at a prime \(\ell\) split in \(G,F\).
+Equation~\eqref{eq:compat} gives the compatibility of
+Section~\ref{sec:control}, since on the kernel of \(G\) the only lost
+relaxed dual reading is \(b_G\). Use a \(G\)-test there, so the
+primary condition is full. When \(\delta=1\), require also
+\begin{equation}\label{eq:ratioK}
+       (k,(s-t_1)/(s-t_0))_{\Sigma\cup\{\ell\},\QQ}=0 .
+\end{equation}
+The old term is fixed. Choose a residue branch \(r_0\) of \(G\)
+and prescribe the reading of \((r_0-t_1)/(r_0-t_0)\) by
+Lemma~\ref{lem:readings}, since \(\sgn J=\chi g\ne g\).
+The ramification generator is fixed and nonzero, and the ratio is
+a unit. Thus this changes no relaxed dual reading or other required
+functional.
+
+The \(G\)-test adds a primary class \(x\) independent of \(k\) modulo
+\(w\). Otherwise its ramification gives \(x=\alpha k+\rho w\)
+with \(\alpha\ne0\), contradicting nontriviality of \(\beta\)
+at an old choice since \(x,w\) are locally primary Kummer.
+An \(H\)-test split in \(D,k,F\) therefore cuts \(x\) and restores
+\eqref{eq:cuts}. The twist has local points at this last test,
+at the prescribed choices and at good parameters everywhere else,
+so its plane splits. Include any new coordinate exceptions with good
+parameters. Each of the three \(H\)-triangles now gives an irreducible
+cubic form
+\[
+                              F_i=S-t_iT
+\]
+by the private ramification in~\eqref{eq:line}.
+
+If \(\delta\ne1\) make all three \(H\)-terminals harmless by negative
+signs. If \(\delta=1\), put
+\[
+       W_i=(w,F_i)_{\Sigma,\QQ},\qquad K_i=(k,F_i)_{\Sigma,\QQ}
+\]
+at the chosen old plane points, with the enlarged prescribed set.
+The norm of \(H(s)\) and~\eqref{eq:old} give \(W_0=W_1=W_2\).
+Equation~\eqref{eq:ratioK} gives \(K_1=K_0\).
+Each \(F_i\) is a scalar times the norm of a linear form from the
+cyclic cubic cut out by \(k+iw\), by~\eqref{eq:line}. Include all
+exceptions of the constants, which contribute zero in total.
+It follows that \(K_i+iW_i=0\) for every \(i\). Hence \(K_0=K_1=0\)
+and all the \(W_i\) vanish. No free rescaling of cubic forms on the
+plane has been used.
+
+Insert two private primary classes at \(G\)-primes as in
+Section~\ref{sec:binary}. For the first prime require splitting also
+of the radicals of all \(r_0-t_i\). On the normalization of the nodal
+\(G\)-member at \(r_0\), the form \(T\) has nine simple base zeros.
+Section~\ref{sec:control} therefore permits a noncube unit \(T\).
+Since \(F_i=(r_0-t_i)T\) on that member, the three readings are
+equal and nonzero. Use Lemma~\ref{lem:readings} at the second prime
+to make two of them unequal. The rank is two as required. At both
+places the \(F_i\) are units, so the \(w\)-sums persist.
+This gives the case of three cubic \(H\)-factors and one degree-nine
+\(G\)-factor.
+
+\subsection{The untwisted plane}\label{sec:untwisted}
+
+Assume now \(k=0\) and the local solubility of \(\beta\) on the old
+choices. Normalize the linear forms at \(t_0\) so that
+\[
+                    L_0L_1L_2=S-t_0T.
+\]
+The three lines form a triangle, so their forms are independent.
+The other two \(F_i=S-t_iT\) for \(i=1,2\) are irreducible cubics
+by~\eqref{eq:line}.
+
+\paragraph{Trivial \(\delta\).}
+There are five factors \(L_0,L_1,L_2,F_1,F_2\).
+The last two are scalars times norms of linear forms from \(D\)
+and hence have zero old \(w\)-sums. Thus the first three sums add
+to zero by the old norm of \(H(s)\), and~\eqref{eq:lineold} makes
+all three equal. At a place with \(w\ne0\) rescale the representative
+of the plane point to make all three zero. This does not affect the
+two cubic entries.
+
+Insert four private primary classes at \(G\)-primes.
+For the first three require splitting also of the radicals of
+\(r_0-t_i\). On the normalization of the nodal \(G\)-member,
+\[
+               F_i=(r_0-t_i)T,\qquad
+               L_0L_1L_2=(r_0-t_0)T .
+\]
+Each \(L_j\) has three simple base zeros disjoint from those of the
+other lines. Hence \(L_1/L_0,L_2/L_0\) are independent modulo
+geometric cubes. By Section~\ref{sec:control} the two ratios have
+arbitrary unit residue classes modulo cubes. Scaling the representative
+then gives arbitrary residues for the three lines. The rows can
+thus be prescribed, up to scalar, as
+\[
+            (a_0,a_1,a_2,a_0+a_1+a_2,a_0+a_1+a_2)
+\]
+with the first three entries successively the three basis vectors.
+Use Lemma~\ref{lem:readings} for the fourth prime to give unequal
+last two entries. The row rank is four. Apply Lemma~\ref{lem:freeze}
+with \((U_0,U_1,N)=(L_0,L_1,L_2)\). The point \((0:0:1)\)
+is a triangle vertex and belongs to no other member of the pencil.
+The required remaining degrees are \(1,3,3,9\). The two progression
+primes are counted in the five \(H\)-terminals with the same
+reciprocity rules as in Section~\ref{sec:binary}. In particular all
+five split \(D\) and the four auxiliary rows are removed.
+
+\paragraph{Nontrivial \(\delta\).}
+The \(H\)-factors now have degrees \(1,2,3,3\), with quadratic
+\(L_1L_2\). Only this quadratic terminal cannot be neutralized by
+negative signs. It splits \(M\), and~\eqref{eq:lineold} retains
+\(w\) there by reciprocity. Insert one private primary class at a
+\(G\)-prime splitting the sign fields, \(G\), and all relaxed
+dual readings. Prescribe a noncube \(L_1/L_2\) at a smooth point of
+the nodal member by its simple zeros. At the two places of \(M\)
+the pairings add, since conjugation negates the character and inverts
+the ratio. The same quadratic terminal therefore cuts this class,
+as in Section~\ref{sec:binary}.
+Apply Lemma~\ref{lem:freeze} with \(U_0=L_0\), \(U_1=L_1+L_2\)
+and \(N=(L_1-L_2)/\sqrt d\), where \(M=\QQ(\sqrt d)\).
+The last coordinate direction on \(L_0\) misses \(L_1,L_2\)
+and is not a base point. Indeed over \(M\) the nontrivial rotation
+cycles the three letters at each subscript, so no base point is
+rational over \(M\). The remaining degrees are \(2,3,3,9\).
+At every other new \(H\)-prime the ratio is a unit, by the choice
+of residues at the frozen prime and the separation of remaining
+factors on the line. Thus no extra reading enters the quadratic
+terminal calculation.
+
+\paragraph{Conclusion in both branches.}
+As in Section~\ref{sec:binary}, \(H\) contributes only the dual
+torsion line \([a]\) if \(\delta=1\), and no dual growth otherwise.
+There is a single \(G\)-terminal, harmless if \(\chi\delta\ne1\)
+and otherwise giving the primary torsion boundary \([1-a]\).
+A rational point of the plane on this smooth fibre makes
+\(\beta+kQ\) trivial. Its image under \(\phi\) makes \(b_G\) dual
+Kummer. The dual Sha kernel is therefore zero, and the primary one
+has dimension at most one. Parity proves the required solubility.
+
+
+\section{The two Brauer evaluations}\label{sec:Brauer}
+
+We verify the claims made in Sections~\ref{sec:main}
+and~\ref{sec:beta}. The divisor of each \(S-t_iT\) for the vertical
+ratios over \(M\) is a norm of a line from \(L\). Thus the divisor of
+the ratio is a norm. A cyclic algebra with this property is unramified
+on the smooth surface. Indeed at a prime divisor the residue is its
+order times the restricted character, and the order of a norm divisor
+is divisible by three if this restricted character is nonzero.
+Purity gives the class in \(\Br(X_M)\). Corestriction sums the local
+invariants over all places above the rational place. This proves
+\eqref{eq:vertical}.
+
+\subsection{The tritangent plane}
+
+In \eqref{eq:horizontal} the three graph lines are pairwise incident.
+Here are details of the incidence calculation. The nine grid lines
+\(z_i=0,\ S=t_jT\) and the eighteen graphs from permuting the three
+coordinates of each section~\eqref{eq:P} are distinct. Indeed
+\(u_i\ne t_j\) since the two monic cubics differ by a nonzero constant.
+The linear coordinate factors recover the assignments of the \(t_j\),
+and then~\eqref{eq:P} recovers the \(u_i\). A graph meets exactly
+three grid lines. For the same \(u_i\), a relative transposition
+gives intersection by one linear equality, while a three-cycle gives
+skew lines since three equal coordinates are impossible by the
+coefficient check of \textup{[P]}, Section 8. For different \(u_i\)
+and identical permutation equality would require \(S=t_jT\)
+for all \(j\). A relative transposition gives skew lines by the
+same computation as in Section~\ref{sec:beta}. Since each line meets
+ten others, the four remaining lines, with different \(u_i\) and
+relative permutation a three-cycle, all meet the given one.
+This includes our three graph lines, pairwise.
+
+If their intersections are distinct they form a triangle. If they
+are concurrent, all lie in the tangent plane at their common point.
+Their plane is defined over \(M\) by the affine rotation of the
+original norm torsor, which cycles precisely these three graphs.
+It cuts their sum and hence a norm divisor. The same reasoning as for
+the vertical ratio proves~\eqref{eq:horizontal}. A scalar change of
+\(F_X\) contributes only a constant algebra.
+
+For either class, outside a computable finite enlargement of the old
+set the norm divisor equality spreads out on a smooth proper model
+over the local integers, and the extension \(L/M\) is unramified.
+For instance one may clear the denominators of the equations of all
+the indicated lines and hyperplanes, discarding bad reductions and
+primes where the linear identities or distinctness fail. At a section
+of the model, local equations of the Cartier divisors over the
+unramified cubic extension then give the ratio as a norm up to a
+unit. This proves vanishing on local points at all further places,
+first off the support and then by local constancy.
+
+\subsection{Comparison with the auxiliary plane}
+
+We prove~\eqref{eq:lineold} when \(\beta\) is locally soluble on the
+chosen old fibres. Denote their generic pencils by \(X_\eta,C_\eta\),
+where \(C_\eta\) belongs to the split plane for \(\beta\), \(k=0\).
+Over \(L(s)\) identify both generic fibres with \(E=E_{H(s)}\).
+The descent on the product is the coefficient action followed by
+translation by \((Q,P_0)\). Write
+\[
+ D_X=(P_0)-(O),\qquad D_C=(A_1)-(A_2),\qquad
+ R_X=F_X/(S-t_0T),\qquad R_C=L_1/L_2 .
+\]
+On the respective generic fibres
+\[
+                   \operatorname{div}R_X=\nn D_X,\qquad
+                   \operatorname{div}R_C=\nn D_C .
+\]
+For the first equality the denominator cuts the three flexes on
+a smooth fibre. For the second the affine rotation cycles the three
+letters at fixed subscript, precisely the three points on each
+component at \(t_0\).
+
+Put \(\Gamma=\Delta_E-(O\times E)-(E\times O)\). In
+\(\operatorname{Pic}^0(E\times E)=E\times E\) the class of
+\((\sigma-1)\Gamma\) is \((-P_0,-Q)\). Indeed the coefficient
+action fixes \(\Gamma\), translation differences belong to
+\(\operatorname{Pic}^0\), and on a general slice \(E\times\{y\}\)
+the difference has point class \((y+Q-P_0)-Q-y+O=-P_0\).
+The other slice gives \(-Q\).
+Since \(D_C\) has class \(-Q\), the divisor
+\[
+             \operatorname{pr}_1^*D_X-\operatorname{pr}_2^*D_C
+                              +(\sigma-1)\Gamma
+\]
+is principal over \(L(s)\), using Hilbert 90 for a defining function.
+Taking its norm gives
+\begin{equation}\label{eq:product}
+          \nn f=c(s)\, R_X/R_C,\qquad c(s)\in M(s)^\times .
+\end{equation}
+
+Modulo norms from \(L(s)\) one has
+\begin{equation}\label{eq:verticalc}
+ c(s)\equiv c_0\prod_{i=0}^2(s-t_i)^{m_i},
+      \qquad c_0\in M^\times,\qquad \sum_i m_i\equiv0\pmod3 .
+\end{equation}
+Indeed take the product over the parameter line of the two pencils
+after blowing up their simple base points. Above a closed point
+other than the \(H\)-roots the two fibres are geometrically integral
+and generically smooth. This includes the nodal \(G\)-members and the
+smooth members at infinity. The generic point of the product fibre
+gives a valuation of ramification index one over the parameter.
+Neither ratio has a vertical divisor there, since the only vertical
+components of the indicated lines or denominator occur at \(t_0\).
+If the parameter residue field does not contain \(L\), geometric
+integrality shows that the product residue function field still has
+a nontrivial cyclic extension by \(L\). Equation~\eqref{eq:product}
+then forces the order of \(c(s)\) to be divisible by three.
+This applies at infinity in particular. At a finite parameter whose
+residue field contains \(L\), the monic irreducible polynomial is a
+norm of a monic factor over \(L\). Removing these norms and ordinary
+cubes proves~\eqref{eq:verticalc}.
+
+Choose local points of \(X_D\) orthogonal to the indicated evaluations.
+At all further places the local solubility of \(\beta\) on their
+smooth fibres holds by Section~\ref{sec:beta}. Choose local points
+of its plane on the same fibres. Evaluate~\eqref{eq:product}, using
+local density and continuity to avoid the auxiliary divisor and
+finitely many exceptional parameters. The constant in
+\eqref{eq:verticalc} drops out by reciprocity. For \(\delta=1\)
+the remaining terms sum to zero by~\eqref{eq:old} and the norm
+relation of Section~\ref{sec:local}, which make the sums of all
+vertical ratios zero. For \(\delta\ne1\) they vanish above each
+rational place because \(t_i,s_v\) are rational locally and conjugation
+negates \(w\). Thus orthogonality to \(\mathcal C\) gives zero total
+for \(R_C\).
+
+Finally all unprescribed contributions to \(R_C\) vanish individually.
+At a good place of \(M\) with \(w\ne0\), none of the nine base points
+is rational over the residue field, since the rotation cycles the three
+letters at each subscript. A local point cannot reduce to a base point.
+A zero of either line on reduction therefore forces \(s\) to reduce to
+\(t_0\), where \(w=0\) by the primary condition. Consequently the ratio
+is a unit when needed. This proves~\eqref{eq:lineold} and completes
+the proof of Theorem~\ref{thm:main}.
+
+\section{Scope and an example}\label{sec:scope}
+
+For completeness, a cubic \'etale algebra \(D\) with a rational factor
+gives an immediate point. Take \(S=0\), use zero in that factor, and
+take a nonzero element of trace zero in the remaining two-dimensional
+summand. A rational root of \(G\) gives a point with \(u=1\).
+If \(J\) has a rational root and \(X_D\) is everywhere locally soluble,
+pass to the compositum of the sign fields of \(D,H,J\).
+All \(J\)-roots are then fixed, and the Galois actions on the first
+two triples preserve permutation parity. The three even permutations
+of~\eqref{eq:P} at one \(J\)-root and the three odd permutations at
+another form a stable set of six skew lines by the computation above.
+Contracting gives a form of the plane with local points, split by
+Brauer--Hasse--Noether. A point off the centres lifts to the cubic.
+Descend through the tower of quadratic extensions by the secant
+through a point and its conjugate. If the point is not already rational
+over the smaller field, their line is defined over that field and
+either lies in the surface or has a residual rational intersection.
+This proves the reduction with no further arithmetic hypothesis.
+
+Together with \textup{[P]} the result therefore covers every smooth
+surface \eqref{eq:X} under \textup{(E)} and \textup{(P\(_4\))}.
+The argument does not remove either assumption in general.
+
+\begin{proposition}\label{prop:general}
+Fix \(H\) as in Theorem~\ref{thm:main} with \(J\not\simeq G\).
+There are infinitely many pairwise nonisomorphic cubic fields \(D\)
+of sign \(h\) for which \(X_D\) is everywhere locally soluble and
+has no rational point. They may be chosen locally isomorphic to
+the cubic \'etale algebra of \(H\) at any fixed finite set of places.
+\end{proposition}
+
+\begin{proof}
+Take \(\delta=h\) and include the prescribed places among the old
+ones. Use the commutator in Lemma~\ref{lem:readings} to choose
+a large prime \(q\) split in the sign and root fields, killing
+all relaxed dual characters and with nonzero cubic residue reading
+of \((r_0-t_1)/(r_0-t_2)\). This reading is the same for all three
+\(G\)-roots since their pairwise differences are \(\pm b_J\)
+on the splitting field of \(G\) over \(F\), and the commutator
+kills \(b_J\). Use the private ramification construction with
+\(V=\FF(h)\) to get \(w\) zero at all old places, ramified at \(q\)
+and unramified elsewhere. The resulting affine action is transitive
+by inertia at \(q\), so defines a cubic field \(D\) of sign \(h\).
+At the old places it has precisely the same affine class as the
+algebra of \(H\). That algebra has a rational factor and thus a
+soluble surface as above. At \(q\) take \(u=1\) and lift a simple
+\(G\)-root. At all remaining places use good smooth fibres.
+
+At \(q\) take primitive integral coordinates. Since \(D_q\) is
+totally ramified, a nonunit \(u\) would give \(T\equiv0\), hence
+\(S\equiv0\), and then \(\ord_q\nn u\ge3\) would force
+\(u\in q\mathcal O_{D_q}\), a contradiction.
+Thus \(T\) reduces to the nonzero residue of \(u\) and
+\(\nn u\equiv T^3\). The parameter reduces to a \(G\)-root.
+The indicated ratio is a noncube unit, and the character is
+ramified, giving a nonzero local invariant. If \(M\ne\QQ\)
+the two places above \(q\) give equal terms. The old contributions
+vanish since \(w=0\), and at all further places the ratio is a unit
+or \(w=0\) by the primary condition. Reciprocity excludes a rational
+point. Distinct choices of \(q\) give distinct ramification and
+hence distinct fields.
+\end{proof}
+
+\begin{proposition}\label{prop:43}
+Fix the cubic subfield \(D\) of \(\QQ(\zeta_{43})\).
+For every positive integer \(n\equiv1\bmod215\), the smooth surface
+\[
+             \nn_D(u)=S^3-n^2ST^2,\qquad T=\Tr_D(u)/3
+\]
+has points over every completion of \(\QQ\) and no rational point.
+The family represents infinitely many geometric isomorphism classes.
+\end{proposition}
+
+\begin{proof}
+Here \(H=s^3-n^2s\), \(G=s^3-n^2s-1\), and
+\(J=s^3-n^2s+4n^6/27\). The polynomial \(G\) has no root among
+\(1,-1\), and \(27J(x/3)=x^3-9n^2x+4n^6\) has no root modulo 5.
+Both are irreducible. For \(n\ge2\) the discriminant of \(G\)
+is positive, so that of \(J\) is negative. At \(n=1\) the
+discriminant of \(J\) is \(92/27\), a nonsquare. Thus
+\(D\not\simeq J\).
+
+At 43 take \(u=1\) and lift the simple root 10 of \(G\).
+At 2 the field splits since \(2^{14}=1\bmod43\). At 2 and infinity
+use a nonzero element of trace and norm zero and \(S=0\).
+At 3 an inert completion is the unramified cubic generated by a
+root of \(X^3-X-1\), irreducible and separable modulo three. Its
+root has trace zero and norm one, so take \(S=1\). The split case
+is immediate. At each remaining prime \(q\ge5\) choose a residue
+parameter off \(HG=0\), possible by degree if \(q\ge7\) and with
+\(s=3\) at 5. The smooth reduction of the fibre has a point by the
+Weil bound and the point lifts. This argument needs good reduction
+only of the chosen fibre, in particular when \(q\mid n\).
+
+Put \(x=s/n\). The vertical evaluation is \((w,(x-1)/(x+1))\).
+At every odd prime other than 43 it vanishes. At inert primes
+\(x^3-x=H(s)/n^3\) is a norm, so for integral \(x\) the three
+distinct factors have individual orders divisible by three.
+At a pole the ratio is a unit.
+At 43 the primitive-coordinate argument of
+Proposition~\ref{prop:general} forces a root of \(G\) modulo 43.
+The only root is 10, since the remaining quadratic \(X^2+10X+99\)
+has discriminant \(-296\equiv5\bmod43\), a nonsquare.
+The ratio reduces to \(9/11\equiv36\), and
+\(36^{14}\equiv6\ne1\bmod43\). A norm unit in this extension reduces
+to a cube, so the invariant at 43 is nonzero. By local density and
+continuity the calculation on the open computes the full evaluation.
+Reciprocity excludes a rational point.
+
+To check geometric variation, mark each surface by its order-three
+subgroup rotating the norm coordinates. In Fourier coordinates its
+equation is
+\[
+              X^3+Y^3-3TXY+T^3=S^3-n^2ST^2.
+\]
+A geometric isomorphism preserving the marked subgroup is projective
+by the anticanonical embedding. It preserves the weight space of
+multiplicity two and the unordered pair of other eigendirections.
+Thus \(X,Y\) change by scalars up to exchange. The mixed term forces
+\(T\mapsto CT\), and the two cube terms force the multiplier of
+the equation to be \(C^3\). Write \(S\mapsto AS+BT\). Comparison
+of the \(S^2T,S^3,ST^2\) coefficients for parameters \(n,m\)
+gives \(B=0,\ (A/C)^3=1,\ m^2(A/C)=n^2\), so \(m=n\).
+Each smooth cubic surface has finite automorphism group. For instance
+its projective automorphisms act faithfully on the 27 lines, since
+fixing all lines fixes each point of each line by their intersections,
+and pointwise fixation of three skew lines forces a projectivity to be
+the identity. Hence only finitely many markings occur on any one
+surface, proving the claim.
+\end{proof}
+
+\begin{proposition}\label{prop:487}
+Even in the coincidence \eqref{eq:JG} the vertical test can be
+nonzero on every adelic family. Take
+\[
+ H=\frac{s^3-21s-344}{-288},\qquad D=\QQ(\sqrt[3]{487}).
+\]
+The same holds for infinitely many distinct pure cubic fields
+replacing \(D\) with this fixed \(H\).
+\end{proposition}
+
+\begin{proof}
+The roots of \(H\) are \(8,\zeta+7\zeta^2,\zeta^2+7\zeta\).
+The monic polynomials associated to \(G,J\) are respectively
+\[
+               s^3-21s-56,\qquad s^3-21s+497/8 .
+\]
+Indeed \(\disc H/(27p^2)=-(342/288)^2=-361/256\).
+Writing \(v=\sqrt[3]7\), their roots include \(v+v^2\)
+and \(-2v-v^2/2\). Both generate \(\QQ(v)\) by the independence
+of \(1,v,v^2\). Thus \(J\simeq G\) and \(h=\delta=\chi\).
+
+The radicand 487 is a cube in \(\QQ_3\) since it is one modulo
+nine. It is a cube in \(\QQ_{19}\) since \(487^6=1\bmod19\).
+At every prime congruent to two modulo three it is a unit cube.
+At all these places and the real place \(D\) has a rational factor
+locally, and the rotation class vanishes. Elsewhere away from 487
+take any residue parameter off \(HG=0\) as before. At 487 take
+\(u=1\) and lift any of the three simple \(G\)-roots. This gives
+local points everywhere.
+
+Outside \(2,3,19,487\) the leading coefficient of \(H\) is a unit
+and its roots remain distinct, since the monic discriminant is
+\(-27\cdot342^2\). A nonzero unramified rotation can occur only
+at a prime split in \(M=\QQ(\zeta)\). There the norm condition
+gives zero invariant on the vertical ratio by the separate factor
+orders, or by the unit ratio at a pole. At 487 the primitive-coordinate
+argument of Proposition~\ref{prop:general} applies. Taking
+\(\zeta=232\bmod487\) gives \(t_1=62,\ t_2=417\) and
+\[
+ \left(\frac{r-62}{r-417}\right)^{162}=232\bmod487
+               \qquad(r=126,407,441).
+\]
+These are all three roots of \(G\) modulo 487. Thus the ratio is
+a noncube on every possible branch. The two terms above 487 agree
+and give nonzero total. This excludes a rational point.
+
+Finally choose a prime \(q\) in the Frobenius conjugacy class of
+487 on the finite Galois field generated by \(\zeta_9,\zeta_{19}\),
+all roots of \(H,G\), and all cube roots of the displayed ratios
+formed with the characteristic-zero roots, including all conjugates.
+The prime 487 is unramified there by separability and the unit
+conditions just checked. Chebotarev gives infinitely many such \(q\).
+Then \(q\equiv1\bmod9\), its residue modulo 19 is unchanged, and
+the split roots at \(q\) give noncube readings of the same ratios.
+The preceding proof applies to \(\QQ(\sqrt[3]q)\), and these fields
+have distinct ramification.
+\end{proof}
+
+\input{tritangent}
+\input{cone}
+\input{classification}
+\input{positive}
+\input{approximation}
+\input{rank}
+\input{fields}
+
+\medskip
+\noindent\textbf{Companion manuscript.}
+\textup{[P]} \emph{A conditional solubility criterion for cubic
+norm--trace surfaces}, working manuscript, 22 December 2026,
+Sections 2--9, 11 and Appendices A--C.
+\end{document}

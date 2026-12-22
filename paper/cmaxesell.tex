@@ -1,0 +1,442 @@
+\section{Two small split levels on the minority surface}
+\label{sec:cmaxesell}
+
+\begin{proposition}\label{cmaxesell:two}
+In Proposition~\ref{cmaxesgenus:cases}(iii) the cases
+$(A,3,9,1)$ and $(H_3,6,3,1)$ satisfy the finiteness
+conclusion of part (ii).
+\end{proposition}
+
+We give the arithmetic calculation. Throughout, the coefficient
+field is $E=\Q(\zeta)$ and square brackets on field elements
+denote classes modulo cubes. We also carry the case
+$(H_3,3,9,1)$ through the calculation to specify the residual
+condition it gives.
+
+\subsection{A pair of elliptic curves}
+
+Use the notation and the orthogonal basis of row III in
+Section~\ref{sec:cmaxesgenus}. Let $F/E$ be the quadratic
+extension cut out by the permutation sign $\sigma$, with
+involution $\tau$. On $G_E$ put $\alpha=\xi/\xi_1$, and
+on $G_F$ put $\psi=\xi_2/\xi_3$. These cubic characters
+respectively are fixed and inverted under conjugation over $E$.
+The second is nontrivial by the distinct character hypothesis.
+For $S=A$ we have $\alpha=1$.
+Twist by a scalar unit character, using the action of the
+six units. Use $\xi_1^{-1}$ when $m=6$ and
+$\alpha/\xi_1$ when $m=3$. With the same letters for
+the twisted data the common sign of the three units is now
+positive and the character $\omega$ in
+Lemma~\ref{scalarell:detchar} is exactly $\sigma$.
+Indeed $\omega$ is multiplied by the square of the twist
+and the determinant computation in
+Section~\ref{sec:cmaxesgenus} gives
+$\omega=\sigma\xi_1^2$ or $\sigma\xi\xi_1$, respectively,
+before twisting.
+Thus $\xi_1=1$ when $m=6$, and $\xi\xi_1=1$ when $m=3$.
+The ratio characters are unchanged.
+
+Write $B=1$ for $m=6$ and $B=2$ for $m=3$.
+In the space of the minority factor write the glued basis
+of $K$ as $e_1,\lambda^{B-1}e_2$, so that on $e_1,e_2$
+the form has diagonal entries three times units.
+We can and do normalize the latter units to be opposite
+by scaling the second vector by a unit. This uses the
+split determinant and changes the off-diagonal congruences
+only by unit factors. Replace $K$ by the lattice with
+basis $e_1,e_2$, leaving all other primes unchanged.
+The enlargement is $G_E$-stable by the upper-right
+divisibility of the matrix on the glued basis. Divide
+the form by $m$. The resulting lattice is unimodular:
+away from three this follows from the full level at two
+when $m=6$ and the absence of other gluing.
+These operations give a principally polarized surface
+$W^\circ$ over $E$. Indeed the enlargement is a quotient
+by a stable finite subgroup; the rational polarization
+transported and scaled as above has integral unimodular
+Riemann form, hence defines a principal polarization,
+and descent as a homomorphism follows from invariance.
+
+The integral Eisenstein lattice of $W^\circ$ has a basis
+of matrix $\operatorname{diag}(1,-1)$. It is rationally
+split since $D=1$. Take a primitive integral isotropic
+vector, then a partner pairing to one, and use surjectivity
+of the integral trace to make the partner isotropic. A
+vector of norm one now splits off.
+In that basis $j(x,y)=(\bar y,\bar x)$ is an integral
+endomorphism by the argument of
+Lemma~\ref{scalarell:detchar}, and $g j g^{-1}=\sigma(g)j$.
+Consequently the connected eigencurves $D_+,D_-$ are
+defined over $F$ and conjugate under $\tau$. Multiplication
+by $\lambda$ takes either to the other by a cyclic isogeny
+of degree three since on the two integral eigenspaces
+$(x,\pm\bar x)$ this has determinant three. The reverse
+map with a minus sign is the dual isogeny.
+
+At three, in the basis $e_1,e_2$, $j$ has the form
+$j(x,y)=u(\bar y,\bar x)$ with $u\bar u=1$, by the
+volume description of $j$. The matrix of $g\in G_E$ is
+\[
+           \begin{pmatrix}
+             r&s\\ \sigma\bar s&\sigma\bar r
+           \end{pmatrix}
+\]
+by the same formula and the multiplier identity.
+For $g\in G_F$ row III gives
+\begin{equation}\label{cmaxesell:congr}
+    r\equiv \rho_3 M_0\bmod3,\qquad
+    s\equiv u_0\lambda^B P_0\bmod\lambda^{B+1}
+\end{equation}
+for a fixed unit $u_0$, where $\rho_3$ is the Tate
+character of $E_*$ from Lemma~\ref{cmfour:ratio}.
+For $m=3$ we have in addition
+\begin{equation}\label{cmaxesell:long}
+       \bar r\equiv \rho_3(2\xi_1+3M_0)/5\bmod9
+\end{equation}
+by~\eqref{cmaxesgenus:last}.
+In particular $r\equiv1\bmod\lambda$ on $G_F$, with
+$r\equiv-1\bmod\lambda$ on the other coset. There too
+$s\in\lambda^B\OO$. Write $r=a+b\lambda$ and
+$su=c+d\lambda$ with rational $3$-adic coefficients.
+Identify the eigenspaces with $\OO$ by $(x,\pm u\bar x)$.
+In the bases $1,\lambda$ the maps on the two Tate modules
+from the corresponding source to its conjugate are
+\begin{equation}\label{cmaxesell:matrix}
+       \begin{pmatrix}
+       a\pm c&3(\pm d-b)\\
+       b\pm d&a\mp c
+       \end{pmatrix}.
+\end{equation}
+Here $\lambda$ modulo three is the kernel of the isogeny,
+and is a rational generator over $F$. The two unipotent
+characters of three-torsion are $b+d,b-d$ modulo three
+on $G_F$, interchanged by $\tau$ with the indicated signs
+since the two diagonal entries agree modulo three also
+on the other coset. For $m=3$ we have $d=0\bmod3$;
+for $m=6$ the character $d\bmod3$ is a nonzero scalar
+multiple of the additive character of $\psi$ by
+\eqref{cmaxesell:congr} and the definition of $P_0$.
+
+Finitely many geometric $j$-invariants for $D_+$ suffice
+for the claimed finiteness. Indeed the two curves are
+three-isogenous and their addition to $W^\circ$ has
+kernel killed by two. The principal polarization pulls
+back to twice the product polarization, by the trace
+pairing on the two eigenspaces. Thus the possible
+polarized surfaces $W^\circ$ and then the original
+polarized surfaces $W$ form finite geometric lists.
+Gluing to the fixed pure polarized lattice has bounded
+degree, and we conclude by Torelli and the arithmetic
+forms argument at the end of Section~\ref{sec:cmaxesgenus}.
+We may omit finitely many exceptional parameters in each
+of the nonconstant curve parametrizations below, including
+zeros in denominators.
+
+Write $D_+$ in tangent form
+\[
+      Y^2+a_1XY+a_3Y=X^3,\quad
+      A=a_1^3/a_3,\quad s_0=A-27
+\]
+with $(0,0)$ a generator of the isogeny kernel.
+The parameter $A$ is independent of the sign of the
+generator. Then
+\[
+     j(D_+)=\frac{(s_0+27)(s_0+3)^3}{s_0},
+     \qquad s_0^\tau=729/s_0 .
+\]
+For the latter identity the quotient by this generator
+has additional right hand terms
+$-5a_1a_3 X-a_3(a_1^3+7a_3)$ by V\'elu's formula,
+hence invariant $(s_0+27)(s_0+243)^3/s_0^3$.
+The parameter of a curve with a cyclic subgroup of order
+three is generically unique by the tangent normal form.
+Thus dualizing induces a rational involution, which must
+interchange the two poles by their orders. Substitution
+gives the stated constant.
+
+The three other pairs of nonzero three-torsion points
+have abscissas satisfying
+\[
+           3X^3+a_1^2X^2+3a_1a_3X+3a_3^2=0.
+\]
+The two cubes in the depressed cubic formula are
+$-a_3^2 A s_0/729$ and $-a_3^2 s_0^2/729$.
+Accordingly the Kummer character of $[s_0/A]$ spans
+the same space as $b+d\bmod3$ over $F$. Indeed the
+three abscissas distinguish the translations by the
+kernel, and the two cubic radicals are recovered by the
+inverse Fourier sums of the roots, since $\zeta\in F$.
+Its $\tau$-conjugate is the character of $[27/A]$.
+Taking the difference gives
+\begin{equation}\label{cmaxesell:psi}
+ \begin{cases}
+ [s_0]=1,&m=3,\\
+ [s_0]\text{ spans the line of }\psi,&m=6 .
+ \end{cases}
+\end{equation}
+
+\subsection{Two elementary descent calculations}
+
+We use the tangent description of descent for an elliptic
+curve $\mathcal E$ with a rational point $P$ of order
+three. If $f_P$ is the tangent function with divisor
+$3(P)-3(O)$ normalized to have leading coefficient one
+at $O$, then $[f_P(R)]$ represents the Kummer character
+of $R$ paired with $P$ under the Weil pairing, up to
+a common inversion convention. At a point in the support
+use the leading coefficient in a local parameter. Indeed
+$f_P\circ[3]$ has a cube root with rational coefficients
+by the divisor criterion on $\mathcal E$ and normalization
+at $O$. Translation of this root by three-torsion
+multiplies it by the Weil pairing with $P$, by definition.
+Taking leading coefficients gives the same formula at the
+exceptional arguments. In particular the kernel is the
+image of the dual of quotient by $\langle P\rangle$, by
+the connecting map and the induced perfect pairing.
+This also tests that image after a quadratic extension
+splitting the generator, by restriction and corestriction.
+For dual three-isogenies the sum of the two image dimensions
+is the rank plus the two dimensions of the rational
+isogeny kernels: this follows by factoring multiplication
+by three and using the exact sequence of kernels and
+cokernels.
+
+We first claim that
+\begin{equation}\label{cmaxesell:quartic}
+                   y^2=x^3+21x-26
+\end{equation}
+has rank zero over $E$. Translate $x=X+3$. This curve
+and a curve giving the dual descent have equations
+\[
+             y^2=X^3+(3X+8)^2,\qquad
+             y^2=X^3+(-3X+4)^2.
+\]
+The first quotient at $(0,8)$ has short coefficients
+$(-459,-3834)$ by V\'elu's formula, so is the $-3$
+twist of the second, whose short coefficients are
+$(-51,142)$. The dual kernel becomes the rationally
+generated kernel at $(0,4)$ under this identification:
+over $\Q$ the dual kernel has cyclotomic character and
+after twisting it is constant, and there is only one
+rationally generated line over $\Q$ by the Weil pairing.
+
+For either linear expression $L$ in parentheses the
+tangent value $f=y-L$ has valuation divisible by three
+away from two: use $(y-L)(y+L)=X^3$ and the fact that
+the constant term of $L$ is a power of two, handling
+negative valuations by the pole at infinity. Thus for
+the first curve the image is contained in
+$\langle[\zeta],[2]\rangle$ by unique factorization.
+For the second curve the image is trivial. We check this
+at two, which suffices since the two indicated classes
+are independent there by valuation and reduction to
+$\mathbf F_4^\times$.
+
+For $v_2 X<0$ the reduced leading coefficient of $y$
+has square one and its valuation is divisible by three;
+$L$ is negligible. For $v_2 X=0$, reduction gives
+$y=0$ when $X=1$ and $y=X^2$ otherwise, so $y-L$
+reduces to one. Valuation one is impossible since
+$z=(y-L)/X$ satisfies $z^2+2(L/X)z=X$. For valuation
+at least three, $2L$ has valuation three with leading
+coefficient one, and $(y-L)(y+L)$ has valuation at
+least nine. One factor thus has valuation three and
+leading coefficient one, and both are cubes.
+For valuation two put $X=4w$, $y=4y_0$, $l=1-3w$.
+Then $z=(y_0-l)/2$ satisfies $z^2+lz=w^3$ and is
+integral. If $\bar w\ne1$ the reduction has no solution
+since $\operatorname{Tr}_{\mathbf F_4/\mathbf F_2}
+(1/\bar l^2)=1$; otherwise $\bar z=1$ and
+$f=8z$ is a cube. The special points give the same
+conclusion by leading coefficients. The claimed rank
+now follows since both kernels are rational over $E$.
+
+Second, both curves
+\begin{equation}\label{cmaxesell:fermat}
+                  x^3+y^3=c,\qquad c=1,3
+\end{equation}
+have only finitely many $E$-points. They are birational
+to $Y^2=X^3-432c^2$ by
+$X=12c/(x+y)$, $Y=36c(x-y)/(x+y)$.
+It suffices to prove rank zero over $\Q$ since the
+endomorphism $\lambda$ interchanges the two eigenspaces
+of complex conjugation on the rationalized group over $E$.
+
+Use the three-isogeny from $Y^2=X^3+16c^2$ at
+$(0,4c)$ to $Y^2=X^3-432c^2$.
+On the first curve the rational image of $Y-4c$
+is supported only at two and primes dividing $c$;
+the valuation at two is divisible by three.
+Indeed for $v_2 X\le0$ the leading square and cube
+give this, for $v_2 X=1$ the equation is impossible,
+for $v_2 X=2$ write $X=4w$ to get
+$(Y/4)^2=c^2+4w^3\equiv5\bmod8$, and for
+$v_2 X\ge3$ use the difference $8c$ as above.
+On the second curve the values of $Y-12c\lambda$
+for rational points have cube norm and valuations
+divisible by three outside two and three. Both these
+primes have a unique prime above them in $E$, so the
+image is in $\langle[\zeta]\rangle$. For $c=3$ it
+is trivial. Indeed $v_\lambda(36\lambda)=5$ and
+$v_\lambda Y$ is even. If it exceeds five then
+$v_\lambda(X^3)=10$, impossible, and if below five
+it must be at most zero by the equation. The ratio
+$(Y-36\lambda)/Y$ is then a local cube by Hensel's
+lemma, so the value is a local cube by the norm
+condition. The class $[\zeta]$ is nontrivial there.
+In both cases the sum of the image dimensions is at
+most one and there is a rational kernel, as required.
+
+\subsection{The level at two when \texorpdfstring{$m=6$}{m=6}}
+
+At two the eigencurve lattice of $j$ extends to the
+whole lattice on tensoring with $\Z_2[\zeta]$. In the
+global basis above this follows from the determinant
+$\pm\lambda$ of the columns $(1,1),(\zeta,\bar\zeta)$.
+Consequently $D_+[2]$ has the same splitting field over
+$F$ as $W^\circ[2]$. By the full discriminant identification
+at two used in~\eqref{cmaxesgenus:compare} this action
+has image of order three cut out by $\psi$: over $F$
+the two eigencharacters are $\rho_2\xi_2,\rho_2\xi_3$
+modulo two, with product one and ratio $\psi$.
+
+Thus the discriminant $a_3^4 s_0$ is a square. Write
+$s_0=-27x^2$ with $x\in F$. The polynomial
+$z^3-z^2+4/A$ gives the two-torsion field by writing
+$X=-u^2$, $Y=u^3$, $z=2u/a_1$ in the tangent equation.
+The two cubes in its depressed cubic formula are
+\[
+        \frac{x-1}{27(x+1)},\qquad
+        \frac{x+1}{27(x-1)}.
+\]
+Therefore $[(x-1)/(x+1)]$ and $[x]$ span the same
+nonzero line by~\eqref{cmaxesell:psi}. We have
+$x^\tau=\pm 1/x$, and the plus sign is impossible
+since it fixes the first class whereas $\tau$ inverts it.
+Replacing $x$ by $-x$ if needed, choose $v\in F$ with
+\[
+              v^3=x(x-1)/(x+1),\qquad v^\tau=1/v.
+\]
+The second condition follows by adjusting the choice by
+a cube root of unity, since the norm has cube one.
+For $Y_1=2x-1-v^3$ we have
+$Y_1^2=v^6+6v^3+1$ and $Y_1^\tau=-Y_1/v^3$.
+Hence
+\[
+       U=v+1/v,\qquad V=Y_1(v-1)/v^2
+\]
+belong to $E$ and satisfy $V^2=(U-2)(U^3-3U+6)$.
+The substitution $x_1=3+8/(U-2)$, $y_1=8V/(U-2)^2$
+gives~\eqref{cmaxesell:quartic}, so there are only
+finitely many possibilities. This proves the assertion
+for $m=6$.
+
+\subsection{The long congruence when \texorpdfstring{$m=3$}{m=3}}
+
+By~\eqref{cmaxesell:psi} put $s_0=27X^3$ with $X\in F$
+and choose the cube root so that $X^\tau=1/X$. Put
+\[
+                q=\frac{(1+X)^3}{1+X^3}\in E,\qquad
+                L=E(\sqrt[3]q),\qquad Y=\frac{1+X}{\sqrt[3]q}.
+\]
+Extend $\tau$ to $FL$ fixing $L$. Then $Y^3=1+X^3$ and
+$Y^\tau=Y/X$. On $G_F$ the character of $[q]$ spans
+the same space as the restriction of $\alpha$:
+the class of $s_0/A$ equals $[q]$, and
+\eqref{cmaxesell:congr} identifies $b\bmod3$ with
+the exponent of $\xi$ up to nonzero scalar, while
+$\xi\xi_1=1$.
+Thus over $L$ we have $\xi_1=\xi=1$, by the coprime
+degrees. For $S=A$ we already have $L=E$.
+
+Over $FL$ take the equation with $a_1=3Y,a_3=1$,
+by scaling the old equation (since $a_1^3/a_3=27Y^3$).
+The point
+\[
+             R=\left(-\frac1{Y-X},\frac{Y-\zeta X}{Y-X}\right)
+\]
+is on this curve and is three-torsion, by substitution
+in the equation and the division polynomial. It is
+outside the distinguished kernel. Its tangent evaluated
+at itself has class
+\[
+                        [f_R(R)]=[(Y-X)/(\lambda X)] .
+\]
+Indeed the derivative of the equation with respect to
+the ordinate there is $-\lambda X/(Y-X)$; substituting
+the tangent in the equation gives minus the cube of the
+abscissa difference. On $E_*$ in the model
+$y^2+y=x^3$ the analogous point $R_*=(-1,\zeta)$
+gives $[1/\lambda]$.
+
+We claim that in $FL$,
+\begin{equation}\label{cmaxesell:tangent}
+   [f_R(R) f_{R^\tau}(R^\tau)]
+                         =[f_{R_*}(R_*)]^{\pm2}.
+\end{equation}
+To check this, restrict first to $G_{FL}$.
+On both eigencurves the matrix $T(g)$
+of~\eqref{cmaxesell:matrix} is the identity modulo three
+by~\eqref{cmaxesell:congr}, and on $E_*$ the same
+holds by Lemma~\ref{cmfour:ratio}. For a three-torsion
+column $p$ the Kummer cocycle paired with that column
+is the Weil pairing of
+\[
+                         ((T(g)-1)/3)p,\quad p
+\]
+modulo three, by taking a nine-division representative.
+The columns of $R$ and $R^\tau$ on the two curves agree
+up to sign since on the other coset in $G_L$ the matrix
+between them is minus the identity modulo three.
+The Weil pairings have the same orientation since the
+conjugation fixes $\zeta$.
+Adding the two readings cancels the terms involving
+$c,d$ in~\eqref{cmaxesell:matrix}, leaving twice the
+reading for multiplication by $r$. But
+$\bar r\equiv\rho_3\bmod9$ by~\eqref{cmaxesell:long},
+since $M_0\equiv1\bmod3$. Modulo three the matrix of
+$(r-1)/3$ is scalar plus a multiple of the elementary
+matrix in position $(2,1)$, and conjugation reverses
+that multiple. The scalar pairs to zero and the other
+contribution involves only the square of the first
+coordinate, which equals one for $R$ and $R_*$ as both
+are outside the respective kernel lines. For $E_*$
+use the basis $1,\lambda$ times a generator of the
+free Tate module. Its Weil pairing orientation can
+differ by a sign, giving exactly the ambiguity in
+\eqref{cmaxesell:tangent}.
+
+Now $U=(1+X)/Y=\sqrt[3]q$ satisfies
+\[
+            \frac{(Y-X)(Y-1)}X=\frac{(U-1)^3}{U^3-1},
+\]
+by $Y^3=1+X^3$. The product on the left of
+\eqref{cmaxesell:tangent} has class
+$[(Y-X)(Y-1)/(\lambda^2 X)]$. Thus
+$[U^3-1]$ is $[1]$ or $[3]$ in $FL$, hence also in
+$L$ by restriction and corestriction. In case $S=A$
+we have $U\in E$ and conclude from
+\eqref{cmaxesell:fermat} that $U$ and thus $X$ take
+only finitely many values. This finishes the proof
+of Proposition~\ref{cmaxesell:two}.
+
+\begin{corollary}\label{cmaxesell:remaining}
+In the case $(H_3,3,9,1)$, up to the finite exceptions
+above, the parameter $q$ belongs to $E$ and satisfies
+\[
+          q-1=C t^3 q^j,\qquad
+          C\in\{1,3\},\quad t\in E,\quad j\in\{0,1,-1\}.
+\]
+The quadratic extension $F/E$ is given by
+$\sqrt{3q(4-q)}$, and the cubic character $\alpha$
+cuts out $E(\sqrt[3]q)$.
+\end{corollary}
+\begin{proof}
+The kernel of restriction of cube classes from $E$ to $L$
+is generated by $[q]$. Apply this to the conclusion about
+$[U^3-1]$. The quadratic assertion follows by writing
+$q=(X+1)^2/(X^2-X+1)$ and using $X^\tau=1/X$;
+$X$ cannot be fixed except at the exceptional values
+$X=\pm1$. The character calculation was given above.
+\end{proof}

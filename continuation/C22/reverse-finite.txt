@@ -1,0 +1,5 @@
+YA first 3 first image 1
+YB first 2187 first image 81
+JA first 3 first image 3
+JB first 243 first image 3
+Reverse finite model verified

@@ -1,0 +1,359 @@
+\section{Polarizing the residual elliptic obstruction}
+\label{sec:middlespin}
+
+We give the algebraic reduction of the remaining $Z^*$ tests
+of Section~\ref{sec:middlegraph} to cubic residue symbols over
+a fixed number field.  There are two different requirements
+on the symbols. Some lower readings must permit the same
+additive and odd Selmer spaces after switching. A further
+reading must prescribe the actual matching obstruction.  The
+last reading stays ramified under addition of \emph{any}
+linear combination of the lower readings. This is a statement
+about characters.  An estimate for their sums on the relevant
+norm-plane family is a separate matter.
+
+Write $r=(\alpha,\beta)^t$ and use the scalar first groups
+$A_E=\langle\alpha,\beta\rangle$, $B_E=\langle\tau\rangle$ as
+before. As in Section~\ref{sec:middleprobe}, choose a finite
+set $\Sigma$ of old places and use $H_0,H_1$ for the additive
+and odd groups unramified outside it. We suppose that the old
+$\alpha$ class lifts to length two.  The same is true for
+$\beta$, by alternation on this two-dimensional scalar space.
+We also assume the lower local comparison and the old
+ordering of Lemma~\ref{middlelocal:kernel}. The prime
+prescriptions below use this same sign convention and the
+product Artin constraint.
+
+\subsection{One distinguished prime and several additional primes}
+
+Let $p$ and $j\in I$ be distinct split primes outside $\Sigma$,
+where $I$ is a nonempty fixed finite index set. We use $i$
+for a general index in $\{p\}\cup I$. Require all of these
+primes to kill $H_0$ and the lines. The primes $j$ will kill
+an arbitrarily large \emph{fixed} finite list of further data
+specified below, in particular $H_1$.
+At $p$ fix an odd functional with $\tau(p)\ne0$ and
+$\rho(p)=0$. All old readings here are on representatives
+with the positive sign. Take twisting digit
+\[
+                  \xi=s_p+\sum_{j\in I}s_j ,
+\]
+where $s_i$ is odd with residue one at $i$, old localization
+zero and unramified elsewhere. We normalize the local generator
+for the indicated residue. Each such source exists by
+Poitou--Tate as in Lemma~\ref{frozen:split} and is unique
+as a class by the strict kernel condition. The same argument
+gives an additive $a_j$ for $j\in I$ with residue one at $j$
+and zero old localization. Write $s_i(j),a_i(j)$ for
+unramified Frobenius values with the split orientations.
+
+\begin{lemma}\label{middlespin:scalar}
+For any fixed readings among the primes in $I$ there are at
+least $2^{|I|}$ assignments of the values $s_p(j)=a_j(p)$
+that preserve the old relaxed additive and odd systems
+simultaneously for $\tau$ and $\tau+\rho$, imposing the
+corresponding scalar lines at all the new primes.
+\end{lemma}
+\begin{proof}
+The equality $s_p(j)=a_j(p)$ is reciprocity on $s_p\cup a_j$.
+For either old scalar $\tau_*$ the residues $\nu_i$ of a
+new additive class satisfy
+$\sum_i\nu_i\tau_*(i)=0$ by reciprocity against $\xi$,
+since the local class annihilates $\tau_*+\xi$ at each
+new prime. Thus $\nu_p=0$ and the class is
+$x+\sum_{j\in I}\nu_j a_j$, with $x\in H_0$.
+At $j$ the readings on a common Frobenius lift satisfy
+$a_j(j)=s_j(j)$ by reciprocity. Thus the local equations there
+are
+\[
+ \sum_{\substack{i\in I\\i\ne j}}\nu_i a_i(j)
+       =\nu_j\left(s_p(j)+\sum_{\substack{i\in I\\i\ne j}}s_i(j)\right).
+\]
+The determinant is multiaffine in the $s_p(j)$ with coefficient a
+unit on their full product. It is nonzero on at least $2^{|I|}$
+inputs over $\F_3$, by induction on the number of variables using
+the leading coefficient in the last variable. On these inputs
+all residues are zero, and every old additive character survives
+literally. For the odd continuation one has
+$y\mapsto y+y(p)\xi/\tau(p)$, exactly as in
+Lemma~\ref{frozen:split}. The dimension and injectivity argument
+there applies without change since all the replaced local
+conditions have dimension one. This proves the lemma.
+\end{proof}
+
+When the product version of the norm-plane input is used with
+several primes, all of the lower Frobenius prescriptions of
+Section~\ref{sec:middleprobe} and Lemma~\ref{middlelocal:kernel}
+can be concentrated at $p$. The other representatives may be
+the identity on the fixed fields. Indeed take the required
+product in the abelianization over $L$, including the prescribed
+zero totals, and then adjust by the commutators described there.
+All the higher sums used for the middle controls have their
+single variable term at $p$.  In particular this observation
+only concerns compatibility in the fixed fields. It does not
+assert that the mixed residues in Lemma~\ref{middlespin:scalar}
+are available on the norm plane.
+
+\subsection{Old local conditions for the primitive calculations}
+
+For a residual test $\mu=0$, take the old global row $b$ of
+Lemma~\ref{middlelocal:PT}, normalized to vanish at $p$.
+It vanishes also at all $j$ by our choice. If the test in
+$Z^*$ is nonzero then $b\ne0$: otherwise the functional on
+$FD$ would vanish. The rows for a basis of tests are fixed
+before prescribing the mixed readings. We will work
+simultaneously with all of their entries, writing $\mathcal B$
+for the resulting linear space of old odd characters. The
+characters in $\mathcal B$ need not be old elliptic Kummers.
+
+For the next computations juxtaposition denotes cup except
+that a product of two letters in parentheses is pointwise.
+Contract a row with a column when appropriate. Use the
+inhomogeneous left-cochain convention. We will compute old
+invariants over the sign field, summing over the places above
+an old place and dividing by two. This makes local old zeros
+of the $s_i$ literal. More precisely, at a nonsplit place
+$s_i=dm$ locally for a scalar $m$ in the odd coefficient.
+For a cochain with $dU=-s_i r$, the local cocycle in
+untwisted coordinates is $U+m r$; for $dW=-b s_i$ it is
+$W-bm$. These follow from the cup differential. The two
+shifts have opposite signs and represent the same change of
+basis. At split places both $s_i$ and their coboundary
+ambiguities vanish.
+
+\begin{lemma}\label{middlespin:simultaneous}
+Take every $j\in I$ trivial on a sufficiently large fixed
+finite extension. There are cochains $U_j$ odd and $W_{b,j}$
+additive, the latter linear in $b\in\mathcal B$, with
+\[
+                dU_j=-s_j r,\qquad dW_{b,j}=-b s_j .
+\]
+They can be taken unramified off $\Sigma,j$, zero on inertia
+at $j$, and at each old place over the sign field have local
+classes
+\begin{equation}\label{middlespin:old}
+             (U_j,W_{b,j})=(m_v r,-m_v b)
+\end{equation}
+with one common scalar $m_v$ for the whole list.
+\end{lemma}
+\begin{proof}
+Choose a basis $(b_a)$ of $\mathcal B$. First solve the
+cochain equations with ramification allowed in $\Sigma,j$.
+The respective right sides are locally zero in cohomology,
+so this is possible by the degree-two injection. Subtract
+multiples of $s_j,a_j$ to kill all residues at $j$.
+At a split old place impose the local tuple modulo the line
+in \eqref{middlespin:old}. At a nonsplit place require the
+two untwisted local cocycles above to vanish in cohomology.
+The adjustments are by old global classes, so Poitou--Tate
+tests this prescription against additive $x$ and odd $y_a$,
+unramified off $\Sigma$, with
+\[
+        x r-\sum_a y_a b_a=0
+            \qquad\text{in local cohomology at every split old place}.
+\]
+The test imposes no restriction at negative places, where
+the additive $H^2$ vanishes. Thus we have a fixed old
+primitive $z$ with $dz=x r-\sum_a y_a b_a$. Require $j$
+to split on the finitely many such primitives.
+Putting $s=s_j$, the cochain
+\[
+ x U_j+(xs)r+
+  \sum_a\big(y_a W_{b_a,j}-(s y_a)b_a-y_a(s b_a)\big)-s z
+\]
+is closed. Indeed the first two terms have differential
+$-s x r$, and each parenthesis has differential $s y_a b_a$.
+At $j$ it has zero invariant since $x,y_a,b_a,r,z$ vanish
+there. At the old places, after sign restriction, the first
+and third terms give the desired pairings. The changes in
+passing to the local untwisted coordinates at a negative
+place have zero total since $x r-\sum_a y_a b_a$ is exact.
+Reciprocity therefore gives every required test.
+\end{proof}
+
+At $p$ we need a weaker assertion. Choose $U_p$ with
+$dU_p=-s_p r$, unramified on inertia there and with old
+classes in the local opposite elliptic conditions. The
+adjustment now costs the two tests $x=\alpha,\beta$ for
+each component. The corresponding primitives with
+$dz=x r_i$ are the central and square primitives, trivial
+at $p$ by its line condition. The same proof with no $y$'s
+gives this choice. Take $W_{b,p}$ satisfying
+$dW_{b,p}=-b s_p$, unramified off $\Sigma,p$ but with no
+condition on its residue at $p$. This is possible by the
+same degree-two injection.
+
+\subsection{Which lower readings suffice}
+
+Fix old length-two Selmer lifts $(r,Y_0)$. For the final
+twist the actual second letters have the form
+\begin{equation}\label{middlespin:Y}
+ Y=Y_0+y+\sum_i U_i+\sum_i c_i s_i,
+                    \qquad y\in\langle\tau\rangle^2 .
+\end{equation}
+Indeed the difference before the last two adjustments is
+an odd cocycle. Subtract its new residues, and the remaining
+class is in the old opposite scalar group in each coordinate.
+Here and below choose compatible coboundary representatives,
+or compute over the sign field. The new scalar conditions at
+each $j$, including now the distinguished prime, are exactly
+\[
+ (Y_0+y)(j)+\sum_i U_i(j)+\sum_{i\ne j}c_i s_i(j)
+          =c_j\left(\tau(j)+\sum_{i\ne j}s_i(j)\right).
+\]
+The common Frobenius lift drops out. Under the scalar
+determinant condition the only ambiguity is the global
+torsion shift in each coordinate. This is fixed at the old
+pivot place by the desired local normalization. In particular
+these calculations use only data depending separately on
+each prime, including $U_i(i)$, and the two types of mixed
+readings displayed on the left.  The old local comparisons
+may be chosen on each stratum of this finite data, using the
+same coefficient identifications. At a negative place one
+also records the local untwisting scalar for each $s_i$.
+At split places the common shift of the two letters is read
+from $Y$ when $r$ is nonzero.  When $r=0$ one can simply choose
+a local comparison for the resulting lower letters.
+
+\subsection{The quadratic term}
+
+Fix a nonzero linear combination of the tests in $Z^*$ and
+write $b$ for the associated odd row. At these tests the
+primitive in \eqref{middlelocal:theta} has differential
+$b C_Z$.  In the equation $dZ=C_Z$ the entire part depending
+on the switch and the second letter is
+\begin{equation}\label{middlespin:third}
+         -(\tau+\xi)Y-\big((\tau\xi)+\tfrac12(\xi^2)\big)r.
+\end{equation}
+Here $(\tau+\xi)Y$ means the cup of the sum with $Y$.
+Indeed the scalar twist acts by
+$1+\lambda\xi+\lambda^2\xi^2/2$ modulo $\lambda^3$.
+The carry from lifting the first letter is fixed, and varying
+the second letter does not create another carry at this
+precision since $\lambda^2=-3$.
+
+First omit the terms $c_i s_i$ from \eqref{middlespin:Y}.
+The constant and single-prime terms of the differential admit
+scalar primitives unramified outside $\Sigma$ or $\Sigma,i$
+respectively, by cohomological dimension two. Each differential
+is closed by considering one switch at a time with the same
+$y$. At old places the local comparison terms in
+\eqref{middlelocal:criterion} depend only on the lower data
+already recorded, and at all new places $b$ vanishes.
+Consequently the contribution of each such primitive can use
+arbitrary single-prime data on each stratum of the lower
+readings.
+
+For two distinct indices $i,j$ with $j\in I$ put
+\[
+       s=s_i,\quad t=s_j,\quad U=U_i,\quad V=U_j,
+                  \quad W=W_{b,j}.
+\]
+The mixed part in \eqref{middlespin:third} is
+$C=-s V-t U-(st)r$.  Choose an additive $Q_j$ with
+\begin{equation}\label{middlespin:Q}
+                           dQ_j=b V+W r .
+\end{equation}
+The right side is closed and its old local classes vanish
+by \eqref{middlespin:old}. At $j$ we have $b=r=0$, so the
+degree-two injection gives the primitive. Subtract a multiple
+of $a_j$ to make it zero on inertia at $j$.  The exact identity
+\begin{equation}\label{middlespin:identity}
+ b C=d\big(W U+(bs)V+(Ws)r-s Q_j\big)
+\end{equation}
+follows from
+\[
+ \begin{aligned}
+ d(W U)&=-b t U+W s r,\\
+ d((bs)V)&=-b s V-s b V+(bs)t r,\\
+ d(Ws)&=-W s-s W-(bs)t-b(st).
+ \end{aligned}
+\]
+At $i,j$ the cochains $W,U$ are unramified cocycles and
+$b=r=0$.  The only contribution from these places is
+$-\operatorname{inv}_i(s_i Q_j)$, a fixed unit times $Q_j(i)$.
+At old places the term $W U$ after sign restriction depends
+only on the recorded single-prime local classes. It need not
+have zero invariant when $b$ is not a local Kummer.
+
+Restoring the $c_i s_i$ adds single-prime terms, accounted
+for as above, and terms with primitive $W_{b,i}c_j s_j$.
+No primitive for $b\tau$ is required. For the mixed terms
+choose additive columns $V_j'$ with
+$dV_j'=r a_j$, unramified off $\Sigma,j$ and zero on inertia
+at $j$.  The local right sides vanish, and one uses $a_j$
+again to adjust the residue. The three cochains
+\[
+ s_i a_j,\qquad U_i a_j-s_i V_j',\qquad
+ W_{b,i}s_j+W_{b,j}s_i+b(s_i s_j)
+\]
+are closed. Reciprocity, with old contributions zero over
+the sign field, gives
+\begin{align*}
+        s_i(j)&=a_j(i),&
+        U_i(j)&=-V'_j(i),&
+  \sum_v\operatorname{inv}_v(W_{b,i}s_j)&=
+                 -\operatorname{inv}_i(W_{b,j}s_i).
+\end{align*}
+The last formula also applies when $W_{b,p}$ has a residue
+at $p$. Thus for a fixed $j\in I$ all the mixed lower terms
+can use the readings of
+\begin{equation}\label{middlespin:lower}
+                 s_j,\ a_j,\ U_j,\ V_j',\ W_{b,j}
+\end{equation}
+at the other prime.
+
+\subsection{The ramified character}
+
+Let $M$ be the fixed extension splitting $\chi,r$ and
+$\mathcal B$, enlarged by the fixed norm-plane field if
+necessary.  On $G_M$ the cochains in \eqref{middlespin:lower}
+and $Q_j$ are additive characters. They therefore become
+cubic residue characters on the oriented degree-one primes
+in this fixed field, using a chosen lift of each representative.
+Changing a lift by a positive conjugation changes the $Q_j$
+reading only by lower readings, by \eqref{middlespin:Q}.
+The remaining old and single-prime data can use the same
+chosen representatives throughout.
+
+\begin{lemma}\label{middlespin:ramification}
+For the nonzero row $b$, any linear combination of the
+$Q_j$ with a nonzero coefficient at $j$, plus any combination
+of the lower readings, is ramified somewhere above $j$.
+Here the new primes are assumed distinct, unramified in the
+fixed data.
+\end{lemma}
+\begin{proof}
+Take positive inertia $x$ above $j$ with $s_j(x)=1$. Choose
+positive $g,h$ with $r(h)=0$, $b(g)=0$, $b(h)r(g)\ne0$.
+They exist since the additive and odd spaces are independent
+on the positive group and $r$ has two independent entries.
+The commutator $[g,[h,x]]$ is a product of conjugates of
+inertia and belongs to $G_M$. Every lower reading vanishes
+there, since on the positive group its differential has
+degree at most two in additive characters, or is zero.
+All the $Q$'s for the other primes also vanish on this
+element. But
+\[
+ W_{b,j}([h,x])=b(h),\qquad U_j([h,x])=0,\qquad
+ Q_j([g,[h,x]])=b(h)r(g).
+\]
+For the last equality compare both product orders in
+\eqref{middlespin:Q}. The nonzero reading proves the claim.
+\end{proof}
+
+For example, partition the primes into two blocks with $p$
+in the first. Keep all lower data on a fixed stratum,
+including the choices solving \eqref{middlespin:Y}.
+Each nonzero test combination has mixed phase, up to a unit,
+\[
+           \sum_{i\ {\rm first}}\sum_{j\ {\rm second}} Q_j(i).
+\]
+All single-block contributions may be treated as weights of
+that block. Expanding restrictions on the mixed lower
+readings in finite Fourier characters adds only the lower
+terms of Lemma~\ref{middlespin:ramification}. In particular
+the top ramification cannot disappear in any such Fourier
+term.  This reduction does not replace the norm-plane
+condition by unrestricted variation of the prime ideals.
+

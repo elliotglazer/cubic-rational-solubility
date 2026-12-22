@@ -1,0 +1,398 @@
+\section[The exchanged elliptic factors]{A conic for the two exchanged elliptic factors}
+\label{sec:reverseconic}
+\begingroup
+Use the notation of \ref{reversebridge:notation}.
+In particular $K=k(j)$, $j^2=-3$, the nontrivial automorphism
+is denoted by a bar, and $\chi\ne1$ is its sign. We take
+$w\ne0$. In brackets we take cube classes, and we use additive
+notation for their group. The Kummer identification over $K$ uses
+the chosen primitive cube root $\zeta$. Thus ordinary cubic
+characters are anti-invariant \emph{cube classes} there, while
+$\chi$-classes are represented by elements of $k$. The convention
+applies also to split quadratic algebras. We take the binary sign to
+be $\chi$. In the omitted-axis order the companion and three
+elliptic labels are
+\[
+             T,\quad M_0=T+u+U,\qquad M\pm w,\quad M=T+u.
+\]
+Here $T$ is the full companion twist label. The desired primary
+Kummer classes are respectively $c,\gamma,\gamma+c,\gamma-c$.
+The branch label on $B$ is $z=(-w,-\gamma)$.
+
+\subsection{Two actual points}
+Choose $A=a+bj$ of class $u+w$ in $K$, so $[\ol A/A]=w$.
+With $x,y\in k$ write
+\[
+ D=x-y,\qquad s=x+y,\qquad m=s/D,\qquad
+ F=ax+bjy=\tfrac D2(Am+\ol A),\quad r=F\ol F.
+\]
+On the open set with $xyDsr\ne0$ put
+\begin{equation}\label{reverseconic:parameters}
+ T=[-xyDsr/4],\qquad c=[2uxyr/D],\qquad
+ \gamma=w+\tfrac12([F]-[\ol F]),\qquad M-c=[m].
+\end{equation}
+If $u$ is written as an element use the original representative.
+The model
+\[
+ l_0+l_1+l_2=0,\qquad l_0l_1l_2=\tau Z^3
+\]
+has flexes $P_i$ at $l_i=Z=0$. With origin $P_2$, the function
+$l_0/l_1$ has divisor $3P_0-3P_1$, value $-1$ at the origin and
+leading coefficient $-\tau$ at $P_0$ in the parameter $Z/l_1$.
+It computes the Kummer class for the division with kernel generated
+by $P_0-P_2$, with $P_0$ labelled $[\tau]$. To fix the orientation,
+the untwisted model has its three-torsion over $K$ by the flex
+description. The cubic twist acts by $\rho^{-c_\tau}$, where
+$\rho^{-1}\equiv1+\lambda\bmod\lambda^2$ for
+$\lambda=\rho-\rho^2$ and $c_\tau$ is the Kummer cocycle of $\tau$.
+Equivalently one checks the labels first over the rational function
+field with indeterminate $\tau$, then specializes.
+
+For $\tau=A(-xyDsr/4)$ take
+\begin{equation}\label{reverseconic:point}
+  (l_0,l_1,l_2;Z)=(Axy,D\ol F/2,-sF/2;1).
+\end{equation}
+The sum vanishes and the product is $\tau$. Put $H=l_0/l_1$ and
+$H'=\ol H$ using the conjugation of elements. Direct substitution gives
+\begin{equation}\label{reverseconic:H}
+ [H]=\gamma+c,\qquad [H']=-\gamma+c,\qquad
+ [H(1+H)]=M+w,\qquad [H'(1+H')]=M-w.
+\end{equation}
+Thus use this point and the negative of its conjugate. The sign
+agrees with \eqref{cyclicbridge:Daction}. Indeed in identifying
+the factors with these models a binary reflection interchanges
+$0,1$ and fixes $2$, acting by negation on the reference Jacobian.
+The ratios for the two specified points are $H,(H')^{-1}$.
+
+\subsection{Inverting the construction at an actual section}
+Let $\mathcal V$ parametrize a point of the original surface $X$
+and a line through its projection to the ternary plane.
+This is a projective line bundle over $X$. On the generic line take
+the restricted ternary cubic $g$, and put
+\[
+        \mathcal F=k(\mathcal V)(\sqrt{\operatorname{disc}(g)/(-3)}).
+\]
+Over $\mathcal F$ the binary sign is $\chi$ and over
+$\mathcal F K$ there is a cyclic orientation. The binary monodromy
+is geometrically $S_3$. Indeed over the line parameter space the
+cover ordering two distinct points of the branch is irreducible,
+being birational to their ordered product, and the extra choice of
+surface point has geometrically integral generic fibre. In particular
+$\mathcal F$ and $K$ are independent over $k(\mathcal V)$.
+
+Normalize the three binary linear forms vanishing at the ordered
+roots to have sum zero, with permutations $i\mapsto\chi_g i+c_g$.
+After normalization the common scalar descends by Hilbert 90.
+Cyclic permutations act by translations on the reference curve,
+so identify the Jacobian over $\mathcal F K$ with the model above
+without adjoining another cube root. The displacement of $P_2$
+is $c$ in the generator $P_0-P_2$. The actual marked point on
+the omitted-$1$ factor now gives a ratio $H$, with $H'$ its
+conjugate for $\mathcal F K/\mathcal F$, satisfying
+\eqref{reverseconic:H} by \ref{reversebridge:target}.
+Changing binary orientation replaces both ratios by their inverses
+and $(c,\gamma)$ by $(-c,-\gamma)$.
+
+The ratios are finite, nonzero and different from $-1$ generically.
+In fact the omitted-$1$ marked point is defined before orienting,
+over $K(\mathcal V)$ on the corresponding Jacobian. A nonzero
+fixed point of $\rho$ there is excluded by the nontrivial binary
+sign on the kernel. If the point were zero, the conjugate point
+would vanish too, implying $c=0$ over $\mathcal F K$ by
+\eqref{reverseconic:H} interpreted as the two Kummer labels.
+This contradicts the binary monodromy.
+
+Put
+\[
+ m^2=(1+H)(1+H'),\qquad d_*=m^2-1.
+\]
+These belong to $\mathcal F$. If $d_*=0$, then $H'=-H/(1+H)$,
+so the two products in \eqref{reverseconic:H} have the same
+class. This contradicts $w\ne0$, which persists in the geometric
+function fields over $K$. After either choice of $m$ set
+\begin{equation}\label{reverseconic:inverse}
+ x=m+1,\qquad y=m-1,\qquad B_*=\frac{H'(1+H)}{mH}.
+\end{equation}
+We have $B_*\ol B_*=1$ and $H=(m^2-1)/(1+mB_*)$.
+By \eqref{reverseconic:H}, $[m]=M-c$ and $[B_*]=w$.
+For any fixed representative $A_*$ of $u+w$ the ratio
+$B_*/(\ol A_*/A_*)$ is a norm-one cube having a norm-one cube root.
+In a split algebra take inverse roots on the components. Otherwise
+the base has no nontrivial cube roots of unity. By Hilbert 90 we
+can take $A=A_*t_*^3$ with $\ol A/A=B_*$. This recovers both
+ratios and the prescribed class $T$ by \eqref{reverseconic:H}.
+Moreover
+\begin{equation}\label{reverseconic:F}
+ F=A(m+B_*)=A\frac{(1+H)d_*}{mH},\qquad
+ [F]=u-w+\gamma-c+[d_*].
+\end{equation}
+
+At a split place, once the common companion scaling is fixed,
+the choices of $t_*$ times cube roots of unity on the two
+components independently select the points with a given ratio
+when transported to the fixed $A_*$ model. Any two such points
+differ by a power of $\rho$. Thus we prescribe $t_*$ itself
+in local approximation, matching the actual paired points.
+This is needed for the lower coordinate, for which primary
+labels alone do not suffice. Modulo $3$ the chosen point classes
+are locally constant after identifying nearby twists by local
+cube roots close to $1$.
+
+\subsection{The Brauer class for the input rays}
+\begin{lemma}\label{reverseconic:brauer}
+The cup $(w,d_*)$ is unramified on $\mathcal F/k$. Consequently
+$\mathcal A=\cor_{\mathcal F/k(\mathcal V)}(w,d_*)$ comes from
+$\Br X$.
+\end{lemma}
+\begin{proof}
+Take a divisorial valuation trivial on constants, pass to the
+completion and adjoin $\zeta$ if necessary. This degree at most
+two suffices to test a residue of order dividing three. Suppose
+the constant unramified character $w$ has nonzero restriction to
+the residue field. We show $v(d_*)\equiv0\bmod3$.
+
+First let $t=v(T)\bmod3$ be nonzero. On each of the four elliptic
+twists the Kummer image is generated by its torsion label. Indeed
+the totally ramified cubic extension trivializing the twist gives
+good reduction. A descended point reduces to a fixed point of the
+inertia rotation, hence to the reduction of a kernel point.
+After subtraction of that point it has unique division by $\lambda$
+in the formal group since the residue characteristic is zero.
+The division descends. The actual section therefore gives
+$\alpha,\beta\in\F_3$ with
+\[
+ c=\alpha T,\quad \gamma=\beta(T+u+U),\qquad
+ \gamma\pm c=(\beta\pm\alpha)(T+u\pm w),
+\]
+where the last multipliers are forced by valuation. Addition and
+subtraction give $\beta U=\alpha w$ and $\beta w=\alpha u$.
+Thus either both vanish or both are nonzero.
+
+For $H$ the reductions $0,-1,\infty$ correspond to
+$v(H)\bmod3=t,0,-t$ respectively by
+$v(H)+v(1+H)\equiv t$. The same holds for $H'$.
+If $\alpha=\beta=0$ both reductions are $-1$. Otherwise exactly
+one is $-1$. Unless the other is $\infty$ we get $v(d_*)=0$.
+In the remaining case $v(m^2)\equiv0\bmod3$, so the only
+possible exception requires $m^2$ to reduce to $1$. If $H$
+reduces to $\infty$ then
+\[
+ \frac{H(1+H)}{H'(1+H')H^3}
+                       =\frac{(1+1/H)^2}{H'm^2}
+\]
+would reduce to $-1$, making $2w=0$. The reversed case is identical.
+
+If $v(T)\equiv0\bmod3$, all four valuations of $H,1+H,H',1+H'$
+are multiples of three by \eqref{reverseconic:H}. Again it suffices
+to consider $m^2$ reducing to $1$. The pair $\infty,-1$ was just
+excluded by the displayed identity. If all four are units, the
+reduction $H'=-H/(1+H)$ gives the same contradiction $2w=0$.
+If one ratio reduces to zero, both do, and $d_*=H+H'+HH'$
+has the smaller valuation unless $H/H'$ reduces to $-1$, which
+again forces $2w=0$. This proves unramifiedness. The residue
+formula for corestriction, purity and the projective bundle
+description of $\mathcal V$ finish the proof.
+\end{proof}
+
+\subsection{The places already prescribed}
+Assume a Brauer-orthogonal adelic point. Start with a finite set
+$S$ containing all archimedean places, all bad places, supports of
+fixed representatives and characters including $A_*$, and places
+where evaluation of $\mathcal A$ might be nonzero. Include the small
+residue characteristics required by Theorem~\ref{reverseprimes:main}
+for the final degree. Enlarge as necessary. At each place take a
+point on $\mathcal V$ in the open of the construction above the
+chosen surface point, perturbing the latter if necessary without
+changing the Brauer evaluation.
+
+Use the local algebra of degree eight obtained by taking the two
+binary orientations, tensoring with $K$, and adjoining $m$ by
+its quadratic equation, retaining both factors when split.
+Each component splits $\chi$. Prescribe the data of
+\eqref{reverseconic:inverse} with the indicated embeddings of $K$,
+including the cube roots for the paired representatives.
+Any chosen number of identical copies can be used at every place.
+We will allow additional local data as specified below. A collection
+of local algebras of the same total degree, prime to three,
+is realized by one number field extension by approximation of
+separable polynomials and Krasner's lemma. To retain disjointness
+from any fixed finite Galois extension impose also irreducible
+reduction at one new prime split completely there. This gives
+irreducibility even over that extension. From now on use the
+same letters after base change.
+
+For a local collection $b$ put
+$W(b)=\sum_{v\in S}\cInv_v(w,b_v)$. We require
+\begin{align}
+ W(x)=W(y)=W(D)&=0,\label{reverseconic:linray}\\
+ \sum_{\tilde v\mid S}\cInv_{\tilde v}(b,F)_{\zeta}&=0
+       \quad (b=u,U,\ol A_*/A_*),\label{reverseconic:normray}
+\end{align}
+using the cubic symbol in $K$ in the second line.
+For one copy of the degree-eight algebras, the first two sums in
+\eqref{reverseconic:linray} are twice the original sum of evaluations
+of $\mathcal A$. Indeed the norm of either $m\pm1$ over the last
+quadratic algebra is $1-m^2=-d_*$, and tensoring with $K$
+gives the factor two. The third sum vanishes by reciprocity for
+$2$, and also $W(d_*)=0$. For \eqref{reverseconic:normray}
+use \eqref{reverseconic:F}. Constant contributions vanish by
+reciprocity. The $d_*$ term cancels for $u,U$ by conjugating the
+two places over each split place, reversing $\zeta$. For
+$\ol A_*/A_*$ it gives up to sign twice $W(d_*)$.
+The terms $\gamma-c$ cancel between opposite binary orientations.
+For this, first trace from the last quadratic algebra, of constant
+degree even when the algebras in the two orientations differ.
+
+Hence adding triples of the algebras independently at individual
+places costs nothing for these sums. At added places with $w=0$
+we may use the local scalar choice $A=\ol A$ of class $u$ whenever
+available. With $x=m+1,\ y=m-1$ this gives
+\begin{equation}\label{reverseconic:scalar}
+ H=H'=m-1,\quad \gamma=0,\quad c=[m-1],\qquad
+ T=c+[m]-u,\quad M_0=c+[m]+U .
+\end{equation}
+It contributes zero to the sums: in the second sum $F=Am$ and
+the first two inputs are invariant under the quadratic involution.
+The two paired points are opposite after restriction to $K$ and
+a compatible choice of the coefficient roots. Take opposite
+divisions there. With zero lifts on the branch and omitted-$0$
+axis the lower discrepancy vanishes, which descends by quadratic
+corestriction. This needs only local approximation to the scalar,
+even though $b$ will be nonzero globally. The additional upper
+condition is companion solubility for $c$ on the twist $T$.
+
+\subsection{Extra local choices and specialization}
+At a good split place of large residue characteristic choose a
+component and identify cube groups with ordinary characters there.
+In the following table all factors are units except the indicated
+one. A vanishing $F$ means vanishing in that component alone.
+The entries follow from \eqref{reverseconic:point}, reducing the
+ratio or its inverse after dividing by its torsion value:
+\begin{equation}\label{reverseconic:table}
+\begin{array}{c|ccc}
+ & [H]& c&\gamma\\\hline
+ x,\ y & M+w & M & w\\
+ D & -M-w & -M & -w\\
+ s & 0&0&0\\
+ F &0&M-w&-c
+\end{array}
+\end{equation}
+For example when $l_0$ vanishes the quotient of $H$ by
+$A(-xyDsr/4)$ reduces to $-1/l_1^3$.
+We use the following assignments with positive valuation
+$\pm1\bmod3$.
+
+\begin{itemize}
+\item For $x,y,D$ require $w=u=0$ locally. Then $\gamma=0$
+and $c=\pm T$. At $x,y$ we may take $a,b$ units.
+The paired points reduce to opposite torsion points on the same
+twist after the totally ramified change giving good reduction.
+Differences in the formal group are uniquely divisible by three
+with division descending. Use opposite divisions, and zero on
+the omitted-$0$ axis and branch, for zero lower discrepancy.
+\item At $s$ there is no restriction on the constants. The paired
+points reduce to the origin and are divisible by three. Take
+zero on the omitted-$0$ axis. On the branch $c=0$ and all data
+are unramified. The possible unramified discrepancy is in the
+$\pi$-boundary by good reduction. This works at inert places
+as well by quadratic restriction and corestriction.
+\item For $F$ take $w=u$, $U=-u$. Then $\gamma=-c=-T$.
+Choose $\ol A/A$ outside the two residues $\pm1$ and work near
+$m=-\ol A/A$ to avoid all linear zeros.
+Here $M_0=M-w=T$ and $M+w$ is ramified.
+The omitted-$1$ point reduces to the origin, and one takes
+opposite representatives on the other two axes modulo three.
+This gives zero axis bottom coordinate. On the branch use
+$[(i^2R)_i]$ in $C^\vee$ in the notation of
+\ref{reversebridge:columns}. Its displacement modulo the
+diagonal has $R$-part $ic_g R$ and $Q$-part
+$(i^2U_g+ic_g U_g)Q$, using $gR=R+U_g Q$.
+Thus the top is $z$ and the bottom is $-w_gc_g$, cancelling
+the product in \eqref{reversebridge:test}.
+\end{itemize}
+In each type the leading unit of the vanishing factor prescribes
+the ramified class $T$ with the indicated valuation. The $x,y,D,s$
+types change neither ray sum. For $F$ with $u=w\ne0$ take triples
+with the same values of the constant characters on the chosen
+components and the same valuations modulo three. Their contributions
+to \eqref{reverseconic:normray} cancel.
+
+\begin{proposition}[Local compatibility with fixed paired points]
+\label{reverseconic:local}
+Use the degree-eight data and any additional prescribed choices
+satisfying the two ray equalities, the primary local Kummer
+conditions and the local condition \eqref{reversebridge:test}
+with the paired points fixed. Suppose further that the quadratic
+rays of $x,y,D$ give split primes for $K/k$ and that of $s$
+gives an inert prime. There are specializations
+\eqref{reverseconic:parameters} with the uniform old data
+and just five new supports modulo cubes,
+$q_x,q_y,q_D,q_s,q_r$, distinct, of the indicated splitting
+type with $q_r$ split. At $q_x,q_y,q_D,q_r$ one has
+$u=U=w=0$, and the last prime supports $F$ to order one
+at one component only. At these five primes the assignments
+in \eqref{reverseconic:table} apply. The primary labels
+$c,\gamma,z$ are locally Kummer everywhere, the paired labels
+are represented by the displayed global points, and the lower
+condition holds locally everywhere even if the adjustments are
+restricted to the branch and omitted-$0$ axis.
+One can impose the further compatible fixed-field conditions of
+Theorem~\ref{reverseprimes:main} on the four linear output primes
+and use the same class of $F$ in finitely many such searches.
+\end{proposition}
+\begin{proof}
+Use weak approximation to take $A=A_*t_*^3$ with the required
+local roots. Outside the prescribed places we may make $t_*$
+supported on one prime of $K$ of relative degree one with valuation
+one. In detail, for specified local approximations write
+$\mathfrak d$ for the fractional ideal of prescribed valuations,
+choose a global approximation $b_0$, and use a prime in the ray
+of $(b_0)\mathfrak d^{-1}$. A generator after multiplication by
+$\mathfrak d$ can then approximate the required data. A
+sufficiently deep ray and the ray class prime theorem suffice.
+The asymmetric prime ensures $ab\ne0$. The coefficients $a,b$
+are integral and not both nonunits at any place outside the
+initial set. Include all additional places required by
+Theorem~\ref{reverseprimes:main} for these fixed coefficients,
+and there prescribe $x,y,D,s,F,\ol F$ to be units. This excludes
+a bounded number of directions in a projective line, where small
+residue fields were included originally. It changes no ray
+evaluation on fixed characters unramified there.
+
+Use the linear forms $x,y,D,s$ in $F\in K$, and the valuation
+ideals just described for each input and output. At a prime of a
+generator matching old data, an abelian character unramified
+outside the prescribed set has Artin value equal to the negative
+sum of its old local symbols. Thus \eqref{reverseconic:normray}
+ensures that an input prime for $F$ splits $u,U,w$ over $K$.
+In a scaled archimedean box avoiding zero coordinates and giving
+the prescribed signs, Mitsui's theorem as cited in
+Lemma~\ref{reverseprimes:relative} gives
+$\gg X_1^{[K:\Q]}/\log X_1$ inputs $v$ of scale $X_1$ in
+the prescribed ray with prime norm $\asymp X_1^{[K:\Q]}$.
+Primes of relative degree larger than one are negligible by
+the same count as there. Take $F=\beta^3v$ by
+Theorem~\ref{reverseprimes:main} with $\beta$ locally close
+to one and its archimedean direction in a sufficiently small
+scaled box around one. The linear primes of $x,y,D$ split $w$
+by \eqref{reverseconic:linray}. Impose $u=U=0$ there by the
+theorem, using the elementary abelian extension of $K$ adjoining
+the relevant cube roots, with inversion action. At $q_s$ we need
+no sign prescriptions. The old data are preserved, and the cube
+multiplier does not change $\gamma$.
+
+Use the five local calculations above. At $q_r$ the small
+multiplier is a unit on both components by the norm bound.
+At all remaining good places the classes and twists are
+unramified, including primes contributed by the cube multiplier.
+Unramified classes are locally Kummer for these good isogenies
+of degree prime to the residue characteristic. The prescribed
+paired points give unramified division classes. The unramified
+bottom discrepancy belongs to the local $\pi$-boundary.
+At the original degree-eight data the assertion with the paired
+representatives held fixed follows by construction and
+\eqref{reversebridge:glue}: we matched the actual points
+modulo three, and the possible multiple of $c$ is in the
+$\pi$-boundary. This proves the proposition.
+\end{proof}
+\endgroup

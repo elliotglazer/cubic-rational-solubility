@@ -1,0 +1,14 @@
+Degree-five profiles and search bounds 4808 460 (8, 8, 6, 5)
+admissible 17882 passing section tests 5708 vectors 161
+split residual after small-k, local and outer tests 1891 vectors 122 by k [(11, 312), (12, 376), (13, 545), (14, 658)]
+additive residual after small-k, local and outer tests 2175 vectors 127 by k [(10, 145), (11, 263), (12, 274), (13, 391), (14, 563), (15, 539)]
+exact pencil norm verified
+Degree-five profiles and search bounds 4808 460 (8, 8, 6, 5)
+isolated class (6, 1, 0, 1, 0, 1, 1, 1, 2, 0) (1, -1, 1, 0) ζ 115381398 basis [[461538466, 153846155, 1, 846153854, 1]]
+reduced norm quintic in Z, s coefficients ascending [[804733735, 0, 390532549, 0, 804733733, 0, 1], [0, 840236694, 0, 236686392, 0, 923076932], [159763315, 0, 189349112, 0, 680473379], [0, 763313617, 0, 1], [579881662, 0, 923076932], [0, 680473379]]
+reduced odd discriminant [357922710, 0, 456851936, 0, 765288245, 0, 411618116, 0, 5298455, 0, 985985574, 0, 45797131, 0, 986780169, 0, 859728189, 0, 808592946, 0, 271474558, 0, 75894189]
+all survivors k<=6 Counter({'local or outer restriction': 17, 'reducible': 4, 'pencil': 2, 'discriminant': 1})
+degree R <=16 in both variables 0.06067391699999991
+s-chart None degree of quotient 386 common degree mod p 386 elapsed 12.922708084
+s-chart 2 degree of quotient 386 common degree mod p 0 elapsed 27.067139375
+all finite degree-five checks passed

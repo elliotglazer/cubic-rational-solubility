@@ -1,0 +1,7 @@
+t/a 1 c depth on M 14 y depth on D 17
+t_A/a linear coefficients 1 -1
+main grade 23 remaining 44
+t/a -1 c depth on M 14 y depth on D 17
+t_A/a linear coefficients -1 0
+main grade 23 remaining 44
+first grades {1: 1, -1: -1}

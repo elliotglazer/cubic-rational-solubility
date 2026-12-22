@@ -1,0 +1,465 @@
+\section{The odd norm change}\label{wild:norm}
+Work over the field and scalar now obtained. Enlarge \(S\) to
+record every previous place and all ramification. Include the
+auxiliary places for class groups and cyclic tests as in
+Section~\ref{wild:movesection}, also for \(k(\zeta,\sqrt[3]D)\).
+Keep unramified conditions at any extra good places. Put
+\(L_d=k(\sqrt[3]D)\), a cubic field. We distinguish it from the
+odd digit \(L\). Write \(N\) for the kernel of the line and sign
+action. All the finite choices in this section precede the invocation
+of the following external input.
+
+\begin{hypothesis}[Prime ideals on the trace-zero plane]\label{wild:product}
+Let \(M_*/L_d\) be finite Galois. Prescribe nonzero invertible
+trace-zero vectors \(w_v\in L_d\otimes_k k_v\) at finitely many
+places, including infinity, all ramification in a normal closure,
+the bad places of the trace lattice and coordinates, and the small
+residue fields needed for local unit choices. Fix arbitrarily small
+open neighborhoods. Let \(J_*\) be the fractional ideal given by
+these generators at the finite prescribed places, trivial elsewhere.
+For \(g_1,g_2\in\Gal(M_*/L_d)\) suppose
+\[
+ \mathrm{Art}_{M_*^{\rm ab}/L_d}\big((r_*)J_*^{-1}\big)
+                         =g_1^{\rm ab}g_2^{\rm ab}
+\]
+for \(r_*\in L_d^\times\) sufficiently close at the finite
+places with the prescribed real signs, using arithmetic Frobenius.
+Then a global trace-zero \(w'\) can be chosen with
+\((w')=J_*\mathfrak P\mathfrak Q\), where the primes have absolute
+degree one above distinct rational primes outside the prescribed
+set and Frobenius conjugate to \(g_1,g_2\) over \(L_d\).
+The vector approximates the finite data and, after positive real
+rescaling, the infinite data.
+\end{hypothesis}
+
+\begin{proposition}\label{wild:normprop}
+Under Hypothesis~\ref{wild:product} there is one scalar change
+\(\tau'=\tau+\psi\), locally trivial at \(S\), ramified further
+only at three good split places \(o,p,q\).
+The scalar first spaces retain their old localizations and their
+primary forms modulo torsion. There is a locally Kummer \(X'_2\)
+with the same \(\eta,s\) and with \(D'_2=B^\dagger X'_2\)
+the genuine two-layer Kummer of a global elliptic point with
+first reading \(d\). Its third coefficient satisfies the comparison
+in Section~\ref{wild:third}. The finite tests of
+Section~\ref{wild:endsection} can be included.
+\end{proposition}
+
+\subsection{Ordered divisions and the Artin test}
+Use \(E\colon y_0^2=x_0^3+T^2/4\), \(T_0=(0,T/2)\).
+Write \(D_2=B^\dagger X_2=dR_0+Y_1 T_0\) on the positive group,
+\(\lambda R_0=T_0\). Let \(\epsilon_0\kappa(y_0-T/2)\) be
+the Kummer reading in this orientation. Since the descent function
+has divisor \(3(T_0)-3(O)\) and regularized value \(1/T\) at
+\(T_0\), the compatible choices satisfy
+\[
+ gR_0=\chi_g(R_0+\tau_g T_0),\qquad
+ \tau=-\epsilon_0\kappa(T),\qquad
+                    \partial Y_1=-\tau\cup d .
+\]
+Here the signs of the two coefficients of the odd lift are odd
+and additive. Adjust \(R_0\) by a multiple of \(T_0\) to normalize
+at the involution.
+
+Index the embeddings of \(L_d\) by \(j\in\F_3\) with action
+\(j\mapsto d_g+\chi_g j\). The zero embedding has stabilizer
+\(G_{L_d}\) containing the chosen involution. For a local point
+\(P_0\) realizing \(D_2\) take a \(\lambda^2\) division \(R\)
+with that cocycle. Write
+\[
+ Q_0=\lambda R,\qquad Q_j=Q_0+jT_0,\qquad
+                      w_j=T/x_0(Q_j).
+\]
+Thus \(gQ_0=\chi_g(Q_0+d_gT_0)\) and the three coordinates are
+an ordered element of \(L_d\otimes k_v\).
+Move the point in its open Kummer class to avoid singular
+denominators and coincident coordinates. The chord formulas
+\[
+ x_0(\lambda Q_0)=-\frac{x_0(Q_0)^3+T^2}{3x_0(Q_0)^2},
+ \quad
+ x_0(Q_0\pm T_0)=\frac{\mp T(y_0(Q_0)\mp T/2)}{x_0(Q_0)^2}
+\]
+give
+\[
+ w^3+3x_0(P_0)w+T=0,\qquad \Tr w=0,\quad N_{L_d/k}w=-T .
+\]
+Conversely any nonzero global trace-zero \(w'\in L_d\) gives
+\(T'=-N_{L_d/k} w'\) and the same cubic with one \(x_0\in k\).
+Its discriminant is \(-108(x_0^3+T'^2/4)\) of squareclass
+\(-3\), since the permutation sign is \(\chi\). Thus it gives
+a rational point. The three ordered \(x\) coordinates select the
+division \(Q'_0\) uniquely from the two possible signs, because
+changing sign exchanges the two other distinct coordinates. The
+same formulas give \(gQ'_0=\chi_g(Q'_0+d_g T'_0)\).
+In particular its \(\lambda\)-image is rational with first Kummer
+representative \(d\).
+
+Let \(P_L=\operatorname{Ind}_{G_{L_d}}^{G_k}\mu_3\) and
+\(A=P_L/\mu_3\) modulo the diagonal. In the coordinates
+\((\sum X_j,\sum j X_j)\) of sum and moment the action is
+\[
+                   g(a,b)=(\chi_g a,\ b+d_g\chi_g a).
+\]
+The ordered Kummer class of \(w\) maps to
+\begin{equation}\label{wild:moment}
+                    -\epsilon_0(\tau,d\tau-Y_1)\qquad\text{in }H^1(k_v,A).
+\end{equation}
+Indeed choose the three cube roots so their product gives the
+chosen cube root of \(-T\). The sums then agree literally.
+Both moments have differential \(-d\cup\kappa(T)\).
+On positive elements killing \(d\), the moment of the ordered
+element is the Kummer reading of
+\[
+ w_1/w_2=\frac{x_0(Q_0-T_0)}{x_0(Q_0+T_0)}
+   =-\frac{y_0(Q_0)+T/2}{y_0(Q_0)-T/2}
+                             \sim y_0(Q_0)-T/2 .
+\]
+Here the last equality modulo cubes uses the elliptic equation.
+This is the lower Kummer of \(Q_0\) via \(R\) in the chosen
+orientation. Thus any difference on the positive group is a multiple
+of \(d\), removable by a coboundary in \(A\). Restriction and
+corestriction give \eqref{wild:moment}. This proof works equally
+for the global ordered point.
+
+The global old class on the right of \eqref{wild:moment} lifts to
+\(H^1(k,P_L)\), since locally it lifts everywhere and
+\(H^2(k,\mu_3)\) injects into its localizations. By Shapiro choose
+the lift \(w^0\in L_d^\times\). Include its support in \(S\).
+At every prescribed old place multiply the ordered element by a
+base scalar \(b_v\) so that \(b_v w_v\) agrees with \(w^0\)
+modulo local \(L_d\)-cubes. This is exactness for the diagonal
+submodule. The norm changes only by a cube. Include the
+archimedean signs in the choice. Consequently the total prescribed
+Artin class is trivial on the elementary abelian three-quotient
+of any fixed old Frobenius extension over \(L_d\) unramified
+outside \(S\). Indeed the ratios to the principal idele \(w^0\)
+are cubes at the prescribed places, and \(w^0\) is a unit at all
+other places. We will add an auxiliary prime \(o\) split on this
+old extension.
+
+\subsection{The Frobenius quotient and its order}
+We describe the finite data before choosing the new primes.
+Include the line action, the full old scalar groups unramified
+off \(S\) in both signs, the two-layer action and \(X_2\).
+Include also the old dual cocycles and primitives specified below,
+and the primitive list of Section~\ref{wild:endsection}.
+For the latter first list the possible scalar testers over the
+earlier recording set and then add the supports of their chosen
+primitives to \(S\), with unramified conditions at added good sites.
+Section~\ref{wild:endsection} verifies that the earlier list still
+contains every resulting tester. All subsequent primitives for
+ordinary scalar and two-dimensional tests can be taken unramified
+off this enlarged \(S\) by the strict injections below.
+
+On \(N\) the quotient generated by the two-layer data, the
+ordinary scalar characters and the line and sign action is elementary
+abelian. Indeed \(\rho\) is trivial and \(\eta=0\) there. This
+elementary quotient is used for the first choice of odd readings.
+The extra primitives of bilinear products need not restrict to
+characters on \(N\). For the enlarged quotient the property we need
+is exponent three on the positive subgroup over \(L_d\).
+Here \(d=0\). On \(J/\lambda^2\) write
+\(g-1=\theta_g N_\theta+\lambda f_g\).
+Its cube modulo \(\lambda^2\) is
+\(\lambda\theta_g^2 N_\theta f_g N_\theta=0\), since the true
+\(b,z\) lines are preserved. Also the upper of \(X_2(g)\) is
+\(\theta_g y\), with \(y\) liftable along \(e_2-e_1\), where
+the action is scalar because the elliptic ratio is trivial.
+Thus \(1+g+g^2\) kills this lifted term modulo \(\lambda^2\)
+and kills every lower term by \(N_\theta^2=0\).
+This proves \(X_2(g^3)=0\). The same holds on conjugates since
+the positive kernel of \(d\) is normal. For the old two-dimensional
+dual cocycles the action on this subgroup is trivial, and all the
+additional primitive differentials there are bilinear products of
+characters. Such a primitive vanishes at \(g^3\) by summing the
+differential at \(g,g^2\). The finite quotient generated by these
+actions and cochains can therefore be taken normal over \(k\)
+and has the stated exponent over the positive part of \(L_d\).
+
+In particular its abelianization over \(L_d\) has only the sign
+in addition to the elementary three-part. We can toggle the former,
+if necessary, by multiplying an old plane vector at a good
+sign-inert place by the cube of a base uniformizer. Its cubic
+tests do not change and the parity of its norm valuation changes.
+Include such a good place from the outset. This achieves trivial
+old Artin class on the full abelianization, using the preceding
+ordered calculation.
+
+\subsection{The three new primes}
+Choose \(o\) split completely on the old quotient. By Poitou--Tate
+there are additive and odd characters \(X_o,Y_o\) with normalized
+residue one there, zero localization at \(S\), and unramified
+elsewhere. The tests for either construction are the full old
+opposite group, zero at \(o\).
+At \(o\) prescribe
+\[
+                 (w_0,w_1,w_2)=(\pi u,1,-1-\pi u),
+\]
+where \(\pi\) is a uniformizer and the unit \(u\) makes the scalar
+change the class \(Y_o\). Normalize the inertia coordinate by the
+common scalar orientation, so the new \(\tau\) has residue one.
+There is no contribution to the old Artin tests since \(o\) splits.
+On the extra additive character \(X_o\) the total Artin value
+is also zero by reciprocity against \(Y_o\), since the plane norm
+at \(o\) represents this change and \(T\) is a local cube there.
+The two characters add independent coordinates over the old
+positive field by their private ramification and opposite signs.
+In particular the abelianization over \(L_d\) acquires only the
+additional additive coordinate, since the odd coordinate is
+negated by \(c\).
+
+On the elementary old line kernel take an odd element \(\delta\)
+with \(\tau(\delta)=1,\ U_z(\delta)=0\). This is possible since
+restriction loses only \(\langle d\rangle\) on odd characters and
+\(\tau\notin U_z+\langle d,L\rangle\) by Proposition~\ref{wild:dim}.
+In fact \(U_z=0\) at this stage. On a quotient enlarged by
+primitives lift half this element to \(\rho\in N\) and use
+\(\widehat\delta=\rho c\rho^{-1}c^{-1}\). It has the same old
+readings, is a commutator over \(L_d\), and satisfies
+\(c\widehat\delta c^{-1}=\widehat\delta^{-1}\).
+The order-two complement exists in these quotients because the
+positive kernel is a three-group. We omit the hat below.
+
+Prescribe old Frobenius \(\delta\) at \(p\) and the identity at
+\(q\), with
+\[
+                  X_o(p)=-X_o(q)\ne0,\qquad Y_o(q)\ne0.
+\]
+The old product is a commutator over \(L_d\), the new additive
+readings sum to zero, and the odd readings are unrestricted in
+the abelianization. These are exactly the compatibility tests of
+Hypothesis~\ref{wild:product}. Apply it once, choosing the prime
+over each of \(p,q\) to correspond to the embedding \(j=0\).
+The resulting \(w'\) gives the single new scalar \(T'=-Nw'\).
+The two new degree-one primes split on the line and sign data.
+In choosing lifts of Frobenius one may realize the specified
+representatives, since each conjugacy prescription is over \(L_d\).
+No mutual residue symbol is used.
+
+\subsection{Scalar groups at the three sites}
+Write \(\psi=\tau'-\tau\). Then \(\psi\) is zero at \(S\), equals
+\(Y_o\) at \(o\), and has residue one at \(p,q\).
+All old additive characters are zero at the three sites by the
+odd choice and the two splittings. All old odd characters are zero
+at \(q,o\). For each torsion row \(\tau_i=\tau,\tau-d,\tau+d\)
+impose the new graph spanned by \(\tau_i+\psi\) and its additive
+annihilator. We have \(\tau_i(p)=1,\ \tau_i(o)=\tau_i(q)=0\).
+The new relaxed additive group equals the old one. In fact take
+an additive \(X_q\) of residue one at \(q\), zero at \(S\) and
+unramified elsewhere, using the zero old odd readings at \(q\).
+Reciprocity gives \(X_q(o)=Y_o(q)\ne0\) and the same Frobenius
+reading for \(X_o,Y_o\) at \(o\).
+A new additive class with residues \(m_o,m_p,m_q\) has
+\(m_p=0\) by pairing with \(\psi\). Subtract
+\(m_oX_o+m_qX_q\) to obtain an old class. The graph at \(o\)
+forces \(m_q=0\), and that at \(p\) forces \(m_o=0\).
+Every old additive class satisfies the graphs.
+
+The odd continuation of an old \(u\) is
+\[
+                  u+\frac{u(p)}{\tau_i(p)}\psi .
+\]
+It satisfies the graphs. For injectivity take a new odd class
+zero at \(S\). Pairing with \(X_o\) forces equal residues at
+\(p,q\). Subtract multiples of \(\psi,Y_o\) to kill the three
+residues. The remaining old class is zero by old injectivity.
+In the resulting linear combination the graph at \(q\) kills
+the \(Y_o\) coefficient, and the graph at \(p\) kills the
+\(\psi\) coefficient. Duality gives the exact old odd image at
+\(S\). Apply these assertions coordinatewise before imposing any
+coupled conditions at \(S\). This proves the claimed continuation
+of all first spaces.
+
+\subsection{Completing the two-layer lift}
+Use the tensor of Section~\ref{wild:movesection} in the ordered
+basis \(r,u=b+b^*,y,z'=-z\).
+It is two consecutive copies of \(A\) with \(\theta\) carrying
+the first to the second. Write
+\[
+  U=(\psi,\psi\eta-\xi'+\xi)=(C,Q_*),\qquad
+   \partial C=0,\quad \partial Q_*=-\theta\cup C .
+\]
+Let \(Y'_1\) be the global lower cochain of the actual ordered
+point on the new elliptic. Fix throughout
+\begin{equation}\label{wild:fixedpair}
+              C=(\psi,P_*),\qquad
+                  P_*=\psi d-(Y'_1-Y_1).
+\end{equation}
+This fixes the \(B^\dagger\) projection, which detects exactly
+the \(b^*\) entry on the lower correction. By \eqref{wild:moment}
+the class of \(C\) is the image of
+\(-\epsilon_0\kappa(w'/w^0)\) in \(A\). Thus \(C\) is a
+coboundary at \(S\). At each of \(o,p,q\) the coordinate \(j=0\)
+of \(w'\) has valuation one and the other two are units with ratio
+reducing to \(-1\), by the trace-zero condition. Thus the moment
+is zero. The old moment is also zero there by the Frobenius
+choice, since the old \(h,b,b^*\) lower entries restrict to
+additive characters on \(N\). Hence at these three places
+\(C=(\psi,0)\) literally.
+
+At an old site take \(C=\partial c_v\) in \(A\), and choose
+\(Q_{*,v}=\theta\cup c_v\) to give a full tensor coboundary.
+This is the local scalar frame change. Allow also the \(K_z\)
+shifts in the second coordinate of \(Q_{*,v}\) and, at split
+\(d=0\), multiples of \(\theta\) in its first coordinate.
+These are the Kummer shifts in Section~\ref{wild:movesection}.
+At the three new sites \(d,\theta\) vanish and
+\(s,\xi_b,\xi_{b^*}\) have zero readings. Choose \(Q_{*,v}\)
+to cancel the remaining old lower coordinates there, with
+homogeneous changes the two scalar graphs of \(\tau'\).
+This is exactly the Kummer prescription, since the first action
+digit is scalar on \(y,z'\). Elsewhere use unramified conditions.
+
+We justify first the absolute equation, then the local matching.
+For either \(A\) or \(A^*=\Hom(A,\mu_3)\) the restricted
+degree-two kernel is zero for the old set and all enlargements.
+Indeed a strict first class on the dual restricts to an unramified
+character on \(k(\zeta,\sqrt[3]D)\), zero over the prescribed
+places, hence trivial by the class group condition. On the
+remaining sign and cubic quotient it restricts trivially to the
+positive cyclic subgroup by the old Frobenius test. Its index is
+two, so this proves the claim by Poitou--Tate.
+In particular the local solutions just given imply the absolute
+equation for \(Q_*\) is soluble.
+
+A global test \(b_0=(a_0,c_0)\) on \(A^*\) has odd last
+coordinate in the old \(K_z^\perp\) conditions and the three
+new scalar graphs. By the continuation just proved this belongs
+to the old \(U_z\), which is zero by the first two odd rows of
+\eqref{wild:firsttable} and the odd \(e\) projection at the
+negative wild place. Thus \(c_0=0\); it is an odd character
+with the normalization at the involution. The first coordinate
+is now an additive character satisfying the three new graphs.
+It is old and locally zero at the new sites. These tests therefore
+form a subspace of a finite old list. At each split old place with
+\(d=0\) they annihilate the permitted shift \(\theta y\).
+
+It follows that \([\theta\cup b_0]\) is locally zero in degree
+two with coefficients \(A^*\). At places with \(d\ne0\) the
+invariants of \(A\) are the second coordinate, where the cup
+is zero. At \(d=0\) with nonsplit sign the same holds, and in
+the split case the remaining invariant is \(\theta\cup a_0\),
+zero by the shift just noted. Outside \(S\) both entries are
+unramified. The old degree-two injection gives a cochain \(Z\)
+unramified off \(S\) with
+\[
+                        \partial Z=\theta\cup b_0 .
+\]
+Choose these cochains for all old tests satisfying the old
+conditions before making the Frobenius choices. Normalize them
+at the involution by averaging. They are among the primitives
+allowed above.
+
+A primitive of \((-\theta\cup C)\cup b_0\) is
+\[
+                J_0=(\theta C)\cup b_0-C\cup Z
+\]
+since \(\partial(\theta C)=-\theta\cup C-C\cup\theta\), with
+\(\theta C\) pointwise. Thus the Poitou--Tate test for the
+local prescriptions is the sum of the invariants of
+\(Q_{*,v}\cup b_0-J_0\). At old sites this is a coboundary,
+namely \(\partial(c_v\cup Z)\) for the choice above.
+At new sites only \(C\cup Z\) remains. The only reading needed
+is the first coordinate of \(Z\) on Frobenius. On \(N\) it is
+an additive character under the involution, since \(d,\theta\)
+vanish. It therefore vanishes on the odd choice at \(p\), and
+it vanishes at \(o,q\) by old splitting. Unramified places
+contribute zero. This proves the local matching and gives the
+required \(X'_2\), with the unchanged \(h\) coefficient and
+the genuine \(D'_2\).
+
+\subsection{Preservation of the primary forms}
+Only the additive row of \(E_2\) could require a nontrivial
+rank calculation after the change. We give the simultaneous
+argument. Gauge the old odd first spaces by zero reading at
+\(\delta\), possible by subtraction of the corresponding
+torsion rows since all \(\tau_i(\delta)=1\). The additive
+spaces already vanish there. All gauged representatives persist
+literally and vanish at the three new places by the scalar
+continuation. This identifies the old and new spaces modulo
+the displayed torsion rows. The chosen split scalar inertia
+forces those rows to account for the entire torsion image,
+since any rational three-primary torsion of greater division
+length would be fixed by inertia despite its invertible
+first digit.
+
+For each pair \(y_1,y_2\) in a basis of one such signed first
+space choose a cochain \(H_0\) with
+\(\partial H_0=\beta(y_1\cup y_2)\), using its residual Gram
+form. This is possible with support in \(S\) by the scalar
+degree-two injection. The right side vanishes in local cohomology
+by isotropy at split places and by \(H^2(k_v,\F_3)=0\) at
+nonsplit places. Take \(H_0\) invariant under the involution.
+These are bilinear primitives in the finite list preceding
+the norm. To make the order explicit, first select \(\delta\)
+on the elementary quotient and gauge the old spaces. Adjoin
+their primitives and use the commutator lift of \(\delta\)
+specified above. The two inputs vanish there, so
+\(H_0(\delta)=H_0(\delta^{-1})=-H_0(\delta)\).
+The readings therefore vanish at \(p\), and also at \(q,o\).
+
+The change of the extension operator in the two-layer pairing
+is \(\psi I\). The change of the differential of a lower solution
+for \(y_1\) is \(-\psi\cup y_1\). After contraction with \(y_2\)
+the primitive is \(\psi\cup H_0\), by the cup product rule.
+At old sites where \(\psi=\partial a_v\) the lower solution
+changes by \(-a_v\cup y_1\) in a compatible frame. Its tested
+value minus the primitive is \(-\partial(a_v\cup H_0)\).
+At the new places both first classes vanish and the remaining
+invariant is zero by the Frobenius readings of \(H_0\).
+All other terms are unramified. This proves equality of the
+primary pairings, with the indicated torsion identifications.
+
+\subsection{The third coefficient of the ordered point}\label{wild:third}
+The local input in the norm construction can be specified through
+three layers. Before the prime choices, take the \(X_{3,v}\)
+of Proposition~\ref{wild:row} and prescribe
+\(D_{3,v}=B^\dagger X_{3,v}\), a genuine local continuation of
+\(D_2\). Choose a realizing point and a \(\lambda^3\) division
+\(R_{3,v}\) with exactly that cocycle, possible by changing the
+division by torsion. Use \(R=\lambda R_{3,v}\) and
+\(Q_0=\lambda R\) in the ordered calculation. All three
+coordinates may be required distinct and finite, with descent
+functions defined, by moving the point in its open Kummer class.
+The same \(w^0\) and the same argument modulo the diagonal
+give the local plane prescriptions \(b_v w_v\).
+
+Make the approximation in Hypothesis~\ref{wild:product}
+sufficiently close at every old finite site. Identify the new
+elliptic with the old one using the local cube root \(a_v\)
+of \(T'/T\) close to \(b_v\), with the map from old to new
+given by \((x_0,y_0)\mapsto(a_v^2x_0,a_v^3y_0)\).
+Under this identification the ordered \(\lambda\) division
+\(Q'_0\) is near \(Q_0\). Indeed \(w'_j/a_v\) is close to
+\(w_{v,j}\), so the ordered \(x\) coordinates are close.
+The wrong sign would interchange the other two distinct
+coordinates. Disjoint neighborhoods exclude this, including
+when the local \(d\) is trivial.
+
+Choose a local \(\lambda^2\) division of the normalized \(Q'_0\)
+near \(R_{3,v}\) by the inverse function theorem. Its Kummer
+cocycle is the same as the old one under the identification.
+For precision one may work in a finite local extension containing
+the old divisions and torsion. Choose disjoint neighborhoods
+of the finite translates of \(R_{3,v}\). The Galois translates of
+the new division lie in their respective neighborhoods by uniqueness
+of the inverse branches. Their torsion differences are therefore
+exactly the corresponding old differences. A global division
+of the new point above the specified \(Q'_0\) differs from this
+local one only by a point of \(E[\lambda^2]\), since their
+\(\lambda^2\) images are identical. On the positive local group
+its coboundary changes only the last coefficient, by a multiple
+of \(\tau\).
+
+In the notation of \eqref{wild:fixedpair} the local comparison
+is therefore multiplication by the scalar frame
+\(1-\lambda c_v^{(1)}+O(\lambda^2)\) on \(D_{3,v}\), up to a last
+multiple of \(\tau\). Here \(P_*=c_v^{(1)}d\) on the positive local
+group by the literal two-layer comparison. This determines the
+first coordinate of the tensor frame at \(d\ne0\). At \(d=0\)
+it is free in the positive-group equation \(P_*=c_v^{(1)}d\).
+Use the frame from the ordered division. At a nonsplit site the
+full scalar coboundary fixes this first frame uniquely, since
+\(H^0(k_v,\mu_3)=0\), and it is the one given by the local cube root. The remaining last multiple
+pairs trivially in Section~\ref{wild:endsection}. This proves
+Proposition~\ref{wild:normprop}.

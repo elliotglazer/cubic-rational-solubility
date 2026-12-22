@@ -1,0 +1,233 @@
+\section{Local choices}\label{wild:local}
+For a local field \(K\) write \(K(U)\) for the odd elliptic first
+condition of parameter \(U\). Superscripts \(+,-\) on first spaces
+refer to the additive and odd signs respectively.
+At a place containing \(\zeta\) the two signs coincide, so each
+elliptic Kummer has half the scalar dimension by local duality. Over
+the smaller field the two Kummer spaces are exact annihilators,
+using \(\operatorname{diag}(-1,1)\) on \(F\).
+
+\begin{lemma}\label{wild:split}
+For every finite \(K/\Q_3\) and every \(T\in K^\times\),
+\[
+                   K_F^-(T)=K(1/T)t\ \oplus\ K(TD)e .
+\]
+For \(K=\Q_3\) the spaces \(K(1/D),K(D),K(1)\) have dimensions
+\(2,1,0\), respectively.
+\end{lemma}
+\begin{proof}
+Normalize \(v(3)=1\), and put \(h_1=r_1-r_2=D/27\).
+The two roots are unit cubes and \(v(h_1)=2\).
+A unit differing from one by depth strictly greater than \(3/2\)
+is a cube by the principal-unit logarithm. For the first reading of
+\eqref{wild:genus}, if \(v(z_0-r_1)\le0\), then
+\((z_0-r_2)/(z_0-r_1)\) is a cube and so is \(Tz_0(z_0-r_1)\).
+If \(v(z_0-r_1)>3/2\), the reading \(z_0\) is trivial. In the remaining
+range put \(w=z_0-r_1\) and
+\[
+                 z_1=r_1+w\sqrt{1+h_1/w}
+\]
+with the root reducing to one. Then \(v(z_1-z_0)=2\), so the two units
+have the same reading. Also \((z_1-r_1)^2=(z_0-r_1)(z_0-r_2)\).
+Thus \(Tz_1(z_1-r_1)\) is a cube in this case too. With \(z_1=z_0\)
+in the first case, use \(Y_0=-z_1/(r_1T)\).
+Its product with \(Y_0+1/T\) is \(z_1(z_1-r_1)/(r_1^2T^2)\), a cube,
+and its reading differs by a torsion reading.
+
+For \(v'=(z_0-r_1)/(z_0-r_2)\) write
+\[
+       (T/h_1^2)X_0^3=\frac{v'}{(1-v')(r_1-r_2v')}.
+\]
+If \(v(1-v')\le0\), replace \(r_1-r_2v'\) by \(r_2(1-v')\)
+modulo cubes. At depth greater than \(3/2\) the reading is trivial.
+Otherwise set
+\[
+ v''=1-(1-v')\sqrt{1+h_1/(r_2(1-v'))}.
+\]
+This preserves the reading and
+\(r_2(1-v'')^2=(1-v')(r_1-r_2v')\).
+Consequently \(v''(1-v'')\sim T/h_1^2\), where \(\sim\) denotes
+equality modulo cubes. Use \(Y_0=-(T/h_1^2)v''\) on the elliptic of
+parameter \(T/h_1^2\sim TD\). The calculations work over every residue
+field of a closed point. Move divisors off the finite exceptional
+locus and take norms, which preserve elliptic Kummers by trace of
+points. This proves inclusion in the stated sum. Over \(K(\zeta)\)
+the dimensions are equal by duality. Restriction and corestriction
+give equality on each sign over \(K\).
+
+For the remaining assertions and for later use, give the valuation
+integer values, put \(e_0=v(3)\), and suppose \(i=v(U)\) is prime to
+three. In addition to the torsion line of \(U\), every grade
+\(0<j<3e_0/2,\ j\equiv i\bmod3\) occurs with arbitrary leading
+coefficient. Indeed \(Y_0=Uw\) gives \(U^2w(1+w)=X_0^3\).
+Prescribe \(v(X_0)=(2i+j)/3\) and the leading unit. The simple root
+after rescaling yields \(w\) of depth \(j\), and
+\(Y_0\sim U^2/(1+w)\).
+These grades are independent since the first unit grade of a cube
+below \(3e_0/2\) is divisible by three. When \(\zeta\in K\),
+\(e_0\) is even, and the grades together with torsion already have
+dimension \(1+[K:\Q_3]/2\). Hence \(K(U)\cap K(1/U)=\langle U\rangle\).
+Restriction gives the same intersection in general. For \(K=\Q_3\)
+this makes \(K(1/D)\) full and \(K(D)=\langle D\rangle\).
+For \(U=1\) two unit factors would have product \(2\bmod9\).
+If one factor has positive valuation it has valuation divisible by
+three and the other is a cube up to sign. If the valuation is negative
+the same argument after division by \(Y_0^2\) gives trivial reading.
+This proves \(K(1)=0\).
+\end{proof}
+
+\subsection{The nonsplit wild and toric marks}\label{wild:mark}
+The extra local data we need are two places where \(s-\theta\) rules
+out a prescribed additive vector on \(F\). In addition we impose at
+\emph{every} split toric place with \(d=0\) and \(\theta\ne0\) the
+specific choice given below. This latter requirement controls the
+terminal local comparison.
+
+First take an odd extension \(K/\Q_3\) killing \(d,\theta\) with
+\(e_0\equiv3\bmod4\) and odd residue degree \(f_0\).
+The field of Section~\ref{wild:dimsection} has \(e_0=27,f_0=1\).
+Use \(T\) a uniformizer. The grade count just given and
+\(\dim H^1(K,\mu_3)=1+e_0f_0\) show
+\[
+ \dim K(T)=1+f_0(e_0+1)/2,\quad
+ \dim K(1/T)=1+f_0(e_0-1)/2,\quad
+ K(T)+K(1/T)=H^1(K,\mu_3).
+\]
+Indeed the lower bounds meet the dimension of the sum since the
+intersection is precisely the common torsion line. Thus
+\(A=K(T)^\perp\) has odd dimension \(f_0(e_0-1)/2\) and
+\(A\cap K(1/T)^\perp=0\).
+
+\begin{lemma}\label{wild:marklemma}
+At this place there is a local two-layer Kummer \(X_2=\lambda W\)
+with \(s=W_h\ne0\) in \(A\) and \(W_{b^*}=0\).
+\end{lemma}
+\begin{proof}
+Use \(\Lambda=\Lambda_J,\ \Lambda'=\Lambda_Y\) and the isotropic space
+\[
+ H=\langle Q,R\rangle\subset\Lambda'/\lambda\Lambda',
+                  \qquad R=t-\beta_1.
+\]
+The reduction of \(\Lambda\cap\Lambda'\) in the second neighbor is
+\(H^\perp\) by the basis in Section~\ref{wild:lattice}.
+Thus \(\lambda\Lambda\bmod\lambda^2\Lambda'\) has upper \(H\)
+with the indicated lifts and lower \(H^\perp\).
+The first action digit on \(Y\) is scalar. By Lemma~\ref{wild:split}
+the additive \(Y\) Kummers supported on \(H\) are exactly \(A Q\).
+In fact the \(R\) coefficient belongs to \(A\cap K(1/T)^\perp\).
+
+Choose two-layer local Kummers lifting \(sQ\) linearly for \(s\in A\),
+and write their lower cochains as \(\xi_s\).
+Modulo \(H^\perp\) these are odd cocycles because the differential is
+\(H\)-valued. The available lower changes are the odd first Kummers
+of \(Y\), by the successive Kummer sequences. The annihilator of
+their image in this quotient is exactly \(AQ\) by duality. Hence the
+lower entry can be made zero in the quotient precisely for \(s\)
+in the radical of
+\[
+              (s,u)\longmapsto
+                 \inv_K\langle \xi_s\cup uQ\rangle .
+\]
+The form is independent of the lifts and alternating. Indeed the
+two-layer Weil cup of the local Kummers is zero, and its lower--upper
+minus upper--lower formula gives the sum of the two transpose entries
+by graded commutativity. There is no upper action correction by
+isotropy of \(Q\). Odd dimension gives a nonzero radical vector \(s\).
+
+Change its lift accordingly and use a coboundary for literal vanishing
+in the quotient. Continue it through three layers on \(Y\) with these
+representatives. Its numerator \(U\) lies in \(\lambda\Lambda\),
+since \(\lambda^2\Lambda'\subset\lambda\Lambda\).
+The isogeny to the opposite \(J\) gives \(\lambda U=\lambda^2W\),
+so shortening gives a first local Kummer \(W\).
+Equivalently \(\partial U\in\lambda^3\Lambda'\) implies
+\(\partial(U/\lambda)\in\lambda\Lambda\).
+The reading of \(\lambda W\) in \(Y\) is \(sQ\), which is precisely
+the assertion on the two coefficients.
+\end{proof}
+
+Use this mark on six identical copies. It excludes every nonzero
+multiple of \(s-\theta\) from the additive \(t\) projection of \(F\).
+The sign is nonsplit, so \(H^2(K,\F_3)=0\).
+
+A toric place means \(v((3+a)/(3-a))\ne0\).
+At such a tame place \(d=0\), both \(r_i\) are cubes, and after a
+common cube scaling one is a unit equal to one and the other has
+valuation at least three. This includes the dyadic unit case.
+Use \(T=1\). Over the positive local field the surface Kummer is
+the graph \((u,ku)\) of a sign \(k=\pm1\). In fact when \(r_2=1\)
+and \(r_1\) vanishes on reduction, take \(z_0\) of valuation one with
+arbitrary leading unit. Then \((1-r_1/z_0)(z_0-1)\) is a cube
+by Hensel and the second reading is \(-z_0\) modulo cubes. Interchange
+the roots for the inverse graph. These vectors span the full graph
+by variation of the unit and exhaust the dimension by duality.
+The graph descends to each sign.
+
+There is at least one toric place suitable for the required nonzero
+mark. Write \(a=9A_0/B_0\) in lowest terms with both entries prime
+to three. Set \(g_0=\gcd(B_0+3A_0,B_0-3A_0)\in\{1,2\}\).
+The coprime integers \((B_0\pm3A_0)/g_0\) are equal and nonzero
+modulo three but distinct modulo nine. Some prime factor is
+different from \(1\bmod9\), since otherwise both signed integers
+would be \(1\) or \(-1\bmod9\) with the same sign.
+This gives a toric prime \(p\ne3\).
+
+If \(p\) is split, the radical of \(\theta\) reduces to
+\(\zeta^{\pm1}\) there, so \(\theta\) is unramified nonzero.
+The two elliptics have good reduction and agree locally.
+Use the actual axis \(e_2-e_1\) and continue the unramified
+\(\theta\) Kummer through two layers along this axis.
+The projections are \(s=-\theta,\ s-\theta=\theta,\ s+\theta=0\),
+and \(B^\dagger X_2=0\). Its first representative is \(\theta y\).
+Use this choice also at all other initially prescribed split
+tame places with \(\theta\ne0,\ d=0,\ T=1\) in cube classes,
+and zero if both characters vanish. The axis construction uses
+only the good elliptics at these places.
+At fixed scalar these replacements are by \(\lambda\) times local
+first Kummers, whose effect on the lifting tests is checked in
+Section~\ref{wild:first}.
+
+If \(p\) is nonsplit, take six identical copies after an odd
+unramified extension killing \(\theta\). We claim one can take
+\(X_2=\lambda W\) with \(W_h\) unramified nonzero. On \(F\)
+inertia is trivial modulo \(\lambda^2\) by the digits. It factors
+through tame pro-three inertia, with eigenvalues roots of unity
+by Frobenius conjugation. A root congruent to one modulo
+\(\lambda^2\) must be one, so the action is unipotent. Its image
+under \(I-1\) for a tame generator \(I\) is nonzero by the ramified
+Kummer reading in the graph. The saturated image line reduces to
+\(t+ke\), since a Kummer on inertia here is obtained by applying
+\(I-1\) to a divisible torsion point. Indeed multiplication by three
+is invertible on the open pro-\(p\) subgroup of the local points.
+The other factors are unramified. On \(J\) the saturated image
+therefore reduces to \(b+kz\), by multiplying a primitive generator
+by \(\lambda\). The invariant lattice is the perpendicular of the
+saturated line by unitarity, and has a lift of \(h+kb^*\).
+Over the sign extension apply \((\mathrm{Frob}-1)^{-1}\) on the
+invariant rational Tate space to the lift divided by \(\lambda\).
+The inverse exists by finiteness of rational local torsion. This
+gives the required unramified Kummer there. Project to the required
+sign by trace divided by two, which preserves the additive reading
+on \(h\) in the opposite system.
+
+We record also a consequence for every initially prescribed split
+tame place with \(d=0\) and trivial scalar, whether or not it
+is toric. The elliptics are unramified and \(\theta\) is
+unramified. On \(F\) the first inertia digit is zero. The same
+unipotence argument shows that inertia is trivial or has an
+isotropic saturated image line. The latter reduces to \(t\pm e\)
+by the residual Gram form, and hence reduces to \(b\pm z\)
+on \(J\) by multiplication by \(\lambda\).
+Every first Kummer of the form \(zv\) therefore has \(v\)
+unramified, since that line misses the \(z\) axis.
+Moreover \(s=-\theta\) at every such place, so for the local
+condition \eqref{wild:projectedtest} below the two unramified
+elliptic coordinates force \(v+q\) unramified and
+\(s\cup v-\theta\cup q\) locally zero. This argument also covers
+collisions of the two unit roots in \eqref{wild:genus}.
+
+In either case \(s-\theta\ne0\) at the chosen toric place, and the
+graph excludes every nonzero multiple of it as a pure additive
+\(e\) vector on \(F\). Together with Lemma~\ref{wild:marklemma}
+this excludes every nonzero pair on \(F\) with both coordinates
+multiples of \(s-\theta\).

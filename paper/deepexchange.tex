@@ -1,0 +1,396 @@
+\section{Ramification of a pair interchanged by descent}
+\label{sec:deepexchange}
+
+In this section $m=3$ in Lemma~\ref{partition:minority}.
+Assume the two majority elliptic axes are defined over
+$E=\Q(\zeta)$ and exchanged over $\Q$. We consider the
+case in which they have the same residual line, and their common
+elliptic polarization degree $m_*$ is divisible by nine.
+We obtain a restriction on every inertia group away from three.
+In particular, the possible ramification is visible already in a
+cyclic cubic extension of $\Q$.
+
+\subsection{The global rotation character}
+
+Assume the positive axes are distinct on a pro-three Sylow $U$
+and the lattice in their span $C$ is nonsplit in the sense of
+Lemma~\ref{definitepair:glue}. Write $w_+,w_-$ for primitive
+generators of the axes with equal reductions. Put
+\[
+             d=v_3(m_*)\ge2,\qquad
+             y=(w_+-w_-)/\lambda\bmod\lambda .
+\]
+The two-space $D$ in $M$ obtained by reducing the intersection
+lattice of $C$ is totally isotropic, by
+Remark~\ref{definitepair:depth}. Assume that $X$ has points
+everywhere locally and no rational point. By
+Corollary~\ref{scalarell:scalar} and the table in
+Proposition~\ref{definitepair:table} one can take the common
+reduction to be $z$ in rotation coordinates. By subtracting a
+multiple of $z$, $y$ can be represented by a nonzero middle
+vector of dot square zero. It has three nonzero coordinates.
+Individual negative conjugations in the internal Eisenstein
+model change their signs, so we can make this vector
+$u=(1,1,1)$. In a row involving a three-cycle the vector was
+already proportional to $u$. Consequently the image $S$ acts by
+rotations and cyclic permutations in the new marking, and
+$D=\langle z,u\rangle$.
+
+As in \eqref{cmfour:normalized}, on the positive group $G_E$
+the full Tate action on the two axes is a common elliptic
+character times two finite characters with values in $\mu_6$.
+The two latter characters agree modulo $\lambda$ because of
+the common residual line. Write them as
+\[
+                      \epsilon_0\,\zeta^{\psi},\qquad
+                      \epsilon_0\,\zeta^{-\psi}
+\]
+with $\epsilon_0$ valued in $\mu_6$ and $\psi$ additive with
+values in $\F_3$. This uses the unique square root of their
+ratio in $\mu_3$. A negative element interchanges the two axes
+and conjugates the units, so $\psi$ is invariant under that
+element. It therefore extends to a character of $G_\Q$, for
+instance by giving complex conjugation value zero.
+It is nonzero since the characters differ on $U$.
+In what follows normalize the representation by dividing by
+the common elliptic character including $\epsilon_0$, and
+write $R$ for this action. On $U$ this has no effect modulo
+$\lambda$. The action on $D$ gives
+\begin{equation}\label{deepexchange:sum}
+       \psi(g)=c\sum_i v_i\quad(c\in\F_3^\times)
+       \qquad\text{when }g\in U\text{ maps to }r_v p^j .
+\end{equation}
+Indeed the action on $y$ adds a nonzero multiple of
+$\psi(g) z$ by the divided difference, and one can use
+\eqref{definitepair:rotations}.
+
+\begin{proposition}\label{deepexchange:inertia}
+At a rational prime $q\ne3$, conjugate a pro-three Sylow of
+geometric inertia into $U$. A generator of its image on the
+lines has the following alternatives.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item It is trivial.
+\item It is a rotation supported on just one coordinate. In
+this case $\psi$ is ramified, $q\equiv1\bmod3$, and $J$ has
+potential good reduction there. On the normalized Tate space
+the generator acts semisimply with eigenvalues
+$1,\zeta,\zeta,\zeta^2,\zeta^2$.
+\item It is a rotation of support three with nonzero coordinate
+sum. Again $\psi$ is ramified, $q\equiv1\bmod3$, and $J$ has
+potential good reduction there.
+\item It has nontrivial permutation part and the rotation
+coordinates sum to zero. This requires $d=2$, and $\psi$
+is unramified.
+\end{enumerate}
+Thus for $d\ge3$, or in the absence of permutations in $S$,
+the ramification indices of the line field away from three
+are divisible by three precisely at primes ramifying in the
+cyclic cubic field cut out by $\psi$.
+\end{proposition}
+
+
+\begin{proof}
+Use the three-adic lattice $T$ with normalized action. It is
+unimodular for the Hermitian form $H$. We may twist locally to
+remove the common scalar on the pro-three inertia generator
+$\tau$, since over the field with positive pro-three image this
+scalar on inertia comes from a cubic character. The reference
+elliptic curve has good reduction away from three by its model
+$y^2+y=x^3$. Alternatively one can perform the scalar
+normalization just on the Tate lattice and on the abelian
+reduction, using a deck power there.
+Put $R=R(\tau)$ locally and write $\bar R$ for its reduction.
+
+\paragraph{The kernel of the rotation character.}
+If $\psi(\tau)=0$, inertia on $C$ is scalar.
+The hypothesis on the polarization gives $H(L,L)\subset
+\lambda^2\OO$, $L=T\cap V_3 C$. Every lift in $L$ of $z$ has
+norm divisible by nine. Indeed one such lift is $w_+$, and the
+pairings with a correction in $\lambda L$ do not change its
+norm modulo $\lambda^3$.
+A nontrivial pure rotation is impossible by
+Proposition~\ref{inertiadefinite:pair}.
+
+For a nontrivial permutation part we can first conjugate by a
+rotation to arrange that the element is $p$ or $p^2$, since the
+image of $p-1$ on the three coordinates is the plane of sum zero.
+It can then be changed into a sum-zero rotation of support two
+while preserving $D$. Indeed the internal unitary Fourier matrix
+$(\zeta_d^{ij}/\lambda_d)_{0\le i,j\le 2}$ preserves the root
+lattice, since its columns belong to it and it takes
+$u/\lambda_d$ to a signed coordinate vector. It is in the Weyl
+group up to sign and commutes with the scalar rotation $r_u$,
+whose difference from the identity on $M$ has image $D$. It
+diagonalizes $p$. In this marking
+Proposition~\ref{inertiadefinite:pair} requires a vector of
+norm with three-adic valuation one in $L$. By
+Remark~\ref{definitepair:depth} this is impossible if $d\ge3$,
+as all pairings then have $\lambda$-valuation at least four.
+This proves the restriction in (iv).
+
+\paragraph{The two nontrivial characters.}
+Now assume $\psi(\tau)\ne0$. Interchange the axes if necessary,
+so $R$ acts on them by $\zeta,\zeta^2$. On the complementary
+three-space $W$ its eigenvalues are roots of unity of
+three-power order by semistable reduction, and its unipotent
+part differs from the identity by a square-zero operator of
+rank at most one. Indeed a unipotent power has square-zero
+difference by
+\href{https://grothendiecksga.com/read/sga7/en/9-3.html}
+{SGA 7, Expos\'e IX, \S3}, and a square-zero operator has rank
+at most one in dimension three.
+
+The occurrence of a primitive ninth root would take up all
+three dimensions. Then $R^3-1$ would be zero on $C$ and a
+uniformizer times a unit on $W$, since the three conjugates
+have the same cube. This is impossible. The denominators of
+projection to $W$ are those of projection to $C$, whose
+largest elementary length is $2d$, by unimodular gluing and
+Remark~\ref{definitepair:depth}. Higher orders do not fit.
+Thus all eigenvalues are cube roots of unity.
+
+The minimal polynomial of $R$ has degree at most four, with
+at most one double root. An order-nine element on the lines
+has a single Jordan block of length five on $M$, by
+Lemma~\ref{cmfour:axis}'s fixed-vector calculation. This would
+contradict the polynomial identity on reduction. By
+\eqref{deepexchange:sum} a nontrivial permutation part would
+give order nine. Thus $\bar R=r_v$ for a rotation with
+$\sum v_i\ne0$.
+
+Both $\zeta$ and $\zeta^2$ occur on $W$. In fact if one did
+not, its eigenspace in the fivefold would be the corresponding
+positive axis alone. Applying to $R$ the factors of its minimal
+polynomial for all other eigenvalues, with multiplicities,
+would give an integral scalar multiple of the projection to
+that axis with scalar of valuation at most three.
+Primitivity of the generator requires valuation $2d$,
+as in Lemma~\ref{cmfour:axis}.
+
+Since $\psi$ is a character of $G_\Q$ with nontrivial restriction
+to inertia, the tame relation gives $q\equiv1\bmod3$.
+Put $\bar N=\bar R-1$. Its image is spanned by $v,z$, and
+$\bar N^2 h=(v\cdot v)z$.
+
+
+\paragraph{Excluding a toric part.}
+If the action is not semisimple on $W$, one of the two
+primitive eigenvalues supports a double block on $W$, with the
+other eigenvalue simple there. Let $X_0\subset T$ be the
+primitive line in the image of $R^3-1$ and $x$ its reduction.
+This line is isotropic and lies in $W$. Thus $x\subset D^\perp$.
+Since $D$ is maximal totally isotropic and $D^\perp/D$
+is nondegenerate of dimension one, $x\subset D$. It is fixed by
+$\bar R$, whence $x=Z$.
+
+
+The quotient $B=X_0^\perp/X_0$ therefore reduces to
+$Z^\perp/Z$ with its dot product in three coordinates.
+The action on $B$ is trivial modulo $\lambda$, and its
+eigenspaces for the two primitive roots have dimensions one
+and two. In fact the two toric directions removed carry the
+double eigenvalue. The two eigenspaces in $B$ split integrally
+by division of $R-\zeta$ by $\zeta^2-\zeta$. The line has
+norm residue one by the toric calculation in
+Lemma~\ref{inertiadefinite:toric}, applied after dividing
+by the double eigenvalue. The binary summand consequently has
+square determinant modulo $\lambda$ and is anisotropic there.
+
+The classes of $w_\pm$ in $B$ are divisible by $\lambda$, since
+both reduce to $z$. After division their norms are $m_*/3$,
+zero modulo three, and they are in the two respective
+eigenspaces. Hence both divided classes vanish on reduction.
+This would give $y=0\bmod Z$ in $M$, a contradiction.
+
+\paragraph{The support of the rotation.}
+Thus $R$ has finite order, giving potential good reduction by
+N\'eron--Ogg--Shafarevich, since the image of inertia is virtually
+pro-three. It remains to exclude support two. If $v\cdot v\ne0$,
+the minimal polynomial on reduction has degree three. Thus the
+third eigenvalue on $W$ is one. Take any lift $h_0$ of $h$,
+and write
+\[
+  T_0=\langle h_0,R h_0,R^2 h_0\rangle_{\OO},\qquad
+  u_i=\sum_{j=0}^2 \zeta^{-ij}R^j h_0\quad(i=0,1,2).
+\]
+The reduction of $T_0$ is the nondegenerate space
+$\langle h,v,z\rangle$. Thus $T=T_0\perp B_0$ integrally,
+with $B_0$ reducing to $v^\perp$ in the middle three-space.
+All $u_i$ reduce to $(v\cdot v)z$ and are primitive in the
+three eigenlines of $T_0$. Since $u_i$ is three times the
+projection of $h_0$, with $H$ linear in the first variable,
+\[
+            H(u_i,u_i)/3=H(u_i,h_0)
+                         \equiv -v\cdot v\bmod\lambda .
+\]
+Accordingly, write
+$w_+=c_+u_1+\lambda b_+$, $w_-=c_-u_2+\lambda b_-$,
+where $c_\pm$ are units and $b_\pm\in B_0$. The vectors
+$b_\pm$ are orthogonal by their distinct eigenvalues, and both
+have norm $v\cdot v$ modulo $\lambda$, since $9\mid m_*$.
+Their reductions give a basis of square determinant for
+$v^\perp$. The determinant class of $v^\perp$ is that of
+$v\cdot v$ because the dot product on the whole middle
+three-space has determinant one. Consequently $v\cdot v=1$,
+so $v$ has support one, as claimed.
+\end{proof}
+
+
+\subsection{An order-nine element with tied permutation character}
+
+\begin{proposition}\label{deepexchange:nine}
+In the setting of this section, suppose $S=C_9$ or $B_3$.
+Then $S=C_9$, and the full field of the $27$ lines over
+$\Q$ is $\Q(\zeta_{27})^+$. Moreover
+\[
+                      m_*\in\{9,18\}.
+\]
+If $m_*=9$ the toric rank of $W$ at two over a semistability
+field is two. If $m_*=18$ it is zero.
+\end{proposition}
+
+\begin{proof}
+\paragraph{The whole line group.}
+The line $Z$ is intrinsic, as the common reduction of the
+exchanged axes. On $Z^\perp/Z$ every isometry is a signed
+permutation, and stability of $D/Z$ makes the signs common.
+Thus the kernel of the permutation action on the full line
+group, after also taking account of its two possible signs on
+$Z$ and $Z^\perp/Z$, is a three-group. Indeed it acts trivially
+on the three graded pieces of $Z\subset Z^\perp\subset M$.
+As the three-Sylow in the permutation group is normal, $S$
+is normal in the full line group.
+
+Every negative element of two-power order exchanges the axes,
+so by Proposition~\ref{definitepair:table} its line action
+is trivial. Here one may work directly on $D$ as in the proof of
+that proposition: the divided-difference character is preserved,
+so the permutation centralizes $p$ and the two graded signs
+agree. This does not require the element to normalize an
+infinite group. Take a two-Sylow in the joint quotient of the
+line action and the cyclotomic sign. It contains negative elements
+and these generate it. Therefore the full line group is $S$.
+
+In both $C_9$ and $B_3$ the permutation exponent and rotation
+sum agree, up to a fixed nonzero multiplier. Thus
+Proposition~\ref{deepexchange:inertia} excludes all ramification
+of the line field away from three. The
+\href{https://websites.umich.edu/asnowden/teaching/2019/776/cft-02.pdf}
+{Kronecker--Weber theorem} implies that $\Q(\zeta_9)^+$ is
+the unique cyclic cubic field unramified outside three. Indeed
+in a cyclotomic realization the inertia groups at all other
+primes account for their entire factors by the Chinese
+remainder theorem, leaving the cyclic unit group at three.
+Consequently $S$ has just one subgroup of index three.
+It is cyclic: every maximal subgroup of a finite three-group
+is normal of index three, so an element outside the unique
+maximal subgroup is a generator. This rules out $B_3$, and
+the same cyclotomic argument gives the stated field.
+
+\paragraph{Frobenius at an inert prime.}
+Take $p_0=2$ or $5$. Both primes are inert in $E$ and their
+images in $\Gal(\Q(\zeta_9)^+/\Q)$ are nonidentity.
+Let $\Phi$ be any lift of arithmetic Frobenius and $g=\Phi^2$.
+On the ordinary Tate module of $J$ put
+\[
+                         G=-g/p_0 .
+\]
+This notation means the indicated scalar multiple of the
+operator at every auxiliary prime different from $p_0$.
+It is unitary for the Hermitian pairing, and on $C$ its
+two eigenvalues are $\zeta,\zeta^2$. Indeed $\Phi$ exchanges
+the axes and acts by conjugation on Eisenstein scalars.
+The common finite factor of their characters is one on $g$,
+as its two values there are conjugate with common sign
+positive, the latter also following at once from the action
+on $Z$. The Frobenius of $E_*$ squares to $-p_0$ by good
+reduction and trace zero, including at $2$ by the model
+$y^2+y=x^3$. The rotation character is nonzero on $g$.
+Modulo $\lambda$, $G$ on $M$ is therefore the line action of
+an element $r_v p^j$ of order nine. In particular
+\begin{equation}\label{deepexchange:block}
+       (\ol G-1)^4h=\bigl(\textstyle\sum v_i\bigr)^2z=z
+\end{equation}
+by applying $(\ol G^3-1)(\ol G-1)$ in
+\eqref{definitepair:rotations}. The notation $\ol G$ here
+means reduction.
+
+We give the Frobenius details also at a bad prime. There is a
+finite local extension with unchanged residue field, with
+$\Phi$ still a Frobenius lift, over which $W$ is semistable.
+Indeed take a finite Galois semistability field, adjoin an
+unramified extension of degree a multiple of the order of
+the image of $\Phi$ in that Galois group, and take the fixed
+field of the new image of $\Phi$. The cyclic subgroup maps
+isomorphically to the residue Galois group, so the remaining
+inertia acts unipotently. Now use
+\href{https://grothendiecksga.com/read/sga7/en/9-2.html}
+{SGA~7, Expos\'e~IX, \S\S2--3} and the
+\href{https://www.jmilne.org/math/CourseNotes/AV.pdf}
+{finite-field Frobenius theorem}. On the ordinary Tate module
+the three graded pieces for $g$ have eigenvalues of absolute
+values $1,p_0,p_0^2$, respectively. The toric pieces come from
+integral lattices with finite action, with a cyclotomic twist
+on one side, and the middle piece from the abelian part.
+The action on each is semisimple with integral characteristic
+polynomial independent of the auxiliary prime. Disjoint spectra
+give semisimplicity on the whole space.
+
+The Eisenstein characteristic polynomial of $g$ on $W$ too
+is integral and independent of the auxiliary prime. Semilinearity
+of $\Phi$ and commutation with $g$ make it fixed by the
+coefficient involution. Its square is the ordinary characteristic
+polynomial. The unique monic square root is rational by
+coefficient comparison and integral by its roots. Consequently
+the spectrum of $G$ on $W$ is inverse-invariant by unitarity.
+Its determinant is one, since it is a sign and reduces to one.
+Write its characteristic polynomial as
+\[
+            Q(T)=(T-1)(T^2-bT+1),\qquad B=p_0 b\in\Z .
+\]
+We have $|B|\le2p_0$ in the potential good case and
+$B=\pm(p_0^2+1)$ otherwise. In the latter case the unequal
+absolute values occur just once each on the Eisenstein space,
+so both roots are real. This case has toric rank two.
+
+\paragraph{The primitive projector.}
+Semisimplicity and \eqref{deepexchange:block} show that the five
+eigenvalues are distinct. In fact otherwise the product of
+the distinct linear factors would be a monic annihilator of
+degree at most four, integral locally at three, contradicting
+the Jordan block. Label the $\zeta$-axis by $+$ and let $P_+$
+be its orthogonal projection. We have the identity
+\[
+      (G-\zeta^2)Q(G)=-3(1+b)P_+ .
+\]
+On the ordinary integral Tate modules of $J$ away from $p_0$
+the primitive elliptic inclusion $i_+$ has saturated image,
+and $P_+=i_+ i_+^\dagger/m_*$. The adjoint is surjective on
+these lattices by duality. It follows that
+\[
+              m_*\mid 3(p_0+B)\quad\text{away from }p_0 .
+\]
+At three take a primitive generator of the axis from a
+generator of the principally polarized elliptic Tate lattice
+with unit norm one. Its image has norm $m_*$ and reduces to
+a nonzero multiple of $z$. Pairing the operator identity on
+a lift of $h$ against the same lift and using
+\eqref{inertiadefinite:sign} and \eqref{deepexchange:block}
+gives
+\begin{equation}\label{deepexchange:residue}
+              \frac{3(p_0+B)}{p_0m_*}\equiv1\bmod3.
+\end{equation}
+Here the product of the two cross pairings of $h$ and the
+primitive image reduces to one.
+
+For $p_0=2$, divisibility by nine gives $B\equiv1\bmod3$.
+The values $B=-2,4$ would repeat a root, leaving just
+$B=-5,1$. Thus $m_*=9\cdot2^j$ and $B=-5$ for $j$ even,
+$B=1$ for $j$ odd, by \eqref{deepexchange:residue}.
+At $p_0=5$ the toric alternatives give $5+B=31,-21$ and
+so allow no $j>0$. In the potential good case
+$-5\le5+B\le15$. For $j\ge2$ the only nonzero multiple of
+$3\cdot2^j$ in this interval is $12$ with $j=2$, and
+$12/(5\cdot3\cdot4)\not\equiv1\bmod3$. This proves the result.
+\end{proof}
+

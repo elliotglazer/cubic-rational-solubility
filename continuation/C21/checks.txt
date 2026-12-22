@@ -1,0 +1,9 @@
+Radical tests by Fourier exponent of rho and irreducibility of J [((0, False), 58), ((0, True), 158), ((1, False), 147), ((1, True), 368), ((2, False), 133), ((2, True), 382)]
+Lift and relabelling tests 6561
+Tangent and scale tests 2970
+Central group law tests 157464 and 162 conjugations
+Plane shift 0 and multiplicity rows [[2, 1, 0], [0, 2, 1], [1, 0, 2]]
+Plane shift 1 and multiplicity rows [[1, 0, 2], [2, 1, 0], [0, 2, 1]]
+Plane shift 2 and multiplicity rows [[2, 1, 0], [0, 2, 1], [1, 0, 2]]
+Proposition 10.1 at q = 1009 H roots [540, 637, 841] G roots [917] ratio 163 cubic residue character 374
+All checks passed

@@ -1,0 +1,4 @@
+chart + 49 bilinear basis pairs passed
+chart - 49 bilinear basis pairs passed
+quotient False invariants modulo common norm 3
+quotient True invariants modulo common norm 1

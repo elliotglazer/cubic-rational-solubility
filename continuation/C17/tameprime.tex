@@ -1,0 +1,323 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={A tame prime in the tritangent case}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\FF}{\mathbf F_3}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\inv}{\operatorname{inv}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\disc}{\operatorname{disc}}
+\newcommand{\Br}{\operatorname{Br}}
+\newcommand{\BB}{\mathcal B}
+\newcommand{\cor}{\operatorname{Cor}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\nn}{\operatorname{N}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\res}{\operatorname{res}}
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\Large\bfseries A tame prime in the tritangent case\par}
+\medskip
+Supplement to \emph{Three prime-value hypotheses for cubic
+norm--trace surfaces}\\
+Working note \enspace $\cdot$ \enspace 22 December 2026
+\end{center}
+\begin{abstract}
+In the remaining case with three rational \(H\)-roots and
+\(D\simeq J\), any place of total ramification away from
+three permits the binary argument over the ground field
+or a quadratic extension. At a pole of the constant shift
+of \(J\), we realize failure of the auxiliary line torsor
+on locally soluble fibres by reduction to a smooth plane
+cubic and the first deck isogeny. In the other case the
+retained dual class is already excluded at the given prime.
+\end{abstract}
+
+\section{Statement}
+
+Keep the notation and manuscript references of
+\emph{Three prime-value hypotheses for cubic norm--trace surfaces}.
+Let \(k\) be a number field and \(D/k\) a cubic field.
+Assume
+\[
+ X_D:\ \nn_{D/k}u=H(S,T),\qquad T=\Tr_{D/k}(u)/3,
+ \qquad H\text{ split},\quad D\simeq J,\quad G\text{ irreducible},
+\]
+with the same separability conditions. Over a completion
+\(K=k_v\) away from three normalize \(H(s)=p f(s)\)
+by an affine substitution so that
+\[
+          f(s)=s(s-1)(s-t),\qquad
+          t\in\mathcal O_K,\quad 1-t\in\mathcal O_K^\times .
+\]
+Indeed after scaling there is at most one close pair, which
+we label \(0,t\). Put \(d^2=\disc f=t^2(1-t)^2\).
+The monic forms for \(G,J\) are respectively
+\(f-1/p,\ f+p d^2/27\). These formulas commute with affine
+substitution after making the transformed cubics monic.
+
+For an auxiliary number field \(l\) put \(\mathcal H(l)\)
+for the conjunction of elliptic three-primary
+Tate--Shafarevich finiteness over \(l\) and
+\[
+                        P\big([l:\QQ](1,1,3)\big).
+\]
+Here \(P\) is ordinary simultaneous prime values for that
+degree list over the rational integers, including positivity
+and absence of fixed prime divisors.
+
+\begin{theorem}\label{thm:tame}
+Suppose \(D\otimes_k K\) is totally ramified at \(v\nmid3\).
+Exactly one of the following occurs.
+\begin{enumerate}
+\item \(v(p d^2)<0\) and \(3\nmid v(p d^2)\).
+Everywhere local solubility implies a \(k\)-point under
+\(\mathcal H(l)\) for a suitable \(l/k\) of degree at most two.
+One can take \(l=k\) if \(\delta\ne1\) and \(\mu_3\subset K\).
+Otherwise one may take a quadratic field disjoint from all
+the root and sign fields, split at \(v\) if \(\mu_3\subset K\),
+and unramified nonsplit at \(v\) if \(\mu_3\not\subset K\).
+\item \(v(p d^2)=0\), all three normalized roots of \(f\)
+are distinct on reduction and \(G,J\) have a common triple
+root on reduction. The vertical condition of
+\textup{[R]}, Section 1, together with local solubility
+suffices under \(\mathcal H(k)\). If \(\delta\ne1\)
+there is no vertical condition.
+\end{enumerate}
+There is no assumption on a list of four prime values.
+\end{theorem}
+
+In the first alternative \textup{[R]}, Section 9, already
+establishes unconditional local surjectivity of both Brauer
+evaluations. The improvement here is the smaller arithmetic
+assumption made possible by a failure of the auxiliary
+torsor. Elliptic finiteness over a quadratic field does
+introduce curves outside the original ground field.
+
+\section{The two types of total ramification}
+
+Use the additive valuation with value group \(\ZZ\) on \(K\).
+If \(v(p d^2)>0\) the monic \(J\) has a simple residue root
+and is locally reducible. If \(v(p d^2)<0\), its roots all
+have valuation \(v(p d^2)/3\). This cannot be integral,
+since after removing a common uniformizer power the three
+conjugates would reduce to the same nonzero residue while
+their sum reduces to zero. Here we use total ramification
+and the integral quadratic coefficient.
+
+Suppose \(v(p d^2)=0\). The three conjugate integral roots
+must have the same residue, so \(f\) on reduction is a
+translate of a cube plus a nonzero constant. Thus its
+roots are distinct, \(p\) is a unit and \(K\) contains
+\(\mu_3\), by the ratios of the three translated roots.
+Center the coordinate to write
+\[
+ f=X^3+bX+c,\qquad
+ G/p=X^3+bX+g_0,\qquad J/p=X^3+bX+j_0 .
+\]
+Here \(b\) is in the maximal ideal, \(c\) is a unit and
+\[
+      g_0=c-1/p,\qquad
+      j_0=-pcg_0-4pb^3/27 .
+\]
+Put \(d_0=v(j_0)>0\). The three \(J\)-roots have valuation
+\(d_0/3\) by the norm and conjugacy. It is nonintegral by
+the same sum argument, since the sum is zero. Thus
+\(v(b)>2d_0/3\) by the pair products. Consequently
+\(v(g_0)=d_0\), and all \(G\)-roots have the same
+nonintegral valuation \(d_0/3\) by the Newton polygon.
+Both cubics are totally ramified, and both split cyclically
+over cubic extensions of \(K\). Indeed a totally tamely
+ramified cubic is generated by the cube root of a uniformizer
+times a unit, and \(\mu_3\subset K\).
+
+Write \(a=H(s)\) and use the scalar local spaces of
+\textup{[P]}, Section 2. Any locally soluble smooth fibre
+in this last case must satisfy \(v(1-a)>0\). To see this,
+the class \(w\) is ramified and therefore excluded at good
+reduction. For \(s\) integral, unit \(a,1-a\) gives good
+reduction, and positive valuation of \(a\) gives the zero
+primary condition. For a nonintegral \(s\), the valuation
+of \(a\) is a multiple of three. Rescaling the homogeneous
+trace coordinate by the corresponding power of a uniformizer
+gives good reduction. The assertions follow directly from
+the smooth models and the split triangle calculation of
+\textup{[P]}, Section 2, which at this one place need only
+residue characteristic different from three and trivial local
+signs. In particular they require no separability of the
+parameter polynomials on reduction. At \(v(1-a)>0\)
+the dual local condition is zero. Thus \(b_G\) cannot be
+retained, proving the local assertion of the second alternative.
+
+\section{A locally soluble fibre on which the line class fails}
+
+Assume the first alternative. Work temporarily over
+\(K'=K(\mu_3)\), an unramified extension of degree at most
+two, and write \(\kappa\) for its residue field. Set
+\[
+        \theta^3=-p d^2/27,\qquad L=K'(\theta).
+\]
+The monic \(J\)-roots \(u_i\) lie in \(L\) and can be ordered
+with \(u_0/\theta\equiv1\) in the residue field. Indeed
+substitution \(u=\theta U\) gives \(U^3=1\) on reduction
+with simple roots. In particular \(L/K'\) is totally
+ramified cyclic cubic.
+
+Let \(t_0=0,t_1=1,t_2=t\) and put
+\[
+ b_i=\frac{s-t_i}{f'(t_i)},\qquad
+       \sum b_i=0,\qquad b_0b_1b_2=-f(s)/d^2 .
+\]
+We may enforce
+\[
+   b_0=B,\qquad b_1=-xB,\qquad b_2=(x-1)B,\qquad
+   s=\frac{t}{t+x(1-t)},\quad B=\frac1{t+x(1-t)} .
+\]
+Choose \(x,1-x\) units with \(x(1-x)\) a cube and \(x\)
+in either prescribed nonzero residue cube class.
+Indeed for a representative \(a_0\in\kappa^\times\)
+of that class, the smooth plane cubic
+\[
+             a_0 U^3+a_0^{-1}V^3=W^3
+\]
+has a residue point by the Hasse bound. None of \(U,V,W\)
+can vanish, since \(a_0\) and \(a_0^2\) are noncubes.
+Take \(\bar x=a_0(U/W)^3\), and lift, avoiding the exact
+zero of the denominator. Principal units are cubes.
+There is no lower bound on the residue cardinality here.
+
+It follows that
+\[
+           a=p f(s)=\theta^3 r^3,\qquad
+              r^3=27 x(1-x)B^3 .
+\]
+In particular \(v(a)<0\), since \(v(B)\le0\).
+The primary class \(w\) is locally Kummer. Indeed up to
+orientation it is the radical class of \(\theta^3\).
+Over \(K'\) the dual-kernel torsion boundary
+\([1-a]\) is primary Kummer by \textup{[P]}, Section 2,
+and equals the class of \(\theta^3\). This uses
+\(1-1/a\) a principal unit. Thus the fibre of \(X_D\)
+is locally soluble.
+
+We claim that the line class \(\beta\) of
+\textup{[R]}, Section 6, is locally nonzero on this fibre.
+In split coordinates \(z_i\) on \(A=E_a\), its value on
+a generator of \(\Gal(L/K')\) is the section
+\[
+                 (P_0)_i=3(u_0-t_i)b_i .
+\]
+One may choose the orientation to match the generator.
+The labels here can be chosen in defining the class, since
+the \(H\)-roots are rational. Relabeling the \(u_i\)
+does not change the argument.
+
+With \(T_1=(z_0+z_1+z_2)/3\) put \(Z=r\theta T_1\).
+Over \(L\) the model
+\[
+   z_0z_1z_2=Z^3,\qquad
+          z_0+z_1+z_2=3 Z/(r\theta)
+\]
+is smooth with good reduction. Its reduced elliptic curve
+has \(z_0+z_1+z_2=0\) and the same product equation.
+The generator acts on the special fibre by
+\(\rho:Z\mapsto\zeta_3^{\pm1} Z\), fixing the \(z_i\).
+Indeed the old coordinates have trivial coefficient action
+on residues and the new coordinate includes \(\theta\).
+After dividing the homogeneous coordinates of \(P_0\) by
+\(3\theta B\), its reduction has
+\[
+                (z_0:z_1:z_2)=(1:-\bar x:\bar x-1).
+\]
+It avoids the three fixed flexes.
+
+If \(\beta\) were trivial, \(P_0\) would be a coboundary
+of a point over \(L\), since the cocycle restricts to zero
+there. Reduction would give \(\bar P_0=(\rho-1)R\) on
+the residue elliptic curve for a rational \(R\) over
+\(\kappa\). The function \(z_1/z_2\) has divisor three
+times a difference of flexes. Evaluated on a degree-zero
+divisor away from its support it depends modulo cubes only
+on the divisor class by Weil reciprocity. Thus its value on
+\((\bar P_0)-(O)\) must equal its value on
+\((\rho R)-(R)\) modulo cubes. Here \(O\) is the coordinate flex \(z_0=0\), and
+\(R\) cannot be a fixed flex since \(\bar P_0\ne O\).
+The value on the second divisor is one by invariance, and
+the value of the function at \(O\) is \(-1\), a cube.
+But its value at \(\bar P_0\) is
+\(\bar x/(1-\bar x)\), a noncube. This contradiction
+proves the claim.
+
+\section{Global choices and the smaller prime list}
+
+We spell out which tests are needed in the binary argument.
+For split \(H\) the vertical condition is present precisely
+for \(\delta=1\). The construction of
+\emph{Three prime-value hypotheses}, Sections 2--4, uses the
+tritangent condition only when the untwisted plane is used.
+If \(b_G\) cannot be retained, or if it is retained but there
+is an old soluble fibre on which \(\beta\) is nonzero,
+the binary parameter suffices. In the latter case local duality
+at that place gives the nonzero entry with \(b_G\), as shown
+there. These arguments need the given vertical zero sum if
+present, with no hypothesis on the horizontal sum. The required
+profile is \([l:\QQ](1,1,3)\) over the working field \(l\).
+
+In the second alternative of Theorem~\ref{thm:tame} the
+exclusion of \(b_G\) at \(v\) therefore proves the assertion
+over \(k\). We may restrict to smooth local parameters because
+the surface is smooth and the vertical evaluation is locally
+constant.
+
+In the first alternative with \(\delta\ne1\) we use \(l=k\)
+if \(K'=K\). Otherwise take a quadratic extension \(l/k\)
+disjoint from the compositum of the root and sign fields,
+with completion \(K'\) at \(v\). Such extensions exist by
+weak approximation on a defining square class, requiring
+additionally ramification at a new odd prime outside the
+compositum's ramification. Thus \(\delta\) remains nontrivial.
+Use the local construction above at \(v\) and the given
+local points at every other place after extension. There is no
+vertical condition, so the binary argument applies.
+
+Finally suppose \(\delta=1\). Total tame cyclic ramification
+gives \(\mu_3\subset K\), so \(K'=K\). Take \(l/k\)
+quadratic, disjoint as before, split at \(v\). At all places
+away from \(v\) use arbitrary soluble smooth parameters
+over \(k\) and restrict them to \(l\). At the two copies of
+\(K\) the local construction yields, independently, the
+two nonzero residue classes of \(x\) modulo cubes. The
+vertical invariant at each copy is the invariant of
+\[
+ \left(w,\frac{s-t_1}{s-t_2}\right)
+   =\left(w,\frac{f'(t_1)}{f'(t_2)}
+                       \frac{x}{1-x}\right).
+\]
+Because \(w\) is tamely ramified, local reciprocity on the
+residue units gives a nonzero functional on their cube
+classes. Since \(x(1-x)\) is a cube, the two choices give a
+fixed constant plus either of two opposite nonzero values.
+The sum of two such choices has all three possible values.
+This arranges vertical orthogonality over \(l\) while preserving
+the local failures of \(\beta\). The binary proof again applies.
+
+A point over \(l\) gives a \(k\)-point directly. For a
+quadratic pair use its joining line, taking the third
+intersection if the line is not contained in the cubic.
+This proves Theorem~\ref{thm:tame}.
+\end{document}

@@ -1,0 +1,498 @@
+\section{The cyclic cubic with split Hesse axes}\label{sec:cyclicsplit}
+
+\begin{proposition}\label{cyclicsplit:main}
+Suppose the three axes of \eqref{cyclicbridge:hesse} are
+individually defined over $k$, with $\mu_3\not\subset k$. The
+linear forms themselves may still have cubic phases. Assume finiteness of the
+three-primary Tate--Shafarevich groups of the elliptic curves
+used below, including over the preliminary extension. Then
+\[
+                       X(\A_k)^{\Br}\ne\varnothing
+                         \quad\Longrightarrow\quad X(k)\ne\varnothing .
+\]
+\end{proposition}
+
+The rest of the section proves this proposition. We use the
+simultaneous criterion of
+Proposition~\ref{cyclicbridge:target}. The three coordinates of
+$\mathcal T$ are now separate elliptic curves. Their distinguished
+classes and the class of the companion give the four lines of a
+single two-dimensional space. We first check what the Brauer
+hypothesis says about this space, then retain enough independent
+ramification to distinguish the four pairings.
+
+\subsection{Degenerate rotations}
+
+Let $K=k(\mu_3)$. Write $d_i$ for the three exponents of the
+frame on $G_K$ and
+\[
+               m_i=d_i+d_{i+1}-d_{i+2},\qquad
+               \mathscr R=\im\big((m_0,m_1,m_2)|_{G_K}\big)
+                         \subseteq\F_3^3 .
+\]
+The permutation action is trivial. If two $m_i$ agree,
+two $d_j$ agree. This fixes one of the flexes $Q_{i\ell}$
+over $K$, giving a $K$-point and hence a $k$-point by a secant.
+
+Suppose some $m_i$ is identically zero. By cyclic relabelling take
+$d_2=d_0+d_1$. For fixed $u\ne v$ in $\F_3$ the two triples
+\[
+                    L_{0,t,u-t},\qquad L_{1,t,t+v},
+                             \qquad t\in\F_3 ,
+\]
+are each stable over $K$ by \eqref{cyclicbridge:lineaction}.
+They are six pairwise skew lines. Within each triple both varying
+indices are distinct. Across triples the incidence criterion for
+$L_{0,\ell,h}$ and $L_{1,j,n}$ is $n-j=h+\ell$, by eliminating
+the $X_i$ from the two pairs of linear equations and using
+$\delta^3\ne1$. Our choice $u\ne v$ excludes it. Contract the
+six disjoint exceptional curves. Geometrically this gives a smooth
+del Pezzo surface of degree nine, hence a projective plane. The
+contraction descends over $K$, for instance by using the pullback
+of the anticanonical system of the plane, the hyperplane class
+plus the sum of the six lines. Its image is a form of the plane
+with points over every completion of $K$. Its Brauer class therefore
+vanishes by the
+\href{https://www.jmilne.org/math/CourseNotes/CFT.pdf\#page=228}
+{local-global injection for the Brauer group of a number field}.
+A rational point away from the six centres gives a $K$-point on
+$X$. Again use the secant, taking a point on the line itself if
+the line is contained in $X$.
+
+Henceforth the three projections of $\mathscr R$ are nonzero and
+pairwise distinct. In particular $\dim\mathscr R\ge2$. Denote the
+factor with action $\rho^{-m_i(s)}s$ by $E_i$. Write $E_*=E$,
+$m_*=0$, so we have four curves indexed by $*,0,1,2$.
+
+\subsection{A companion pairing computed on the surface}
+
+Use Proposition~\ref{cyclicinit:marking} with local choices retaining
+the evaluations of the three algebraic Brauer classes constructed
+below. They depend only on the Hesse frame. After the last
+quadratic extension of that proposition the evaluation sums remain
+zero by restriction, and all the finite images persist. We continue
+to write $k$ for the working field. The final point descends as
+in Section~\ref{sec:cyclicinit}.
+
+Keep $c,\theta,\beta$ of Lemma~\ref{cyclicinit:filtration},
+with $\beta=(\gamma_0,\gamma_1,\gamma_2)$, and put
+\[
+ \begin{split}
+       \mathcal H&=\langle c,\gamma_0\rangle
+                  =\langle\gamma_0,\gamma_1,\gamma_2\rangle
+                      \subset H^1(k,\epsilon),\\
+       l_i(v)&=v_i\quad(i=0,1,2),\qquad l_*(v)=v_1-v_0
+                         \qquad(v\in V_0).
+ \end{split}
+\]
+We use each $l_i$ also on $F$ by projection to $V_0$ with its
+sign. Thus $l_*\theta=c$ and $l_i\theta=\gamma_i$ for $i\ne *$.
+Surjectivity of $\theta$ on $G_{\rm lin}$ gives a two-dimensional
+space $\mathcal H$, and the four classes represent its four
+distinct lines. At the initial parameter $l_i\theta$ belongs to
+the primary group $S(E_i)$ of Section~\ref{sec:cyclictrace} for
+each $i$. We claim that
+\begin{equation}\label{cyclicsplit:BM}
+        C_E(c,\alpha)=0
+            \qquad(\alpha\in S(E)\cap\mathcal H)
+                         \quad\text{at the initial parameter}.
+\end{equation}
+
+Write $\rho$ also for the action $T\mapsto\zeta T$ on $X$, acting
+on divisors by pushforward. In the geometric Picard group take the
+orthogonal complement $M_X$ of the hyperplane class $H_X$.
+The operator $1+\rho+\rho^2$ vanishes on $M_X$ since each orbit
+of lines sums to a plane section and the lines span the geometric
+Picard space. Thus $\lambda^2=-3$ on $M_X$, where
+$\lambda=\rho-\rho^2$. Form the integral differences
+\[
+                  P_i=[L_{i,1,0}]-\rho[L_{i,0,0}]\in M_X .
+\]
+Their restrictions to $C_1$ are $D_i$. In the Picard lattice
+itself one has $sP_i=\chi(s)\rho^{m_i(s)}P_i$. Indeed replace
+$f_{i\ell}$ by $[L_{i,\ell,0}]-H_X/3$ in
+\eqref{cyclicbridge:tri}. Both relations still hold by the same
+tritangent planes, and the calculation of
+\eqref{cyclicbridge:Daction} applies. The resulting identity
+between integral classes holds integrally since the geometric
+Picard group is torsion free. It follows that
+\[
+        b_i(s)=s(P_i/\lambda)-P_i/\lambda
+                  =\frac{\rho^{m_i(s)}-1}{\lambda}\,P_i
+\]
+is an integral cocycle. Here the quotient in the last expression
+is an Eisenstein integer acting on $M_X$. This cocycle gives a
+class in $H^1(k,\Pic\ol X)$ lifting to an algebraic Brauer class
+on $X$ by Hochschild--Serre, since $H^3(k,\ol k^\times)=0$.
+These are the three classes whose evaluations were prescribed.
+
+To identify the restriction, choose $f$ on the elliptic curve with
+$\lambda f=D_i$. Then $\gamma_i$ has representative
+$\rho^{-m_i(s)}s f-f$, and
+\[
+                   s f-f=(\rho^{m_i(s)}-1)f+\gamma_i(s)
+\]
+since a rotation fixes $E[\lambda]$. The first term on the right
+is the restriction of $b_i(s)$, by its integral formula. Thus the
+restricted Picard class is the image of $-\gamma_i$, without
+choosing a rational point of the genus-one curve. If $\gamma_i$
+is in the initial $S(E)$, its image in $H^1(k,E)$ lies in $\Sha(E)$.
+By the Brauer evaluation formula for the Cassels--Tate pairing
+in \href{https://math.mit.edu/~poonen/papers/shafamily.pdf\#page=7}
+{Colliot-Th\'el\`ene and Poonen, \S2.6}, we obtain
+$C_E(c,\gamma_i)=0$ since the sum of the evaluations is zero.
+Here $c$ represents $C_1$ by the flex displacement. If the
+intersection in \eqref{cyclicsplit:BM} is larger than
+$\langle c\rangle$, it contains every $\gamma_i$. This proves
+\eqref{cyclicsplit:BM} by alternation and linearity.
+
+\subsection{The common evaluation and its local effects}
+
+Let $A_i$ denote the current primary group $S(E_i)$. All four
+are subspaces of the same $H^1(k,\epsilon)$, and all opposites
+are subspaces of $H^1(k,\omega)$, $\omega=\epsilon\chi$. At
+each new good prime impose $\theta$ literally zero on Frobenius,
+use a common twist of valuation one modulo three there, and take
+the increment locally a cube at all previously specified places.
+We use three types from Lemma~\ref{cyclictrace:local}.
+\begin{enumerate}[label=(\roman*)]
+\item At $N_0$ with $\chi=\epsilon=-1$ all primaries enlarge
+locally from zero to full and all opposites become strict.
+\item At $P_0$ with $\chi=-1,\epsilon=1$ all primaries become
+strict and all opposites enlarge from zero to full.
+\item At $Q$ with $\chi=\epsilon=1$ the new primary conditions
+have slopes $s+u d_i$ in the coordinates (inertia, Frobenius),
+where $d\in\mathscr R$ is the vector of the $m_i$ on Frobenius,
+$d_*=0$, and $u\ne0$ is common. Here $d$ is a choice on the
+three trace coordinates, distinct in notation from the original
+frame exponents. All these conditions are transverse to unramified.
+\end{enumerate}
+
+We detail the simultaneous choices. Over the kernel of the two
+signs the frame image is an elementary abelian group of character
+$\chi$ under conjugation. The scalar evaluations have characters
+$\epsilon,\omega$, and a ray quotient of exponent three has
+trivial conjugation. These are four distinct characters.
+Each restriction of independent classes of a given scalar sign is
+independent on the kernel of the two signs, since its quotient
+has order prime to three. By projection to the four character
+spaces we can prescribe a common functional on any finite sum
+of scalar spaces of one sign, independently of rotations and ray
+class. Require the functional on the primary sign to vanish on
+$\mathcal H$, which sets the two upper coordinates of $\theta$
+to zero. We can then set the remaining coordinate to zero without
+affecting any of these prescriptions, by the commutator of
+Corollary~\ref{cyclicinit:affine}. Indeed the rotation characters
+are not all equal. Require trivial image in the exponent three
+ray quotient with modulus sufficiently deep at the old places
+and all earlier primes. Chebotarev and the ray condition then
+give the asserted prime and simultaneous multiplier by the usual
+choice of a principal ideal representative modulo cubes.
+In particular the intersections $A_i\cap\mathcal H$ do not change.
+
+The initial four Euler differences are zero by
+Lemma~\ref{cyclicinit:euler}. Use enough $N_0$ primes to kill the
+four opposite groups one at a time. A nonzero class can be detected,
+and no opposite group grows. Continue until we have made $n$
+such changes for a sufficiently large $n\ge500$. Now $\dim A_i=n$
+for all four curves. Write
+\[
+          h_i=\dim(A_i\cap\mathcal H)\in\{1,2\},\qquad
+          B_i=\im\big(A_i\longrightarrow H^1(k,\epsilon)/\mathcal H\big).
+\]
+The next changes use type $Q$ and require nonzero old evaluation
+on each $B_i$. This keeps the four opposites zero by global
+reciprocity. Indeed a new opposite class pairs trivially at the
+new prime with all old primary classes, hence is unramified there
+and therefore zero there by transversality. It belongs to the old
+opposite group. Thus all four primary dimensions stay $n$ by
+the Euler formula.
+
+\subsection{Separating the four spaces}
+
+The aim is to finish with four three-dimensional primaries and
+simultaneously distinguish their vectors by inertia in two sets
+of primes. First bound the intersections of the $B_i$.
+At a $Q$ change with $d_i\ne d_j$, representatives of a new
+common class of $B_i$ and $B_j$ differ by a member of $\mathcal H$,
+locally zero at the prime. Their common localization must therefore
+vanish, since the two slopes differ. So the new intersection lies
+in the old one cut by the evaluation hyperplane. At equal slopes
+the intersection can grow by at most one, since after setting
+its single common inertia to zero we are again in the old intersection.
+
+Cycle through all $d\in\mathscr R$ repeatedly. At each step, besides
+detecting each $B_i$, require detection on every pairwise intersection
+of dimension at least four for which the slopes differ. The excluded
+fraction is at most
+\[
+                         6\cdot3^{-4}+4\cdot3^{-(n-2)}<1 .
+\]
+Each pair sees differing slopes two thirds of the time. Thus as
+long as an intersection has dimension at least four, it loses
+at least one third of a cycle length per complete cycle. Once
+it drops below four, its dimension never exceeds three plus twice
+the cycle length, by applying the same estimate between partial
+cycles beginning at its last such drop. After sufficiently many
+cycles, all six intersection dimensions are at most $57$.
+
+Choose a vector $d\in\mathscr R$ whose three entries are distinct.
+The three proper hyperplanes forbidding this have a common zero
+and cannot cover the space over $\F_3$. One entry is zero, say
+$d_0$ after cyclic relabelling. Choose $d'\in\mathscr R$ with
+$d'_0\ne0$ and $d'_1\ne d'_2$ by avoiding two proper hyperplanes.
+Use $64$ more $Q$ changes with $d$ and then $24$ with $d'$.
+Within each run require, for each $B_i$, nonzero evaluation on
+the subspace unramified at all earlier places of that run. The
+restriction is meaningful since $\mathcal H$ vanishes at these
+places. These four demands are compatible since the individual
+dimensions are at least $n-2-63$. After each change the unramified
+subspace for the enlarged run is exactly the previous such subspace
+cut by the evaluation hyperplane. Thus the inertia map on each
+run has full rank at its end. The rank on the first can then
+lose at most one per change in the second, by intersecting the
+new space with the old one. The final inertia ranks on each
+$B_i$ are therefore at least $40$ and $24$ respectively, and
+pairwise intersections have dimension at most $145$.
+
+Select a subspace $B_i^0\subset B_i$ of dimension $3-h_i$ in
+each of the four spaces, with
+\begin{equation}\label{cyclicsplit:independent}
+       B^0=\bigoplus_i B_i^0,\qquad B_i\cap B^0=B_i^0,
+       \qquad
+       \text{each of the two inertia maps injective on }B^0 .
+\end{equation}
+Choose vectors successively. In the current space avoid the inverse
+images of the two previously spanned inertia spaces, each of
+codimension at least $24-7$. Also avoid the sum of each other
+$B_j$ with the previous span. Its intersection with the current
+space has dimension at most $145+7$ in dimension at least $498$.
+The union bound leaves a choice. These choices preserve
+\eqref{cyclicsplit:independent} at each step.
+
+Pass to the quotient by $B^0$. The four images have the same
+dimension $r=n-3$ and any pair meets in dimension at most
+$153$. We need one linear map to $\F_3^r$ injective on all four.
+The following argument addresses the possibility of a cover by
+four hyperplanes over $\F_3$.
+
+\begin{lemma}\label{cyclicsplit:four}
+Let four subspaces of a finite-dimensional ternary vector space
+have dimension $r\ge497$ and pairwise intersections of dimension
+at most $153$. There is a linear map to $\F_3^r$ restricting to
+an isomorphism on each.
+\end{lemma}
+\begin{proof}
+Take a uniform linear map conditioned to be an isomorphism
+on the first two spaces $D_1,D_2$. Equivalently choose two
+uniform isomorphisms agreeing on their $t$-dimensional intersection
+and extend uniformly on a complement. In either remaining
+$r$-space $D$ call a subspace admissible if it meets $D_1,D_2$
+trivially. Only admissible subspaces can be killed. For such a
+$j$-space $P$, $1\le j\le3$, put $e=\dim(P\cap(D_1+D_2))$.
+The exact probability of killing $P$ is
+\[
+             3^{-r(j-e)}
+                 \prod_{i=0}^{e-1}(3^r-3^{t+i})^{-1}.
+\]
+In fact both coordinate projections of $P\cap(D_1+D_2)$ into
+the respective quotients by $D_1\cap D_2$ are injective. The
+first isomorphism therefore determines $e$ independent images,
+modulo the common image, for the second isomorphism. The other
+$j-e$ values are unrestricted. This probability lies between
+$3^{-rj}$ and $1.001\cdot3^{-rj}$ since $t\le153$.
+
+Let $N_j$ count the $j$-spaces of $D$ killed by the map. The
+fraction of inadmissible lines in $D$ is at most
+$2(3^{153}-1)/(3^r-1)$, so more than $99$ percent of its planes
+are admissible, by counting the four lines in a plane. Counting
+subspaces by ordered bases gives
+\[
+ \mathbb E N_1\le 1.001/2,\qquad
+ \mathbb E N_2\ge 0.99(1-3^{-r})(1-3^{1-r})/48,\qquad
+ \mathbb E N_3\le 1.001/11232.
+\]
+The indicator of failure on $D$ is at most $N_1-3N_2+27N_3$.
+Indeed for a kernel of positive dimension $b$ in $D$ this expression
+is one plus $3^6$ times the number of three-spaces in a
+$(b-1)$-space, by the Gaussian binomial recurrence. For zero
+kernel it is zero. The bounds above give failure probability
+strictly below $1/2$. Apply the bound to each of the last two
+spaces.
+\end{proof}
+
+Use the successive coordinates of this map on the quotient by
+$B^0$ as the common evaluations for $r$ changes of type $P_0$.
+Each coordinate detects every current primary space modulo
+$\mathcal H$, since the map is an isomorphism on each quotient
+image. The primary groups are cut by the evaluation hyperplanes
+and the opposites remain zero by the Euler formula. We arrive at
+\begin{equation}\label{cyclicsplit:three}
+              \dim A_i=3,\qquad S(E_i^\chi)=0,\qquad B_i=B_i^0
+                                      \quad(i=*,0,1,2).
+\end{equation}
+Both inertia conditions in \eqref{cyclicsplit:independent} still
+hold. Choose arbitrary lifts $\alpha_{i,a}$ in $A_i$ of bases
+of $B_i^0$.
+
+\subsection{Testing a dual class on the two sets of primes}
+
+A functional $m\in V_0^*$ is represented by a triple modulo
+constants. Its pullback to $F$ gives a map
+$\epsilon\to F^*$, also denoted by $m$ when applied to a scalar
+class. At a place of either final run the following test is necessary
+for $m\alpha_i$ to be Kummer on $N^\vee$, for
+$\alpha_i\in A_i$ of unit inertia. With $d$ the rotation vector
+of that place and $d_*=0$, the test is
+\begin{equation}\label{cyclicsplit:test}
+     (d_j-d_i)m_j+b d_j\quad\text{is independent of }j=0,1,2
+                          \quad\text{for some }b\in\F_3 .
+\end{equation}
+\begin{proof}[Proof of the test]
+The map $\mathcal T\to N^\vee$ is the quotient by the diagonal
+$\lambda$-kernel, since the dual lattice is
+$\OO^3+\lambda^{-1}\OO\mathbf1$. Lift $m\alpha_i$ by a triple
+of $\lambda$-classes. If the image is Kummer, the image of the
+triple in $H^1(k_v,\mathcal T)$ comes from the cohomology of
+the diagonal kernel. Thus by adding a constant triple of
+$\lambda$-classes we obtain a Kummer on $\mathcal T$.
+There are two free constant offsets on the inertia and Frobenius
+readings. Initially these readings are $m$ and
+$(s+u d_i)m$, up to a common nonzero scalar from the inertia.
+After the offsets the Frobenius reading in slot $j$ must be
+$s+u d_j$ times its inertia. Eliminating the common slope and
+the constant Frobenius offset gives \eqref{cyclicsplit:test}.
+For a sum of classes the discrepancies add in the space
+$V/\langle\mathbf1,d\rangle$, each multiplied by its scalar
+inertia. The factor $u$ is common and can be cancelled separately
+at each prime.
+\end{proof}
+
+For the first run the entries of $d$ are distinct. If $i\ne *$,
+the common expression in \eqref{cyclicsplit:test} must be $b d_i$,
+so the other two entries of $m$ agree. Thus the kernel is exactly
+the line of $l_i$. For the companion it is the line of $l_0$,
+since $d_*=d_0=0$. That last line fails the second test. Indeed
+for $m=(1,0,0)$, comparing the other entries forces $b=0$ as
+$d'_1\ne d'_2$, contradicting $d'_0\ne0$.
+
+Suppose now that
+\begin{equation}\label{cyclicsplit:relation}
+                 y+\sum_{i,a}m_{i,a}\alpha_{i,a}=P\theta
+                           \quad\text{in }H^1(k,F^*)
+\end{equation}
+for $y\in S(N^\vee)$, $m_{i,a}\in V_0^*$, and an equivariant
+linear map $P:F\to F^*$. Since $\theta$ is locally zero on both
+runs, the sum is locally Kummer there. In the first run the target
+$V/\langle\mathbf1,d\rangle$ is the same one-dimensional space at
+each prime. The joint independence of the inertia vectors in
+\eqref{cyclicsplit:independent} forces every coefficient to pass
+its individual test. For $i\ne *$ the resulting multiples of
+$l_i\alpha_{i,a}$ are Kummer on $N^\vee$ at every prime by
+functoriality for $\mathcal T\to N^\vee$. Removing these and
+applying the second run gives
+\begin{equation}\label{cyclicsplit:forced}
+        m_{*,a}=0,\qquad m_{i,a}\in\F_3 l_i\quad(i=0,1,2).
+\end{equation}
+
+\subsection{The simultaneous Cassels--Tate prescriptions}
+
+We impose the rows
+\begin{equation}\label{cyclicsplit:rows}
+ \begin{split}
+       C_N(\theta,y)&=0\qquad (y\in S(N^\vee)),\\
+       C_E(c,\alpha)&=0\qquad (\alpha\in A_*).
+ \end{split}
+\end{equation}
+On each curve $E_i$ we prescribe in addition a nonzero pairing
+on a pair complementary to the marked class $l_i\theta$.
+If $h_i=1$, use $\alpha_{i,1},\alpha_{i,2}$. If $h_i=2$,
+use $m_i'\theta,\alpha_{i,1}$ for $m_i'\in V_0^*$ independent
+of $l_i$.
+
+Apply Lemma~\ref{cyclictrace:comparison} with all pairs together.
+Consider any linear relation annihilating the possible changes.
+Taking both commutator arguments in $G_{\rm aff}$ affects
+neither row of \eqref{cyclicsplit:rows} nor any $h_i=2$
+test. The lifts $\alpha_{i,a}$ restrict to independent
+characters there by Corollary~\ref{cyclicinit:affine} and
+\eqref{cyclicsplit:independent}. Their elementary wedges give
+independent changes of the $h_i=1$ tests, so the coefficients
+of those tests are zero.
+
+With both arguments now in $G_{\rm lin}$, the remaining relation
+gives
+\begin{equation}\label{cyclicsplit:ann}
+         y+l_*\alpha+\sum_{h_i=2} a_i m_i'\alpha_{i,1}
+                          =P\theta,\qquad P=P^{\rm t},
+\end{equation}
+with $y\in S(N^\vee)$, $\alpha\in A_*$ and $a_i\in\F_3$.
+Here we identify $F^*$ via the pairing $\beta_N$ of
+Section~\ref{sec:cyclictrace} and absorb the corresponding
+nonzero scalars of the other pairings in their coefficients.
+Indeed the antisymmetrization of evaluation of $\theta$ against
+the left side vanishes. Set one argument in $G_{\rm aff}$ and
+use the full image of $\theta$ on the other. The left side
+therefore factors on $G_{\rm lin}$ through $\theta$, and symmetry
+follows by interchanging the two arguments. Conjugating gives
+equivariance. The independent binary involution excludes any
+remaining inflation.
+
+Separate from $\alpha$ its component in $\mathcal H$ using the
+chosen lifts of $B_*^0$. Move that component of $l_*\alpha$
+to the right of \eqref{cyclicsplit:ann} for the local tests.
+It is an equivariant linear function of $\theta$, and symmetry
+is not needed for \eqref{cyclicsplit:forced}. That formula forces
+$a_i=0$ for $i=0,1,2$ whenever present. On the companion it
+forces all noninflated components of $\alpha$ to vanish, as
+well as $a_*$ if present, by independence of $m_*'$ and $l_*$.
+We return to the original symmetric relation, now
+\begin{equation}\label{cyclicsplit:symmetric}
+               y+l_*\alpha=P\theta,\qquad
+                   \alpha\in\mathcal H,\quad P=P^{\rm t}.
+\end{equation}
+
+The corresponding sum of the two row entries in
+\eqref{cyclicsplit:rows} is zero before imposing the changes.
+Here it is essential to compare their sum. Both $y$ and $\alpha$
+are linear in $\theta$, hence locally zero on the added support
+and valid Selmer classes also for the initial parameter. Initially
+the lattice entry is zero by the Kummer point and the companion
+entry is zero by \eqref{cyclicsplit:BM}. To see that their sum
+is unchanged, use the cochain comparison in the proof of
+Lemma~\ref{cyclictrace:comparison} on the product with first
+argument $(\theta,c)$. Use $c=l_*\theta$ and take
+\eqref{cyclicsplit:symmetric} on cocycles. With the very same
+evaluation identifications as in \eqref{cyclicsplit:ann}, the
+sum of the residual cups has primitive
+\[
+                    g(s)=-\tfrac12\beta_N(\theta(s),P\theta(s)).
+\]
+In fact all twists use the same generator $\rho$, hence the
+same unit multiplying the change of differential. At a changed
+place write $\theta=dv$ and use $(v,l_* v)$ for the simultaneous
+trivialization of the first arguments. The comparison of the
+local lifts cancels the primitive because invariance and symmetry
+give $\beta_N(v,P\theta(s))=g(s)$, exactly as in the proof of
+Lemma~\ref{cyclictrace:row}. At the protected places the multiplier
+is a local cube, and the remaining comparison data are unramified.
+This proves the claimed vanishing for every relation.
+
+Consequently the desired values are compatible with the changes
+of Lemma~\ref{cyclictrace:comparison} by finite-dimensional duality.
+After that common adjustment all four scalar groups still satisfy
+\eqref{cyclicsplit:three}. The pairing on each has rank two,
+and its radical is the marked line. For $i\ne *$ the last assertion
+follows by adjunction from the zero row of $\theta$ under the map
+$N\to\mathcal T\to E_i$.
+
+By Lemma~\ref{cyclictrace:finite} each opposite three-primary
+Tate--Shafarevich group vanishes, and the primary group is killed
+by $\lambda$. Its $\lambda$-kernel is exactly two-dimensional
+by the nonzero pairing and parity. Thus each marked line is
+Kummer, in particular $c$, so the companion has a point. The
+opposite group of $\mathcal T$ vanishes as a product. The same
+lemma applied to the first row of \eqref{cyclicsplit:rows} makes
+$\theta$ Kummer on $N$. Proposition~\ref{cyclicbridge:target}
+now gives the required point. This proves
+Proposition~\ref{cyclicsplit:main}.

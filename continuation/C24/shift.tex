@@ -1,0 +1,208 @@
+\section{One rational shift and the local indices}
+\label{shift:locals}
+
+Use the fields of D, including the valuation-two choices of V8.
+Write \(A=\langle s,\theta\rangle\) and
+\(B_0=\langle\tau,d,L\rangle\) for the old fixed scalar spaces.
+Take \(B=B_0\) except in A11.4, where
+\(B=B_0+\langle\gamma_-\rangle\). This last tuple is imposed on
+the target only. We extend it by zero at all newly recorded
+places. Write \(h=1+r_2+l\) for the relaxed additive dimension.
+For a rational number \(b\ne0\), set
+\[
+ \beta=\epsilon\kappa(b),\qquad B'=B+\langle\beta\rangle,\qquad
+ E_b=E(bT).
+\]
+The letters \(K_b,D_b\) denote the odd and additive first local
+conditions on \(E_b\), summed over the recording set, and
+\(k_b=\dim K_b\). We arrange
+\begin{equation}\label{shift:index}
+ k_b-h=1,\qquad B'\cap K_b=\langle\tau+\beta\rangle,
+                   \qquad A\cap D_b=0 .
+\end{equation}
+The \(B\)-intersections in the original systems are unchanged
+on replacing \(B\) by \(B'\), and \(\dim B'=\dim B+1\).
+In addition we can require arbitrarily many ordinary split
+places where the original conditions are unramified and the
+new elliptic condition is a ramified line.
+
+\subsection{Local data before interpolation}
+
+The following table specifies all changes affecting the index.
+The entries \(k_1-h\) are the original target values.
+In the fourth column a plus or minus requests one place of
+the corresponding type below. The entry \(0\)
+means no extra prime. The third column gives the
+local class of \(b\) over \(\Q_3\), modulo cubes.
+\[
+\begin{array}{c|r|c|c}
+ \text{profile}&k_1-h& b\text{ at three}&
+                       \text{new inert primes}\\ \hline
+ \text{V8}&1&1&0\\
+ \text{A11.2}&-1&1&+,+\\
+ \text{A11.3 or A11.5}&0&1&+\\
+ \text{A11.4},\ n\ge6&2&1&-\\
+ \text{A11.4},\ n=1&2&6&0
+\end{array}
+\]
+In this table A11.2 occurs only away from \(n=1\), by D3.
+At each requested prime choose a distinct good rational prime
+\(\ell\ne 2,3\) inert for the sign, with
+\(d=\theta=L=0\) locally. For example, prescribe the conjugacy
+class of complex conjugation in the finite Galois extension
+cut out by these data and the sign. Its order two implies
+vanishing after the sign extension and hence over the rational
+completion. Include these primes in the initial prescriptions.
+
+For degree prime to six use one rational completion at \(\ell\),
+with the remaining degree in an unramified completion of even
+degree. For the quadratic tower of D3 use one rational completion
+of the base \(K\) with a ramified quadratic extension to \(k\).
+At every other base completion there use the unramified quadratic
+extension, for instance with all the base completions rational.
+Thus exactly one completion is nonsplit for the sign and its
+absolute ramification index is one or two. These prescriptions
+are compatible with the polynomial and quadratic approximations
+of D. The exceptional Eisenstein prime is chosen separately.
+
+Request \(b\sim\ell\) locally over \(\Q_\ell\). At all split
+copies take \(T=1\). At the unique nonsplit copy take \(T=1\)
+in type \(+\), and \(T=\ell^{-1}\) in type \(-\), modulo cubes.
+Use zero marked lifts in every case. At a nonsplit tame place
+the odd scalar space has dimension one and its unramified part
+is zero. For trivial scalar the odd dimensions on
+\(E_1,E_2,F\) are all zero by good reduction. For ramified
+scalar they are \(1,1,2\), since the torsion readings already
+span these spaces. Indeed the elliptic readings are
+\(\tau,\tau-d\), and the two surface readings are
+\(\tau t,(\tau+d)e\). At a split place the local dimensions
+are unchanged by any shift. Consequently a type \(+\) contributes
+\(1\) to \(k_b-k_1\) and a type \(-\) contributes \(-1\).
+Only type \(-\) changes \(k_1-l,k_2-l,k_F-2l\), increasing them
+by \(1,1,2\) respectively. Increase \(r_2\) by one in that
+case. This is possible by the degree-27 padding of D2, chosen
+in advance with sufficient room. The extra place has
+\(d=\theta=0\) and zero mark with arbitrary new scalar, exactly
+the case of A13.4. The restricted interpolation has \(A_{1,w}=0\)
+there. The fixed-row tests and the growing margins used in A11
+are unaffected, since these are bounded additions with zero
+\(s,d,\theta\).
+
+\subsection{The wild adjustment in the active tower}
+
+For the last row of the table we show \(k_b-k_1=-1\).
+Only the nonsplit wild copies of D3 matter.
+Write \(C_2=\Q_3(\sqrt3)\) and \(C=\Q_3(\zeta_9)^+\), with
+\(\pi^3=3(1-\pi^2)\) in \(C\) as in D3. The changes are
+\[
+\begin{array}{c|c|c|rr}
+ \text{completion}&T&bT\ \text{modulo cubes}&
+             \dim K_1&\dim K_b\\ \hline
+ C_2&9&2&2&1\\
+ C&\pi&6\pi&3&3\\
+ C&1&2/(1-\pi^2)&2&2
+\end{array}
+\]
+The middle row uses the same valuation rule as D3 since the
+valuation is still one modulo three.
+
+For the other rows use \(Y(Y+U)=X_0^3\) with unit parameter
+\(U\) and reading \(Y\). Besides the torsion class \(U\),
+all nonunit cases contribute only units of depth at least
+three. Indeed if one factor is small its valuation is a
+multiple of three and the other factor gives the inverse
+reading. For a large \(Y\), use \(Y^2(1+U/Y)=X_0^3\).
+When both factors are units their residues over \(\F_3\)
+force \(z=2Y/U+1\) into the maximal ideal. Then
+\[
+                          1-z^2\sim 4/U^2 .
+\]
+
+On \(C_2\) use \(\varpi=\sqrt3\). Depth three units are
+cubes, by the bijection \(c\mapsto c+c^3\) from grade one
+to grade three over \(\F_3\), followed by the logarithm in
+higher grades. At \(U=2\) we get \(1-z^2\sim1\), which
+forces \(z\) to have depth at least two, since a cube with
+residue one is one modulo \(\varpi^3\). Thus the readings
+are contained in the one-dimensional image of depth two.
+It is attained by the torsion class \(-2=1-\varpi^2\).
+
+On \(C\) the unit grades modulo cubes are \(1,2,4\) by D3.
+For \(U=2/(1-\pi^2)\), the right side in the displayed
+condition is \(1+\pi^2\bmod\pi^3\). This excludes depth one
+for \(z\), since its leading square coefficient would be one.
+All readings therefore lie in grades two and four, including
+the torsion class which has leading grade two. For grade four
+take the small solution of \(Y(Y+U)=\pi^3\), which exists
+by Hensel's lemma. Then \(Y/U\equiv\pi^3\bmod\pi^5\) and
+\[
+                (1+Y/U)/(1+\pi)^3\equiv1-\pi^4\bmod\pi^5 .
+\]
+This class is a reading up to inversion and torsion. This
+proves the two unit counts and hence the claimed index.
+
+\subsection{Selection of the rational scalar}
+
+After first interpolation take the original recording set
+with its localization injections and class group conditions.
+The independent global lists \(s,\theta\) (omitting zero \(s\))
+and \(\tau,d,L\) have opposite signs and remain independent
+together on the positive subgroup. Choose arbitrarily many
+new good sign-split rational primes \(p_i\), unramified in \(k\)
+and outside the rational support of the recording set, with
+places \(v_i\) of degree one in \(k\) at which the Frobenius
+readings span the duals of both lists. This follows from
+Chebotarev. More explicitly take elements of the positive
+subgroup of \(G_k\) with the required readings in a common
+finite Galois closure over \(\Q\), and choose primes and a
+place of that closure realizing each element. The element
+fixes \(k\) and the sign field, giving the asserted local
+degree and splitting. Use distinct rational primes, repeating
+the lists if desired.
+
+Take \(b\) of valuation one at all \(p_i\), with the required
+local classes at three and the inert primes, and the following choices at the remaining rational primes
+under the original recording set. In A11.4 take a unit
+noncube at the sign-split prime supporting the nonzero
+ramified entry of \(\gamma_-\). Use a rational completion
+for this entry as permitted in D2 and D3. Take a local cube
+at every remaining prime. Only one further prime of its support is needed and
+this prime can be sign-split. Indeed start with the product
+of the \(p_i\) and the requested \(\ell\)'s, multiplied by
+\(3\) in the active tower case. Multiply it by a prime in
+a prescribed invertible progression. At each original prime
+prescribe the unit correction modulo the prime away from
+three, and modulo nine at three. These determine the desired
+cube classes by Hensel's lemma or the unit filtration at
+three. The sign of the required unit representative at
+three can be chosen to give the correcting prime residue
+one modulo three, as \(-1\) is a cube. The Chinese remainder
+theorem and Dirichlet's theorem give the prime outside all
+previous support and unramified in \(k\).
+
+Record all places over the \(p_i\) and the correcting prime.
+These additions are split and change the four scalar indices
+\(k_i-h\) for \(i=1,2,b\) and \(k_F-2h\) by zero.
+The preceding counts now give \(k_b-h=1\). At each \(v_i\)
+the old first conditions are unramified, whereas \(K_b\)
+is the ramified torsion line \(\langle\tau+\beta\rangle\)
+by split local duality. Under a split identification \(D_b\)
+is this same line. Thus \(A\cap D_b=0\) by the prescribed
+Frobenius readings. The ramification of \(\beta\) proves
+independence from \(B\), and excludes its coefficient in
+each old odd intersection, separately on the two surface
+coordinates. Also \(A\perp B'\) by reciprocity.
+
+For a row of \(B'\cap K_b\), subtract the multiple of
+\(\tau+\beta\) with the given \(\beta\) coefficient. The
+remaining row is unramified at each \(v_i\), so it is zero
+there. The spanning choice kills every coefficient of \(B_0\),
+leaving only a possible multiple of \(\gamma_-\) in A11.4.
+At the selected active copy its reading is \(d\),
+while \(K_b=\langle-d+\beta\rangle\) there. These lines are
+distinct because \(d\) is ramified and \(\beta\) is unramified
+nonzero. This proves \eqref{shift:index}, including the active
+case. In the valuation-two movement the exclusion
+\(\tau\notin U_z+\langle d,L,\beta\rangle\) follows from that
+of V8, since any \(\beta\) coefficient is first excluded by
+the ordinary split places where \(U_z,d,L,\tau\) are unramified.

@@ -1,0 +1,1 @@
+Passed 972 first and 972 complementary norm checks, plus 324 discriminant actions.

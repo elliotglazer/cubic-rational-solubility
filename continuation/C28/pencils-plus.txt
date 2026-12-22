@@ -1,0 +1,1 @@
+Counter({'examined': 28458, 'phase moves': 3150, 'satisfy three cubes': 1050})

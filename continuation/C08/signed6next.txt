@@ -1,0 +1,42 @@
+profiles and search bounds 6918 636 (9, 9, 7, 5)
+k=6 original count 63
+retained 47
+(0, 1, -1, 0) (0, 2, 2, 0, 0, 0, 1, 2, 2, 1) 3 9 [[1, 0, 0], [1, 0, 18], [1, 1, 36], [1, 18, 18], [1, 19, 18], [1, 36, 36], [0, 1, 1], [0, 1, 36], [0, 0, 1]]
+(0, 1, -1, 0) (0, 2, 2, 0, 0, 2, 1, 2, 2, 1) 2 3 [[1, 0], [1, 18], [0, 1]]
+(0, 1, 0, -1) (0, 2, 2, 0, 0, 0, 0, 2, 2, 1) 2 2 [[1, 0], [0, 1]]
+(1, 1, -1, 0) (0, 0, 3, 0, 0, 1, 1, 1, 2, 1) 2 3 [[1, 0], [1, 1], [1, 36]]
+(1, 1, -1, 0) (0, 2, 2, 0, 0, 1, 1, 3, 1, 2) 2 1 [[1, 0]]
+(1, 1, -1, 0) (1, 1, 1, 1, 0, 1, 1, 2, 3, 1) 2 3 [[1, 1], [1, 36], [0, 1]]
+(1, 1, -1, 0) (2, 0, 0, 0, 1, 1, 1, 1, 2, 1) 2 3 [[1, 0], [1, 1], [1, 36]]
+(1, 1, 0, -1) (0, 0, 3, 0, 0, 1, 0, 1, 2, 1) 2 3 [[1, 0], [1, 26], [1, 27]]
+(1, 1, 0, -1) (0, 2, 2, 0, 0, 1, 0, 3, 1, 2) 2 2 [[1, 17], [1, 22]]
+(1, 1, 0, -1) (1, 1, 1, 1, 0, 1, 0, 2, 3, 1) 2 3 [[1, 1], [1, 7], [1, 36]]
+(1, 1, 0, -1) (2, 0, 0, 0, 1, 1, 0, 1, 2, 1) 2 3 [[1, 0], [1, 26], [1, 27]]
+(1, 1, 0, 0) (0, 2, 2, 0, 0, 1, 1, 2, 2, 1) 2 8 [[1, 0], [1, 1], [1, 10], [1, 11], [1, 26], [1, 27], [1, 36], [0, 1]]
+(1, 1, 0, 0) (1, 1, 1, 1, 0, 1, 1, 4, 1, 2) 1 1 [[1]]
+dimensions Counter({0: 25, 2: 11, 1: 10, 3: 1}) surviving profiles 13
+pencil 60 0 zero j 2 base 0 checks [(1, '1', 6, 0), (-1, '1', 6, 0), (None, '1', 4, 0)] sum 16
+pencil 60 None infty j 0 base 12 checks [(None, '1', 3, 1)] sum 14
+pencil 449 1 sign j 0 base 10 checks [(-1, '1', 6, 0)] sum 16
+pencil 449 -1 sign j 0 base 10 checks [(1, '1', 6, 0)] sum 16
+pencil 449 None zero j 2 base 12 checks [(0, '3', 3, 0)] sum 15
+pencil 450 0 infty j 0 base 12 checks [(0, '1', 5, 0)] sum 17
+pencil 451 0 infty j 3 base 14 checks [] sum 14
+pencil 451 1 zero j 2 base 0 checks [(1, '1/2', 10, 0), (-1, '1', 4, 0)] sum 14
+pencil 451 -1 zero j 2 base 0 checks [(-1, '1/2', 10, 0), (1, '1', 4, 0)] sum 14
+pencil 460 1 sign j 0 base 10 checks [(-1, '1', 6, 0)] sum 16
+pencil 460 -1 sign j 0 base 10 checks [(1, '1', 6, 0)] sum 16
+pencil 460 (1/3+2/3z) zero j 2 base 12 checks [(0, '3', 3, 0)] sum 15
+pencil 461 (2+2z) zero j 0 base 8 checks [(1, '1', 6, 0)] sum 14
+pencil 461 (0+-2z) zero j 0 base 8 checks [(-1, '1', 6, 0)] sum 14
+pencil 462 0 infty j 3 base 14 checks [] sum 14
+pencil 462 (0+-1z) zero j 2 base 0 checks [(-1, '1/2', 10, 0), (1, '1', 4, 0)] sum 14
+pencil 462 (-1+-1z) zero j 2 base 0 checks [(1, '1/2', 10, 0), (-1, '1', 4, 0)] sum 14
+net, excluded by residual genus [[1, 0, 18], [1, 18, 18], [1, 19, 18], [0, 0, 1]]
+case 0 first sign (20, 12, [10, 6, 5, 28, 34, 19, 4], 6)
+case 1 first sign (20, 12, [1, 27, 31, 35, 0, 24, 20, 20], 5)
+case 0 infinity (34, 30, [28, 34, 10], 2)
+case 0 B=0, four pairs of simple roots
+case 1 outside sign Counter({11: 37, 10: 1})
+case 2 additional at sign Counter({10: 30, 8: 6, 7: 1, 6: 1})
+All k = 6 cases excluded.

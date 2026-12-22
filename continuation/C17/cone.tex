@@ -1,0 +1,182 @@
+\section{A prime giving every evaluation in the tritangent case}
+\label{sec:cone}
+
+Suppose \(H\) splits and \(D\simeq J\). The following sufficient
+local criterion makes the tests in Theorem~\ref{thm:main} automatic.
+We give the argument over \(\QQ_q\). It works over any finite
+extension with the residue cardinality in place of \(q\).
+
+Write \(H=f/m\) with \(f\) monic and write \(\Delta=\disc f\).
+Then the monic polynomial for \(J\) is
+\[
+                    f+\Delta/(27m).
+\]
+By an affine change of parameter over \(\QQ_q\) normalize the three
+roots of \(f\) to be integral with some difference a unit. This
+changes \(m\) by a cube and gives the same transformation of the
+monic polynomials \(f,G/p,J/p\). Put \(k=\ord_q(\Delta)/2\).
+At most one pair of roots can be close and its difference then
+has order \(k\).
+
+\begin{proposition}\label{prop:cone}
+Let \(q\ne3\) be a prime such that
+\[
+                 v=\ord_q(m)-2k>0,\qquad 3\nmid v .
+\]
+Then the map on \(X_D(\QQ_q)\) given by the local invariants of
+\(\mathcal C\) and, if present, \(\mathcal A\), is surjective onto
+the product of the order-three invariant groups. Consequently,
+if there is such a prime, everywhere local solubility suffices
+in Theorem~\ref{thm:main} under its hypotheses.
+\end{proposition}
+
+\begin{proof}
+The constant shift of \(f\) in the monic \(J\) has valuation
+\(-v\), so its roots have valuation \(-v/3\). Hence \(D_q\)
+is totally and tamely ramified of degree three.
+There is a uniformizer \(\pi\) of \(D_q\) with \(\pi^3=q c_1\),
+\(c_1\in\ZZ_q^\times\). Indeed for any uniformizer divide its cube
+by \(q\), lift the residue to a rational unit, and use Hensel on
+the remaining principal unit. The two powers \(\pi,\pi^2\)
+have trace zero. If \(q\equiv1\bmod3\), the local sign is trivial,
+and otherwise the local sign field is the unramified quadratic
+field adjoining \(\zeta\).
+
+First replace \(S\) by \(tT+q^k S'\), where \(t\) is one of the
+close roots if there is a close pair. Dividing the equation by
+\(q^{2k}\) gives
+\[
+            q^v m_0\,\nn u=f'(S',T),
+            \qquad m_0\in\ZZ_q^\times ,
+\]
+where \(f'\) is an integral binary cubic with three distinct rational
+projective roots modulo \(q\). Indeed for \(k>0\) its factors reduce
+up to units to \(S',S'-bT,T\) with \(b\) a unit. Here \(f'\) denotes
+the transformed cubic, not a derivative.
+
+Write \(v=3n+i\) with \(i=1,2\), and set
+\((e,e')=(2,4)\) for \(i=1\), \((e,e')=(1,2)\) for \(i=2\).
+Make the invertible linear changes
+\[
+   S'=q^{n+1}S_0,\quad T=q^{n+1}T_0,\quad
+   u=q^{n+1}T_0+\pi^e Z+\pi^{e'}Y .
+\]
+Divide by \(q^{3(n+1)}\). The resulting model has equation
+\[
+ f'(S_0,T_0)
+   =m_0\left(q^v T_0^3+c_1^e Z^3
+       +q^{e'-e}c_1^{e'}Y^3
+       -3q^{n+1}c_1^{(e+e')/3}T_0ZY\right).
+\]
+Its special fibre is the cone over the smooth plane cubic
+\(E\colon \bar f'(S_0,T_0)=\bar m_0\bar c_1^e Z^3\).
+Over the splitting extension, put \(Y=\pi^{e-e'}Y_1\).
+Now the reduction is a smooth cubic surface of the form
+\[
+                  \bar f'(S_0,T_0)=b_0 Z^3+b_1Y_1^3
+\]
+with both \(b_i\) nonzero. The mixed coefficient still vanishes
+since \(3(n+1)>e'-e\). This surface is a cyclic cubic cover of
+the plane branched at \(E\), and tame inertia acts by a nontrivial
+cube root of unity on \(Y_1\).
+
+The 27 lines specialize bijectively on this smooth model. One can
+see this directly from the relative scheme of lines, which is proper
+and \'etale since the normal bundle of a line on a smooth cubic
+surface is \(\mathcal O(-1)\), with both cohomology groups zero.
+Each line projects isomorphically onto a line of the plane, since
+the centre of projection is not on the surface. On the image line
+the equation of \(E\) restricts to a cube of a linear form,
+so the image is a flex tangent. Conversely every flex tangent
+gives three lines, cyclically permuted by inertia. The nine inertia
+orbits therefore give distinct flexes.
+
+In particular, a plane cutting out a triple of conjugate lines
+over the local sign field reduces on the original cone to the
+corresponding flex tangent pulled back from the plane.
+To check the coordinates in this last assertion, scale its linear
+form to be primitive in \(S_0,T_0,Z,Y\) over the unramified base.
+If the coefficient of \(Y\) is a unit, after the change to \(Y_1\)
+the form reduces to \(Y_1=0\) up to a scalar. But this latter
+plane cuts a smooth cubic and cannot contain the three specialized
+lines. Hence that coefficient is divisible by \(q\), and after
+the change the remaining three coefficients give the reduction in
+both models. This proves the assertion.
+
+The three vertical planes give the flexes \(B_0,B_1,B_2\)
+on \(Z=0\). The tritangent numerator gives a distinct flex \(P\).
+When \(\delta=1\), the two functions on \(E\) obtained from
+\(\mathcal A,\mathcal C\) have divisors
+\[
+                    3(B_1-B_2),\qquad 3(P-B_0).
+\]
+Their classes modulo cubes over the algebraic closure are independent.
+Indeed using \(B_0\) as origin, the three collinear flexes \(B_i\)
+are precisely the order-three subgroup on their line, whereas
+\(P\) is outside this subgroup. Every nontrivial combination
+therefore has a nonprincipal divisor after division by three.
+
+For \(\delta\ne1\) let \(P'\) correspond to the conjugate tritangent
+plane. It differs from \(P\). In fact the three graph lines for
+\(F_X\) have assignments of the same parity, while the reflection
+on \(D\) changes that parity because the \(H\)-roots are rational.
+Thus the two inertia orbits are distinct. If the local sign field
+splits, the corestriction sum is the difference of the two readings
+with a single chosen rotation character, giving the function with
+divisor \(3(P-P')\). For the unramified quadratic sign field the
+same ratio will be used below.
+
+We explain carefully how to evaluate these reduced functions,
+including at their zeros and poles. Multiplying a plane form by a
+local constant shifts the local invariant by a constant and does
+not affect surjectivity. For primitive forms, at a smooth point of
+the cone over the residue field of the local sign field the ratio
+has no vertical divisor. Its horizontal divisor is a norm of a
+difference of lines over the ramified cubic extension. Near this
+point the model is smooth over the valuation ring, also after the
+ramified extension. Since the local rings are regular, a local
+equation for this difference of divisors over the extension gives
+the ratio as a norm times a unit. The same equality on reduction
+gives a cube times the reduced unit, since the extension is totally
+ramified. Thus the unit class modulo cubes of the reduced function,
+defined at a zero or pole by removing a local cube, gives exactly
+the variable part of the cyclic invariant on any lift away from
+the original divisors. Here local class field theory identifies
+the ramified character on units with a nonzero character modulo
+residue cubes. Each point of \(E\) gives a smooth point of the cone
+by taking \(Y=0\), and one can lift off the finitely many divisors
+by smoothness and local density.
+
+If \(q\equiv1\bmod3\), take the cover of \(E\) adjoining cube roots
+of the one or two indicated functions with arbitrary nonzero
+constant twists. It is geometrically connected by the preceding
+independence and \'etale after normalization by the divisor orders.
+Its genus is one by Hurwitz, so it has a residue point by the Weil
+bound. This realizes all required readings, with no size restriction
+on the residue field.
+
+If \(q\equiv2\bmod3\), only \(\mathcal C\) occurs. Let \(R\)
+be the reduced ratio for this class over the quadratic residue field,
+and \(\tau\) the nontrivial residue automorphism.
+The function \(R/{}^\tau R\) has divisor \(3(P-P')\).
+At a rational point of \(E\) its cube reading is twice that of
+\(R\), since \(\tau\) acts by inversion on unit classes modulo
+cubes. Each class modulo cubes has a representative \(b\) of norm
+one, since \(3\nmid q-1\). The normalized cover
+\(y^3=b R/{}^\tau R\) descends to the ground residue field by
+\(\tau y=1/y\). It is geometrically connected and \'etale, hence
+again has a rational point by the genus-one bound. Varying \(b\)
+realizes every reading of \(R\). Corestriction preserves the local
+invariant from this quadratic field. This proves the proposition.
+\end{proof}
+
+If a prime \(q\ne3\) is totally ramified in \(D\) and the normalized
+monic cubic \(f\) has nonzero depressed linear coefficient modulo
+\(q\), then the hypotheses of Proposition~\ref{prop:cone} hold.
+Indeed an integral shift of the constant of \(f\) cannot have triple
+reduction in this case, whereas conjugate integral roots in a totally
+ramified cubic have equal residues. The shift has negative valuation.
+If \(3\mid v\), scaling by \(q^{v/3}\) gives a separable reduction
+of the form \(X^3+b\) with \(b\ne0\), impossible under total
+ramification. This leaves open the simultaneous triple reduction of
+\(J,G\) and the possibilities with no tame totally ramified prime.

@@ -1,0 +1,334 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\FF}{\mathbf F}
+\newcommand{\RR}{\mathbf R}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\Tate}{\mathcal S}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\Large\bfseries Simultaneous Selmer corank growth\\[4pt]
+in a tower of real cube roots\par}
+\medskip
+Working note \enspace $\cdot$ \enspace 22 December 2026
+\end{center}
+
+\begin{abstract}
+One tower of real number fields, of relative degree three at
+each step, gives three-primary Selmer corank growth linear in
+the field degree for every rational quadratic twist of every
+elliptic curve in a fixed dyadic open set. This includes all
+congruent number curves. The proof refines the cyclic local
+constant calculation of Mazur and Rubin by taking simultaneous
+eigenspaces for two commuting involutions. The rank conclusions
+are conditional on three-primary Tate--Shafarevich finiteness
+over the indicated real fields.
+\end{abstract}
+
+\section{Statement}
+
+Use positive real roots throughout. Put
+\[
+ u_0=\sqrt{1+2/\sqrt3},\qquad v_0=\sqrt{2u_0/\sqrt3}.
+\]
+Let \(m_1=10\) and let \(m_2,m_3,\ldots\) be any sequence of
+distinct primes congruent to \(1\bmod9\). Define for \(n\ge0\)
+\[
+      F_n=\QQ(v_0,\sqrt2,\sqrt[3]{m_1},\ldots,\sqrt[3]{m_n}).
+\]
+For an elliptic curve \(E\) over a number field \(M\) write
+\(s(E/M)=\operatorname{corank}_{\ZZ_3}\Sel_{3^\infty}(E/M)\).
+
+\begin{theorem}\label{thm:realtower}
+We have \([F_n:\QQ]=16\cdot3^n\).
+For every smooth elliptic curve \(E_0/\QQ\) given by
+\[
+  y^2=x^3+A x+B,\qquad
+  A\equiv-1\pmod{64},\qquad B\equiv0\pmod{64}
+                     \quad\text{in }\ZZ_2,
+\]
+and every rational quadratic twist \(E\) of \(E_0\),
+\begin{equation}\label{eq:towergrowth}
+\begin{aligned}
+           s(E/F_1)-s(E/F_0)&\ge2,\\
+           s(E/F_n)-s(E/F_{n-1})&\ge4\cdot3^{n-2}
+                       &&(n\ge2).
+\end{aligned}
+\end{equation}
+Thus \(s(E/F_n)-s(E/F_0)\ge2\cdot3^{n-1}\) for \(n\ge1\).
+In fact the same cumulative gain holds relative to the larger
+subfield obtained by omitting \(\sqrt[3]{10}\) from \(F_n\).
+The contributing subspace is also negative under
+\(v_0\mapsto-v_0\) fixing the other displayed radicals.
+For a twist parameter of even two-adic valuation, one may
+omit \(\sqrt2\) throughout, halving all field degrees.
+If \(\Sha(E/F_n)[3^\infty]\) is finite, the same bounds hold
+for the corresponding rank gains up to level \(n\).
+\end{theorem}
+
+In particular a single such tower works simultaneously for
+\(E:y^2=x^3-d^2x\) for every \(d\in\QQ^\times\). When
+\(d>0\) and the stated finiteness holds, each step yields new points giving triangles of area \(d\).
+The corank inequalities need no finiteness hypothesis.
+
+\section{A parity formula with two involutions}
+
+We first work over an arbitrary number field \(k\). Let \(L/k\)
+be Galois with group \(R=J\rtimes P\), where \(J=\langle
+g\rangle\) has order three and \(P=\langle t,b\rangle\)
+is semidihedral of order sixteen, with
+\[
+  t^8=b^2=1,\qquad btb=t^3,\qquad
+  tgt^{-1}=bgb=g^{-1}.
+\]
+Write \(K=L^J,\ u=t^2,\ a=t^4\). Thus \(a\) is central,
+\(u\) centralizes \(g\) and \(bub=a u\).
+For groups of odd order, three-adic modules or rational spaces
+with the relevant actions, the superscripts \(-\) and \(*\)
+denote the \(a=-1\) part and the simultaneous \(a=-1,b=1\)
+part respectively. These are exact projections. On negative
+spaces carrying \(u\), this operator interchanges the two
+\(b\)-eigenspaces.
+
+For \(E/k\) put
+\[
+ \Tate(E/M)=(E(M)\otimes\QQ_3)\ \oplus\
+                 (T_3\Sha(E/M)\otimes_{\ZZ_3}\QQ_3),\qquad
+ h_M=\dim_{\QQ_3}\Tate(E/M)^-\quad(M=K,L).
+\]
+The full dimension of \(\Tate(E/M)\) is \(s(E/M)\) by the
+Kummer sequence. Restriction identifies this space downstairs
+with the invariants upstairs for a finite Galois extension, by
+the two restriction--corestriction formulas.
+
+For a place \(w\) of \(K\) let \(L_w=L\otimes_K K_w\), using
+the full local algebra. Define
+\[
+ \mathcal N=\bigoplus_w E(K_w)/N E(L_w),\qquad
+            \delta=\dim_{\FF_3}\mathcal N^*\pmod2 .
+\]
+Only finitely many summands are nonzero by good reduction and
+unramifiedness outside a finite set.
+
+\begin{theorem}\label{thm:parity}
+Both \(h_K\) and \(h_L\) are divisible by four, and
+\begin{equation}\label{eq:parity}
+             \frac{h_L-h_K}{4}\equiv\delta\pmod2 .
+\end{equation}
+\end{theorem}
+
+\subsection{Comparison of the two local conditions}
+
+Write \(B=\Res_{L/K} E\) and
+\[
+    A=\ker(N:B\to E),\qquad \lambda=g-g^{-1}.
+\]
+The norm kernel is connected, as seen over an algebraic closure
+where the map is addition of three coordinates.
+On \(A\) one has \(1+g+g^2=0\), \(\lambda^2=-3\), and
+\(A[\lambda]=E[3]\) via the diagonal. The actions of \(P\)
+on \(L,K\) give the corresponding semilinear actions on these
+varieties and cohomology groups. In particular \(a,u\) commute
+with \(\lambda\) and \(b\) negates it by conjugation.
+
+Let \(\mathcal U_w,\mathcal V_w\) be the usual Kummer images
+in \(H^1(K_w,E[3])\) for \(3:E\to E\) and
+\(\lambda:A\to A\), respectively. We use
+B.~Mazur and K.~Rubin,
+\href{https://arxiv.org/pdf/math/0512085}{\emph{Finding large
+Selmer rank via an arithmetic theory of local constants}},
+Propositions~2.1, 4.4 and 5.2. In the cyclic cubic case their
+variety is this norm kernel, and \(\lambda\) differs from
+\(g-1\) by a unit of \(\ZZ[g]/(1+g+g^2)\).
+Both local conditions are self-orthogonal complements under
+the symmetric local Tate pairing, and Kummer theory identifies
+\[
+   \mathcal U_w/(\mathcal U_w\cap\mathcal V_w)
+                              = E(K_w)/N E(L_w).
+\]
+This identification uses the ordinary Kummer map of \(E\)
+and therefore respects all the actions, including those
+permuting the places. Conjugating \(\lambda\) to \(-\lambda\)
+leaves its Kummer image unchanged.
+
+For precision, the projection of the parity argument in
+Mazur--Rubin, Proposition~1.3 and Theorem~1.4, gives
+\begin{equation}\label{eq:MRproj}
+   \dim_{\FF_3}\Sel_3(E/K)^*-
+   \dim_{\FF_3}\Sel_\lambda(A/K)^*
+                                \equiv\delta\pmod2 .
+\end{equation}
+Here the second group is viewed inside \(H^1(K,A[\lambda])\)
+with the natural action on the kernel.
+To verify the projection step take the finite orthogonal sum
+\[
+     W=\bigoplus_w
+       (\mathcal U_w+\mathcal V_w)/(\mathcal U_w\cap\mathcal V_w).
+\]
+Its summands vanish off a finite set. The two images of the
+local conditions are complementary maximal isotropic spaces
+\(U,V\) of \(W\). By Poitou--Tate duality the image \(Z\)
+of the global Selmer group for the sum condition satisfies
+\(Z=Z^\perp\), as in the cited proof.
+All three subspaces are stable under \(a,b\), which act
+isometrically. Their starred parts thus have the same properties
+in \(W^*\), by orthogonality of different simultaneous
+eigenspaces. On \(Z^*\) pair the \(U^*\)-projection of the
+first vector against the \(V^*\)-projection of the second.
+This form is alternating by isotropy. Its kernel is
+\((Z^*\cap U^*)+(Z^*\cap V^*)\), since a projection pairing
+trivially with \(Z^*\) belongs to \(Z^*\).
+Consequently
+\[
+     \dim(Z^*\cap U^*)+\dim(Z^*\cap V^*)
+                   \equiv\dim Z^*=\dim U^*\pmod2 .
+\]
+The intersections are the projected Selmer groups modulo their
+common intersection, giving \eqref{eq:MRproj}.
+
+\subsection{The finite pairing contribution}
+
+The canonical product duality on \(B\) over the algebraic
+closure identifies \(A^\vee=B/E\), where \(E\) is diagonal.
+The same operator \(\lambda\) on \(B\) induces an isomorphism
+\[
+                    T:A^\vee\longrightarrow A.
+\]
+Indeed its geometric kernel on triples is the diagonal, and
+its three outputs are consecutive differences up to cyclic
+order. It satisfies \(T^\vee=-T\) since the transpose of the
+cyclic permutation is its inverse. The actions of \(g,u,a\)
+preserve \(T\) and \(b\) changes its sign.
+
+Write
+\[
+     X=\Sha(A/K)[3^\infty]/\Sha(A/K)[3^\infty]_{\rm div}.
+\]
+This is finite by finiteness of three-torsion. The
+Cassels--Tate pairing gives a perfect symmetric pairing
+\[
+                C(x,y)=\langle x,T^{-1}y\rangle
+                                   \qquad(x,y\in X).
+\]
+Here we use perfection modulo divisible groups, transposition
+with a minus sign and adjunction for dual maps, as in
+\href{https://math.mit.edu/~poonen/papers/sha.pdf}{B.~Poonen
+and M.~Stoll, \emph{The Cassels--Tate pairing on polarized
+abelian varieties}}. Symmetry follows from
+\((T^{-1})^\vee=-T^{-1}\). The operators \(u,g,a\) preserve
+\(C\), and \(b\) negates it.
+
+On \(X^-\) the form
+\[
+                        D(x,y)=C(u x,y)
+\]
+is perfect alternating, since \(u^{-1}=a u=-u\) on that
+summand. It is preserved by \(b\), because \(b\) negates both
+\(u\) and \(C\) there. It is also preserved by \(g,u\).
+In particular \(D\) restricts to a perfect alternating pairing
+on \(X^*\). The operator \(u\lambda\) preserves this last
+space and is self-adjoint there: the two commuting factors
+are both skew-adjoint and are both negated by \(b\).
+Consequently \(D(u\lambda x,y)\) is alternating on \(X^*\),
+with radical \(X[\lambda]^*\). Both \(X^*\) and the quotient
+by this radical have square order. Since \(\lambda^2=-3\),
+\begin{equation}\label{eq:evenfinite}
+                      \dim_{\FF_3} X[\lambda]^*\equiv0\pmod2 .
+\end{equation}
+This uses no finiteness of the full Tate--Shafarevich group.
+
+\subsection{Proof of the parity formula}
+
+\begin{proof}[Proof of Theorem~\ref{thm:parity}]
+Put \(e=\dim_{\FF_3} E(K)[3]^*\).
+For \(E\), the Kummer sequence and the alternating pairing on
+the finite quotient of \(\Sha(E/K)[3^\infty]\) give
+\[
+               \dim_{\FF_3}\Sel_3(E/K)^*
+                            \equiv e+h_K/2 \pmod2 .
+\]
+In detail, on the negative part the free Mordell--Weil
+contribution and the divisible Tate--Shafarevich contribution
+have equal \(b=1\) and \(b=-1\) dimensions because of \(u\).
+Passing to reduction modulo three or to three-torsion of
+a divisible group preserves each such dimension by the
+involution idempotents. The finite quotient has a perfect
+alternating pairing on its starred summand and hence contributes
+even dimension on three-torsion. Passage to its three-torsion
+is surjective because the divisible part is divisible by three.
+
+For \(A\), use the exact Kummer sequence
+\[
+ 0\longrightarrow A(K)/\lambda A(K)
+ \longrightarrow\Sel_\lambda(A/K)
+ \longrightarrow\Sha(A/K)[\lambda]\longrightarrow0 .
+\]
+The action of \(b\) on the first term must be negated for
+equivariance, since \(b\lambda b=-\lambda\).
+This does not affect the starred dimension: \(u\) interchanges
+both \(b\)-eigenspaces on the negative part.
+On the finite torsion subgroup of \(A(K)\) the kernel and
+cokernel of \(\lambda\) on the negative part have equal order.
+The kernel there is \(E(K)[3]^-\), so the starred torsion
+contribution is \(e\). The map on the free quotient is injective
+and hence this finite cokernel embeds in the full one.
+
+On the three-adic free Mordell--Weil lattice and on the Tate
+module of the divisible part, \(\ZZ_3[\lambda]\) acts through
+the discrete valuation ring \(\ZZ_3[\sqrt{-3}]\) with
+uniformizer \(\lambda\). On the negative part these modules
+are free over that ring. Passing to the \(\lambda\)-quotient
+of the lattice or to the \(\lambda\)-kernel of the divisible
+group therefore halves the \(\ZZ_3\)-rank, and taking the
+\(b=1\) eigenspace halves it again. The divisible group maps
+onto itself by \(\lambda\) since \(\lambda^2=-3\), so its
+quotient contributes exactly the term in
+\eqref{eq:evenfinite}. We obtain
+\[
+             \dim_{\FF_3}\Sel_\lambda(A/K)^*
+                     \equiv e+\tfrac14\dim_{\QQ_3}
+                                      \Tate(A/K)^-\pmod2 .
+\]
+Finally \(B\) is isogenous to \(E\times A\) by diagonal inclusion
+and the norm kernel, compatibly with \(P\).
+By restriction of scalars,
+\(\Tate(B/K)=\Tate(E/L)\) with its \(P\)-action. This follows
+on points by definition and on Tate--Shafarevich groups by
+Shapiro's lemma and its local version with the full local algebra.
+Isogenies induce isomorphisms on these rational spaces by the
+reverse isogeny. Hence \(\dim\Tate(A/K)^-=h_L-h_K\).
+The dimension computations and \eqref{eq:MRproj} therefore give
+\[
+              (h_L-h_K)/4\equiv h_K/2+\delta\pmod2 .
+\]
+
+It remains to show \(4\mid h_K\). By T.~Dokchitser and
+V.~Dokchitser,
+\href{https://arxiv.org/pdf/0705.1899\#page=4}{\emph{Self-duality
+of Selmer groups}, Theorem~2.1}, the rationalized Pontryagin
+dual of the three-primary Selmer group over \(K\) is self-dual
+under \(\langle t\rangle\). The Kummer sequence and semisimplicity
+over \(\QQ_3\) identify this representation with the linear
+dual of \(\Tate(E/K)\). Thus the eigenvalues of \(t\) on the
+negative part have equal multiplicities under inversion.
+They are primitive eighth roots of unity since \(t^4=a\).
+The multiplicities are also unchanged under cubing, by the
+action of three-adic Frobenius on these roots. Inversion and
+cubing act transitively on the four primitive roots, proving
+the claimed divisibility and \eqref{eq:parity}.
+\end{proof}
+
+\input{cubetower}
+\end{document}

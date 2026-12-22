@@ -1,0 +1,2 @@
+Global tensor, dual, reference error and closed comparison verified.
+Tame local formula, common frames, simultaneous sum and carry verified.

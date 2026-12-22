@@ -1,0 +1,4 @@
+oneprime 40 7 1/2 {'inputs': 71149, 'I': 1316473, 'd': 586381, 'strip': 225719, 'complement': 12986}
+oneprime 60 12 1 {'inputs': 417684, 'I': 9131066, 'strip': 1867287, 'd': 4593502, 'complement': 55018}
+smallprime 1/100 {'d': 45680, 'strip': 1113, 'complement': 54308}
+smallprime 1/200 {'d': 48234, 'strip': 529, 'complement': 52338}

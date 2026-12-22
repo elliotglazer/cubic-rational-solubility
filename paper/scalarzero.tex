@@ -1,0 +1,426 @@
+\section{The scalar Picard marking with zero opposition}
+\label{sec:scalarzero}
+
+The scalar marking at elementary lengths $(0,2,2)$ gives two
+cubic equations in the ordered Picard coordinates. One more
+character, comparing the action on the unit direction with that on
+the positive pair, gives a third equation. We first handle the
+geometry of the resulting cover. The arithmetic application below
+distinguishes a fixed field of ordering from one that can vary.
+
+\begin{theorem}\label{scalarzero:curve}
+Let $B$ be a smooth connected projective complex curve. Suppose
+$x,y\in\C(B)$, not both constant, give five distinct labels
+$x,y,0,1,\infty$ and
+\begin{equation}\label{scalarzero:three}
+         s^3=x-y,\qquad u^3=x(y-1),\qquad v^3=y(x-1)
+\end{equation}
+in $\C(B)$. Then $g(B)\ge2$. The conclusion also holds if the
+cube roots exist on a finite unramified cover of $B$.
+\end{theorem}
+
+\begin{proof}
+The last assertion follows from the first by Riemann--Hurwitz.
+Put $b=u/v$ and $c=s/v$. We have
+\[
+             b^3+c^3=1,\qquad
+             Z^2=(1-b^3)\big((1+s^3)^2-b^3(1-s^3)^2\big),
+       \qquad Z=(1-b^3)(x+y-1).
+\]
+Write $t=b^3$ and $C=(1+t)/(1-t)$. The second equation gives a
+point $R=(s,Y)$ with $Y=Z/(1-b^3)$ on the genus-two curve
+\begin{equation}\label{scalarzero:genus}
+               \mathcal C_t:\quad Y^2=s^6+2Cs^3+1.
+\end{equation}
+Indeed $t$ avoids $0,1,\infty$, so the sextic is separable.
+If $b$ is constant, the point gives a nonconstant map to the
+fixed smooth projective model, since $s,Y$ recover $x,y$.
+This proves the assertion in that case.
+
+Henceforth assume $b$ nonconstant and $g(B)\le1$. The map to the
+smooth projective plane cubic $E_0$ with equation $b^3+c^3=1$
+must be \'etale. In particular $B$ is elliptic and
+$\C(B)/\C(E_0)$ is abelian.
+
+\paragraph{The elliptic quotients.}
+For $r=s+1/s$, $z=Y(s+1)/s^2$ we have
+$z^2=(r+2)(r^3-3r+2C)$. Put $q=4t/(1-t)$,
+$U=q/(r+2)$ and $V=qz/(r+2)^2$. This gives a double covering
+of
+\[
+                  E_t:\quad V^2=U^3+(q-3U)^2 .
+\]
+Replacing $s$ by $-s$ replaces $t$ by $1/t$ in the construction.
+The involutions of the two coverings are
+$(s,Y)\mapsto(1/s,\pm Y/s^3)$, differing by the
+hyperelliptic involution. Thus the two pushforwards give an
+isogeny $J\to E_t\times E_{1/t}$ on the Jacobian of
+$\mathcal C_t$, with kernel killed by two. Indeed adding
+the two pushforward-then-pullback operators gives multiplication
+by two.
+
+Over $\C(t)$ the discriminant of the displayed Weierstrass model
+is a nonzero constant times $q^3(q+4)$. Its fourth invariant
+is linear in $q$ and nonzero at $q=0,-4$. At the pole $t=1$
+scale $U,V$ by powers two and three of $1-t$. This gives
+minimal discriminant valuation eight and fourth-invariant
+valuation three. Hence the singular fibres over $0,\infty,1$
+have types $I_3,I_1,IV^*$ respectively. We use the Kodaira
+table, base change and the Hodge and rank formulas of
+\href{https://arxiv.org/pdf/0907.0298}{Sch\"utt--Shioda,
+\emph{Elliptic surfaces}}, \S\S4, 6 and 7, in particular
+Corollary~6.13.
+
+The degree-nine map $E_0\to\Pj^1_t$ has three points above
+each of $0,\infty,1$, all of index three. This makes the
+$IV^*$ fibres good. Thus on $B$, writing $d=\deg(B/E_0)$,
+the only singular fibres are $3d$ copies each of $I_9,I_3$.
+The holomorphic Euler characteristic is $3d$ and
+$h^{1,1}=30d+2$. The trivial lattice already has rank
+$2+3d(8+2)=30d+2$. Shioda--Tate gives rank zero.
+The same holds for $E_{1/t}$ by the transformation
+$(b,c)\mapsto(1/b,-c/b)$ of $E_0$.
+
+\paragraph{A bound on torsion after every such \'etale cover.}
+On integral homology over the $t$-line take the meridians at
+$\infty,0$ with product conjugate to the inverse meridian at one.
+Their matrices in a suitable basis are
+\[
+     A=\begin{pmatrix}1&1\\0&1\end{pmatrix},\qquad
+     D=\begin{pmatrix}1&0\\-3&1\end{pmatrix}.
+\]
+Indeed these are positive transvections of lengths one and three.
+The trace of the product is $2-3j^2$ for intersection number $j$
+of the primitive vanishing cycles. It is $-1$ by the order-three
+additive monodromy. Hence the two cycles form an integral basis,
+giving the displayed matrices up to orientation convention.
+The cubes of both meridians lift to closed loops on $B$,
+since $B\to E_0$ is unramified even above the cusps. Thus
+rational torsion over $\C(B)$ must be fixed on $(\Q/\Z)^2$
+by $A^3,D^3$, giving
+\[
+                         9x_1=0,\qquad 3x_2=0
+\]
+on its two coordinates. Its triple is therefore fixed by
+$A,D$ themselves and is defined over $\C(t)$, by monodromy
+on the finite torsion cover. This applies to both elliptic
+quotients.
+
+\paragraph{Descent of the triple of a point class.}
+The six Weierstrass points of \eqref{scalarzero:genus} remain
+transitive over $\C(B)$. To see this let $w^2=t$. Over
+$\C(w)$ the two cubed coordinates are $-(1+w)/(1-w)$ and
+its reciprocal. Neither is a cube over $\C(E_0,w)$. Indeed
+this field is obtained from $\C(w)$ by extracting cube roots
+of $w^2$ and $1-w^2$, and the class of $(1+w)/(1-w)$ is
+independent of these two by valuations at $0,1,-1$. Thus
+the splitting group over $\C(E_0)$ is $S_3$, since the
+involution inverts the cubic radical up to a scalar. Its
+splitting field intersects the abelian extension $\C(B)$
+in at most the quadratic subfield. But $w^2=t$ is ramified
+at a zero of $b$ where $t$ has order three. The intersection
+is trivial. Hence $J(\C(B))[2]=0$, since the nonzero
+two-torsion classes are represented uniquely by unordered
+pairs of Weierstrass points.
+
+Let $\sigma$ be the rotation $s\mapsto\zeta s$ in
+\eqref{scalarzero:genus}. Denote the points above zero
+by $P,P'$ and those above infinity by $Q,Q'$. They are
+rational over $\C(b)$ and fixed by the rotation. The quotient
+has genus zero by Riemann--Hurwitz, so all differences of
+these points are killed by three. The invariant degree-one
+class $H=2P-P'$ satisfies $2H=P+P'=Q+Q'$. The four
+differences with $H$ give two independent opposite pairs of
+order three, by injectivity of the Abel map. On the other
+hand over $\C(b)$ both elliptic quotients have torsion of
+order at most three, since a place of type $IV^*$ remains
+there and the determinant of its monodromy minus the identity
+is three. The isogeny and the absence of two-torsion now
+show that $J(\C(b))$ is generated by the indicated classes
+and fixed pointwise by $\sigma$.
+
+The class $j=[R-H]$ is torsion by the rank-zero calculation
+and has odd order by the preceding argument. The two
+elliptic projections of $3j$ are defined over $\C(b)$.
+Thus $3j$ itself is defined there, since its difference with
+any conjugate is in the isogeny kernel and has odd order.
+As $\sigma$ fixes $3j$, it follows that
+\[
+                    3R\sim3\sigma R\sim3\sigma^2R .
+\]
+
+\paragraph{The impossible pencil.}
+On the geometric generic fibre the three points in this
+equivalence are distinct, since $s$ is finite nonzero.
+The complete degree-three system is therefore basepoint-free,
+and by Riemann--Roch it is a pencil. Rotation acts on its
+target with order three by cycling these three fibres. Their
+total ramification accounts for six of the eight units of
+ramification. The two remaining units must be supported on
+rotation-fixed points, as all other orbits have length three.
+No fixed point can be totally ramified, since its triple would
+give the original rotation quotient pencil, by completeness.
+
+The two remaining simple ramification points are therefore
+fixed and in distinct fibres. Each of these fibres has one
+other fixed point. The points above zero have tangent
+character $\zeta$, those above infinity $\zeta^{-1}$.
+Two points in one fixed fibre with multiplicities two and one
+have inverse tangent characters by equivariance. Thus the fixed
+fibres are $2P+Q$ and $P'+2Q'$ after naming the points.
+Normalize $Y(P)=1$ and $Y/s^3=1$ at $Q$ by negating $Y$
+and $s$ independently as necessary. This may negate $C$
+but keeps it nonconstant. A function giving the pencil is
+\[
+                         f=(Y-1-s^3)/s,
+\]
+by expansion at zero and infinity. Its other fibres satisfy
+\[
+                   2f s^3-2(C-1)s^2+f^2s+2f=0 .
+\]
+A totally ramified point there requires a triple root $s_0$,
+as $f$ is finite nonzero and $Y$ is recovered from $s,f$.
+Comparison of coefficients gives $s_0^3=-1$, $f=6s_0^2$ and
+$C-1=3fs_0=-18$. This contradicts nonconstancy.
+\end{proof}
+
+\subsection{The first digit and an arithmetic consequence}
+
+Let $k$ contain $\zeta$ and have characteristic zero. Suppose
+we have a principally polarized Picard threefold as in the
+five-label construction of Section~\ref{sec:picardrestriction}
+with projectively trivial first-kernel action. We order and
+normalize its labels as $(x,y,0,1,\infty)$, using
+\eqref{picardrestriction:labels}. In the residual basis
+\[
+ e=(1,1,-1,-1),\quad e_1=(1,-1,0,0),\quad e_2=(0,0,1,-1)
+\]
+suppose the compression of the first digit to $e^\perp$ is
+scalar $h$. Write $a_0$ for the $e,e$ entry of the digit
+and put $\rho=a_0-h$. Here and below the first digit is
+$(G-1)/\lambda\bmod\lambda$ after normalizing the action to
+be trivial modulo $\lambda$. It is used only modulo additive
+scalars. Thus $\rho$ is also $(a/h_0-1)/\lambda\bmod\lambda$
+if $a,h_0$ are the unit and positive diagonal entries before
+taking the digit, both congruent to one. We call $\rho$ the
+opposition character.
+
+For example the scalar compression holds if the mixed
+lattice before principalization at three is
+$K=\OO e\perp\lambda F$ inside $K'=\OO e\perp F$, with
+$F$ unimodular. Here we use lifts of the indicated residue
+basis and $\OO=\Z_3[\zeta]$. Suppose the action on the
+complementary definite pair is scalar and, after dividing
+out this scalar, the action on the unit quotient is positive,
+meaning identity modulo $\lambda$. On normalizing this way,
+unimodular gluing gives $(G-1)K^\#\subset K$. Indeed the
+projection of the full lattice to the mixed space is $K^\#$
+and the difference of a lift and its translate is in $K$.
+Thus both off-diagonal blocks on $K'$ are divisible by
+$\lambda$ and the positive block of $G-1$ by $\lambda^2$,
+as needed. This argument presumes the indicated
+principalization and residual basis. At other primes one
+must also have a stable self-dual enlargement in order to
+use the principal Picard model.
+
+\begin{lemma}\label{scalarzero:opposition}
+Under this scalar compression, $x-y$ and
+$x(y-1)/(y(x-1))$ are cubes in $k$. Moreover $\rho$ is
+a fixed nonzero multiple of the Kummer character of
+$xy(x-1)(y-1)$. In particular $\rho=0$ gives
+\eqref{scalarzero:three} over $k$.
+\end{lemma}
+
+\begin{proof}
+For geometric monodromy use \eqref{picardrestriction:first}.
+We recall why the identical first-digit formula holds over
+$k$ with $l_{ij}$ now the Kummer characters of $t_i-t_j$.
+The scalar ambiguity from the choice of the ordered model
+does not affect it. Indeed the four labels are detected
+projectively by the first kernel. Once ordered, the
+remaining curve automorphisms preserving them are deck
+powers, with at most the additional Torelli sign on the
+Jacobian.
+
+Use $Y^3=\prod(T-t_i)$ and the first-kernel classes
+$p_i=[P_i-P_\infty]$ in the notation of
+Section~\ref{sec:picardrestriction}. Pair the first digit
+applied to $p_j$ with $p_i$. Up to a common nonzero factor,
+the difference of these entries for $j,j'$ distinct from
+each other and from $i$ is
+\[
+                     l_{ij}-l_{ij'} .
+\]
+Indeed the first digit on a first-kernel point is the
+cocycle of its $\lambda$-division. This is the cocycle
+of its three-division followed by $-\lambda$, since
+$3=-\lambda^2$. Pairing the latter cocycle before this
+projection with $p_i$ by the Weil pairing factors through
+the projection, because the first kernel is maximal
+isotropic in the three-torsion. This follows from
+$\lambda^\dagger=-\lambda$ and $\lambda^2=-3$.
+The resulting perfect pairing on the first kernel is a
+multiple of the dot product. For instance it is invariant
+under permutation of the four labels by continuation over
+the universal unordered family, so the same argument as
+for the residual form applies.
+
+For the evaluation take $D=P_j-P_{j'}$, $D_i=P_i-P_\infty$
+and $g_i=T-t_i$, with divisor $3D_i$. Choose a geometric
+degree-zero divisor $D'$ and a function $f$ with divisor
+$3D'-D$, moving $D'$ off $D_i$. Weil reciprocity gives
+\[
+        g_i(D)=\left(g_i(D')/f(D_i)\right)^3 .
+\]
+The Galois ratio of the cube root on the right is the
+Weil pairing, up to inversion, of the division cocycle
+with $p_i$, by the divisor definition. The left side
+is $(t_j-t_i)/(t_{j'}-t_i)$. This proves the claim
+without evaluation at a common zero or pole.
+
+Since the row and column sums are zero by $\sum p_i=0$,
+the off-diagonal entries, after the common scaling, are
+$l_{ij}$ up to one constant. In fact their differences
+first give constants $d_i$ in each row. The row sums
+determine the diagonal independently of $d_i$ since
+$3d_i=0$. The column sums then give $\sum_{i\ne j} d_i=0$
+for each $j$. Hence all $d_i$ agree. Restriction to the
+sum-zero space gives exactly the Laplacian formula up to
+nonzero scaling and a scalar matrix.
+
+Now the equality of the positive diagonal entries gives
+$l_{12}=l_{34}=0$. The zero off-diagonal compression gives
+$l_{13}-l_{14}-l_{23}+l_{24}=0$. Writing
+$S=l_{13}+l_{14}+l_{23}+l_{24}$, the Laplacian has diagonal
+entries $S,-S,-S$ in the displayed basis. Their difference
+is nonzero times $S$, as asserted. If $S=0$ both sums
+$l_{13}+l_{24}$ and $l_{14}+l_{23}$ vanish separately.
+\end{proof}
+
+\begin{proposition}\label{scalarzero:finite}
+Assume weak Bombieri--Lang for surfaces over number fields.
+Fix a number field $k$ containing $\zeta$ over which the
+ordering and scalar compression above hold. Consider the
+threefolds for which the Kummer classes of $\rho$ range
+through a fixed finite set. Then only finitely many ordered
+configurations occur. In particular this applies when $\rho$
+is zero, or unramified outside a fixed finite set of places
+of $k$. If the definite polarized factor belongs to a fixed
+finite list and the gluing and principalization degrees are
+bounded, only finitely many geometric cubic surfaces occur
+in this case.
+\end{proposition}
+
+\begin{proof}
+The unramified condition gives only finitely many classes,
+by finiteness of the class group and finite generation of
+the group of units outside the given places enlarged to
+include those above three. We can therefore enlarge $k$
+once to kill all these characters. By
+Lemma~\ref{scalarzero:opposition} the configurations lift
+to \eqref{scalarzero:three} over this fixed extension.
+
+The resulting surface is of general type. Indeed it has a
+generically finite dominant map to the double cover of
+$\Pj^1_s\times\Pj^1_b$ with equation
+\[
+           Z^2=(1-b^3)\big((1+s^3)^2-b^3(1-s^3)^2\big),
+\]
+since only $c^3=1-b^3$ remains to be adjoined.
+Equivalently each dominating component of the finite cover
+on the open set has this property. The branch divisor has
+bidegree $(6,6)$. Its second factor has singularities only
+at $b=0,s^3=-1$ and $b=\infty,s^3=1$, with local equation
+equivalent to $u^2-v^3=0$. This follows by dividing by a
+unit square and using the reciprocal chart at infinity.
+The two factors meet at $b^3=1$, $s=0,\infty$, with contact
+three. For example put $l=1-b^3$ and divide by $(1-s^3)^2$
+at $s=0$, giving $l(l+4s^3/(1-s^3)^2)$. The other chart
+uses $1/s$. Thus the only singularities of the double
+cover are rational double points $A_2,A_5$. The crepant
+resolution has canonical class pulled back from $\OO(1,1)$
+by the double-cover formula, hence big. General type
+persists under generically finite domination.
+
+On a smooth projective model, weak Bombieri--Lang now
+confines the rational points to a proper closed subset.
+The finite cover over the ordered configuration open is
+\'etale there and smooth, so we can use a model retaining
+that open set. Any curve there carrying infinitely many
+points over the fixed field has normalization of genus
+at most one by Faltings. This contradicts
+Theorem~\ref{scalarzero:curve}, since the lift is finite
+over the configuration. This proves finiteness.
+
+As in Section~\ref{sec:picardrestriction}, the configuration
+determines the geometric principally polarized threefold
+with its action. With bounded principalization and gluing
+degrees there are only finitely many choices of the
+polarized mixed variety and hence of the full polarized
+fivefold with its action, by finiteness of subgroups of
+bounded order. The cubic assertion follows by Torelli.
+\end{proof}
+
+\paragraph{The ordering sign.}
+The fixed-field condition in Proposition~\ref{scalarzero:finite}
+matters. A residual sign on $e$ alone acts projectively by
+$(12)(34)$, sending $(x,y)$ to $(1-y,1-x)$. The three
+right sides of \eqref{scalarzero:three} are invariant.
+If this is the only ordering ambiguity and $\rho=0$ on
+the ordering field, all three right sides are cubes already
+over the ground field, by injectivity on cube classes in
+quadratic extensions. Nevertheless the involution negates
+$Z$. The unordered equations with the three roots and no
+$Z$ are birational to $E_0\times\Pj^1_s$, since
+$v=s/c,\ u=bv$. Thus the geometric argument for the ordered
+cover does not itself treat arbitrary varying signs.
+
+There is a useful stronger exclusion when this ground
+field is $\Q(\zeta)$ and the only possible ordering
+ambiguity is the one just described. Under exact vanishing
+of $\rho$ over the ordering field there is no configuration
+at all. In fact $b^3+c^3=1$ would have a solution with
+$bc\ne0$ in $\Q(\zeta)$. The plane Fermat cubic with
+rational flex as origin has finite rational group by
+Fermat's theorem for exponent three. Its group over
+$\Q(\zeta)$ is torsion as well. For a point $P$ both
+$P+\ol P$ and $\zeta P+\zeta^2\ol P$ are rational, using
+the automorphism multiplying the projective coordinate
+vanishing at the chosen flex by $\zeta$. Subtraction gives
+$(\zeta-\zeta^2)P$ torsion, which suffices. At primes above
+7 and 13 there is good reduction with nine points in
+both residue fields by counting cubes. Since reduction
+injects on prime-to-residue-characteristic torsion, the
+order divides nine. The nine coordinate flexes already
+account for all these points, proving the exclusion.
+
+\begin{corollary}\label{scalarzero:even}
+Suppose the ordering group over $\Q(\zeta)$ preserves the
+partition $12|34$ and consists of even permutations. Suppose
+that over the field of ordering the hypotheses of
+Lemma~\ref{scalarzero:opposition} hold and $\rho=0$. Then
+there is no such configuration, even when the ordering
+field varies.
+\end{corollary}
+
+\begin{proof}
+The quantities $b^3=x(y-1)/(y(x-1))$ and
+$c^3=(x-y)/(y(x-1))$ are invariant under this whole group.
+Indeed its possible generators are $(12)(34)$ and
+$(13)(24)$. The latter sends $(x,y)$ to
+$(x/(x-y),(x-1)/(x-y))$, which fixes both ratios.
+They are cubes over the field of ordering by
+\eqref{scalarzero:three} and therefore already cubes over
+$\Q(\zeta)$ by restriction and corestriction, since the
+degree divides four. The same Fermat argument applies.
+\end{proof}
+
+The parity test can be made directly on the residual ordered
+basis above. In the plane $\langle e_1,e_2\rangle$, take
+the product of the two signs of the signed permutation.
+It is invariant under common sign and is the parity of
+the action on the four labels. This follows on the
+generators $(12),(34),(13)(24)$. For an odd permutation,
+the two cubes transform as $(b^3,c^3)\mapsto
+(1/b^3,-c^3/b^3)$, so the argument only supplies a
+Fermat point over a possibly varying quadratic extension.

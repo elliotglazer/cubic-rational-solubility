@@ -1,0 +1,4 @@
+Checked both tangent identities in 360 specializations of a.
+Checked the genus-two quadratic points and all readings in 18792 split fibers.
+Checked 19566 quintic joins and 20448 degree-seven specializations.
+The anti-invariant second point and both endpoint normalizations agree.

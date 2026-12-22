@@ -1,0 +1,4 @@
+Discriminants, nonzero depressed coefficient and two Cardano classes checked.
+Degree-nine elliptic identity and exact holomorphic differential checked.
+Three elementary rational points checked.
+Compact-type outer model, trace at seven and both CM orientations checked.

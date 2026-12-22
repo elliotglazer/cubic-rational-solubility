@@ -1,0 +1,104 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\FF}{\mathbf F}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\Large\bfseries Rank and Selmer corank over the fields\\[4pt]
+of the lines of cubic surfaces\par}
+\medskip
+Working note \enspace $\cdot$ \enspace 22 December 2026
+\end{center}
+
+\begin{abstract}
+Let a smooth cubic surface over a number field have full Weyl
+group on its lines. Every smooth plane section gives a Jacobian
+with rank gain at least six over the splitting field. Under local
+conditions at two and three, the corank of the three-primary
+Selmer group increases by at least twelve. We use an order-three
+subgroup normalized by a semidihedral group of order sixteen.
+A comparison of square orders in the global and local groups
+rules out a single copy of the geometric contribution with no
+further nontrivial action. No finiteness conjecture is needed for
+the corank result.
+\end{abstract}
+
+\section{Statement}
+
+Let \(k\) be a number field, \(X/k\) a smooth cubic surface,
+and \(L\) the splitting field of its 27 lines. Assume the line
+action identifies \(G=\Gal(L/k)\) with \(W(E_6)\).
+For a smooth plane section \(C\) defined over \(k\), let \(E\)
+be its Jacobian. For each number field \(F\) containing \(k\) put
+\[
+ D_F=\Sha(E/F)[3^\infty]_{\rm div},\qquad
+ M_F=T_3(D_F)\otimes_{\ZZ_3}\QQ_3,\qquad
+ s_3(F)=\operatorname{corank}_{\ZZ_3}\Sel_{3^\infty}(E/F).
+\]
+Thus \(s_3(F)=\rk E(F)+\dim M_F\) by the Kummer sequence.
+All Tate--Shafarevich groups below may be infinite.
+
+\begin{theorem}\label{thm:semidihedral}
+Every such section satisfies
+\[
+                     r=\rk E(L)-\rk E(k)\ge6 .
+\]
+In addition suppose that at each finite place \(v\mid 6\) of
+\(k\) one of the following holds:
+\begin{enumerate}
+\item \(v(j(E))<0\).
+\item A decomposition group in \(G\) does not contain a conjugate
+of the subgroup \(R\) of order 48 defined below.
+\end{enumerate}
+In particular the second condition holds if the local degree
+is not divisible by 48. Then
+\[
+             r\ge12 \qquad\text{or}\qquad
+             \dim M_L-\dim M_L^G\ge6 .
+\]
+Consequently \(s_3(L)-s_3(k)\ge12\).
+If the three-primary Tate--Shafarevich group over \(L\) is
+finite, the rank gain is at least twelve.
+\end{theorem}
+
+We prove a slightly more general representation statement.
+Let \(L/k\) be any Galois extension with group \(W(E_6)\),
+and let \(V_\QQ\) be the rational reflection representation.
+The group \(R\) and the same local conditions make sense
+without specifying a cubic surface.
+
+\begin{theorem}\label{thm:oddmultiple}
+Suppose \(E/k\) is an elliptic curve with a \(G\)-equivariant
+embedding \(V_\QQ^{\,m}\hookrightarrow E(L)\otimes\QQ\)
+for some positive odd integer \(m\). Under the local conditions
+of Theorem~\ref{thm:semidihedral},
+\[
+         r\ge6(m+1) \qquad\text{or}\qquad
+         \dim M_L-\dim M_L^G\ge6 .
+\]
+In particular \(s_3(L)-s_3(k)\ge6(m+1)\).
+\end{theorem}
+
+The local conditions in these statements hold on open sets in
+two complementary families. One may vary the plane on any
+fixed everywhere locally soluble surface as above, or vary
+the surface keeping any fixed smooth plane cubic over \(k\).
+We give details after the proof.
+
+\input{semidihedral}
+\input{weylapplications}
+\end{document}

@@ -1,0 +1,182 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\F}{\mathbf F}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\allowdisplaybreaks
+\emergencystretch=2em
+\begin{document}
+\begin{center}
+{\bfseries An affine group over the field of five elements}\\[4pt]
+22 December 2026
+\end{center}
+
+Use U and F5 as in \emph{Degree-nine wild choices for the
+two-curve criterion} (F4, source \texttt{46303275a642}).
+We keep its inputs including ordinary rank parity and
+its local calculations. This note changes only the affine
+group and the multiplicities in F4.
+
+\begin{theorem}
+For the smooth everywhere locally soluble additive Hesse
+surfaces of A1.2, the sufficient ordinary rank parity
+hypothesis of U on two rational elliptic curves can use
+\(N=5^4=625\). Thus one can restrict the parity fields to
+totally imaginary fields of degree \(3750\), or alternatively
+to fields of degree \(5625\) with three or nine real places.
+Another option at the latter degree is \(1875\) or \(5625\)
+real places. The fields are disjoint from the line and sign
+field, and their normal closures have derived length at most
+five and exponent dividing \(180\).
+\end{theorem}
+
+\section{Working fields}
+
+Use the affine lemma of U1 replacing seven throughout
+by five. The order of \(\operatorname{Gal}(\Omega(\zeta_5)/\Q)\)
+is still supported on \(2,3\), so the same regular-module
+argument with fifth roots, averaging and quotient gives
+any prescribed \(\F_5\)-module. Include the optional imaginary
+quadratic character for the one-real-place choice, and retain
+the separate disjointness prime of U1. As before the line and
+sign group has order prime to \([K:\Q]\).
+
+At \(n=v_3(a)=1\) use the additive group of
+\(\F_{25}\oplus\F_{25}\), with scalar multiplication by
+a cube root of unity in \(\F_{25}\) for the wild cubic
+character of U2 on both summands. Keep the quadratic
+character giving the unramified quadratic extension at
+three on the second summand. The tame cubic character
+acts by scalar multiplication on the second summand
+alone. The orbits at three give
+\[
+                \Q_3,\qquad 8C,\qquad 100W
+\]
+with \(C=\Q_3(\zeta_9)^+\) and \(W=C(\sqrt{-1})\) in
+U2 notation. Indeed the first summand alone has eight
+nonzero orbits, and the remaining vectors have orbits of
+length six. Keep the prescriptions of U2 at the rational
+place and two \(C\) places. Give each remaining \(C\)
+the extension \(P_0=\Q_3(\zeta_9)\), using \(T=1\)
+and zero lift. These places split the sign and kill
+\(d,\theta\). They are neutral in all indices by local
+duality. Their additive surface condition is the same
+full diagonal as on the original \(P_0\) by A7.4.
+Each costs four on that diagonal and saves four on the
+opposite one. The \(100\) copies of \(W\) extend to
+\(P_0(\sqrt{-1})\) as in U2, with the same marks
+and private copies when required.
+
+When a rationally split ramification of \(d\) exists
+take at least \(1000\) negative copies there. Use \(100\)
+positive copies when needed, at the prescribed ramification
+with \(\theta=0\), which may be this same prime. These
+fit since \(2N=1250\). The smaller diagonal saving before
+the other bounded corrections is at least
+\(1000-700-24=276\). If no such split ramification exists,
+the opposite toric slope exists as in U2. At an inert
+ramification take \(500\) negative and \(125\) positive
+split copies. Give the opposite toric prime the completely
+split base, followed by the unramified quadratic extension
+at all \(625\) places. The two savings before bounded
+corrections are now at least
+\[
+           500+625-724=401,\qquad 500-625+724=599.
+\]
+These bounds allow all the other costs of U2. The
+positive, negative and unmarked wild blocks also have
+ample room for the other margins there. Keep the same
+choice of \(b\) at three, and the single supplementary
+inert prime for the middle row of U2.
+
+For the remainder take \(n\ne1\). Use the two standard
+\(S_3\) representations of F4, each realized on
+\(\F_{25}\) as an \(\F_5\)-space. A rotation multiplies
+by \(\omega\) of order three, and the transposition is
+\(x\mapsto x^5\), conjugating \(\omega\) to its inverse.
+At three use the two polynomials of U3. At each prescribed
+tame prime take the first polynomial split and the second
+either split or irreducible unramified cubic according to
+the desired tame prescription. This is simultaneous
+approximation with three distinct real roots as in U3.
+In particular there is no need for a scalar of order
+three in \(\F_5^\times\). The nontrivial tame choice in
+both constructions gives \(25\) rational and \(200\)
+unramified cubic base completions.
+
+At three a nonsplit orbit for the sign has a unique
+representative \((x,y)\) with both entries in \(\F_5\),
+since the intersection of the rotation group and
+\(\F_5^\times\) is trivial. Thus with the notation of F4
+the list of nonsplit base completions is
+\[
+            \Q_3,\qquad 4C_u,\qquad 4B,\qquad 16P .
+\]
+All exceptions in F4 fit, since we need at most one
+\(C_u\) base completion and two \(B\) base completions.
+Extend every \(P\) by the split quadratic algebra, giving
+\(32\) copies. Use the remaining split-sign choices of F4.
+
+\section{The reduced counts}
+
+Keep the bounded table, \(i,\Delta,w_0,c_0,a_0,c_t,e\)
+and \(t_+,t_-\) of F4. In its order of parameters
+\(V_0,1/V_0,U,1/U,1\) give the degree-nine places
+multiplicities
+\[
+         x,\quad y,\quad z,\quad w,\quad 32-x-y-z-w ,
+\]
+with
+\[
+\begin{split}
+ (x,y)&=(3,0)\text{ at }n=2,\quad(8,6)\text{ otherwise},\\
+ z&=w+e+x-y,\\
+ 3w-t_0&=16-x+2y-2e+w_0+t_--1-i,\qquad 0\le t_0\le2 .
+\end{split}
+\]
+These are precisely the equations of F4 with the new
+total. In particular the \(P\) contribution to \(k_1-l-N\)
+is \(16+x-2z-w\). To check availability the ranges from
+the F4 table are
+\[
+\begin{array}{c|rrrr}
+ & w&z&32-x-y-z-w&t_++t_-+t_0\\ \hline
+ n=2&1\text{--}8&6\text{--}13&15\text{--}17&1\text{--}7\\
+ n\ne1,2&4\text{--}8&7\text{--}13&0\text{--}3&1\text{--}6
+\end{array}
+\]
+Keep the same marks on \(V_0\) or \(1/V_0\) as applicable.
+
+For the simultaneous incidence estimate use \(150\)
+unmarked split toric copies from the \(200\) cubic
+base places, with room for all additional marks.
+Take \(308\) negative tame copies and \(308\) positive
+ones when needed. They fit at one inert ramification.
+Before bounded quotients the savings on a pure axis
+are at least \(150-52-32=66\), and on either diagonal
+at least \(308-150-52-30=76\), with the costs bounded
+as in F4. For the nondiagonal matrix bound when
+\(n<0\), the \(8+6\) nonunit copies are unmarked.
+The matrix forces the same coordinate to vanish at
+each, by disjointness of the two axes. Their dimensions
+are \(4,5\), exchanged on inversion. The cost is therefore
+at least \(8\cdot4+6\cdot5=62\). For diagonal matrices
+and all other bounds use the unmarked toric, negative
+and positive blocks as in U6. The losses of less than
+thirty dimensions in U6 therefore leave every required
+margin at least thirty.
+
+This proves the indices and all incidence bounds of F4.
+The subsequent arguments of that note apply without any
+change. The initial linear group is again a subgroup of
+a product of copies of \(S_3,C_3,C_2\). The successive
+groups in U7 now give exponent dividing
+\(6\cdot5\cdot2\cdot3=180\) and derived length at most
+five. This proves the theorem.
+\hfill\(\square\)
+\end{document}

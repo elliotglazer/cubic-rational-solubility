@@ -1,0 +1,259 @@
+\section{Changing both alternating forms}\label{gen:motion}
+We finish the proof of Theorem~A. The rigid entries in
+\eqref{gen:rigid} have been protected. We now vary the remaining
+entries needed in \eqref{gen:rad}.
+
+Write
+\[
+    C_i=I_i\oplus T_i^0\oplus X_i,\qquad b_i=\dim C_i-h_{i+1}.
+\]
+Here $X_i$ is any vector-space complement. After applying
+Proposition~\ref{gen:marker}(1), choose such complements anew.
+We can arrange
+\[
+    b_0\ \text{odd},\qquad b_1\ \text{even},\qquad
+    \dim X_0\ge \dim I_0-1,\qquad
+    \dim X_1\ge \dim I_1
+\]
+since $b_0-b_1$ is odd, both increments can be arbitrarily
+large multiples of $15$ of either parity and $I_i,T_i^0$
+have constant dimensions. Include the added primes in $\Sigma$
+and use Lemma~\ref{gen:kernel} for the resulting twist. The
+algebra hypothesis continues to hold since the changes in
+$f$ are scalar.
+
+\paragraph{Preparing the readings.}
+Call representatives in $I_i\oplus X_i$ normalized; take the
+representatives of $I_i$ inflated as cocycles. Put $K_i=M_{i+1}^G$
+in the common underlying coefficient space. By
+Lemma~\ref{gen:kernel}, $\operatorname{loc}(X_i)$ is disjoint
+from $N_i$. Choose a map $B_i:V_i\to K_i$ extending $R^i_{h_*}$
+on $N_i$ and zero on $\operatorname{loc}(X_i)$.
+For each desired functional on $X_i$, extend it via localization
+to $\ell:V_i\to\F_3$ vanishing on $N_i$. Prepare by
+Proposition~\ref{gen:marker}(2) a distinguished prime $q$ with
+reading $B_i$ in each grade. Also prepare a finite list of
+further designated primes $d$ with readings
+\[
+                       B_i+\ell v_d
+\]
+for any specified $v_d\in M$, using the same extension of $\ell$
+when one functional is used repeatedly. Use $B_{1-i}$ in the
+other grade. The list needed below is finite and can be chosen
+in advance from bases of finite vector spaces. In particular all
+normalized continuations have residue zero at $q$, hence are
+literally zero on its decomposition group by the split Kummer
+graph. They are represented globally using no source at $q$.
+
+We identify normalized representatives with their continuations.
+They still give a complement to the new torsion Kummers.
+Indeed their old localizations are unchanged. The new torsion
+Kummers have the same old localizations as the old ones, since
+the twists are locally isomorphic there compatibly with both
+residual modules. By Lemma~\ref{gen:kernel} a relation with these
+localizations must have zero $X_i$ component. Inertia at
+$\mathfrak p_0$ then forces the torsion coefficient to vanish,
+and inflations are unchanged as global classes.
+
+\paragraph{Replacing a prime.}
+Choose the primitives of Lemma~\ref{gen:change} for all pairs
+of normalized basis classes over $G_{K,\Sigma'}$, where
+$\Sigma'$ consists of $\Sigma$ and the fresh preparation primes
+\emph{other than} $q$. Here $q\notin\Sigma$. The injectivity in
+that lemma persists on passing from $\Sigma$ to $\Sigma'$. Work in a common finite
+Galois quotient carrying the old scalar evaluations, the
+translated scalar sources at primes other than $q$, the
+normalized cocycles, these primitives, and the action on $M$
+and $\mu_3$. All these data are unramified at $q$.
+The sources at other primes were defined independently of $q$.
+
+Replace $q$ by a fresh split prime $q'$ with Frobenius the
+product of its old Frobenius and a word $c$ specified below,
+choosing a place in the finite extension by Chebotarev. Use
+$[s,t]=sts^{-1}t^{-1}$. We use products of the following two
+kinds of words and their powers.
+\begin{enumerate}[label=(\alph*)]
+\item Fix one grade $i$, one functional $\ell$, and a Sylow
+$3$-subgroup $P\subset G$. For $g_j\in P$ and $v_j\in M$
+satisfying
+\[
+                   \sum_j(\rho(g_j)-1)v_j=0 ,
+\]
+use separate designated primes $d_j$ with readings
+$B_i+\ell v_j$ and $B_{1-i}$. For lifts $\gamma_j$ of $g_j$
+and normalized tame inertias $\tau_j$ there, use the word
+$\prod_j[\gamma_j,\tau_j]$.
+\item At two designated primes $d,e$ use any two readings in
+one grade with no extra reading in the other, and take
+$[\tau_d,\tau_e]$.
+\end{enumerate}
+Each whole word lies in $G_L$, has zero reading on the old
+upstairs characters (the new inertias are outside $\Sigma$),
+and is zero on the normalized cocycles by the displayed
+relation and the cocycle identity.
+In particular the new prime has the same type, and the digits
+of the preceding twist are unchanged.
+
+For precision we track the change $\Delta_i$ in the matrix $P_i$
+of \eqref{gen:matrix}. For (a) the forward blocks in row $q$ of
+the scalar source readings change by the group-ring elements
+$g_j-1$ in columns $d_j$. Indeed a scalar source and its translates
+read the conjugate of $\tau_j$ at its translated place, so the
+only two contributions are in the $g_j$ and identity positions.
+Equivalently a corestricted cocycle with residue $m$ at $d_j$
+reads $(\rho_i(g_j)-1)m$ on this commutator. The lift readings
+on $\gamma_j$ cancel. Thus the corresponding changes of $P^0$
+are the negatives of these elements. The blocks in the reverse
+direction are forced by signed transposition. Both directions
+kill the sign vector on a block, since $\chi(g_j)=1$.
+In (b) no forward block changes.
+
+Consequently the units $d_l$ of the twisting scalar at the
+unchanged primes are unchanged, by $P^0 e=0$ and the fixed self
+blocks of $A$ there. In particular the ratio of the two scalars
+is locally a cube at all these primes. The self block of $P^0$
+at the replacement prime can change, but its difference kills
+the sign vector by the same relation. Hence after representing
+in grade $i$ the latter difference kills $K_i$, since $\rho_i(g)$
+acts there by $\chi(g)$. The resulting perturbation is supported
+on the principal submatrix of the designated primes, and
+\[
+              \Delta_i P_i^{-1}R^i=0
+                     \qquad\text{on all of }V_i .
+\]
+For the forward row this uses the relation on the $v_j$ and the
+fact that $P$ fixes $K_i$. The reverse changes kill the readings
+at $q$ since these lie in $K_i$. These arguments apply to both
+grades and to any product of the words.
+
+By Proposition~\ref{gen:marker} the inverse vanishes on that
+principal submatrix, so $\Delta_iP_i^{-1}\Delta_i=0$. Thus the
+inverse after replacement is
+$P_i^{-1}-P_i^{-1}\Delta_iP_i^{-1}$. The residue maps and the
+old output zero are unchanged. In particular every normalized
+class is represented by the same global cocycle on both twists
+since it uses no source at $q$ or $q'$.
+
+\paragraph{Reading the forms.}
+We can now use Lemma~\ref{gen:change} with the ratio of these
+twists. Both normalized cocycles vanish on the two decomposition
+groups by the split Kummer graphs, and the valuations of the
+ratio are opposite. Thus the change of each pairing is, up to
+a common nonzero factor in that grade, the reading of its
+primitive on $c$. This is additive over the whole words as
+each one kills the two normalized cocycles.
+
+For (a) take $y\in I_i$ inflated and $x\in X_i$ continued.
+Then this reading for $(y,x)$ is, up to sign,
+\begin{equation}\label{gen:motionpair}
+           \ell(x)\sum_j
+          \beta\big(\rho(g_j)^{-1} y(g_j),v_j\big).
+\end{equation}
+Indeed compare $\gamma_j\tau_j$ with
+$[\gamma_j,\tau_j]\tau_j\gamma_j$ using
+\[
+  P_{yx}(st)=P_{yx}(s)+P_{yx}(t)-\beta(y(s),s x(t)).
+\]
+The inflated cocycle vanishes on $\tau_j$ and the commutator,
+so no further terms occur, also when multiplying these factors.
+Two inflations have zero change. The other grade has zero change
+on these mixed entries since the normalized classes have no
+inertia readings there.
+
+The sums in \eqref{gen:motionpair} realize all linear functionals
+on $I_i$. In fact let $g$ run through $P$ and pair against the
+kernel of $(v_g)\mapsto\sum_g(\rho(g)-1)v_g$. Its annihilator
+is exactly the tuples $(\rho(g)^{-1}w-w)_g$. Thus vanishing for
+every permitted tuple means precisely that $y$ restricts to a
+coboundary on $P$, which implies $y=0$ by transfer.
+Taking a basis of functionals on $X_i$ we obtain arbitrary
+mixed entries simultaneously.
+
+For (b) the primitive reading on a pair $(x,y)$ equals, up to
+sign,
+\[
+       \beta(x(\tau_d),y(\tau_e))-
+                         \beta(x(\tau_e),y(\tau_d)).
+\]
+This follows from the same identity applied to the two products
+of the inertia elements in opposite orders. It vanishes on pairs
+involving an inflation and in the unused grade. By choosing
+basis functionals and two vectors pairing nontrivially we can
+prescribe all alternating changes on $X_i$. This also corrects
+any changes of these entries arising from (a). Only one choice
+of $q'$ for the final product is needed.
+
+\paragraph{Completion.}
+Keep the pairing on $I_i$ fixed, so that $\eta$ still has zero
+row there. In grade zero pair a basis of a complement of
+$\F_3\eta$ in $I_0$ with separate basis vectors in $X_0$, with
+identity mixed block and zero block among these partners. Make
+the $\eta$ row zero everywhere. In grade one use all of $I_1$
+in the same construction. The resulting paired blocks
+$\bigl(\begin{smallmatrix}*&1\\-1&0\end{smallmatrix}\bigr)$
+are nonsingular. The unused dimensions in $X_i$ are even, so
+put a nonsingular alternating form on them orthogonal to the
+rest. This yields \eqref{gen:rad}, proving Theorem~A by
+Lemma~\ref{gen:radproof}.\hfill$\square$
+
+\clearpage
+\section{Scope of the proposed criterion}
+\paragraph{An elementary sufficient test.}
+For a Sylow three-subgroup $P$ of the line image, compute the
+space $M^P$. Suppose that for every pair of nonzero $u,v\in M^P$
+with $\beta(u,v)=0$, including proportional pairs, some
+$s\in G_{L_0}$ satisfies
+\[
+                       \beta(f(s)u,v)\ne0 .
+\]
+Then $\mathscr D$ acts irreducibly. Indeed any proper nonzero
+invariant subspace and its orthogonal complement would both be
+stable under $\mathscr D$ by self-adjointness of the $f(s)$
+and orthogonality of the group action. Each contains a nonzero
+$P$-invariant vector because the characteristic is three.
+This gives a forbidden pair.
+
+For example, on the space of roots in \S\ref{fano:class}
+consider only the two cycles permuting $e_1,e_2,e_3$ and
+$e_4,e_5,e_6$ respectively. A vector of $R/3R$ fixed modulo
+$3\Lambda/3R$ by both cycles is already fixed by both on $R/3R$:
+the changes are supported in a single triple, while the kernel
+line is represented up to scalar by $H$ modulo three in the
+ambient Picard group. Indeed this represents the radical of
+$H^\perp$ modulo three. Thus the invariant space in $M$ is
+spanned by the images of $h$ and $e_1+e_2+e_3$. Now include
+the product of reflections in the roots $h-e_1-e_2-e_3$ and
+$h-e_4-e_5-e_6$. They are orthogonal to the first two root
+systems and generate a third $A_2$. The product has order three
+and fixes the second of the two invariant vectors modulo three,
+but moves the first. Hence if $P$ contains these three rotations,
+its fixed space is the single isotropic line generated by the
+image $u$ of $e_1+e_2+e_3$ (a nonzero fixed vector must exist).
+One nonzero value $\beta(f(s)u,u)$ then suffices.
+
+\paragraph{What the criterion would decide.}
+On the class of inputs satisfying the hypotheses, the proposed
+implication gives a decision procedure. Compute the algebraic
+Brauer--Manin set by
+\href{https://math.nyu.edu/~tschinke/papers/yuri/08br/br.pdf}
+{Kresch--Tschinkel, Theorem 3.4}. The geometric Picard group is
+free, with explicit representatives, relations and Galois action
+from the lines, and the geometric Brauer group vanishes by
+rationality. An empty set certifies a negative answer. Otherwise
+search by height for a point. The argument needs no effective
+bound on the order of a Tate--Shafarevich group.
+
+The unresolved case in this argument is a proper subspace of $M$
+stable under both the lines' Galois action and all the $f(s)$.
+Then the row prescriptions in Step 3 may fail. In particular if
+all readings of a class lie in a stable isotropic subspace, their
+pairings with each other still vanish after applying arbitrary
+words in the algebra. Thus the general question cannot be settled
+by dropping the algebra hypothesis from the proof as written.
+
+\paragraph{Status.}
+The finiteness input is included in the scope of the
+\href{https://github.com/openai/math/tree/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026}
+{19 December 2026 OpenAI preprint}. It is retained as a hypothesis.
+This draft was written and checked internally by OpenAI agents.
+It has not had independent external review.

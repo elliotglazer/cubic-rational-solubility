@@ -1,0 +1,9 @@
+unit rank at grade one: 216
+normalized distinct residues, rho (0, 0, 0, 2, 0, 0) pairs 2
+normalized distinct residues, rho (0, 0, 0, 1, 0, 0) pairs 0
+outer residue lifts [((8, 0, 0, 0), (0, 0, 8, 0), (0, 0, 1, 0)), ((8, 0, 0, 0), (0, 0, 1, 0), (0, 0, 8, 0))]
+square signs -1 -1 coefficient (0, 0, 0, 2, 0, 0) scalar 1 packet 3
+square signs 1 -1 coefficient (0, 0, 0, 0, 0, 0) scalar 1 packet 4
+square signs 1 -1 coefficient (1, 0, 0, 0, 0, 0) scalar 1 packet 4
+square signs 1 -1 coefficient (1, 0, 0, 1, 0, 0) scalar 1 packet 4
+square signs 1 -1 coefficient (1, 0, 0, 2, 0, 0) scalar 1 packet 4

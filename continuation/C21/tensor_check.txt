@@ -1,0 +1,4 @@
+primes [1009, 2011, 3001, 4003, 5011, 6007, 7027, 8011, 9001, 10009]
+2118 sets of norm factors and cross ratios
+6354 rank-two determinant tests
+57186 opposite-column nonproportionality tests

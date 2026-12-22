@@ -1,0 +1,1150 @@
+\section{Parity for the four-dimensional factor}\label{sec:prymparity}
+
+We give a parity construction for the case where the rational
+deck-linear representation separates into dimensions four and one.
+In this section the surface is defined over $\Q$. We retain
+$Y_t,S_t,J_t,M,\beta$ from Section~\ref{fano:class}, with
+$\sigma$ acting by $z\mapsto\zeta^{-1}z$ and
+$\lambda=\sigma^2-\sigma$. Thus $\sigma^2$ acts by $z\mapsto\zeta z$.
+We will use the word \emph{majority} for the eigenvalue $\zeta$
+of $\sigma^2$ on one-forms, of multiplicity four. The multiplicities
+are also computed below.
+
+\begin{hypothesis}\label{prymparity:hyp}
+There is a deck-stable elliptic subvariety $E\subset J_1$ over
+$\Q$ and the deck action on $E$ is of majority type.
+\end{hypothesis}
+
+Write $W$ for the connected polarized complement, so $J_1\sim
+W\times E$. The twists $W_t,E_t$ give the same decomposition up to
+isogeny on $J_t$. This use of $W$ is local to the present section.
+The degree of the product isogeny can be divisible by three.
+For this reason we compute on $J_t$ and $E_t$ and subtract their
+\emph{global} ranks.
+
+\begin{theorem}\label{prymparity:main}
+Assume Hypothesis~\ref{prymparity:hyp} and
+$X(\A_\Q)^{\Br X}\ne\varnothing$. In the construction of
+Proposition~\ref{basejoint:main} one can replace the quadratic
+extension by an extension $K/\Q$ of degree prime to three, still
+disjoint from any prescribed finite extension, with the following
+modifications.
+\begin{enumerate}
+\item At the initial places use the tangent directions with
+multiplicity and, at certain other completions there, the actual
+lines of $X$. All these local choices are made before the
+arbitrary precision in that proposition.
+\item Assume finiteness of the three-primary Tate--Shafarevich
+groups of the twists of $J_t,E_t$ by $1,\chi$ over $K$ used in
+the construction. Then $\rank W_t(K)$ is odd. This holds for
+\emph{every} twist with the chosen initial local cube classes.
+In place of the odd total parity for $J_t$ one can require
+$\rank E_t(K)$ odd as well, hence $\rank J_t(K)$ even.
+\end{enumerate}
+The same parities hold for the sums of the two first Selmer
+dimensions modulo torsion Kummers on the respective factors,
+using on each a deck-compatible polarization of degree prime to
+three whenever this last statement is applied.
+\end{theorem}
+
+Here and below three-primary finiteness suffices. For a change
+of lattice by an isogeny we use the same rank and, when needed,
+the same finiteness since the kernel on the Tate--Shafarevich group
+is a quotient of a finite isogeny Selmer group, and one applies
+an isogeny in each direction.
+
+\subsection{A sufficient structural condition}
+
+\begin{lemma}\label{prymparity:structure}
+Suppose that over a finite extension $k_1/\Q$ containing $\mu_3$
+there is a deck-stable elliptic subvariety $E\subset J_1$.
+Suppose the line image of $G_{k_1}$ is
+a $3$-group, and the rational Tate module of the polarized
+complement is irreducible over $\Q_3(\zeta)$ under $G_{k_1}$.
+Then Hypothesis~\ref{prymparity:hyp} holds, with this same
+elliptic subvariety.
+\end{lemma}
+
+\begin{proof}
+Put $H=G_{k_1}$, and choose an open subgroup $N\subset H$
+normal over $\Q$ fixing all lines. The Tate image of $H$ is
+pro-three. Indeed its reduction modulo $\lambda$ is a
+$3$-group by Lemma~\ref{fano:residual}, and the congruence kernel
+is pro-three.
+
+The four-dimensional representation has infinite projective
+image. Otherwise divide each matrix by the unique fourth root of
+its determinant congruent to one modulo $\lambda$, which exists
+since the determinant reduces to one. The normalized representation
+has the same invariant subspaces and its image is a finite
+$3$-group, since no nonidentity pro-three scalar has fourth power
+one. If this group is nontrivial, choose a central element of
+order three. Its eigenspaces are defined over $\Q_3(\zeta)$, so
+irreducibility forces a scalar, impossible in determinant one.
+The trivial group is equally impossible.
+
+There is no $N$-stable line in the four-dimensional
+representation. Indeed, its $H$-translates would span by
+irreducibility. They are character lines for $N$ and the
+distinct character spaces are in direct sum. These spaces form
+a single orbit, of size a power of three since the action of
+the pro-three image on them factors through a finite quotient.
+Their dimensions are equal, so the orbit size divides four.
+Thus $N$ acts by scalars, contradicting infinite projective
+image.
+
+Every absolute Galois conjugate of the elliptic Tate line
+is $N$-stable, including conjugates by semilinear elements.
+Projection to the four-dimensional representation must vanish.
+Thus $E$ descends to $\Q$, since distinct elliptic subvarieties
+have finite intersection and cannot have equal rational Tate
+lines. The orthogonal complement descends as well.
+
+Finally the multiplicities of the deck eigenvalues on one-forms
+are four and one, by Lemma~\ref{prymparity:prym} below and
+constancy in the smooth family. If $E$ had the minority type,
+the fourfold would have just one type. Its complex period
+lattice would then be a full lattice over the Eisenstein
+integers, free of rank four since this ring is a PID.
+An Eisenstein basis is a complex basis, as it spans the
+real tangent space together with its $\zeta$-multiples.
+Hence the fourfold over $\C$ would be a product of four copies
+of the same elliptic curve with scalar deck action. The complex
+torus isomorphism is algebraic by Chow's theorem applied to its
+graph. To see descent to a finite extension, both abelian
+varieties have models over $\ol\Q$, and every conjugate over
+$\ol\Q$ of the isomorphism agrees on all torsion points, which
+are algebraic and dense. Thus its graph is defined over
+$\ol\Q$ (apply invariance to the homogeneous ideal degree by
+degree). Over a finite extension the Tate action consequently
+commutes with the full four by four matrix algebra over
+$\Q_3(\zeta)$, contradicting infinite projective image.
+\end{proof}
+
+\subsection{Local indices}
+
+For a local field $D$ of characteristic zero put
+\[
+ d_D(A)=\operatorname{ord}_3
+ \frac{\#(A(D)/\lambda A^\chi(D))}{\#A^\chi[\lambda](D)}
+ \quad (A=J_t,E_t).
+\]
+Use the notation
+\[
+ \delta=E_t[\lambda],\qquad U=M\oplus\delta,\qquad
+ \Delta=\det U .
+\]
+Here $\delta$ also denotes the character of this line in
+$\{\pm1\}$. In particular $\Delta$ is a quadratic character.
+Both $M$ and $U$ carry perfect invariant symmetric forms.
+For a sign $s$ write $[s]=(1-s)/2$, and perform parity
+calculations modulo two. Write $\mathrm{rec}_D$ for local
+reciprocity, whose choice of normalization is immaterial on
+quadratic characters. For the norm criterion, compatibility
+and product formula used below, see
+\href{https://www.jmilne.org/math/CourseNotes/CFT.pdf}{Milne,
+\emph{Class Field Theory}, version 4.03, III, \S\S3--4,
+especially Theorem~4.4 and Remark~4.5, and V, Example~5.4}.
+
+\begin{lemma}\label{prymparity:index}
+Under the finiteness assumption in Theorem~\ref{prymparity:main},
+\[
+ \rank W_t(K)\equiv
+ \sum_v\big(d_{K_v}(J_t)+d_{K_v}(E_t)\big)\pmod2 .
+\]
+For each of $J_t,E_t$, rank parity equals the parity of its
+combined first Selmer dimensions after removing torsion Kummers.
+\end{lemma}
+
+\begin{proof}
+Let $\varphi=\lambda:A^\chi\to A$ and
+$\widehat\varphi=-\lambda:A\to A^\chi$ with the principal
+polarizations. Write $b_\varphi$ for the dimension of the
+rational kernel. By the Greenberg--Wiles formula
+(Neukirch--Schmidt--Wingberg, \emph{Cohomology of Number Fields},
+second edition, Theorem~8.7.9), using the dual local Kummer
+conditions of Section~\ref{master:setup},
+\[
+ \dim\Sel_\varphi-\dim\Sel_{\widehat\varphi}
+ = b_\varphi-b_{\widehat\varphi}+\sum_v d_{K_v}(A).
+\]
+For completeness consider the maps on the finite three-primary
+Tate--Shafarevich groups. The two maps are adjoint under perfect
+pairings, so the orders of their images agree. Both groups have
+square order. We use the functorial Cassels--Tate pairing, see
+\href{https://www.jmilne.org/math/Books/ADTnot.pdf}{Milne,
+\emph{Arithmetic Duality Theorems}, I, Theorem~6.26(a)}, and
+\href{https://arxiv.org/pdf/math/9911267}{Poonen--Stoll,
+\emph{The Cassels--Tate pairing on polarized abelian varieties},
+Corollary~6 and Theorem~8} for the odd-primary orders. Thus the sum of the
+two kernel dimensions on these groups is even. On global points,
+the two quotients modulo torsion have dimensions summing to
+$\rank A(K)$ by composing the maps on free lattices. The two
+torsion contributions sum to $b_\varphi+b_{\widehat\varphi}$ by
+counting on the finite torsion groups. The exact sequences from
+Kummer theory now give $\rank A(K)\equiv\sum_v d_{K_v}(A)$.
+Add this for $J_t$ and $E_t$ and use the isogeny.
+The same parity of combined first Selmer dimensions modulo
+torsion holds on an isogenous model of a factor with
+deck-compatible polarization of degree prime to three. Indeed
+this polarization still identifies the primary groups with
+their duals, giving alternating perfect Cassels--Tate pairings
+at three (skew-symmetry suffices). The preceding argument on
+global points and the two kernels applies unchanged.
+\end{proof}
+
+The exceptional contribution will come from three. We next
+prove the precise local assertion we need. All valuations
+on local fields are normalized to have value group $\Z$.
+
+\begin{proposition}\label{prymparity:three}
+Let $X/\Q_3$ be any smooth cubic surface and let $E$ be
+an elliptic curve of majority type, twisted by the same
+cubic cocycle as $J$. Thus $E_t$ can be written
+$tY^3=X_0^2-b$, $b\ne0$, with $\sigma^2$ multiplying $Y$
+by $\zeta$. There exists an odd-degree extension $D/\Q_3$
+over which $X$ has a line, such that for a uniformizer $t$
+of $D$,
+\[
+ d_D(J_t)+d_D(E_t)
+     \equiv 1+[\Delta(\mathrm{rec}_D(-3))]\pmod 2.
+\]
+Here the elliptic curve need not be a factor, and the local
+characters are defined as above.
+\end{proposition}
+
+The model for $E_t$ follows from the short Weierstrass
+equation, since an order-three automorphism fixing the origin
+and acting nontrivially forces the linear term to vanish.
+The character on the invariant differential specifies the
+choice of cube root multiplying the weight-two coordinate.
+
+\subsection{The two cyclic curves}
+
+\begin{lemma}\label{prymparity:prym}
+Work over a characteristic-zero field with a rational line
+$L$ on $X$. Suppose that no geometric Eckardt point lies on
+$L$. Over a conic $B'$ with involution $\iota$ there is a
+cyclic cover
+\[
+                       C_t:\quad Y^3=t^{-1}h
+\]
+with twelve geometric branch points, all of exponent one
+modulo three. Exactly two of them are fixed by $\iota$. The
+negative part of its Jacobian for the lifted involution maps
+by a deck-equivariant isogeny of degree prime to three to
+$J_t$. The eigenvalues of $\sigma^2$ on its one-forms, and
+therefore on those of $J_t$, are $\zeta,\zeta^2$ with
+multiplicities four and one.
+\end{lemma}
+
+\begin{proof}
+Write a point of the threefold in a plane through $L$ as
+$(u,v,w x_0,w x_1,wY)$, with $u,v$ coordinates on $L$ and
+the last coordinate the deck coordinate. After removing the
+factor $w$, the residual conic in $u,v,w$ has symmetric
+matrix
+\[
+       \begin{pmatrix}
+        Q(x)&b_2(x)\\ b_2(x)^t& b_3(x)-tY^3
+       \end{pmatrix}.
+\]
+Here $Q$ is a symmetric two-by-two pencil, and subscripts
+give degrees. Put $q=\det Q$ and let $d$ denote the determinant
+of the full matrix with $Y=0$. Thus the plane discriminant
+has equation $tY^3 q=d$.
+
+The pencil on $L$ has no base point by smoothness of $X$.
+Consequently the degree-two map it defines has two distinct
+branch values, so $q$ has two simple roots. The five roots
+of $d$ are simple as well. Indeed the residual conics at
+$Y=0$ form the conic bundle of $X$ from $L$, with smooth
+total space (blowing up the Cartier divisor $L$ makes no
+change). A double line would have a point where the base
+derivative of the quadratic also vanishes. At a rank-two
+fiber smoothness at the singular point says that this
+derivative on the kernel is nonzero, exactly simplicity of
+the determinant. A common root of $d,q$ would give two
+residual lines meeting on $L$, excluded by hypothesis.
+
+The plane discriminant therefore has just the ordinary
+node at the projection center. Over its general point the
+two residual lines are distinguished by their intersections
+with $L$, hence by adjoining $\sqrt{-q}$. This produces the
+stated curve on normalization, with $B'$ the double cover
+of the $x$-line given by this square root and $h=d/q$ in a
+local frame. Changing frame multiplies $h$ by a cube. The
+ten points over $d=0$ have exponent one, and the two over
+$q=0$ have exponent $-2$. The lift of $\iota$ fixes $Y$ in
+this frame. The genera of $C_t$ and $C_t/\iota$ are ten and
+five by Riemann--Hurwitz.
+
+The component map from $C_t$ to $S_t$ is birational to
+the incidence curve $C_L$ of lines meeting $L$, since two
+meeting lines determine a plane. The exceptional planes over
+the singularities of the discriminant add no component.
+This incidence curve has multiplicity one, also forced by
+its self-intersection five once irreducible. The sum of the
+two Albanese values is constant, since the three lines form
+a plane section, by Section~\ref{fano:class}. Thus the
+map $\psi:\operatorname{Jac}(C_t)\to J_t$ kills the
+invariant part.
+
+We use
+\href{https://arxiv.org/pdf/0804.1861}{Roulleau,
+\emph{Elliptic curve configurations on Fano surfaces},
+Proposition~9} for the incidence self-intersection and
+\href{https://arxiv.org/pdf/1001.4855}{Roulleau,
+\emph{Fano surfaces with 12 or 30 elliptic curves},
+Theorem~11(c)} for the restriction of the principal theta
+class to $2C_L$. By the minimal class of the Albanese image
+in Section~\ref{fano:class}, the resulting curve class in
+$J_t$ is
+\[
+                  \frac{\Theta^4}{2\cdot 3!}
+                     =2\frac{\Theta^4}{4!}.
+\]
+Hence $\psi\psi^\dagger=[2]$ with the polarized dual.
+Indeed the induced alternating form on first cohomology is
+integration of the two pulled-back one-forms on the curve,
+thus integration of their product against this class, twice
+the principal form. This computation can be made over
+$\C$. The map is defined over the original field by the
+correspondence. Its dual lands in the negative part, of
+dimension five, proving the isogeny assertion.
+
+Over the algebraic closure put the fixed branch points at
+$0,\infty$, with $\iota x=-x$. We can take
+$h=x^{-2}\prod_{i=1}^5(x^2-a_i^2)$ after scaling and a cube
+adjustment from the base of the involution. Replacing $Y$
+by $xY$ turns $h$ into $x\prod_i(x^2-a_i^2)$ and now
+$\iota$ negates the new $Y$. A basis of one-forms consists of
+$x^s dx/Y^2$ for $0\le s\le6$ and $x^s dx/Y$ for
+$0\le s\le2$, by checking orders at the branch points and
+infinity. Taking the negative part gives the asserted
+multiplicities.
+\end{proof}
+
+\paragraph{The choice of local fields and deformation.}
+Cut the local line, elliptic first-kernel and cyclotomic
+action over $\Q_3$ down to a $2$-Sylow by a finite extension
+$D_0$ of odd degree. There is then a rational line $L$, since
+there are $27$ lines. Adjoin all lines, the two roots of the
+pencil determinant $q$, the elliptic first kernel and $\mu_3$
+to obtain a Galois $2$-extension $H_0/D_0$. The roots of $q$
+are simple whether or not there is an Eckardt point on $L$.
+
+The ramification index $a=e(H_0/D_0)$ is $2,4$ or $8$.
+Indeed the inertia is tame cyclic and contains the sign
+quotient since $D_0$ has odd absolute degree. The line
+action of a $2$-group is seen faithfully on $M$, since a kernel
+element would act on the $27$ distinct centers by translation
+by a vector of order dividing three. An orthogonal element
+in dimension five over $\F_3$ cannot have order sixteen.
+A primitive sixteenth eigenvalue would require both its
+orbit under cubing and the disjoint inverse orbit, each
+of size four. The extra quadratic characters do not
+increase the bound.
+
+We may enlarge the residue field by odd degree as needed.
+Compose with a totally ramified cubic extension $D/D_0$
+and put $H=DH_0$. Then $a=e(H/D)$ is unchanged, and every
+element of $H_0^\times$ has valuation divisible by three
+in $H$. Fix a uniformizer $t$ of $D$.
+
+For the local calculation we can assume the hypothesis on
+$L$ of Lemma~\ref{prymparity:prym}, even if the given $L$
+does contain an Eckardt point. Perturb the cubic over $D_0$
+among forms containing this same line. Avoiding the common
+roots of $q,d$ is an open dense condition. To see density,
+hold $Q$ fixed and choose $b_2$ with nonzero pairing against the radical
+at each root of $q$. This is possible arbitrarily close to
+the original form. The $27$ lines and the two roots of $q$
+vary in finite \'etale schemes, so their local Galois data
+are unchanged for sufficiently small perturbations. For the
+lines this also follows directly from the normal bundle
+$\mathcal O(-1)$ in the surface and properness. In particular
+the marked points used in Lemma~\ref{prymparity:prym} are
+split over the \emph{fixed} $H_0$, as over a root of $d$ the
+two points are the two distinct components of the singular
+conic. Their existence also splits the conic $B'$. The
+constant $a$ and the field $D$ were fixed before any
+perturbation.
+
+For clarity, $d_D(J_t)$ itself is locally constant in this
+step. The Fano surfaces form a smooth projective family on
+the open of smooth cubics (their fibers are smooth of the
+expected dimension in the Grassmannian). Their relative
+$\Pic^0$ is an abelian scheme, by
+\href{https://arxiv.org/pdf/math/0504020}{Kleiman,
+\emph{The Picard scheme}, Theorem~4.8, Proposition~5.20
+and Remark~5.21}, since the geometric fibers are integral, and
+the connected Picard varieties are smooth proper of constant
+dimension five in characteristic zero. Dualizing gives
+the Albanese family. In particular the deck
+multiplicities, obtained by the characteristic-zero
+idempotents on the Lie bundle, are constant. This proves
+the multiplicity statement also at the original cubic.
+
+On this family the kernel of $\lambda$ is finite \'etale
+and of constant local splitting type near the given fiber.
+Choose representatives for the finitely many cosets of the
+local image on that fiber. They extend to local analytic
+sections by smoothness. Different sections stay in different
+cosets after shrinking, since otherwise a convergent
+subsequence of preimages for their differences, available
+by properness, would contradict the original choice.
+They also continue to cover, since the union of their translates
+of the image is analytically open by \'etaleness, and the
+complement in the target over a small compact base is compact.
+This proves local constancy and justifies working with the
+perturbed surface. No global decomposition of that perturbation
+is being assumed.
+
+\subsection{Producing Kummer classes on a split cyclic curve}
+
+We work over $H$ first. For both cyclic curves take
+a coordinate $x$ over $H_0$ placing all branch points at
+finite $x_i$ and adjust by a cube. The equations become
+\[
+         Y^3=t^{-1}h(x),\qquad
+         h(x)=c\prod_{i=1}^n(x-x_i),\qquad n=12\text{ or }3 ,
+\]
+with $c,x_i\in H_0$. Write $A$ for the Jacobian, of genus
+$g=n-2$, and put
+\[
+       V_n=\{\mathbf c\in\F_3^n:\textstyle\sum_i c_i=0\}
+                    /\langle\mathbf1\rangle .
+\]
+The dot product is perfect on $V_n$. Let $\kappa$ be the
+residue field of $H$, let $e_H=v_H(3)$, and put $B=3e_H/2$.
+
+\paragraph{Coordinates.}
+The first-kernel module of $A$ is the branch-point
+representation $V_n$. Differences of ramification points
+lie in the kernel since $1-\sigma$ is an associate of
+$\lambda$, and are killed by three. If a divisor supported
+there is principal, the function defining it is a deck
+eigenfunction, of the form $Y^l$ times a rational function
+of $x$. Thus the only possible further relation modulo three
+is the constant vector. This relation occurs by dividing $Y$
+by $(x-x_1)^{n/3}$. Since $\lambda^2=-3$, the kernel has
+order $3^{n-2}$, proving the identification. Here
+$1+\sigma+\sigma^2=0$ on $A$ by pushforward to the
+projective line.
+
+An injection
+\[
+       A(H)/\lambda A(H)\longrightarrow
+           V_n\otimes_{\F_3}(H^\times/H^{\times3})
+\]
+is given by evaluating the functions $x-x_i$ on degree-zero
+divisors, modulo cubes and a common coordinate. The equation
+gives zero sum in additive notation. To verify injectivity,
+represent classes by divisors avoiding the marked points and
+poles, using a rational branch point and moving divisors.
+For the difference $R$ of two branch points the corresponding
+ratio $f=(x-x_i)/(x-x_j)$ has divisor $3R$.
+Its value $f(D_1)$ on a rational divisor $D_1$ pairs the
+three-Kummer class with $R$ by the Weil pairing, up to an
+overall inversion. Indeed write $3D_2-D_1=\operatorname{div} b$
+over the algebraic closure, avoiding the support of $R$.
+By Weil reciprocity $f(D_2)/b(R)$ is a cube root of $f(D_1)$,
+and taking its Galois coboundary gives the asserted pairing
+by the divisor formula. Compare
+\href{https://math.mit.edu/~poonen/papers/descent.pdf}{Poonen--Schaefer,
+\emph{Explicit descent for Jacobians of cyclic covers of the
+projective line}, pp.~11--12 and the proof of Theorem~9.3}
+for this pairing calculation. The annihilator of $A[\lambda]$
+on $A[3]$ is $\lambda A[3]$ by skew-adjointness. Its quotient
+identifies with $A[\lambda]$ by multiplication by $\lambda$,
+and this sends the three-Kummer class to the $\lambda$-Kummer
+class up to sign. This proves the claim. At a branch one
+uses the leading coefficient in a local parameter, equivalently
+the value along nearby points modulo cubes, since the
+vanishing order is divisible by three. A fractional linear
+coordinate change only multiplies all evaluations by a
+common factor modulo cubes, so the description respects
+permutations of the branch points in descent.
+
+Taking valuations already gives the full $V_n$. Indeed on
+a difference of branch points the values $x_i-x_j$ for
+distinct indices have valuation divisible by three, whereas
+the leading coefficient of $x-x_i$ at its own branch has
+valuation $a$ modulo three, by the equation. The projection
+of this difference is therefore $a$ times the corresponding
+coordinate difference in $V_n$.
+
+\paragraph{The marked tree.}
+We use the tree separating the residue directions of
+the marked $x_i$. Its leaves are the labels $1,\ldots,n$.
+Start with all the points in a closed disk, scaling
+it so that at least two residues occur. For each nonsingleton
+residue class rescale its smallest closed disk and repeat,
+including the direction to the outside. Suppress vertices
+of valence two. Each remaining vertex $v$ has a coordinate
+on a projective line over $H_0$ in which its incident
+directions have distinct residues $\xi$ in $\Pj^1(\kappa)$.
+Equivalently, use every triple of marked points as
+$0,1,\infty$ and identify coordinates differing by a
+projective integral change with unit determinant. Indeed
+the three paths from the triple meet at a vertex where
+the three reductions are distinct, and there the change
+to $0,1,\infty$ is integral and invertible. This also
+shows the tree and its directions are functorial for the
+involution and field automorphisms.
+
+In the coordinate at $v$ factor $h=\rho h_v$, where
+$\rho\in H_0^\times$ and $h_v$ has Gauss valuation zero,
+so that $\bar h_v$ is a nonzero rational function on
+the residue line. In particular $v_H(\rho)$ is divisible
+by three. Reducing the factors individually shows that
+\[
+        a_\xi=\operatorname{ord}_\xi\bar h_v
+           \equiv\#\{i\text{ in direction }\xi\}\pmod3.
+\]
+This includes the denominator of any change of coordinate,
+which contributes multiples of three. The reduced function
+up to a scalar and a cube suffices for the argument.
+
+\paragraph{Local divisors of degree three.}
+In the unit filtration modulo cubes at any
+$1\le m<B$ with $3\nmid m$ the $m$-th grade is $\kappa$
+by the leading coefficient. This follows on expanding
+$(1+w)^3$, since any cube leading below $B$ has depth
+divisible by three. Choose $j\in\{1,2\}$ with
+$m\equiv-ja\bmod3$. Using $x$ now for the vertex
+coordinate, choose a lift $x_0$ of an ordinary finite
+residue point, avoiding the directions and all zeros
+and poles of the reduced numerator and denominator.
+For any nonzero leading coefficient choose $b_0\in H^\times$
+such that
+\[
+          T_0=b_0^3(\rho/t)^j
+\]
+has that leading coefficient and valuation $m$, possible
+since cubing is bijective on $\kappa$. Impose $x-x_0=b_0Y^j$.
+The three small roots of
+\[
+          z^3=T_0 f(z),\qquad f(z)=h_v(x_0+z)^j
+\]
+give a degree-three divisor over $H$ on the curve. Even
+for $j=2$ the value of $Y$ is recovered from its square and
+its cube. Count multiplicities and subtract the fiber of
+the original cubic cover over $x_0$.
+
+Here is a calculation of its Kummer coordinate. With
+$f_i=[z^i]f$, the monic cubic of the small roots is
+\[
+       z^3-T_0(f_0+f_1z+f_2z^2)\pmod {T_0^2}.
+\]
+For example, prepare formally in $T_0$. Recursively
+factor $z^3-T_0f$ as a monic cubic times a power series unit
+starting at one. At each successive power of $T_0$ divide
+the error by $z^3$ to obtain the next correction to the
+unit and use the remainder for the cubic. All coefficients are integral. After substitution
+the cubic reduces to
+$z^3$ and the unit has no zero in the small disk.
+
+Evaluate the cubic at the vertex coordinate of each
+branch minus $x_0$, dividing by the cube of that difference.
+These differences are units or have negative valuation,
+and the expression has limit one at infinity. Thus the
+output has depth at least $m$. Paired against
+$c\in V_n\otimes\kappa$ its leading vector is, up to the
+chosen nonzero scalar,
+\begin{equation}\label{prymparity:row}
+ \left.\partial_x^{[2]}\left(
+      \bar h_v(x)^j\sum_{\xi\ne\infty}
+                    \frac{c_\xi}{x-\xi}\right)\right|_{x=\bar x_0},
+       \qquad c_\xi=\sum_{i\text{ in direction }\xi}c_i ,
+\end{equation}
+where $\partial^{[2]}=\partial^2/2$. In fact the first
+coefficient at a finite branch with difference $\alpha$
+is $-(f_0/\alpha^3+f_1/\alpha^2+f_2/\alpha)$.
+No logarithm is involved, so this calculation applies
+even at depth one. The odd unramified enlargement allowed
+above can ensure that the ordinary points detect whether
+the rational function in \eqref{prymparity:row} vanishes
+identically, since numerator and denominator degrees
+are bounded in terms of $n$. Denote the resulting span
+of all output vectors at all vertices by $P_j\subset
+V_n\otimes\kappa$. Arbitrary residue multiples occur by
+the choice of $T_0$.
+
+\subsection{Rank, including all collisions}
+
+\begin{lemma}\label{prymparity:cartier}
+With these coordinates,
+\[
+          \dim_\kappa P_j=jn/3-1,\qquad
+          P_1^\perp=P_2 .
+\]
+For $n=12$ in Lemma~\ref{prymparity:prym}, the negative
+parts under $\iota$ have dimensions one and four,
+respectively.
+\end{lemma}
+
+\begin{proof}
+Give each edge at a vertex the weight $\nu_\xi=a_\xi\bmod3$
+in its outgoing direction. The weights sum to zero at
+each vertex and are opposite on the two orientations of
+every internal edge. The $c_\xi$ of \eqref{prymparity:row}
+obey these same flow rules. Conversely, any such flow is
+determined by the leaf values, which have sum zero and are
+otherwise arbitrary. The constant vector on leaves gives
+the weight flow.
+
+\paragraph{One vertex.}
+Let $\omega$ be the rational differential having only simple
+poles in the incident directions with residues $c_\xi$.
+It is unique on the projective line. Vanishing of all tests
+\eqref{prymparity:row} here is the condition
+\[
+                      \mathcal C(\bar h_v^j\omega)=0
+\]
+for the Cartier operator. We recall the elementary description
+on a rational line. In characteristic three it sends
+$\sum b_i x^i dx$ to $\sum b_{3l+2}^{1/3}x^l dx$ and thus
+detects the second derivative of the coefficient. It kills
+exact differentials and satisfies
+$\mathcal C(u^3\omega)=u\,\mathcal C(\omega)$. This follows by
+separating the three coefficients over $\kappa(x^3)$.
+The same rule holds in every projective coordinate, as can
+be checked after translation, scaling and inversion
+on the three generators $dx,x\,dx,x^2dx$, using the cube
+rule. In particular it takes simple poles to simple poles
+with cube-root residues. For the weight flow
+$\omega=d\log\bar h_v$, so the differential inside Cartier is
+exact for $j=1,2$. This explains the quotient by the
+constant vector.
+
+At any direction of weight zero we can remove a local cube
+to make $\bar h_v$ a unit. The test then forces $c_\xi=0$
+by the pole rule. Set all these residues to zero for the
+remaining local computation.
+
+At a vertex incident to nonzero weights put
+\[
+ b_\xi=\lfloor j a_\xi/3\rfloor,\qquad
+ r_\xi=j a_\xi-3b_\xi,\qquad
+ r_v=\tfrac13\sum r_\xi=-\sum b_\xi .
+\]
+The sums include any other zeros and poles of weight zero.
+Write $r=r_v\ge1$. The Cartier output has divisor at least
+$\sum b_\xi[\xi]$ by Laurent expansion, hence lies in a
+space of dimension $r-1$. This entire space occurs.
+Indeed take infinity outside the directions and remove a
+cube factor to replace $\bar h_v^j$ by
+$\prod(x-\xi)^{r_\xi}$. Multiplying by this polynomial
+identifies the input differentials with the polynomial
+differentials of degree at most $3r-2$ vanishing at the
+$s$ points $\alpha_i$ with $r_{\alpha_i}=2$.
+
+We can prescribe the $r-1$ coefficients of exponents
+congruent to two modulo three freely. The $s$ vanishing
+conditions can be imposed independently by adding only
+$P(x)^3+xQ(x)^3$ with $\deg P,\deg Q\le r-1$.
+Indeed a linear dependence with coefficients $z_i$ on
+the $s$ evaluations would put both $z_i^{1/3}$ and
+$(\alpha_i z_i)^{1/3}$ in the annihilator of the ordinary
+evaluations in degrees less than $r$. For $s\le r$ this
+annihilator is zero. Otherwise put $L=\prod_i(x-\alpha_i)$.
+The annihilator consists by Lagrange interpolation and
+dimension of the vectors $U(\alpha_i)/L'(\alpha_i)$
+with $\deg U\le s-r-1$. The two corresponding polynomials
+$U,V$ therefore satisfy $xU^3-V^3=0$ at the $s$ points.
+This polynomial has degree at most $3s-3r-2<s$ because
+$2s\le3r$. Hence it vanishes identically and $U=V=0$.
+This proves the asserted local rank.
+
+\paragraph{Gluing the vertices.}
+Write $\mathcal V_1$ for the vertices incident to at least
+one nonzero weight, $\mathcal V_0$ for the others, and
+$\mathcal E_1,\mathcal E_0$ for the internal edges with
+nonzero, respectively zero, weight. Killing the zero-edge
+flows costs $|\mathcal E_0|-|\mathcal V_0|$ independent
+conditions. Indeed these flows are constrained only by
+divergence zero at the vertices of $\mathcal V_0$. Those
+constraints are independent since each component formed
+by these vertices attaches to a vertex in $\mathcal V_1$.
+They suffice since each component of the remaining forest
+of nonzero directions has a marked end, allowing the
+prescribed divergence to be balanced. To see the last
+assertion, every vertex in $\mathcal V_1$ has at least
+two nonzero directions and the graph has no cycles.
+
+The remaining vertex tests have their full separate
+ranks. Choose local flows realizing arbitrary Cartier
+outputs. Adjust them successively along each tree of
+nonzero edges to agree with opposite signs on the two
+ends of each internal edge. At the next vertex add a
+multiple of the weight flow, in the kernel and nonzero
+on the edge through which that vertex was reached.
+Consequently the rank is
+\[
+ |\mathcal E_0|-|\mathcal V_0|
+     +\sum_{v\in\mathcal V_1}(r_v-1)
+  =|\mathcal E_0|-|\mathcal V_0|+jn/3
+      +|\mathcal E_1|-|\mathcal V_1|=jn/3-1 .
+\]
+The first equality uses complementary residues across
+each nonzero internal edge.
+
+For orthogonality, at two distinct vertices the rows of
+\eqref{prymparity:row} are each constant in the direction
+toward the other vertex. Subtracting those constants gives
+disjoint supports. At a single vertex put $h=\bar h_v$ and
+$H=h'/h$. The dot product of the two rows is the mixed
+second Hasse derivative in $x,y$ of
+\[
+ h(x)h(y)^2\frac{H(x)-H(y)}{y-x}
+    =(\partial_x+\partial_y)
+                  \frac{h(x)h(y)^2}{y-x}.
+\]
+Indeed the multiplicity of each direction is its weight
+and $2=-1$. This derivative vanishes since a third
+derivative is zero in characteristic three. This is a
+rational identity and also covers coinciding ordinary
+arguments. The dimensions add to $n-2$, proving
+orthogonal complementarity.
+
+\paragraph{The involution.}
+For $n=12$ take $\iota x=-x$ and the even representative of
+$h$ in Lemma~\ref{prymparity:prym}, of orders $-2,-8$ at
+$0,\infty$. We compute the integer difference of the
+dimensions of the two sign spaces for $\iota$ on $P_j$.
+We can equally compute it on the quotient of flows by
+the simultaneous kernel, by duality. The construction
+with differentials is intrinsic under coordinate changes.
+The semilinearity of Cartier does not change signs.
+
+The fixed vertices form the path between the two
+fixed ends. In fact those vertices are represented
+by rescalings of $x$ with reduction still carrying
+the action $x\mapsto-x$. At each such vertex all
+directions except zero and infinity are paired.
+This proves that there are no other fixed vertices
+or inverted edges.
+
+At a fixed vertex in $\mathcal V_1$, take the reduction
+of this even function after rescaling the coordinate
+and extracting a scalar. Then $a_0,a_\infty$ are even,
+and all other orders come in equal pairs. The local
+Cartier output space has integer trace
+\begin{equation}\label{prymparity:trace}
+               -\frac{(-1)^{b_0}+(-1)^{b_\infty}}2 .
+\end{equation}
+Indeed after factoring off the even rational function
+from the paired points a basis has the alternating
+signs of $x^l dx$ for $r-1$ consecutive integers $l$
+starting at $b_0$, and $r\equiv b_0+b_\infty\bmod2$.
+The formula holds for the flow quotient independent of
+common cubes in $h$, which preserve the kernel.
+
+The zero-edge constraints have trace one per fixed
+zero edge minus one per fixed vertex in $\mathcal V_0$,
+by the divergence description. The latter minus one is
+exactly \eqref{prymparity:trace}, since at such a
+vertex $b_0,b_\infty$ are both even. Along each internal
+path edge the two orders $a_\xi$ are opposite by
+counting zeros and poles in the complementary directions.
+For nonzero weight the two floors therefore sum to
+$-1$, so the half-contributions in
+\eqref{prymparity:trace} cancel. For zero weight the
+floors are even and their contribution cancels the
+edge term. The marked ends alone remain, both of
+order $-2$ modulo six. The total traces are therefore
+$+1,-1$ for $j=1,2$. The corresponding dimensions
+are three and seven, so the negative dimensions are
+one and four.
+\end{proof}
+
+\subsection{Saturation and descent at three}
+
+\begin{proof}[Completion of the proof of Proposition~\ref{prymparity:three}]
+For each split cyclic curve, the valuation piece and the
+bounds already proved exhaust the Kummer image. There are
+$e_H/2$ grades of each type between $1$ and $B-1$.
+The two ranks in Lemma~\ref{prymparity:cartier} sum to $g$.
+Thus the lower bound for the total $\F_3$-dimension is
+\[
+               g\big(1+[H:\Q_3]/2\big).
+\]
+This is the exact dimension. Indeed $A[\lambda]$ has
+dimension $g$ over $\F_3$ and is rational over $H$.
+The index on the compact local point group, divided
+by the size of the kernel, is the inverse absolute value
+of the determinant of the differential on the Lie algebra.
+This follows by using a sufficiently small open subgroup
+and cancelling the finite indices, or directly by local
+change of variables for Haar measure. Its valuation is
+$g[H:\Q_3]/2$ since $\lambda^2=-3$. There are therefore
+no other contributions and every lower bound is exact.
+In particular all the computed subspaces in the grades
+are Galois stable with the induced grade action.
+
+The valuation piece for the combined problem is $U$.
+Take the negative part under $\iota$ for the first
+curve and the entire space for the elliptic curve.
+Let $P=P_1^-$ for the first curve. It has dimension
+one. The corresponding space for the elliptic curve
+has dimension zero. Before including the action on
+the unit grade, type one thus has representation $P$,
+and type two has character that of $U-P^\vee$ on
+inertia. This follows from orthogonal complementarity
+in Lemma~\ref{prymparity:cartier} and $P_2=V_3\otimes
+\kappa$ on the elliptic curve.
+
+Choose a generator $\tau$ of the tame inertia of $H/D$
+and write $\omega$ for the character on a uniformizer
+modulo the next order. In grade $m$ the branch
+coordinate action on inertia is multiplied by $\omega^m$.
+Taking invariants is exact since $[H:D]$ is prime to
+three, and restriction and norm identify the invariant
+Kummer quotient with that over $D$. Frobenius acts
+semilinearly on the inertia invariants in each unit
+grade. Hence by linear Galois descent the $\F_3$-dimension
+contributed by grade $m$ is the $\omega^{-m}$ multiplicity
+before the scalar multiplication, times the residue degree
+of $D$, which is odd.
+
+Write $e(D/\Q_3)=2b+1$. For $s\bmod a$ let $N_j(s)$ count
+the grades
+\[
+       1\le m<3a(2b+1)/2,\quad
+       m\equiv-ja\bmod3,\quad m\equiv-s\bmod a.
+\]
+Removing $b$ periods of length $3a$ gives the following
+table, with each tuple indexed by $s=0,\ldots,a-1$.
+\[
+\begin{array}{c|c|c}
+ a & (N_1(s)-b)_s &(N_2(s)-b)_s\\\hline
+ 2 &(0,1)&(1,0)\\
+ 4 &(0,0,1,1)&(1,0,0,1)\\
+ 8 &(0,1,0,0,1,0,1,1)&(1,0,0,1,0,1,1,0)
+\end{array}
+\]
+In particular $N_1(s)-N_2(-s)$ is odd for every $s$.
+
+Write $h_+,h_-$ for the dimensions of the $+1,-1$ spaces
+of $\tau$ on $U$, and $h_i$ for the number of pairs of
+primitive fourth-root eigenvalues. The primitive eighth
+roots, when present, have a common multiplicity since
+the action is defined over $\F_3$ and is orthogonal.
+The unit grades contribute, modulo two,
+\[
+                           h_++h_i+1 .
+\]
+Indeed type two counted on all of $U$ contributes $h_++h_i$
+by the table, the four primitive eighth roots together
+contributing an even number. Subtracting type two on
+$P^\vee$ and adding type one on $P$ gives the final one.
+
+Choose a Frobenius lift $\phi$ fixing $\mu_3$.
+The valuation contribution together with the subtracted
+kernel dimensions in $d_D$ is, modulo two,
+\[
+    \dim U^{G_D}+\dim(U\chi)^{G_D}
+               =\dim (U^{\tau^2})^\phi.
+\]
+Here $U^{\tau^2}$ means the fixed space of $\tau^2$.
+The residue cardinality of $D$ is $3\bmod8$, so
+$\phi$ exchanges the two primitive fourth-root
+eigenspaces, acting on their sum with determinant
+$(-1)^{h_i}$ by orthogonality. It preserves the two
+mutually dual sums for primitive eighth-root exponents
+$\{1,3\}$ and $\{5,7\}$, giving determinant one on their
+sum. The remaining space $U^{\tau^2}$ has even dimension,
+and on it the parity of the fixed dimension is the bit
+of the determinant, since the action is semisimple
+orthogonal. Consequently the displayed dimension has
+parity $[\Delta(\phi)]+h_i$. Also
+$h_+\equiv h_-\equiv[\Delta(\tau)]$.
+
+Thus the answer is $1+[\Delta(\phi)]+[\Delta(\tau)]$.
+On quadratic characters of $D$ the element $\phi\tau$
+has the action of $\mathrm{rec}_D(-3)$. Indeed both
+are negative on the unramified quadratic character,
+since $v_D(3)$ is odd. Both are negative on $\chi$,
+since $\chi(\phi)=1$, $\chi(\tau)=-1$ and
+$(-3,-3)_D=(-3,-1)_D=-1$. For the last equality,
+$-1$ has nonsquare residue and is not a norm unit
+in the ramified quadratic extension. These two
+characters generate all quadratic characters of $D$.
+This proves Proposition~\ref{prymparity:three}.
+\end{proof}
+
+\subsection{Other local contributions}
+
+For $q\ne3$ choose an odd-degree extension $D/\Q_q$
+on which the data of the lines, $\chi$ and the original
+second kernels $J_1[\lambda^2],E[\lambda^2]$ act through
+a $2$-group. Again take the field of a $2$-Sylow.
+This ensures a rational line. Use a uniformizer twist
+at $D$. For nonsplit sign the resulting parity is
+\begin{equation}\label{prymparity:inertia}
+            d_D(J_t)+d_D(E_t)\equiv\dim U^{I_D}\pmod2 ,
+\end{equation}
+where $I_D$ is inertia. This calculation remains true
+over extensions of $D$ with odd relative residue degree
+if we use a uniformizer of the enlarged field.
+
+Indeed take an element of inertia with nonzero uniformizer
+Kummer reading and raise it to a power of two acting
+trivially on both original second kernels. It still has
+nonzero reading. The scalar deck action on the twisted
+second kernels fixes just the first kernels. Thus the
+three-primary torsion of the twisted varieties over
+$D(\mu_3)$ lies in their first kernels, by multiplying
+any higher torsion down. Local pro-three completions
+count just these finite groups, by the open
+pro-residue-characteristic subgroup. The resulting parity
+is $\dim U^{G_D}+\dim(U\chi)^{G_D}$. This is the sum of
+the Frobenius fixed and negative dimensions on $U^{I_D}$.
+The latter is nondegenerate by averaging over inertia,
+and the other Frobenius eigenvalues pair off. This proves
+\eqref{prymparity:inertia}.
+
+For $q$ odd with nonsplit sign the inertia image is
+cyclic. The parity in \eqref{prymparity:inertia} is
+$[\Delta(\mathrm{rec}_D(-3))]$, since $\dim U=6$ and
+the unit $-3$ has nonsquare residue, hence tests the
+determinant on a generator of tame inertia. For a
+split-sign field away from three the local isogeny is
+an endomorphism of a finite three-primary completion,
+so the index and determinant bits are both zero. At a
+split-sign field over three the combined index is even
+by the Lie determinant, since $3[D:\Q_3]$ is even.
+At real places the isogeny is surjective because its cokernel
+is killed by three and a quotient of the component
+group of exponent at most two. The parity of its
+combined kernel dimension is the bit of $\Delta$ on
+complex conjugation, as required. At complex places
+the combined parity is zero.
+
+At further good places off three the combined index is
+always even. For unramified twists use the unramified
+local condition. For scalar ramification the same
+inertia argument applies, now with both original second
+kernels unramified. For nonsplit sign it remains to check
+that on $U$ the sum of the actual fixed and negative
+dimensions of Frobenius is even, even for nonsemisimple
+action. The generalized eigenspaces of signs $+,-$ are
+nondegenerate, and on each the difference between
+generalized and actual dimensions is even. Indeed after
+multiplying Frobenius by that sign its Cayley transform
+$(g-1)(g+1)^{-1}$ is skew for the symmetric pairing and
+has even rank. The remaining eigenvalues pair off by
+inversion.
+
+\subsection{The dyadic alternative}
+
+\input{prymdyadic.tex}
+
+Retain the odd-degree $D/\Q_2$ of
+\eqref{prymparity:inertia}. In this paragraph $\chi$ is
+unramified nontrivial. We claim the following alternative.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item The local parity in \eqref{prymparity:inertia} equals
+$[\Delta(\mathrm{rec}_D(-3))]$.
+\item We can pass from $D$ to a totally ramified extension
+of degree divisible by four and obtain odd parity using
+a uniformizer there.
+\end{enumerate}
+We first reduce the possible inertia groups.
+
+The line $\delta$ embeds in $M$, since $E$ is an elliptic
+subvariety. If it is nondegenerate put $V=\delta^\perp
+\subset M$. If it is isotropic put
+$V=(\delta^\perp/\delta)\oplus\delta$, giving the last
+line any nondegenerate invariant form. In either case
+$U\simeq V\oplus\delta^{\oplus 2}$ as modules over the
+local $2$-group, by semisimplicity and $\delta^\vee=\delta$.
+Thus $\Delta=\det V$ and the parity in
+\eqref{prymparity:inertia} depends only on $V$.
+
+Suppose $\delta$ is nondegenerate and the form on $V$
+is split. Its norm can then be taken to be the sum of four
+squares over $\F_3$. The group of
+Lemma~\ref{prymdyadic:switch} is a Sylow $2$-subgroup
+of this orthogonal group. Indeed there are $24$ norm-one
+vectors and each has orthogonal complement isometric to
+the three-dimensional standard space, whose orthogonal
+group consists of the $48$ signed permutations. Thus the
+order is $24\cdot48$. We use here the elementary
+diagonal classification, since a pair of signs can be
+flipped by taking the sum and the difference of the two
+corresponding basis elements. We can apply the lemma
+after conjugation.
+
+For a nonsplit form the orthogonal group is
+$\{\pm1\}\times S_6$. In fact permutations on six
+coordinates act on the sum-zero subspace modulo constants
+with its induced dot product. Removing a hyperbolic plane
+from six squares shows that this four-space has nonsquare
+determinant. The action is faithful since distinct ordered
+coordinate differences remain distinct modulo constants.
+The central scalar $-1$ is outside $S_6$ since the latter
+has trivial center. The resulting order $1440$ accounts
+for the group since there are $30$ vectors of norm one in the
+form with diagonal $(1,1,1,-1)$ and each complement has
+orthogonal group of order $48$. A Sylow $2$-subgroup
+is therefore a product of a dihedral group of order eight
+and elementary abelian factors. In the isotropic-line
+case the same description suffices directly, since the
+image on $V$ lies in the product of a sign group and a
+three-dimensional orthogonal group. The latter is again
+the group of signed permutations, after scaling the form.
+Its Sylow $2$-subgroup is the product of one sign group
+and the dihedral group of the signed permutations of the
+other two coordinates.
+
+Here is the analogue of Lemma~\ref{prymdyadic:switch} in
+that product. Let $I$ be the inertia image and $\phi$
+a Frobenius lift. Suppose no negative-determinant cyclic
+subgroup as in (ii) exists. We need only treat
+$\Delta|_I\ne1$. Choose $x\in I$ with negative determinant.
+Conjugates of $x$ are $x$ or $xz$, with $z$ the central
+commutator involution in the dihedral factor. Necessarily $x$ has order two,
+since every element of order four has
+square $z$. Also $\phi x\phi^{-1}=xz$ and $I$ centralizes
+$x$, since otherwise one can change the lift to centralize
+$x$. Thus $z\in I$, and $I$ is elementary abelian by the
+centralizer of a reflection. On $I$ write
+$\phi y\phi^{-1}=yz^{l(y)}$. The kernel of this nonzero
+linear form $l$ has positive determinant by failure of
+(ii). For a character $\alpha$ of $I$ nontrivial on $z$
+it follows that $\Delta|_I=\alpha\alpha^\phi$. The
+corestriction argument at the end of the same lemma gives
+$\Delta(\mathrm{rec}_D(-3))=1$.
+
+To finish the alternative, whenever (ii) holds, pass
+first to a totally ramified field whose inertia image on
+$V$ is the indicated cyclic subgroup. Indeed take the
+inverse image of that subgroup in absolute inertia and
+adjoin the stated absolute lift of arithmetic Frobenius.
+This closed subgroup is open and has exactly the stated
+inertia and full residue image, since the procyclic
+closure of the lift maps isomorphically onto the
+unramified quotient. The parity in
+\eqref{prymparity:inertia} is now odd by the determinant
+of the generator. If (ii) fails we already have (a)
+unless the parity is odd.
+
+In either odd case we can preserve this inertia image
+while multiplying the degree by four. Adjoin a root of
+$X^4+\pi X+\pi$ for a uniformizer $\pi$ of the current
+field. This polynomial remains Eisenstein under
+unramified base change. It has no quadratic intermediate
+field even there, since its cubic resolvent
+$X^3-4\pi X-\pi^2$ is irreducible by the single Newton
+slope $-2/3$. A quadratic intermediate field would
+give an invariant partition of the roots into pairs,
+hence a rational resolvent root. Over the maximal unramified
+base the quartic is therefore disjoint from
+the fixed Galois $2$-extension, since any nontrivial
+subfield of the latter contains a quadratic field.
+Consequently the inertia image is unchanged. This
+proves (b) and the alternative.
+
+\subsection{Assembly with the initial affine lift}
+
+\begin{proof}[Proof of Theorem~\ref{prymparity:main}]
+We give the modification at the field-selection step of
+Section~\ref{basejoint:section}. Work over $\Q$ until
+that step. Use its initial finite set $S_0$, enlarged
+to contain $2,3,\infty$, all ramification of the present
+finite data, and all bad places. Include $E$ in the
+good reduction requirements. Retain the finite Galois
+extension $L_{\rm aux}$ there, enlarged also by any given
+finite disjointness requirements. In particular the
+finite collection of residue-free tests determined over
+$\Q$ is fixed at this stage, independently of the
+arbitrary precision in Proposition~\ref{basejoint:main}.
+Choose $3^c$, $c\ge1$, killing their values and the finite
+coefficient groups used for them.
+
+At $v\in S_0$ write $R_v$ for the quadratic \'etale
+algebra of the two local directions at the chosen
+Brauer--Manin point, moved into the requisite open
+as in Section~\ref{basejoint:section}. We can always
+include copies of the four-dimensional \'etale algebra
+\[
+             R_v\otimes_{\Q_v}\Q_v[z]/(z^2+z+1)
+\]
+with the direction data extended to these copies.
+Each field factor has split sign and hence contributes
+zero to the combined parity. For a residue-free test
+one copy contributes twice the original two-direction
+sum of local invariants, by restriction and corestriction.
+
+If the dyadic alternative (b) is used, include $3^c$
+copies of that local field at two. Choose a large total
+degree $N$ prime to three and divisible by four. Otherwise
+at every $v\in S_0$ include the odd-degree local field
+chosen above. At three use
+Proposition~\ref{prymparity:three}, at two use (a),
+at infinity use the real field and at other finite places
+use the fields preceding
+\eqref{prymparity:inertia}. Repeat each special factor
+$3^c$ or $3^{c+1}$ times to make its total dimension
+one modulo four. In this case choose $N$ large, prime
+to three and one modulo four. In both constructions
+these special factors have an actual line on $X$,
+hence on $Y_t$ for any $t$. Use the prescribed scalar
+class and the local lift for that line. Use exactly
+the same data, including frames, on every repetition
+at a place.
+
+Complete to total degree $N$ at every $v$ by copies of
+the four-dimensional algebras above. Their multiplicities
+are constant modulo $3^c$ across $S_0$. Thus the local
+sums of all fixed residue-free tests still vanish.
+Indeed the special contributions vanish by repetition,
+and the others give a fixed multiple of the original
+sum. Realize the local products by one number field
+$K/\Q$ of degree $N$ by weak approximation and Krasner's
+lemma, imposing a field at one more place. For
+disjointness impose complete splitting in $K$ at
+additional primes representing all Frobenius conjugacy
+classes in $L_{\rm aux}/\Q$, using Chebotarev.
+A nontrivial common subextension would force all classes
+to act trivially on all cosets of the corresponding
+proper subgroup.
+
+For precision, the argument accounting for all later
+tests in Section~\ref{basejoint:section} uses two facts
+about the extension. First, no new exact term arises
+since restriction in degree two is injective on
+three-primary classes by corestriction and $3\nmid N$.
+Second, disjointness preserves the finite tests, the
+order and the images of the line stabilizers, so the
+residue-free combinations with variable $y$ descend
+by the same spanning-column argument there. Their
+invariant sums vanish by the preceding multiplicity
+calculation. The first approximation, additional
+support, and uniformity in precision of that section
+therefore apply without change. In particular no
+repetition factor here depends on the subsequent depth.
+
+In the sole dyadic switch case the combined parity is
+one. In the other case each special contribution is
+repeated an odd number of times, and
+\[
+ \sum_v(d_{K_v}(J_t)+d_{K_v}(E_t))
+   \equiv 1+\sum_{q\in S_0}
+         [\Delta(\mathrm{rec}_{\Q_q}(-3))]\equiv1 .
+\]
+Indeed the bit on a special odd-degree extension is the
+same by norm compatibility. The last equality is the
+quadratic product formula, since outside $S_0$ the
+character is unramified and $-3$ a unit. All further
+good scalar support has zero combined parity. This
+proves odd parity for $W_t$ by Lemma~\ref{prymparity:index}.
+Finally the optional negative-sign prime in the proof
+of Proposition~\ref{basejoint:main} changes the total
+for $J_t$ by one while leaving this combined parity
+unchanged. Choose the option giving even parity on
+$J_t$. This gives the required odd parity on $E_t$.
+\end{proof}

@@ -1,0 +1,24 @@
+Discriminants and divisor, zero, minus-one and infinity expansions verified over Q(t).
+2-k=1 215
+2-k=2 180
+2-k=3 42
+2-k>=4 138
+2-pole 192
+2-unit 383
+3-deep pole 224
+3-minus 512
+3-plus 511
+3-simple pole 32
+3-zero 256
+5-double 305
+D-cube 112
+D-obstructed 60
+D-scaled 24
+p-L-cube 1476
+p-L-noncube 605
+p-L-pole 328
+p-L-zero 375
+p-minus 370
+p-pole 337
+p-zero 337
+Total 7014

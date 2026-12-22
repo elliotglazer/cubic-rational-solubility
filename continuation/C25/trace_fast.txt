@@ -1,0 +1,5 @@
+height bound 110 real quadratic candidates 1267748 modular survivors 12942 cube denominators 159 hits 4
+(-8, 1, 9, (Fraction(23, 36), Fraction(-143, 81), Fraction(11950, 343), Fraction(25, 7)))
+(-15, -4, 13, (Fraction(612, 845), Fraction(-1323, 845), Fraction(481898, 6859), Fraction(83, 19)))
+(-6, -14, 23, (Fraction(1071, 1058), Fraction(-2106, 529), Fraction(49286, 343), Fraction(38, 7)))
+(-38, -35, 43, (Fraction(56, 129), Fraction(-5300, 5547), Fraction(962940602, 27270901), Fraction(1079, 301)))

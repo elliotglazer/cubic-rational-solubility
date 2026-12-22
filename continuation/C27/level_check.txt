@@ -1,0 +1,9 @@
+split 3 content 0 Q*prob 1.4024 Q^2*prob_bad 3.9941
+split 3 content 1 Q*prob 1.4615 Q^2*prob_bad 3.4615
+split 5 content 0 Q*prob 1.358 Q^2*prob_bad 5.5411
+split 5 content 1 Q*prob 1.3871 Q^2*prob_bad 4.3548
+split 7 content 0 Q*prob 1.2992 Q^2*prob_bad 6.3795
+split 7 content 1 Q*prob 1.3158 Q^2*prob_bad 4.7895
+Fourier 3 absolute 73.11 upper 351.0
+Fourier 5 absolute 508.016 upper 6220.0
+Fourier 7 absolute 12360.001 upper 62384.0

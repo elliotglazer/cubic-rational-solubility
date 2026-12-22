@@ -1,0 +1,214 @@
+\section{The compact radical curve of discriminant six}
+\label{sec:radicalsix}
+
+We dispose of the remaining compact case of
+Proposition~\ref{repeatedaway:radical} by keeping track of the
+field of definition of its ramification points. No equation for
+the canonical model of a Shimura curve will be needed.
+
+\begin{lemma}\label{radicalsix:rank}
+Let $E=\Q(\zeta)$ and $L_2=E(\sqrt[3]{2})$.
+The Fermat elliptic curve $E_*:u^3+v^3=w^3$ has finitely many
+$L_2$-points.
+\end{lemma}
+
+\begin{proof}
+For $d=1,2,4$, the curve $u^3+v^3=d w^3$ with the origin
+$[1:-1:0]$ is isomorphic over $E$ to
+\[
+                    B_d:\quad Y(Y+d)=X^3 .
+\]
+Indeed on $w=1$ take $12d/(u+v)$ and $36d(u-v)/(u+v)$ as
+Weierstrass coordinates. They satisfy $y^2=x^3-432d^2$.
+Scale by $x=(2\lambda)^2X$, $y=(2\lambda)^3(Y+d/2)$.
+
+The quotient $B_d(E)/\lambda B_d(E)$ injects into
+$E^\times/E^{\times3}$ by evaluation of $Y$, up to inversion.
+To recall why, the divisor of $Y$ is $3(P)-3(O)$ for
+$P=(0,0)$, generating the kernel of $\lambda$. The connected
+unramified cubic cover obtained by adjoining $\sqrt[3]{Y}$
+has a rational point over $O$ (the leading coefficient
+at $O$ is a cube). Its dual isogeny has kernel generated
+by $P$, since the pullback of $(P)-(O)$ is principal.
+Thus the original isogeny has the same image on points as
+$\lambda$, which is self-dual up to sign. Evaluating the
+cover gives the stated injection. At $P$ the class is that of
+$1/d$ by $Y/X^3=1/(Y+d)$.
+
+At every prime not dividing $d$ the valuation of $Y$ is
+divisible by three: a positive valuation makes $Y+d$ a
+unit and a negative valuation gives equal valuations.
+The Eisenstein integers are principal, so for $d=1$ the
+image has dimension at most one, generated at most by $\zeta$.
+For $d=2,4$ it is contained in the span of $2$ and $\zeta$.
+At the prime above two the local quotient by $\lambda$
+has order three: $\lambda$ is invertible on the formal group
+and has three rational kernel points. Its image is generated
+by $1/d$ there. The residue of $\zeta$ in $\F_4^\times$ is
+not a cube, so again the global image has dimension at most
+one. The kernel of $\lambda$ already accounts for this dimension
+on the torsion subgroup. By Mordell--Weil and the Eisenstein
+action the rank is zero in all three cases.
+
+Finally $\Gal(L_2/E)$ acts $E$-linearly on
+$E_*(L_2)\otimes_\Z\Q$. Its three eigenspaces are the
+rational point spaces of the three twists just considered,
+in some order: over $L_2$ the isomorphisms multiply $w$
+by the respective cube roots of $d$, and multiplying $w$
+by $\zeta$ is a nontrivial automorphism fixing the origin.
+All three eigenspaces vanish.
+\end{proof}
+
+\begin{proposition}\label{radicalsix:finite}
+In case \textup{(iii)} of Proposition~\ref{repeatedaway:radical}
+with $D=6$, $d_0=18$, $m'=3$, there are only finitely many
+geometric classes of the surfaces over $\Q$.
+\end{proposition}
+
+\begin{proof}
+The two lengths at three are $(2,2)$ and the gluing at two has
+length one over the unramified quadratic order. Write $G_C,G_W$
+for the polarization kernels, which are identified by the gluing
+with opposite pairings. Their primary parts are free of rank
+two over $\OO_E/3$ and rank one over $\OO_E/2$, respectively.
+No other primes occur. We use the marked pure model $C_0$ of
+Section~\ref{sec:repeatedgenus}, choosing the Fermat model of
+$E_*$ as above, with the action of the appropriate CM type.
+The group of permitted source automorphisms is
+\[
+             H=\{(\xi,\xi')\in\mu_6^2:
+                               \xi\equiv\xi'\pmod\lambda\}.
+\]
+
+\paragraph{An algebraic curve carrying the marking.}
+Use all polarized surfaces $W$ with Eisenstein action of signature
+$(1,1)$ of the given lattice type, with a gluing
+$\phi:G_C\longrightarrow G_W$ modulo $H$. We do not impose that
+the glued fivefold come from a cubic. These data give an
+algebraic coarse moduli curve over $E$, allowing several components.
+Indeed one may impose auxiliary full level divisible by six
+on the polarized surfaces, of sufficiently high order to use
+a fine moduli space, impose the automorphism with its action on
+the tangent space, add the finite choices of gluing, then forget
+the auxiliary level and take the specified finite quotients.
+Equivalently one uses the finite automorphism scheme of a polarized
+abelian variety and the type of its action on the Lie algebra.
+One may take the union of all lattice types of this polarization
+type and select the component over $\ol E$ afterwards.
+Each complex component uniformizes by the disk of negative
+lines modulo the integral unitary group preserving the marking.
+In fact an integral marking of the homology fixes the form
+and gluing, the Hodge subspace is specified by the negative
+line and its orthogonal complement, and changes of marking
+are exactly the indicated isometries. In particular the coarse
+curves are smooth, also at points with finite stabilizers.
+
+By the arithmetic marking in Section~\ref{sec:repeatedgenus},
+every surface in question supplies an $E$-rational point of
+this space. Each glued polarized fivefold with deck action
+comes from at most one geometric cubic class by Torelli.
+We can thus assume that a single component contains infinitely
+many such points. It is defined over $E$. Denote it by $Y'$.
+It is compact since the quaternion algebra is division.
+
+\paragraph{The cover.}
+The marked group has only the positive determinant coset in the
+normalization of Section~\ref{sec:repeatedgenus}.
+Thus we use determinant one and choose representatives
+congruent to the identity modulo $\lambda$ on the minority
+lattice at three. This congruence holds because the relative
+action there is generated modulo $3$ by the diagonal operator of
+case (iii), up to sign. Enlarge this subgroup to $\Gamma_0$
+by retaining just this congruence in the norm-one lattice group,
+and write $Y_0$ for its quotient of the disk. At three the lattice
+group is the full norm-one group of the maximal order, by the
+description of $\mathcal R_3$ in Section~\ref{sec:repeatedgenus}.
+At two the same holds by the local description with $a_2=h=0$
+in Section~\ref{sec:repeatedaway}, and elsewhere by unimodularity.
+Projectively $\Gamma_0$ has index two in this maximal group,
+as the reduction of the norm-one group at three has order four
+before removing signs.
+
+The image of $\Gamma_0$ on $G_W$ is an elementary abelian
+group of order $27$. At three the elements have the form
+$1+\lambda M\bmod 3$, with $M$ self-adjoint of trace zero
+modulo $\lambda$. This space has dimension two, and both
+coordinates occur, by varying the $\lambda$-coefficients of
+$r,s$ in the norm equation of Section~\ref{sec:repeatedgenus}.
+At two one has the order-three group of residue scalars in
+$\F_4^\times$. The components vary independently by strong
+approximation. The marked subgroup cuts out a line in this
+three-dimensional image: by \eqref{repeatedaway:link} the
+action is prescribed by $\rho\in\mu_3$ alone. Conversely each
+of these three actions occurs, since the normalized generator
+at three is realized locally, and the specified scalar at two
+can be imposed independently. There is no further condition
+for a lattice isometry to preserve the marking. We obtain a
+Galois cover
+\[
+                 Y'\ \longrightarrow\ Y_0,\qquad
+                 \text{group }\F_3^2 .
+\]
+Its deck transformations are defined over $E$. Indeed transfer
+the preceding image to $G_C$ by one geometric gluing. Its
+elements commute with $H$: on the three-part the elements of
+$H$ are scalar modulo $\lambda$, and on the two-part all
+actions are scalar. They commute also with Galois, since
+$C_0$ is an Eisenstein power of the same elliptic curve and
+Galois acts by Eisenstein scalars on its torsion. Hence
+precomposing $\phi$ by any such element gives a well-defined
+$E$-automorphism on the coarse space. In the homology
+description it preserves our component, acting by the
+corresponding change of marking. We take $Y_0$ over $E$ as
+this quotient.
+
+\paragraph{Ramification.}
+The maximal quotient has area $1/3$ in our normalization
+and two order-three points. Hence $Y_0$ has area $2/3$,
+four order-three points and genus zero. Indeed an element
+of order three survives the index-two condition, and
+order two is excluded by reduction modulo $\lambda$.
+Suppose $Y'$ has genus at most one, as otherwise Faltings
+already gives the contradiction. The covering can branch
+only at order-three points with ramification index three.
+If there are $r$ branch values, Riemann--Hurwitz gives
+$2g(Y')-2=-18+6r$. Thus $g(Y')=1$ and $r=3$.
+
+Every point above these three values is rational over
+$L_2$. To see this, first work over $\C$. At any such point
+the surface $W$ has an integral polarized automorphism $u$
+from the order-three stabilizer in $\Gamma_0$.
+Its normalized representative has order three and
+$u\equiv1\bmod\lambda$. Its two eigenvalues over $E$ are
+$\zeta,\zeta^{-1}$, so both spectral projectors are integral:
+the denominators are associates of $\lambda$ and the
+numerators vanish modulo $\lambda$. They are self-adjoint.
+Consequently $W$ is an orthogonal product of two elliptic
+curves of opposite Eisenstein types, each isomorphic to the
+Fermat elliptic curve with the appropriate action. The two
+polarization multipliers are three and six in some order,
+by the elementary divisors. This gives a model over $E$.
+Moreover both polarization kernels and every gluing between
+them are defined over $L_2$. In fact $E_*[3]$ consists of
+the nine flexes with a zero coordinate, all defined over $E$,
+and $E_*[2]$ is defined over $L_2$ by $y^2=x^3-432$.
+This proves the assertion for the coarse points, regardless
+of the automorphisms of their representatives.
+
+Now work over $L_2$ and identify $Y_0$ with the projective
+line with branch values $0,1,\infty$. The constant
+$\F_3^2$-cover has Kummer equations
+\[
+                U^3=a t,\qquad V^3=b(1-t)
+                     \qquad(a,b\in L_2^\times).
+\]
+Indeed its two-dimensional space of Kummer classes injects
+by the three valuations modulo cubes into the sum-zero
+plane, since ramification elsewhere is excluded and the
+cover is geometrically connected. Choosing the two displayed
+valuation vectors then gives the equations, since every
+degree-zero divisor of the projective line is principal.
+Rational points above $0$ and $1$ force both constants
+to be cubes. Thus $Y'$ becomes the Fermat curve over $L_2$,
+contrary to Lemma~\ref{radicalsix:rank}.
+\end{proof}

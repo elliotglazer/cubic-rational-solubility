@@ -1,0 +1,214 @@
+\section{A repeated character and a further elliptic axis}
+\label{sec:repeatedthree}
+
+We work over the field with image the positive pro-three Sylow $U$
+of Lemma~\ref{definitepair:fieldlemma}, including the finite action
+on the majority Hom module. Write $S$ for the image on the lines.
+Retain $M,E,Z,h,z,u,e_i$ and $(\, ,\,)_d$ from
+Lemma~\ref{definitepair:model}. For a homogeneous subvariety we use
+its saturated lattice in $T=\chi T_3J$ over $\OO=\Z_3[\zeta]$.
+We write $H$ for the Hermitian form normalized as in
+\eqref{scalarell:norm}, positive on the majority directions.
+In particular its reduction on $M$ is $-(\, ,\,)_d$, and on $E$
+it is the dot product. The norm of a primitive majority elliptic
+generator is the degree of the restricted elliptic polarization
+up to a unit norm at three. Its residue after removing a power of
+three is independent of this choice of generator.
+
+\subsection{The three-dimensional subspace}
+
+Consider two copies of one character and one copy of a distinct
+character in the finite majority action of $U$. The copies in
+question are taken over the Eisenstein field, as holds automatically
+for one-dimensional characters over $\Q_3(\zeta)$: the values are
+in $\mu_3$, and the corresponding linear equations have coefficients
+in $\Q(\zeta)$. Inside a larger multiplicity space we may choose
+a subspace defined over $\Q(\zeta)$. These are genuine elliptic
+directions. Indeed the integral geometric Hom module with the
+specified deck action gives the period lattice as in
+Lemma~\ref{definitepair:characters}. A character line defines a
+stable elliptic image, and after twisting the elliptic source by
+this character one has a homomorphism over the working field.
+Generators or bases of the local Hom lattices can be approximated
+to any prescribed finite precision by such homomorphisms: clear
+prime-to-three denominators in the corresponding Eisenstein
+lattice and use its density in its completion.
+
+Let $L$ be the lattice of this three-space, $L_0$ that of the
+repeated character and $\OO w'$ that of the additional character.
+Thus $L_0$ has rank two and is orthogonal to $w'$. Let $\psi$ be
+the first digit of the latter character divided by the former:
+for the ratio $\rho$ put $\psi(g)=(\rho(g)-1)/\lambda\bmod\lambda$.
+Use a bar on lattice vectors for reduction in $M$.
+
+\begin{proposition}\label{repeatedthree:shape}
+Suppose $X$ has points everywhere locally but no rational point.
+Then $S=A$, the reduction of $L_0$ is
+$D_0=Z+\langle u\rangle$, and after a unit choice $\bar w'=z$.
+For any $w\in L_0$ reducing to $z$, put $y=(w'-w)/\lambda$.
+Then
+\[
+       L=L_0+\OO y,\qquad \bar y=v+c_0z,\qquad
+       v\in E\setminus\langle u\rangle,\qquad
+       \psi(r_x)=-x\cdot v\quad(x\in A).
+\]
+In particular the ratio factors through the line image.
+\end{proposition}
+
+\begin{proof}
+The reduction of $L_0$ is pointwise fixed. Apply
+Proposition~\ref{definitepair:sylow},
+Corollary~\ref{definitepair:fixed} and
+Corollary~\ref{axisquotient:scalar} to leave only $A,H_3$,
+with fixed plane $D_0$. Thus $\bar w'$ is a nonzero element
+of that plane. First choose $w$ with $\bar w=\bar w'$.
+Projecting $L$ onto the last axis gives a lattice contained
+in $\lambda^{-1}\OO w'$, by taking an element with distinct
+eigenvalues, subtracting the scalar on $L_0$, and dividing by
+the eigenvalue difference. Its kernel in $L$ is $L_0$.
+As $y$ is integral in $T$ and hence in $L$, this gives the
+displayed generators. In particular $\bar y\notin D_0$, and
+\[
+                     (g-1)\bar y=\psi(g)\bar w'.
+\]
+
+If $\bar y$ had a nonzero $h$-coordinate, its rotation
+differences modulo $Z$ would span a plane, by
+\eqref{definitepair:rotations}. Thus $\bar y=v+c_0z$ as
+claimed. Some rotation in $A$ moves it, since $M^A=D_0$,
+and the difference lies in $Z$. This forces $\bar w'$ to span
+$Z$. Normalize the generators so $\bar w'=z$.
+If $S=H_3$, the permutation must fix $v$ itself since its
+difference on $\bar y$ lies in $Z$. That would put $v$ in
+$\langle u\rangle$. This excludes $H_3$, and the rotation
+formula gives the last assertion.
+\end{proof}
+
+\subsection{The one-coordinate test}
+
+\begin{lemma}\label{repeatedthree:nonradical}
+In the nonsplit pair of Proposition~\ref{scalarell:pair},
+suppose $S=A$ or $V$ and the saturated pair reduces to
+$Z+\langle e_i\rangle$ for some $i$. If $X$ has no rational
+point then the two positive elliptic norm residues, after
+division by three, are $0,1$ in some order. In particular
+a primitive elliptic norm $6$ on either axis, or more generally
+a norm congruent to $6$ modulo nine, gives a point.
+\end{lemma}
+
+\begin{proof}
+Take the initial line from the cyclic pair of coordinates
+omitting $i$. Its rotation differences have zero pairing with
+$z$ and $e_i$, so the restricted marking vanishes. All nine
+labels in this pair give the same fixed target, and the other
+two pairs differ already on $z$, by \eqref{definitepair:labels}.
+Thus $n(P)=9$ at this target, and
+Proposition~\ref{scalarell:pair} forces $a_1a_2=0$.
+Also $a_1+a_2=1$ by \eqref{scalarell:norm}: the divided
+difference has nonzero coefficient at $e_i$ and has no other
+$E$-coordinate. This proves the assertion.
+\end{proof}
+
+\begin{corollary}\label{repeatedthree:residues}
+Under Proposition~\ref{repeatedthree:shape}, assume that $D_0$
+is not the radical of the form on $L/\lambda L$. Then one may
+choose $w$ so that $\bar y$ has exactly one nonzero coordinate
+and belongs to $E$. With this choice
+\[
+    \left\{H(w,w)/3,\ H(w',w')/3\right\}\bmod3=\{0,1\}.
+\]
+In particular the additional elliptic axis cannot have
+polarization degree congruent to six modulo nine.
+\end{corollary}
+
+\begin{proof}
+The assumption means $v\cdot u\ne0$ since $D_0$ is totally
+isotropic and $\bar y$ is orthogonal to $z$. Exactly two
+coordinates of $v$ agree: three distinct or three equal entries
+would have sum zero. Replacing $w$ by $w+\lambda b$ with
+$b\in L_0$ subtracts $\bar b$ from $\bar y$, so we can remove
+the common coordinate by a multiple of $u$ and remove the
+$z$-coordinate independently. The two primitive generators
+$w,w'$ now give the nonsplit situation of
+Lemma~\ref{repeatedthree:nonradical}, by
+Lemma~\ref{definitepair:glue}. If the first direction has only
+been chosen locally, approximate it in the Hom lattice modulo
+$\lambda^3$. This retains the common reduction, the divided
+difference and both norm residues. The lemma proves the claim.
+\end{proof}
+
+\subsection{Four majority dimensions}
+
+\begin{proposition}\label{repeatedthree:four}
+Suppose the majority fourfold has character multiplicities
+$(2,1,1)$ over the positive Sylow, $X$ has points everywhere
+locally and $X$ has no rational point. The two singleton axes
+have the same residual line $Z$ and each has positive elliptic
+norm congruent to three modulo nine. On the two-dimensional
+repeated part the Hermitian lattice has elementary
+$\lambda$-lengths $1,1$. The determinant of the majority lattice
+has three-adic valuation one and, after division by three, is
+$-1$ modulo three. The degree of the polarizing line bundle on the
+minority elliptic curve is congruent to six modulo nine.
+\end{proposition}
+
+\begin{proof}
+Apply Proposition~\ref{repeatedthree:shape} to each singleton.
+Take $w_1,w_2$ reducing to $z$, and use the same $w\in L_0$
+above $z$ for both. Write $b\in L_0$ for a lift of $u$.
+Put
+\[
+   y_i=(w_i-w)/\lambda,\quad \bar y_i=v_i+c_i z,\qquad
+   a=H(w,w)/3\bmod3,\quad a_i=H(w_i,w_i)/3\bmod3 .
+\]
+The residue $v_i\cdot u$ is independent of $i$ by pairing
+$y_i$ with $b$ and using orthogonality. If both residues were
+zero, a lift of $r_u$ would have trivial ratio on each of the
+two singletons. It would act by a scalar on the whole majority
+space, hence trivially on its four-dimensional reduction.
+But $M^{r_u}$ has dimension three. Thus neither residue is zero.
+
+By the choice in Corollary~\ref{repeatedthree:residues}, using a
+signed permutation and renormalizing the common generators
+we may arrange $v_1=\epsilon e_1$ with
+$\epsilon=\pm1$. The second vector also has coordinate sum
+$\epsilon$. Its exceptional coordinate has a different position,
+since otherwise $v_2-v_1\in\langle u\rangle$ and the two
+ratio characters on $A$ would agree. We may therefore write
+$v_2=\epsilon(e_2+t u)$, renumbering coordinates. Orthogonality
+of the three character spaces gives
+\[
+          v_1\cdot v_2=a,\qquad v_i\cdot v_i=a_i+a .
+\]
+It follows that $t=a$, $a_1=1-a$ and $a_2=1+a$.
+Applying Corollary~\ref{repeatedthree:residues} separately
+to the two singletons excludes $-1$ for each $a_i$,
+so $a=0$ and $a_1=a_2=1$.
+
+Since $v_1\cdot u\ne0$, the pairing of $w$ with $b$ has
+$\lambda$-valuation exactly one. The diagonal entries on $w,b$
+are divisible by three. Hence the Gram matrix of $L_0$ in
+this basis has elementary lengths $1,1$, and its determinant
+divided by three is $-1$ modulo three, from the negative of the
+norm of the off-diagonal entry. The vectors $w,b,y_1,y_2$
+form a basis of the full majority lattice: their reductions
+$z,u,\epsilon e_1,\epsilon e_2$ up to $Z$ in the last two
+positions are independent. Relative to the direct sum of the
+three character lattices, passage to this basis divides the
+Gram determinant by nine. The stated determinant follows using
+$a_1=a_2=1$.
+
+Finally the minority and majority discriminant modules have
+equal length by unimodular gluing. Indeed projection of the
+whole lattice onto either factor is its dual by primitivity.
+The quotient by the sum of the factor lattices consequently
+maps isomorphically to each discriminant module. Thus the
+minority norm has three-adic valuation one, and the sum of
+the two factor lattices has index of $\lambda$-length two.
+Their Gram determinants multiply to $-9$ up to a unit norm,
+since the whole determinant is $-1$ up to a unit norm as in
+\eqref{scalarell:norm}. The minority Hermitian norm divided
+by three is therefore $1$ modulo three. It is the
+\emph{negative} of the degree of the restricted polarizing
+line bundle, up to a unit norm. This gives the final assertion.
+\end{proof}

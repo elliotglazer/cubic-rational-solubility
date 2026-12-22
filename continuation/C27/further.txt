@@ -1,0 +1,12 @@
+tower valuations 1 1 5 12 3600
+middle restriction to D verified
+aux sign 1
+middle restriction to M verified 0 0
+vals 63 54
+slope class in DM = [1+a]-[e]
+middle restriction to M verified 1 2
+vals 63 54
+slope class in DM = [1+a]-[e]
+middle restriction to M verified 2 1
+vals 63 54
+slope class in DM = [1+a]-[e]

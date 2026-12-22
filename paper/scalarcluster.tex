@@ -1,0 +1,158 @@
+\section{A three-adic adjustment with one exceptional direction}
+\label{sec:scalarcluster}
+
+Suppose the two characters are locally independent as in
+Lemma~\ref{scalaratthree:rank}. At an additional place we can
+alter both global indices in a prescribed direction, keeping
+\emph{all} failures of the plane comparison on just one axis.
+The depth $3/2$ of the two collisions is a borderline value:
+in general a unit of that depth need not be a cube. The proof
+will use points in three smaller open disks.
+
+Let $D_0/\Q_3$ be of odd degree, of ramification index
+$e_0=2b_0+1$ and residue degree $f_0$, and put
+$H=D_0(\zeta)$. Require $x,y,x-1,y-1$ to be cubes in $H$.
+We can do this while splitting the lines by passing to an
+odd extension. Indeed over $\Q_3(\zeta)$ the radical fields
+have three-power degree. Include their conjugates and the line
+data with positive group a three-group, and take the fixed
+field of a Sylow two-subgroup. In the case of independent
+negative sign the order-two subgroup acts trivially on lines.
+The residue degree may afterwards be enlarged by any odd
+factor. Normalize $v(3)=1$ throughout.
+
+Write $c$ for the coefficient in the Picard model. Normalize
+the scalar parameter $t$ by $E_t:y^2=x^3+t^2$. We use the
+matching
+\[
+                        c\equiv(2t)^{-1}\pmod{H^{\times3}} .
+\]
+Indeed the compressed digit on the threefold is now given
+by the coefficient alone. On the elliptic curve putting
+$u=(y+t)/(2t)$ gives $x^3=4t^2u(u-1)$ with the same majority
+character. The model with coefficient one has zero digit
+by the branch calculation.
+
+
+For $a\in D_0^\times$ write $\mathscr D(a)$ for the first
+Kummer space on the curve $z^3=a u(u-1)$ over $H$, in cube
+class coordinates. Its first kernel is split there. Write
+$D(a)$ for its anti-invariant part under conjugation on
+$H^\times/H^{\times3}$, giving the additive condition over
+$D_0$. The invariant part gives the opposite, denoted
+$D(a)^\perp$. Take the representative $c=(2t)^{-1}$ in
+$D_0$. In the plane coordinates of the preceding section put
+\[
+                   f=(1,1),\qquad m=(1,-1).
+\]
+Here $m$ denotes a plane vector only.
+
+\begin{proposition}\label{scalarcluster:main}
+For $v_{D_0}(t)=-1$ in integral valuation the local threefold
+condition is
+\begin{equation}\label{scalarcluster:split}
+        L_B=e D(c)^\perp\oplus f D(c)\oplus m D(c^{-1}).
+\end{equation}
+The same decomposition holds for $v_{D_0}(t)=1$.
+For valuation $-1$ the indices and plane defects satisfy
+\[
+\begin{aligned}
+ d_{D_0}(E_t)&=-1+(b_0+1)f_0,\\
+ d_{D_0}(P_t)-d_{D_0}(E_t)-[D_0:\Q_3]&=-f_0,\\
+ h-z_0&=-f_0,\qquad h_a\le z_{0,a}\quad
+                                     \text{for all axes }a .
+\end{aligned}
+\]
+All the local tests from $Z_0$ see just the $m$ coordinate.
+\end{proposition}
+
+
+\begin{proof}
+We first describe enough elliptic points. For either
+$a=c$ or $a=c^{-1}$ the classes $[a]$ and
+\[
+         [1-u],\qquad v(u)>0,\quad a u(u-1)\in H^{\times3},
+\]
+span $\mathscr D(a)$. In fact the class of $u$ gives an
+evaluation coordinate for the Kummer map based at infinity.
+The torsion from zero or one gives the parameter class up
+to sign, so all the indicated vectors are available. For
+each integral depth $0<j<3e_0$ with
+$j\equiv-v_H(a)\bmod3$, using integral valuation in this
+congruence, solve $u(u-1)=z^3/a$ near zero. The unit
+derivative gives every nonzero leading coefficient at that
+depth, since residual cubing is bijective. These grades
+survive modulo cubes and give $e_0 f_0$ independent entries.
+Together with valuation this exhausts the local dimension
+$1+[H:\Q_3]/2$, by the square relation on the split curve.
+Conjugation acts by $(-1)^j$ on the $j$-th grade and fixes
+the parameter class. At integral valuation $v_{D_0}(t)=-1$
+the depths for $c$ are $1,4,\ldots,6b_0+1$, giving
+$(b_0+1)f_0$ anti-invariant dimensions. Those for $c^{-1}$
+give $b_0 f_0$. This proves the scalar index assertion.
+
+Write the Picard evaluations in the order
+\[
+           \frac{(T-x)(T-y)}{T(T-1)},\qquad
+           \frac{T-x}{T-y},\qquad
+           \frac{T}{T-1}.
+\]
+Over $H$ the torsion supplies $[c]$ independently on all
+three coordinates. Indeed all off-diagonal differences of
+finite labels are cubes, so the evaluation on the zero-sum
+space is scalar and nonzero in the direction $[c]$.
+
+
+For $a=c$ put $T=yu$ with $u$ as above. Both $T-1$ and
+$T-x$ are cubes since their ratios to $-1$ and $-x$ are
+units of depth strictly greater than $3/2$. Thus
+$c T(T-1)(T-x)(T-y)$ is a cube. With $k_u=[1-u]$ the
+row of the point less infinity, modulo the available torsion
+rows, is
+\[
+                      (-k_u,-k_u,-k_u).
+\]
+For $T=1+(x-1)u$, both $T$ and $T-y$ are cubes by the
+same argument, and the row is $(-k_u,k_u,k_u)$.
+Here we used $[u]=-[c]-k_u$.
+This gives the whole $\mathscr D(c)$ on the middle axis
+and independently along $f$.
+
+For $a=c^{-1}$ use $T=1/u$. Then $(T-x)/(T-1)$
+and $(T-y)/T$ are cubes, again by the strict depth
+bound. The cube condition on $cT^2(T-1)^2$ is exactly
+that on $c^{-1}u(u-1)$, and the row is
+$(0,k_u,-k_u)$. Thus the $m$-axis contains
+$\mathscr D(c^{-1})$. The three dimensions add to
+$3(1+[H:\Q_3]/2)$, exhausting the full threefold image.
+Taking the invariant part for the middle axis and
+anti-invariant parts for the two plane axes proves
+\eqref{scalarcluster:split}, by restriction and norm.
+
+
+For the threefold index subtract two from the sum of
+$1+e_0 f_0$ and $b_0 f_0$. For the plane counts use
+\[
+  X=m\big(D(c^{-1})/(D(c)\cap D(c^{-1}))\big),\quad
+  Z_0=m\big(D(c)/(D(c)\cap D(c^{-1}))\big).
+\]
+Thus $h-z_0=-f_0$, and the only nonzero possible $h_a$
+is for $a=\langle m\rangle$, where $z_{0,a}=z_0$.
+\end{proof}
+
+Each such additional completion contributes $f_0/2-1$
+to the adjusted scalar index of
+Proposition~\ref{tamebalance:indices}, so one can obtain a
+positive contribution as large as desired \emph{at the same
+place} as the negative differential between the two indices.
+For example retain one original $\Q_3$ completion in
+Proposition~\ref{scalaratthree:plane} and take one odd
+multiple-of-three degree completion as above. At the other
+finite places this schedule requires separate checking of the
+initial conditions. If they contribute zero except for common
+decrements at fresh negative primes, and the field is totally
+imaginary of degree $1+e_0 f_0$, the required number of
+decrements to give $d(E)=1$ is $(f_0-1)/2$. Then
+$d(P)=1-f_0$ and $2-d(P)+h-z_0=1$ if the other places have
+$h=z_0=0$.
+

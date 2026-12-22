@@ -1,0 +1,5 @@
+Four-letter twists: 30 subgroups, 4424 cocycle tests
+Affine Sylow: 19 subgroups, {'fixed point': 4, 'full Sylow': 1, 'parallel family': 5, 'skew order 3': 6, 'skew order 9': 2, 'translation plane': 1}
+Fermat incidence over F7: 18 Eckardt points, 6 coordinate and 36 noncoordinate trihedral lines
+Fermat projective Sylow: 50 subgroups, {'cubic and scalar': 3, 'point after extension': 5, 'residual': 33, 'trace shape': 9}
+Trace and norm: 1331 integer identities

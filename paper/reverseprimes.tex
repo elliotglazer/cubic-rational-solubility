@@ -1,0 +1,513 @@
+\section[Primes with a common exceptional coordinate]{Primes with a common exceptional coordinate}
+\label{sec:reverseprimes}
+\begingroup
+\newcommand{\RpH}{\mathcal H}
+\newcommand{\Rpa}{\mathfrak a}
+\newcommand{\Rpb}{\mathfrak b}
+\newcommand{\Rpp}{\mathfrak p}
+\newcommand{\RpP}{\mathfrak P}
+
+We give the analytic input separately. Its feature is that the linear outputs
+can change while the class of their joint input modulo cubes stays fixed.
+All extensions in the Frobenius prescriptions on the outputs will be fixed
+\emph{before} the search for the input prime.
+
+\begin{theorem}[Prime values after multiplication by a cube]\label{reverseprimes:main}
+Let $K/k$ be a quadratic extension of number fields,
+$n=[k:\Q]$, $b=2n$. Let $L_i:K\to k$, $1\le i\le r$, be nonzero
+$k$-linear forms with distinct kernels. Fix fractional ideals $\Rpb$ of $K$
+and $\Rpa_i$ of $k$, with integral bases. Take a sufficiently large fixed
+finite set $S$ of rational primes and impose congruences on $v\in\Rpb$
+at $S$ making all $L_i(v)\Rpa_i^{-1}$ integral and coprime to $S$.
+We may also restrict $v$ at infinity. We take $v$ in a box inside
+$[-CX,CX]^b$ for fixed $C$, with $v\Rpb^{-1}$ prime of absolute norm
+$\gg X^b$ and relative degree one over $k$.
+
+For each $i$, allow a fixed Galois extension of $k$ of group
+\[
+ H=G\times (V\rtimes C_2),
+\]
+where $G$ is a finite $3$-group and $V$ an elementary abelian
+$3$-group on which the involution acts by inversion. Either factor
+may be omitted. Assume the chosen ray and archimedean restrictions
+on $L_i(v)$ fix the image of $L_i(v)\Rpa_i^{-1}$ in $H^{\rm ab}$.
+Select any nonempty union of conjugacy classes over that image.
+
+For each $R>0$ there is $D$ such that, with at most
+$O(X^b(\log X)^{-R})$ exceptional $v$, there exists $\beta\in\OO_K$
+of size $O((\log X)^D)$ for which
+\[
+                      L_i(\beta^3v)\Rpa_i^{-1},\quad 1\le i\le r,
+\]
+are distinct primes coprime to $S$ and to $v\Rpb^{-1}$, of norms
+$>X^{n/2}$, with the selected Frobenius conditions.
+We can require $\beta$ to be arbitrarily close to $1$ at $S$ to
+fixed accuracy, and $\beta/(\log X)^D$ to be in any fixed open
+archimedean box on which the chosen signs of the outputs are preserved
+for the inputs under consideration. Finitely many such searches
+may use the same $v$, provided the pool of admissible $v$ has
+cardinality $\gg X^b(\log X)^{1-R}$.
+\end{theorem}
+
+In this statement $S$ contains the ramified primes, conductors, primes
+of the fixed ideals and denominators, the exceptions to integral
+invertibility of each pair of forms, and the primes where a trace
+coefficient in $L_i(z)=\Tr_{K/k}(b_i z)$ is a nonunit.
+It includes all $p\le 6rn+3$. At infinity and at $S$ one may
+refine the input conditions into finitely many boxes and cosets.
+The exceptional bound is an absolute count in the box and admits
+any further restriction on the input pool.
+
+\subsection{A relative prime weight}
+For an ideal $\Rpa$ of $k$ (fractional ideals are allowed), let
+$\Lambda_k^{\Rpa}(x)$ be the ideal von Mangoldt weight of
+$(x)\Rpa^{-1}$, extended by zero at $x=0$. Use the Gowers norms
+on lattice boxes with the constant function $1$ of norm one.
+We use \href{https://arxiv.org/pdf/2306.16983}{Kai,
+\emph{Linear patterns of prime elements in number fields}, v5}
+for the quantitative results on nilsequences and prime weights.
+We specify below the intermediate Type I and Type II implications
+we use from that paper. Write $\RpH_\delta(X)=\exp((\log X)^\delta)$.
+
+\begin{lemma}\label{reverseprimes:relative}
+Let $M/k$ have degree $d>1$ and let $\psi$ be a fixed finite order
+Hecke character of $M$. Suppose two degree-one primes of $M$ over
+one unramified prime of $k$, away from the conductor, have character
+values whose quotient has order $>2$. On $x\in\Rpa$ let
+\[
+ f(x)=(\log N\Rpp)\sum_{\Nm_{M/k}\RpP=\Rpp}\psi(\RpP)
+ \quad\text{if }(x)\Rpa^{-1}=\Rpp\text{ is prime},
+\]
+where the sum runs over primes, and set $f=0$ otherwise or at the
+ramified or conductor primes. For every fixed $s\ge1$ there is $c>0$
+such that
+\[
+           \|f\|_{U^{s+1}([-X,X]^n)}\ll \RpH_c(X)^{-1}.
+\]
+\end{lemma}
+\begin{proof}
+\paragraph{Writing the sum in the larger field.}
+Choose fractional ideal class representatives $\Rpb'$ of $M$ coprime to
+the conductor. Write $\RpP=(z)(\Rpb')^{-1}$. The contributing classes
+have $\Rpa(\Nm_{M/k}\Rpb')^{-1}=(\alpha_0)$ principal. Use the
+finite list of maps
+\[
+    x=P(z)=\alpha\Nm_{M/k}(z),\qquad
+    \alpha\in\alpha_0(\OO_k^\times/\Nm_{M/k}\OO_M^\times).
+\]
+Choose representatives in this formula. The quotient is finite since all
+$d$-th powers are norms. Exactly one choice applies for a given
+$(x,\RpP)$, and all its $z$ form one orbit under norm-one units.
+
+At each archimedean place of $k$ take logarithms of the ratios of
+the absolute values of coordinates above it to one such coordinate,
+using one coordinate per archimedean place of $M$. Translations from
+norm-one units form a full lattice on these ratios. Indeed the rank
+is the difference of the unit ranks, and under the norm-one condition
+bounded ratios imply bounded logarithms. Minimize the maximum absolute
+log ratio under translations, breaking ties lexicographically.
+The resulting domain has bounded ratios in both directions. Its
+conditions are semialgebraic since only finitely many comparisons in
+the bounded range matter, and comparisons of signed log ratios up
+to constants can be exponentiated. Count torsion associates with
+weight reciprocal to their number. Thus $|x|\ll X$ in all coordinates
+implies $|z|\ll Y=X^{1/d}$, using the local degrees in the norm.
+The fixed map $P$ in lattice bases is homogeneous of degree $d$.
+
+We can therefore sum $\Lambda_M^{\Rpb'}(z)$ in these domains with
+a weight given by fixed congruences and signs for
+$\psi((z)(\Rpb')^{-1})$, testing the original function at $P(z)$.
+Removing higher prime powers and relative degrees $>1$ costs
+$O(X^{n/2}(\log X)^{O(1)})$ times its supremum bound. This follows
+by counting ideals of norm $O(X^n)$ of those types and then generators
+in the box by the unit theorem. A congruence on $x$ modulo $q\Rpa$,
+$q$ a rational integer, costs $O(q^{dn})$ classes on $z$.
+Box conditions on $x$ together with the domain in $z$ may be replaced
+by $O(R^{dn})$ boxes of mesh $Y/R$, $2\le R\le\sqrt Y$, at total
+cost $O(X^n\log X/R)$ times the supremum bound. In $z/Y$ coordinates
+the boundary lies on a fixed number of algebraic hypersurfaces of bounded
+degree. The tube estimate of
+\href{https://msp.org/pjm/1993/159-1/pjm-v159-n1-p10-s.pdf}{Wongkew}
+bounds the volume of boundary boxes by $O(1/R)$ there. Each box
+contains $O((Y/R)^{dn})$ lattice points.
+
+\paragraph{Cancellation in boxes.}
+For sufficiently small $c_0>0$ the sum of $f$ over any subbox and
+any one congruence modulo $q\Rpa$, $q\le\RpH_{c_0}(X)$, is
+$O(X^n/\RpH_{c_0}(X))$. To see this choose a finite idèle $r$
+with the square of a ground-field uniformizer and its inverse square
+in the two components in the hypothesis, and $1$ elsewhere.
+Its relative norm is one as an idèle, it is a square, and its
+fractional ideal $\mathfrak h$ has $\psi(\mathfrak h)\ne1$.
+
+Repeat the preceding sum with $\Rpb'\mathfrak h$ in place of each
+$\Rpb'$. This permutes the classes and leaves all norm ideals,
+$\alpha$ and archimedean regions unchanged. Take a modulus in $M$
+divisible by $q\OO_M$ and the conductor, of norm $O(q^{dn})$.
+Match generating residues for $\Rpb'$ with their multiples by $r$
+for $\Rpb'\mathfrak h$. Norm congruences are unchanged.
+Nongenerating residues contribute only primes dividing the modulus,
+which are negligible. Apply
+\href{https://arxiv.org/pdf/2209.11816\#page=10}{Kai,
+\emph{Notes on Mitsui's Prime Number Theorem with Siegel zeros},
+Theorem 3.1.1}
+on corresponding boxes and residues, retaining the exceptional term.
+The main measures agree because the absolute ideal norms agree.
+The classes entering the exceptional term at a given archimedean point
+differ by a square. Indeed choose local generators of the first
+lattice lifting the residues and multiply them by $r$ in the second,
+so the finite idèle ratio is $r$ or $r^{-1}$ according to convention.
+The exceptional character is real and its value is unchanged.
+The separate weight $\psi((z)(\Rpb')^{-1})$ gets the factor
+$\psi(\mathfrak h)^{-1}$ since $r=1$ over the conductor and the
+signs agree. Take $R=\lceil\RpH_{1/8}(X)\rceil$, $c_0<1/10$.
+All costs in boxes and residues are absorbed by the exponential
+square-root saving in Mitsui's theorem. Boundary faces cost
+$O(Y^{dn-1})$ points per box. Comparing two evaluations of the same
+sum proves the assertion.
+
+\paragraph{Horizontal characters.}
+Here is the implication in
+\href{https://arxiv.org/pdf/2306.16983\#page=41}{Kai, \S\S9.5--11.4}
+that we use. For a fixed field $M$ let $m=[M:\Q]$.
+On a filtered nilmanifold $G/\Gamma$ of fixed step $s'\ge1$
+and bounded degree take a Lipschitz function $F$ of nonzero
+vertical frequency $\xi$ on $G_{(s')}$, the $s'$-th lower central
+subgroup. Suppose dimension $\le(\log N)^\delta$ and complexity,
+frequency size and Lipschitz norm $\le\RpH_\delta(N)$.
+For a polynomial sequence $g$ on the lattice suppose
+\[
+ \left|\sum_{z\in[-N,N]^m}\Lambda_M^{\Rpb'}(z) F(g(z)\Gamma)\right|
+                      \ge N^m/\RpH_\delta(N).
+\]
+For sufficiently small fixed $\delta$ and large $N$, there are
+$O(\dim G)$ horizontal characters $\eta_i$ of sizes at most
+$\RpH_{C\delta}(N)$ satisfying
+\begin{equation}\label{reverseprimes:horizontal}
+  \left(\bigcap_i\ker\eta_i\right)_{(s')}\subseteq\ker\xi,\qquad
+  \|\eta_i\circ g\|_{C^\infty([-N,N]^m)}\le\RpH_{C\delta}(N).
+\end{equation}
+Constants $C$ here and below may increase but depend only on
+the fixed fields, step, degree and fixed bases.
+To check the implication with the single weight, use Kai's
+Proposition 8.5 on $\Lambda_M$ alone, with norm cutoff a sufficiently
+large constant times $N^m$. Its logarithmic coefficient loss and
+discarded terms are absorbed as in \S9.5. This gives (9.7) for an
+ordinary Type I or Type II term, with no twisted Type I term or need
+for \S9.6. For Type I use Situation 10.1 and the final smoothness
+estimate of \S10.3, before refactorization. For Type II use (11.9)
+and the commutator inclusion in \S11.4. These arguments up to
+refactorization take (9.7) as input. In particular the degree bound
+need not coincide with the nilpotency step.
+
+\paragraph{Descending the obstruction.}
+For fixed step and degree bounds we prove, for sufficiently small
+$\delta>0$,
+\begin{equation}\label{reverseprimes:nil}
+ \left|\sum_{x\in\Omega\cap(x_0+q\Rpa)}
+       f(x) F(g(x)\Gamma)\right|\le X^n/\RpH_\delta(X),
+\end{equation}
+where $\Omega$ is a subbox of $[-X,X]^n$, $q\le\RpH_\delta(X)$,
+and the same size bounds on nilmanifold data hold with $X$ replacing
+$N$, without a vertical frequency hypothesis.
+The step-zero assertion follows by cancellation in boxes, on decreasing
+$\delta$ if necessary. In a counterexample at step $s'>0$ decompose
+$F$ into vertical frequencies by Kai, Proposition A.8, with uniform
+error at most $1/\RpH_{2\delta}(X)$. There are at most
+$\RpH_{C\delta}(X)$ terms with frequencies and Lipschitz norms
+bounded by the same quantity. Since $|f|\ll\log X$, one term has
+correlation $\ge X^n/\RpH_{C\delta}(X)$. Frequency zero would
+give a counterexample on the quotient by $G_{(s')}$, contrary to
+induction. Denote this term by $F_\xi$.
+
+Use the larger field with $R=\lceil\RpH_{C'\delta}(X)\rceil$
+for sufficiently large $C'$ to absorb boundary errors before selecting
+a subbox. Expand the box restrictions on $z$ by Fourier series on
+a product of integer intervals viewed as cyclic groups, and the
+congruences on their finite groups. The interval indicators have
+Fourier $\ell^1$ cost $O(\log Y)$ per coordinate by the geometric
+series estimate. After all these losses we have a correlation
+$\ge Y^{dn}/\RpH_{C\delta}(Y)$ on a centered box of size $\asymp Y$
+between $\Lambda_M^{\Rpb'}$ and
+\[
+                 F_\xi(g(P(z))\Gamma)e^{2\pi i\theta\cdot z}
+\]
+for a real vector $\theta$. Use the product with a circle, giving
+$G$ the filtration with indices repeated $d$ times:
+the positive index $i$ now means the former $\lceil i/d\rceil$.
+Polynomiality follows by substitution in filtered coordinates.
+The step stays $s'$ and the vertical frequency restricts to $\xi$
+on the original $s'$-fold commutator, including when $s'=1$.
+
+Apply \eqref{reverseprimes:horizontal} on that product.
+The restrictions $\eta_i$ to the original $G$ still have the
+commutator inclusion, since their common kernel times $\{0\}$
+is in the product kernel. The smoothness estimates are now for
+$\eta_i(g(P(z)))+b_i\theta\cdot z$, $b_i\in\Z$.
+In monomial coordinates homogeneous degree $j\ge1$ in
+$\eta_i\circ g$ contributes exactly in degree $dj>1$ on substitution.
+The linear phase cannot affect it. The passage from binomial to
+monomial bounds costs a fixed integer multiplier to clear factorials
+and retains $Y^{-\ell}$ at every degree $\ell$, by triangularity.
+The rational linear map on homogeneous forms of degree $j$ induced by
+$P$ is injective. On the rational subspace $k\subset M$ it substitutes
+$\alpha z^d$, dominant because its derivative at $1$ is invertible.
+Take a fixed rational left inverse. Clearing its denominators by
+another fixed multiplier on the horizontal characters gives coefficient
+bounds modulo one of $\RpH_{C\delta}(X)X^{-j}$ since
+$Y^{-dj}=X^{-j}$. Returning to binomial coefficients proves
+\eqref{reverseprimes:horizontal} for $g$ on the original box, with
+$X$ in place of $N$ and adjusted $C$.
+
+Refactorize on the original lattice as in Kai, \S10.4, using
+Proposition A.5. The subgroup factor lies in the common kernel.
+Pass to smaller boxes to freeze the smooth factor and to residue
+classes to freeze the rational factor. One may take uniform error
+$o((\log X)^{-1}/\RpH_{C\delta}(X))$ for the preceding correlation
+threshold. Box counts, new periods, complexities and Lipschitz costs
+are $\le\RpH_{C'\delta}(X)$, with dimension $\le(\log X)^{C'\delta}$,
+as in that factorization. On each piece conjugate the subgroup by
+the fixed rational factor and divide by the connected kernel of
+the vertical character in its central $s'$-fold commutator.
+The entire commutator is killed by \eqref{reverseprimes:horizontal},
+since the original $G_{(s')}$ is central. Thus the function descends
+and the step drops, with the original degree bound. Selecting a piece
+contradicts induction for exponent $C''\delta$. Only finitely many such
+losses occur. This proves \eqref{reverseprimes:nil}.
+
+Finally apply Kai's inverse theorem, Theorem A.1, to $f/(C_1\log X)$
+with $C_1$ fixed large, as in \S9.1. Failure of the Gowers estimate
+for sufficiently small $c$ gives a correlation contradicting
+\eqref{reverseprimes:nil}. Indeed dimension costs a fixed power of the
+logarithm of the inverse norm, and complexity and inverse correlation
+cost at most the exponential of such a power.
+\end{proof}
+
+\begin{lemma}\label{reverseprimes:frob}
+On a fixed ray as in Theorem~\ref{reverseprimes:main}, the prime
+weight for a selected Frobenius set, divided by its conditional
+density in the abelian fibre, is the restriction of a full-lattice
+weight bounded by $O(\log X)$ on boxes of size $O(X)$ whose
+difference from $\Lambda_k^{\Rpa}$ has all fixed Gowers norms
+$O_A((\log X)^{-A})$ for every $A$.
+\end{lemma}
+\begin{proof}
+Extend the indicator by zero to the whole group $H$. Its projection
+on the linear characters is its average over each abelian fibre.
+Use the ordinary prime weight on the full lattice, adding the
+nonlinear terms of the character expansion times this weight divided
+by the positive conditional density. Prime powers and excluded
+primes are negligible in every fixed Gowers norm by their
+$O(X^{n/2}(\log X)^{O(1)})$ support and logarithmic size.
+
+Every irreducible character of $H$ is induced from a linear character.
+Indeed for the $3$-group first quotient by the kernel of the
+representation. In the faithful nonlinear case the preimage of
+a nontrivial cyclic central subgroup of the quotient by the centre
+is a normal abelian subgroup containing a noncentral element.
+There is more than one weight on it. Irreducibility makes the
+weight spaces transitive and each is irreducible for its stabilizer.
+Induction from that proper subgroup and induction on the group
+order give the claim. For $V\rtimes C_2$ use the weights on $V$
+directly. Take exterior products for the two factors.
+
+Write a nonlinear character as $\operatorname{Ind}_A^H\psi$ using
+such a product of inducing subgroups. Some $g\in N_H(A)$ and $b_0\in A$
+have $\psi(g b_0 g^{-1})/\psi(b_0)$ of odd order $>1$. Indeed
+if the $3$-group factor is nonlinear, take an element of that factor
+normalizing but outside its proper inducing subgroup, using the
+normalizer condition. Equality of the characters would contradict
+Frobenius reciprocity by giving two copies on restriction.
+Otherwise use inversion on $V$. Let $M$ be the fixed field of $A$.
+At a prime of Frobenius $b_0$ the fixed cosets from $1,g^{-1}$
+give degree-one primes with exactly this quotient for the Hecke
+character of $M$ corresponding to $\psi$. At all unramified primes
+the fixed coset formula for induction is the prime sum in
+Lemma~\ref{reverseprimes:relative}, which proves the result.
+\end{proof}
+
+\subsection{The multiplier average}
+\begin{proof}[Proof of Theorem~\ref{reverseprimes:main}]
+Let $Z=(\log X)^B$, $H_0=(\log X)^D$ with $B$ large in terms of
+$R$ and then $D$ large in terms of $B$. Use the corrected
+full-lattice weights $\Lambda_i$ of Lemma~\ref{reverseprimes:frob}.
+For a cutoff $z$ use Kai's Cram\'er weight $C_{i,z}$, Definition 5.1,
+given by coprimality of $(x)\Rpa_i^{-1}$ to rational primes $p<z$
+times
+\[
+ (\mathop{\rm res}_{s=1}\zeta_k(s))^{-1}
+  \prod_{p<z}\prod_{\Rpp\mid p}(1-1/N\Rpp)^{-1}.
+\]
+This multiplier is $\gg1$ and $O((\log z)^n)$ by Mertens' bound.
+
+Work on a fixed coset $v=v_*+M_0 x$, $x\in\Z^b$, of the input
+congruences, with $M_0$ an integral lattice map invertible over $\Q$.
+Take $\beta$ in a fixed open subbox at scale $H_0$, congruent to $1$
+at $S$ as required, primitive over $k$, meaning divisible by
+no $\Rpp\OO_K$ with $\Rpp$ a prime in $k$.
+Call a pair $\beta,\beta'$ good if the $2r$ forms
+$L_i(\alpha^3 v)$ with $\alpha=\beta,\beta'$ have distinct kernels.
+Write
+\[
+ D_\alpha(v)=
+ \prod_i\Lambda_i(L_i(\alpha^3v))-\prod_i C_{i,Z}(L_i(\alpha^3v)).
+\]
+On the input box with congruences only, before restricting to prime $v$,
+we claim for each good pair
+\begin{equation}\label{reverseprimes:cov}
+            \sum_v D_\beta(v)\ol{D_{\beta'}(v)}
+                      \ll X^b(\log X)^{-B+1}.
+\end{equation}
+Expand and replace the $\Lambda_i$ by $C_{i,Q}$ with the large
+cutoff of Kai, Theorem 12.1. Each replacement costs
+$O_A(X^b(\log X)^{-A})$ for every fixed $A$, by
+Lemma~\ref{reverseprimes:frob}, Kai's Corollary 9.2 and the argument
+of Theorem 12.1 using Theorem D.3. Indeed in the ideal bases the
+maps are integral affine with heights $O(H_0^3)$.
+The restriction of each linear part to the integral kernel of
+any other has finite cokernel by independence over $k$, so the
+Cauchy--Schwarz complexity is bounded in terms of $r$ alone.
+The norm boxes have scale $O(X(\log X)^{3D+1})$ and the other
+functions, including the small models, are polylogarithmically
+bounded. All coefficient losses are fixed powers of $\log X$.
+
+For any resulting mixture, at rational $p$ exclude divisibility
+by each $\Rpp\mid p$ for each active form, and multiply the remaining
+fraction by $\prod_{\Rpp\mid p}(1-1/N\Rpp)^{-1}$ per active form.
+The main term is the product of these local factors times the
+volume in $x$ coordinates and the fixed residue factor for all $2r$
+forms. Here are the uniform estimates. Away from $S$ each single
+form surjects on reduction at $\Rpp$.
+This follows from the trace formula and primitivity, which at
+a split place guarantees at least one unit coordinate. Hence
+the removed fraction is $O(1/p)$, uniformly bounded away from
+one, and at $S$ it is zero. This gives the dimension bound in
+the fundamental lemma of sieve theory, Kai, Lemma B.2.
+For any squarefree modulus $m\le X^{1/4}$, counting the excluded
+residues in the box gives total discrepancy $O(mX^{b-1})$.
+Thus the level error is $O(X^{b-1/2})$ before normalization.
+Since $Q$ exceeds all logarithmic powers and
+$\log X/\log Q\gg(\log X)^\delta$ for some fixed $\delta>0$,
+the fundamental lemma gives arbitrary logarithmic saving including
+normalizations. A mixture simply uses a different excluded set per $p$.
+
+Outside primes of product $\ll H_0^{O(1)}$ all pairwise determinants
+are units by the height bound. There each normalized factor is
+$1+O(p^{-2})$ by the first two inclusion--exclusion bounds and
+independence for distinct $\Rpp$ by the Chinese remainder theorem.
+At the other primes each is $1+O(1/p)$.
+The identical product below $Z$ in the four terms is
+$O((\log\log X)^{O(1)})$. Above $Z$ each product is
+$1+O((1+\log H_0)/Z)$. Subtraction proves
+\eqref{reverseprimes:cov}.
+
+There are $O(H_0^{2b-1})$ bad pairs. For a fixed nonzero
+$\beta$, a coincidence prescribes the projective $k$-class of
+$\beta'^3$. This is a nonzero homogeneous cubic equation on $\beta'$
+since cubing after extending scalars is dominant. Use the elementary
+polynomial zero bound on boxes, and bound bad pair summands by
+a fixed power of $\log X$. Taking $B>R+5$ and then $D$ large,
+we obtain
+\begin{equation}\label{reverseprimes:moment}
+ \sum_v\left|H_0^{-b}\sum_\beta D_\beta(v)\right|^2
+ \ll X^b(\log X)^{-R-3}.
+\end{equation}
+
+Fix now an admissible prime $v$. At all $p<Z$ off $S$ it is
+a unit above $p$. Each excluded equation $L_i(v\beta^3)=0$
+modulo $\Rpp$ is a nonzero cubic on the two-dimensional residue
+algebra. After scalar extension it is the sum of two cubes with
+nonzero coefficients. Thus the excluded fraction is at most $3rn/p$.
+Apply the same sieve in $\beta$, with level $H_0^{1/4}$, using
+$D/B$ sufficiently large for a positive lower bound.
+At least $\gg H_0^b(\log Z)^{-O_{r,n}(1)}$ multipliers survive,
+with level error $O(H_0^{b-1/2})$. They are primitive at the sieved
+primes and at $S$. For a larger prime $\Rpp$, two elements of
+$\Rpp\OO_K$ are separated by $\gg(N\Rpp)^{2/b}$ by the bound
+on the norm of their difference. Including the origin in a larger
+box, the nonzero multiples there number $O(H_0^b/(N\Rpp)^2)$.
+Summing costs $O(H_0^b/Z)$. This proves a lower bound
+$\gg(\log\log X)^{-O_{r,n}(1)}$ on the normalized average of the
+small-model products. By \eqref{reverseprimes:moment} the corrected
+prime products have positive average except for the asserted set.
+
+For each $\beta$ discard inputs giving any output of norm $\le X^{n/2}$
+or a higher prime power. There are $O(X^{n/2}(\log X)^{O(1)})$
+possible ideals, and at most polylogarithmically many generators
+each by the unit theorem. Each fibre contains $O(X^{b-n})$ points
+by fixing $b-n$ coordinates and using a nonzero minor.
+Even summed over $\beta$ this costs
+$O(X^{b-n/2}(\log X)^{O(1)})$. The large primes are distinct, since
+a shared prime would divide $\beta^3v$ in the extended ideal by
+pairwise invertibility. It cannot divide $\beta$ at either component,
+and $v$ has only one prime outside $S$, split of degree one and
+lying over a prime of norm $\gg X^{2n}$, too large for a linear
+output. This proves the theorem by a finite union of exceptional sets.
+\end{proof}
+
+\begin{corollary}[Shifting a lift in a cyclic field]\label{reverseprimes:lift}
+Let $w$ be an ordinary cubic character cutting out a cyclic cubic
+extension $L/k$, with generator $\tau$. Use an invariant fixed ray
+modulus of $L$ and write $A$ for the $3$-part of its ray class group.
+At any linear output required to split in $L$, one may change
+the $3$-primary ray class of a selected lift by any element of
+$(\tau-1)A$, independently for each output. If $w,\eta_1,\eta_2$
+are independent ordinary cubic characters and a Heisenberg extension
+on $\eta_1,\eta_2$ is fixed, its centre may simultaneously be changed
+arbitrarily at outputs where both $\eta_i$ vanish.
+\end{corollary}
+\begin{proof}
+The maximal $3$-primary ray extension for that modulus is Galois
+over $k$ with group generated by $A$ and a lift of $\tau$.
+Its derived subgroup is $(\tau-1)A$. Theorem~\ref{reverseprimes:main}
+prescribes the orbit, and the choice of lift selects its member.
+In the compositum the derived group still maps onto this subgroup.
+Two elements over $L$ realizing independent pairs of $\eta_i$-values
+have commutator trivial on the abelian ray extension over $L$ but
+generating the Heisenberg centre. This proves independence. No such
+independence is asserted when one Heisenberg input is $w$.
+\end{proof}
+\begin{corollary}[Fixed linear forms and a Heisenberg field]
+\label{reverseprimes:fixed}
+Theorem~\ref{reverseprimes:main} also permits replacing the factor
+$V\rtimes C_2$ by $H_3\rtimes C_2$, where $H_3$ is the Heisenberg
+group of order $27$ and the involution inverts its abelianization
+and fixes its centre. In either version, if one removes the condition
+on the prime in $K$, one can instead take $\beta=1$ and obtain
+$\gg X^{2n}(\log X)^{-r}$ inputs in any fixed admissible input
+ray and scaled box of positive volume. Here the box has the
+required signs and avoids the zero sets of the forms, and one
+can require the primes to have absolute residue degree one.
+\end{corollary}
+\begin{proof}
+Choose Heisenberg generators $X_0,Y_0$ inverted by the involution
+$\iota$, with centre generated by $Z_0=[X_0,Y_0]$. Such lifts
+result by adjusting by central powers since two is invertible.
+Irreducibles killing $Z_0$ are covered by the preceding argument.
+For each nontrivial central character induce from
+$\langle X_0,Z_0,\iota\rangle$ the character with that central
+value, trivial on $X_0$, and either sign on $\iota$.
+On $\langle X_0,Z_0\rangle$ the three weights are distinct and
+transitively permuted by $Y_0$, so the induction is irreducible.
+The four resulting characters are distinct, separated by the
+central value and the action on the $X_0$-fixed line.
+They account for the remaining $54-18=36$ in the sum of squared
+dimensions. At Frobenius $X_0$ the three fixed cosets give values
+differing by a nontrivial cube root of unity. Thus
+Lemma~\ref{reverseprimes:relative} still applies, also on taking
+the product with $G$ by using the trivial element of the other
+factor for this test.
+
+For $\beta=1$ use the single product of corrected weights in the
+proof of \eqref{reverseprimes:cov}. Independence of the fixed
+forms gives the same comparison and sieve estimate, with positive
+local factors equal to $1+O(p^{-2})$ outside a fixed set.
+Thus the weighted sum is $\gg X^{2n}$. Higher powers and primes
+of absolute degree larger than one cost
+$O(X^{3n/2}(\log X)^{O(1)})$ by the fibre count in that proof.
+The same bound excludes coincidences: a common prime divides
+the input in both coordinates, and for norms $>X^{n/2}$ the
+packing bound used above sums to $O(X^{3n/2})$ inputs.
+Removing the logarithmic weights proves the assertion.
+\end{proof}
+\endgroup

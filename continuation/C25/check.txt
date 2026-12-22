@@ -1,0 +1,10 @@
+split 7 56 charts with at least one admissible nonunit output
+split 13 224 charts with at least one admissible nonunit output
+inert 5 32 order-two charts
+inert 11 200 order-two charts
+inert 17 512 order-two charts
+invertible self-adjoint blocks 18
+epsilon delta m_plus parity_shift 1 1 2 -1
+epsilon delta m_plus parity_shift 1 -1 1 1
+epsilon delta m_plus parity_shift -1 1 2 -1
+epsilon delta m_plus parity_shift -1 -1 3 -3

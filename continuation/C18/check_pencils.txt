@@ -1,0 +1,7 @@
+192 ordered quadratic bases with rank-one columns
+19 36 normalized tangent arrays
+31 240 normalized tangent arrays
+37 504 normalized tangent arrays
+43 1092 normalized tangent arrays
+67 5148 normalized tangent arrays
+73 7056 normalized tangent arrays

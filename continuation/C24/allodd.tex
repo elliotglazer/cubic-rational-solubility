@@ -1,0 +1,614 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\F}{\mathbf F}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Norm}{\operatorname{N}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\allowdisplaybreaks
+\emergencystretch=2em
+\begin{document}
+\begin{center}
+{\Large\bfseries All odd Selmer primes in the two-curve criterion}\\[5pt]
+22 December 2026
+\end{center}
+\begin{abstract}
+For the rational additive Hesse family we strengthen the
+simultaneous exceptional-set bounds to every odd Selmer
+prime, including primes of supersingular or bad reduction
+of the non-CM curve. The main steps are a definite
+quaternionic nonvanishing argument at fixed tame character,
+a supersingular local comparison, and a choice of the real
+base that preserves the local data of the working field.
+The remaining question concerns actual ranks.
+\end{abstract}
+
+Use O, \emph{Simultaneous parity at a density-one set of
+primes for the additive Hesse criterion}
+(\texttt{ordinary.tex}), and its references, including
+the project papers B, P, S and T. In particular \(C_a\)
+is the non-CM curve of S and \(C_b=E(1/b)\) is the curve
+of invariant zero from B. Denote by \(q_p\) the corank
+of the \(p\)-primary Tate--Shafarevich group, and by
+\(R_p\) the \(p^\infty\)-Selmer corank.
+
+\begin{theorem}\label{main}
+With the choice of fields below, Theorem 1 and both
+corollaries of O hold with \(\mathcal P\) replaced by
+the set of \emph{all odd primes}. In particular, if
+a smooth everywhere locally soluble surface in B has
+no rational point, then, summed over \(C_a,C_b\), the
+number of fields \(L\) in B's class I up to absolute
+discriminant \(Z\) such that
+\[
+       q_p(C/L)\text{ is odd simultaneously for every odd }p
+\]
+is \(\gg Z^{1/3}/(\log Z)^2\). For class III the bound is
+\(\gg Z^{1/9}/(\log Z)^2\). For the curve \(C_b\) one
+can include \(p=2\) too. Thus it would suffice to
+know finiteness of the primary part at one odd prime
+per curve and field in either class. This finiteness
+is not assumed in deriving the bounds.
+\end{theorem}
+
+\section{A character comparison}
+
+We work with a totally real field \(B\) having solvable
+normal closure, a non-CM elliptic curve \(C/\Q\),
+\(H=B(\zeta_3)\), and a noncube \(x\in B^\times\).
+Put \(M=B(\sqrt[3]x)\). Write \(\chi\) for either
+faithful cubic character of \(MH/H\), viewed as an
+idele character of \(H\) trivial on the ideles of
+\(B\). Let \(f\) be the Hilbert newform of \(C/B\).
+It has weight two and trivial central character, and
+is not CM by O, \S1.2. Write \(\pi=\pi(f)\) and
+\(V=V_p(C)\). We extend scalars to a finite extension
+of \(\Q_p\) containing the character values as needed.
+For a finite order anticyclotomic character \(\xi\),
+trivial on the ideles of \(B\), put
+\[
+      h(\xi)=\dim H^1_f(H,V\otimes\xi),\qquad
+      w(\xi)=\varepsilon(\pi\times\xi,1/2).
+\]
+The dimension is over the chosen coefficient field.
+
+\begin{lemma}\label{anti}
+Let \(p>3\) be prime. Suppose there is a place
+\({v_0}\mid p\) of \(B\) with either of the
+following properties.
+\begin{enumerate}
+\item It splits in \(H/B\).
+\item It is inert in \(H/B\), \(C\) has good
+reduction at \(p\), and \(\chi\) is unramified
+there.
+\end{enumerate}
+Then \((-1)^{h(\chi)}=w(\chi)\). Equivalently
+\[
+ (-1)^{R_p(C/M)-R_p(C/B)}=w(C/M)/w(C/B).
+\]
+\end{lemma}
+
+The equivalence is the permutation identity in O,
+\S1.2. To prove the assertion, consider the
+anticyclotomic ring class group
+\[
+ \mathcal G=\widehat H^\times/
+ \big(H^\times\widehat B^\times U^{{v_0}}\big).
+\]
+Hats denote finite ideles, and \(U^{{v_0}}\)
+is the product, off \({v_0}\), of the unit
+groups of local orders of a fixed conductor
+\(\mathcal C\) prime to \({v_0}\). Use trivial
+component at \({v_0}\). Take \(\mathcal C\)
+sufficiently divisible for \(\chi\) to factor,
+allowing enlargement away from \({v_0}\).
+The quotient is compact with finite torsion subgroup
+\(\mathcal G_0\), and \(\mathcal G/\mathcal G_0\)
+is a free \(\Z_p\)-module of rank
+\([B_{{v_0}}:\Q_p]\). Indeed modulo the
+image of the units at \({v_0}\) we have a finite
+ring class quotient. The local units modulo the base
+units have this rank, and their kernel in \(\mathcal G\)
+is finite modulo base units. For the latter statement
+a global element representing a relation has ratio
+to its conjugate a unit of absolute value one at every
+archimedean embedding, hence a root of unity. This
+also describes the group as the inverse limit of the
+finite ring class quotients. It is the quotient of
+the tower in [Gr, \S2] by the finite image of base
+ideles.
+
+Consider any finite order character \(\xi\) of
+\(\mathcal G\) with \(\xi|_{\mathcal G_0}=
+\chi|_{\mathcal G_0}\). Then \(\xi/\chi\) has
+\(p\)-power order, is unramified off \({v_0}\)
+and is trivial locally at nonsplit places away from
+\({v_0}\). In fact the image of local units
+away from \({v_0}\) is finite in \(\mathcal G\),
+and the entire local group modulo base scalars is
+compact at nonsplit places and has finite image
+there. It follows that
+\begin{equation}\label{same}
+                         w(\xi)=w(\chi).
+\end{equation}
+At split places the paired local characters are
+reciprocal and give sign one by the local functional
+equation. At the possible inert varying place the
+curve has good reduction. The normalized unramified
+parameter is a sum of two reciprocal unramified
+characters. Its tensor with
+\(I(\xi)=\operatorname{Ind}_{H}^{B}\xi\) has sign
+one since the two unramified twists contribute
+opposite powers of the same factor, and the root
+number of the self-dual \(I(\xi)\) squares to
+\(\det I(\xi)(-1)=1\) there. This also shows
+\(\eta_{{v_0}}(-1)\varepsilon_{{v_0}}=1\),
+where \(\eta\) is the quadratic character of \(H/B\).
+
+\subsection{Local comparison at the Selmer prime}
+
+We claim
+\begin{equation}\label{par}
+                     h(\xi)\equiv h(\chi)\pmod 2 .
+\end{equation}
+In the split case use [Lo, Theorem 4.16].
+The group of characters generated by \(\xi\) and
+\(\chi\) is cyclic, since the ratio has \(p\)-power
+order and \(\chi\) has order three. Its extension
+of \(H\) is dihedral over \(B\), and the ratio is
+unramified at the nonsplit places above \(p\).
+The induced Selmer groups in that theorem have
+dimensions \(h\) by Shapiro. In the inert good
+ordinary case use [Gr, Proposition 2.1.2(5)] on
+the tower with the single varying prime
+\({v_0}\). Both characters agree on the torsion
+of the ring class group there, and \(f\) is ordinary
+at all places over \(p\). In both cases \eqref{same}
+gives \eqref{par}.
+
+Suppose now that \({v_0}\) is inert and \(C\)
+has good supersingular reduction. We give the
+additional local check in [Lo, \S4.7] needed to
+extend its Theorem 4.16 to this case. Take the
+standard induced lattices for \(I(\chi)\) and
+\(I(\xi)\) tensored with \(T_p(C)\). The two cosets
+of the index-two subgroup are paired by the symmetric
+hyperbolic form on the induced modules. They give
+self-dual lattices with the same symplectic reduction
+since \(\xi/\chi\) reduces to one, using the Weil
+pairing on the elliptic factor. Global invariants of
+the rational representations vanish by purity.
+The two archimedean realizations coincide. By
+[Lo, (4.7.1--2) and Theorem 2.17], the only local
+checks left are at the places above \(p\). At split
+places use [Lo, Proposition 3.9], and at other
+nonsplit places distinct from \({v_0}\) the
+characters agree locally. The signs at \({v_0}\)
+were checked above.
+
+Write \(H_w/B_{{v_0}}\) for the unramified
+quadratic extension there. Then \(\chi_w=1\) since
+the base uniformizer is a uniformizer upstairs.
+By local Shapiro the two residual conditions to
+compare are the reductions of the finite local
+conditions on
+\[
+ T_p(C)\otimes\mathcal O,\qquad
+ T_p(C)\otimes\mathcal O(\xi_w)
+                    \quad\text{over } H_w .
+\]
+Here we may use \(\mathcal O=\Z_p[\xi_w]\) with
+residue field \(\mathbb F_p\), since \(\xi_w\)
+has \(p\)-power order. Extension to the global
+coefficient ring does not change the dimension
+over the residue field. Indeed the finite conditions
+are inverse images from rational cohomology, and
+kernels, images and intersections commute with
+finite flat change of coefficients. The residual
+isomorphism is the identity in these Shapiro coordinates.
+
+As in [MR, Theorem 5.7], the formal group of \(C\)
+over the integers of \(\Q_{p^2}\) has an action of
+\(\Z_{p^2}\). Here the subscript denotes the
+unramified quadratic extension. Indeed \(a_p=0\)
+since \(p>3\), so the square of Frobenius is
+\([-p]\) on the reduction. The power series of
+\([-p]\) has linear term \(-pX\) and reduction
+\(X^{p^2}\), giving the Lubin--Tate action.
+All \(p\)-power torsion is formal by supersingularity.
+Since \(H_w\) contains \(\Q_{p^2}\), the action on
+\(T_p(C)\) commutes with \(G_{H_w}\). It acts on
+both lattices and preserves both finite conditions
+by functoriality. The actions agree after reduction.
+Thus the quotient of either residual subspace by
+the intersection is a vector space over
+\(\mathbb F_{p^2}\). Its dimension over
+\(\mathbb F_p\) is even. This proves that the
+arithmetic local constant is zero, as required
+in [Lo, (4.7.2)]. This proves \eqref{par} also
+in the supersingular case.
+
+\subsection{Odd sign}
+
+If \(w(\chi)=-1\), there exists a character \(\xi\)
+as above with \(h(\xi)=1\). We specify the exact
+part of the nonvanishing argument used here since
+we are not assuming ordinarity. In [Gr] start
+at \S1.2 with weight two and
+\(\Sigma=\{{v_0}\}\). Its condition (1.1.3.1)
+holds, since the varying place is either split
+or good and hence outside \(\Sigma_\chi\). The
+local sign used at that place is
+\(\eta_{{v_0}}(-1)\varepsilon_{{v_0}}=1\)
+as verified above. There is no condition of this
+kind on places over \(p\) outside \(\Sigma\).
+The quaternion algebra ramified at all but one
+real place and at the designated finite places
+of [Gr, \S1.2.2] is split at \({v_0}\).
+
+Use [Gr, \S\S1.2--1.5.1] through (1.5.1.4).
+The local toric forms away from \({v_0}\)
+exist by the local sign criterion, and at the
+varying prime one takes the new vector at Eichler
+level the conductor exponent of \(\pi_{{v_0}}\).
+These are the data of [AN, \S2.4.1 and \S4.2.1].
+In particular in the good case the local level
+is maximal. At a split varying prime the new vector
+is available even for ramified \(\pi_{{v_0}}\).
+The result [AN, Theorem 4.3.1 and Corollary 4.3.2]
+gives a character with the prescribed torsion
+restriction, a nonzero projected CM point and
+dimension one. The non-CM assumption for the
+Euler system holds by absolute irreducibility on
+all finite-index subgroups for \(C\). The character is
+trivial on base ideles since their image is torsion.
+These geometric nonvanishing and Euler system steps
+do not require an ordinary prime. We do not invoke
+the weight change in [Gr, \S1.1] or its final
+ordinary Iwasawa comparison in this argument.
+Equations \eqref{same} and \eqref{par} give the
+desired conclusion.
+
+\section{Even sign and a definite torus period}
+
+Suppose \(w(\chi)=+1\). We show that some character
+\(\xi\) of the same torsion restriction has
+\(L(\pi\times\xi,1/2)\ne0\). We include the argument
+for arbitrary fixed tame conductor. It uses the
+simultaneous reduction theorem of Cornut and Vatsal
+with a choice of vectors that absorbs the local
+torsion action.
+
+\subsection{The compact torus away from the varying place}
+
+Let \(\eta\) be the character of \(H/B\). Take the
+quaternion algebra \(D'\) ramified at the places where
+\(\varepsilon_v(\pi_v\times\chi_v,1/2)\ne\eta_v(-1)\).
+The proof of [LR, Proposition 2.1.4] uses only the
+positive sign, the local toric criterion and
+Jacquet--Langlands at this step. Hence \(D'\) is
+totally definite, contains \(H\) by a fixed embedding,
+and is split at \({v_0}\). The transfer \(\Pi\)
+of \(\pi\) to \(D'^\times\) has trivial central
+character, trivial archimedean component and, at
+every finite \(v\), a nonzero linear form on
+\(\Pi_v\) equivariant by \(\chi_v^{-1}\) on
+\(H_v^\times\), where \(H_v=H\otimes_B B_v\).
+
+Let \(J_v\) be the inverse image in \(H_v^\times\) of
+the maximal compact subgroup modulo \(B_v^\times\).
+It is the full torus at nonsplit places and the
+equal-valuation pairs at split places. Take a nonzero
+pure tensor \(\phi\in\Pi\) such that
+\begin{equation}\label{eigen}
+ \Pi_v(t)\phi_v=\chi_v(t)^{-1}\phi_v
+              \qquad(t\in J_v,\quad v\ne{v_0}).
+\end{equation}
+Locally this follows by projecting to the indicated
+character of the compact quotient, starting with a
+vector on which the equivariant form is nonzero.
+At almost all places the spherical vector already
+works, since the embedding is integral there and
+\(\chi_v\) is unramified. At \({v_0}\) take
+any nonzero smooth local vector. Choose a product
+compact open level \(U\subset\widehat{D'}^\times\)
+fixing \(\phi\). We can view \(\phi\) as a function on
+\[
+ Y=D'^\times\backslash\widehat{D'}^\times/U .
+\]
+Enlarge \(\mathcal C\) if necessary so that
+\(U^{{v_0}}\) is contained in the stabilizer
+away from \({v_0}\).
+
+Write \(\mathcal G_1\subseteq\mathcal G_0\) for those
+torsion elements represented by ideles \(u\) with
+\(u_{{v_0}}=1\). Such an idele satisfies
+\(u_v\in J_v\) everywhere. In fact for some \(m>0\)
+we have
+\[
+        u^m=\alpha b e,\qquad
+        \alpha\in H^\times,\quad b\in\widehat B^\times,
+                 \quad e\in U^{{v_0}}.
+\]
+The equality at \({v_0}\) forces
+\(\alpha=\bar\alpha\) in \(H\), so at every split
+place the valuations of the two components of
+\(u\) agree. Conversely every idele trivial at
+\({v_0}\) and locally in \(J_v\) has torsion
+image. Indeed modulo central ideles, the factors
+outside the finite set of the conductor and the
+ramification of \(H/B\) are killed by
+\(U^{{v_0}}\), and the remaining compact
+quotients have finite image.
+
+Take idele representatives \(u_i\) of
+\(\mathcal G_0/\mathcal G_1\), with \(u_1=1\).
+Their Artin elements are pairwise distinct modulo
+the \({v_0}\)-rational subgroup of
+[CV, Definition 2.8]. Indeed a
+\({v_0}\)-rational ratio has a representative
+with component at \({v_0}\) in
+\(H^\times B_{{v_0}}^\times\), hence trivial
+there after multiplying by a global and a central
+idele. Its image belongs to \(\mathcal G_1\).
+
+\subsection{Independent reductions within the norm fibers}
+
+The reduced norm maps \(Y\) to the finite group
+\[
+ Z=B_+^\times\backslash\widehat B^\times/
+                   \operatorname{nr}(U).
+\]
+The image \(Z_H\) of \(\widehat H^\times\) has index
+at most two by class field theory, with the nontrivial
+quotient character, if present, induced by \(\eta\).
+In each coset of \(Z_H\) there is a fiber where
+\(\phi\) takes two different values. To see this,
+\(\phi\) is orthogonal to every function through
+the norm, since these are spanned by one-dimensional
+representations and \(\Pi\) transfers to a cuspidal
+form. Thus on any fiber where it is constant that
+constant is zero. If \(\phi\) vanished on one of
+two cosets, it would be an eigenfunction of
+multiplication by \(\eta\circ\operatorname{nr}\).
+Then \(\Pi\) would have that quadratic self-twist,
+by intersecting the two irreducible subspaces.
+Jacquet--Langlands and strong multiplicity one
+would give the self-twist of \(\pi\) by \(\eta\),
+impossible by absolute irreducibility on \(G_H\)
+and Schur's lemma.
+
+Choose \(g_n\in\widehat{D'}^\times\) trivial off
+\({v_0}\) giving distinct CM points of
+one \({v_0}\)-isogeny class at level \(U\),
+with conductor at \({v_0}\) tending to infinity.
+For instance identify the local two-dimensional space
+with \(H_{{v_0}}\), and use lattices
+\(\mathcal O_{B_{{v_0}}}+
+{v_0}^n\mathcal O_{H_{{v_0}}}\).
+Their multiplier orders have conductor exponent \(n\).
+Shrinking \(U_{{v_0}}\) inside the stabilizer
+of the starting lattice retains distinctness.
+
+For all sufficiently large \(n\), [CV, Corollary 2.10]
+applied to the collection consisting of the empty
+reduction set, the Artin elements of the \(u_i\),
+and the full abelian Galois group of \(H\), gives
+\[
+ \big\{([u_i t g_n])_i:t\in\widehat H^\times\big\}
+ =
+ \big\{(y_i)_i\in Y^{\{i\}}:
+   (\operatorname{nr}(y_i))_i
+       =(\operatorname{nr}(u_i g_n)\,z)_i
+                       \text{ for some }z\in Z_H\big\}.
+\]
+Brackets denote projection to \(Y\). The empty set
+is allowed since \(D'\) is already definite.
+This is the simultaneous reduction used in
+[CV2, Proposition 5.6], with arbitrary compact open
+level as in [CV, \S2.2.3]. We use geometric reciprocity,
+so that the torus acts by left multiplication.
+Choose \(z\) giving a nonconstant first fiber,
+vary only its coordinate and keep all other coordinates
+fixed. Subtracting the two resulting sums proves that
+for some \(t\),
+\begin{equation}\label{sum}
+                 \sum_i\chi(u_i)\phi(u_i t g_n)\ne0 .
+\end{equation}
+
+\subsection{The central value}
+
+The function \(F_n(t)=\phi(tg_n)\) factors through
+\(\mathcal G\). It is locally constant and hence
+factors through a finite quotient. For
+\(u\in\mathcal G_1\), using a representative trivial
+at \({v_0}\), \eqref{eigen} gives
+\[
+              F_n(ut)=\chi(u)^{-1} F_n(t).
+\]
+Here the representative commutes with \(g_n\) since
+they have disjoint support. Thus multiplying
+\eqref{sum} by \(|\mathcal G_1|\) gives the
+corresponding nonzero sum over all of
+\(\mathcal G_0\). Finite Fourier expansion now gives
+a character \(\xi\) of \(\mathcal G\) agreeing with
+\(\chi\) on \(\mathcal G_0\) and with
+\[
+                    \int_{\mathcal G}\xi(t) F_n(t)\,dt
+                           \ne 0 .
+\]
+This is a toric period of the translate of \(\phi\)
+by \(g_n\). Waldspurger's theorem, in the form of
+[LR, \S2.2.2], gives \(L(\pi\times\xi,1/2)\ne0\).
+No primitivity of the chosen character is required.
+
+Apply [LR, Theorem A]. The central character is
+trivial and the form is non-CM. To check the image
+conditions there, take complex conjugation \(c_0\)
+at a real place of \(B\), with eigenvalues \(1,-1\).
+The image of \(G_H\) on \(V_p(C)\) contains a
+neighborhood of the identity by the open image
+theorem. In a basis diagonalizing \(c_0\), choose
+there \(\operatorname{diag}(1,u)\) with \(u\)
+sufficiently close to one and \(u^2\ne1\).
+Multiplying its lift by \(c_0\) gives the required
+element acting nontrivially on \(H\), with eigenvalues
+\(1,-u\). Thus \(h(\xi)=0\). Equation \eqref{par}
+proves Lemma~\ref{anti} in the remaining case.
+\hfill\(\square\)
+
+\section{Preserving the local choices and covering every odd prime}
+
+Use the totally real version of B's affine construction.
+Let the finite list of tame rational primes there
+include all primes of bad reduction of \(C_a\) away
+from three, every tame prime dividing \(D=2a(a^2+27)\)
+in either direction, and all rational primes at which
+the initial old scalar may have nonunit valuation.
+Here one can take the union of the designated old
+sets before the affine construction, including the
+supplementary inert primes. Any extra good places
+on this list may retain unramified scalar data.
+
+\subsection{The real base}
+
+Enlarge the totally real auxiliary Galois field
+\(\Omega\) of B by a real quadratic field, split at
+three and all listed sign-split primes, and unramified
+inert at each listed sign-inert prime. At two, when
+listed, use the unramified quadratic local class.
+Such a field exists by square class approximation.
+Twist the action on the first of B's two
+\(\mathbb F_{25}\)-summands by this quadratic
+character. Both summands are invariant by the
+construction in B. At three the local actions and
+all profiles are unchanged. The changed representation
+is still totally real and the direct product with a
+quadratic group does not enlarge the exponent or
+derived length bounds in B.
+
+For precision, at a listed inert prime the two possible
+base Frobenius actions now have orbit counts
+\[
+ \begin{array}{c|rrrr}
+      &1&2&3&6\\\hline
+ (x,y)\mapsto(-x,y)&25&300&0&0\\
+ (x,y)\mapsto(-x,\omega y)&1&12&8&96
+ \end{array}
+\]
+where the headings are the unramified local degrees
+and \(\omega\) has order three. The first row follows
+from the \(25\) fixed points with \(x=0\).
+In the second row the axes off zero give \(12\)
+two-cycles and eight three-cycles, and the \(24^2\)
+points off both axes have period six.
+
+At the even-degree base places take \(k/K\) split.
+Above the odd-degree places take it unramified
+quadratic, with exactly the exceptions already in B.
+In the first row there is room for the one ramified
+quadratic choice at a supplementary prime. In the
+second there are eight cubic places, hence room for
+the three split quadratic algebras giving the six
+nonsplit toric marks of the valuation-two case.
+Without these exceptions the first row gives
+\(25+2\cdot300=625\) quadratic completions of \(k\),
+and the second gives \(1+2\cdot12=25\) quadratic
+and \(8+2\cdot96=200\) sextic completions.
+The exceptions change these multisets exactly as
+in B. Thus the completions of \(k\) with their
+prescribed local data, including the rational
+auxiliary \(b\), can be matched one by one.
+The supplementary sign-split prime securing
+disjointness in B remains unchanged.
+
+The remaining arguments on the working field are
+over \(k\). They depend on these completions, not
+on their grouping over \(K\). Indeed the graph,
+interpolation and norm steps use the sign involution
+over \(k\), with no use of the automorphism of
+\(k/K\). The latter occurs in the subsequent
+transfer where only independent fresh valuations
+are required. The resulting \(K\) therefore still
+has degree \(625\), and in addition has a completion
+containing \(\zeta_3\) at every listed inert prime.
+
+\subsection{Support and the cubic extensions}
+
+We may ensure that new scalar ramification off the old
+list lies above rational primes congruent to one
+modulo three. In the first interpolation of V6
+and A2--3 the fresh ramification is confined to
+good primes split on the lines and the sign.
+The supplementary primes and the primes detecting
+any outstanding dual classes are chosen by Chebotarev,
+so at the fresh sign-split choices one can require
+absolute degree one. This is automatic after omitting
+the density-zero set of primes of higher absolute
+degree. The same applies to the sign-split changes
+of graph and of pairings in A and V. Added recording
+places with unramified local data contribute no
+ramification. Finally the two terminal primes
+in V10 are already of absolute degree one and split
+on the sign. Hence at an unlisted \(p>3\) inert in
+\(\Q(\zeta_3)\), every valuation of \(T/D\) above
+\(p\) is zero modulo three. The need for this
+support condition concerns only \(C_a\).
+
+For the \(C_a\) row write \(z=T/D\), \(x=z\,\sigma z\)
+as in O, where \(\sigma\) is the nonidentity
+automorphism of \(k/K\). Apply Lemma~\ref{anti} twice,
+with \(B=K,R\) in O's notation. Both fields are
+totally real with solvable normal closure and
+\(x\) is a noncube in both. For \(p\equiv1\bmod3\)
+every place over \(p\) splits in \(H/B\).
+For a listed inert prime choose the even-degree
+completion just provided in \(K\), and any place
+over it in \(R\). These places also split in \(H/B\).
+For an unlisted inert prime the curve has good
+reduction. The valuations of \(x\) at all places
+over it in both fields are zero modulo three.
+The cubic character is unramified there by the
+unit Kummer calculation away from three. Thus
+either local alternative in Lemma~\ref{anti} suffices.
+
+Consequently the Selmer parity of each pure cubic
+increase in O agrees with its root-number ratio at
+all primes \(p>3\). It does so at three by
+[DD, Theorem 1.8]. The proof of O now gives
+Theorem~\ref{main} with identical counts. In the
+version using \(E(1)\), only the same \(C_a\)
+row uses the present argument.
+\hfill\(\square\)
+
+\section*{Additional references}
+
+Use [Gr], [Lo], [LR] and [DD] as listed in O.
+\begin{itemize}
+\item[AN] E.~Aflalo and J.~Nekov\'a\v r,
+\emph{Non-triviality of CM points in ring class
+field towers}, Theorem 4.3.1 and Corollary 4.3.2,
+\newline\texttt{webusers.imj-prg.fr/\string~jan.nekovar/pu/ntcm.pdf}.
+\item[CV] C.~Cornut and V.~Vatsal, \emph{CM points
+and quaternion algebras}, Documenta Mathematica 10
+(2005), 263--309, Definition 2.8 and Corollary 2.10.
+\item[CV2] C.~Cornut and V.~Vatsal,
+\emph{Nontriviality of Rankin--Selberg L-functions
+and CM points}, Proposition 5.6,
+\newline\texttt{webusers.imj-prg.fr/\string~christophe.cornut/papers/part1.pdf}.
+\item[MR] B.~Mazur and K.~Rubin, \emph{Finding large
+Selmer rank via an arithmetic theory of local constants},
+arXiv:math/0512085, Theorem 5.7.
+\end{itemize}
+\end{document}

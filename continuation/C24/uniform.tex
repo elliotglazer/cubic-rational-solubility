@@ -1,0 +1,980 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\F}{\mathbf F}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\allowdisplaybreaks
+\emergencystretch=2em
+\begin{document}
+\begin{center}
+{\bfseries A fixed degree for the two-curve parity criterion}\\[4pt]
+22 December 2026
+\end{center}
+
+Use I for \emph{Two rational elliptic curves suffice in the parity
+criterion} (source \texttt{83614b9f8322}) and A, V, D, E, R, S
+as there. This note changes the working fields and some local
+counts in that construction. We use the same geometric,
+cohomological and prime-product results. Ordinary rank parity
+on the specified fields remains a hypothesis.
+
+\begin{theorem}
+For the smooth everywhere locally soluble additive Hesse surfaces
+of A1.2 the two-curve criterion of I holds with the following
+further restrictions on the base changes for rank parity.
+Take \(N=7^7=823543\). One may use either of the
+following alternatives.
+\begin{enumerate}
+\item All fields have degree \(6N\) over \(\Q\) and are totally
+imaginary.
+\item All fields have degree \(9N\) over \(\Q\), and each has
+either three or nine real places. Alternatively, at this
+same degree, one may require parity only for fields with
+\(3N\) or \(9N\) real places.
+\end{enumerate}
+In both alternatives the fields are disjoint from the line and
+sign field. Their normal closures are solvable of derived
+length at most five and exponent dividing \(252\), so their
+orders are supported on \(2,3,7\). The two curves over \(\Q\)
+are \(E_a\) and \(E(1/b)\) of I, each with a rational point of
+order three. The choice of \(b\) is made before the terminal
+prime selections.
+\end{theorem}
+
+This is a sufficient parity hypothesis. Solvability of the
+normal closure alone supplies no parity assertion here. The
+degree is independent of the number of bad primes of the surface.
+
+\section{Field construction}
+
+We construct \(K/\Q\) of degree \(N\) with either one or
+\(N\) real places, then a totally imaginary quadratic extension
+\(k/K\). Its signature gives \(r_2(k)=N\) in both cases. In this note \(n=v_3(a)\), \(D=2a(a^2+27)\),
+and \(d,\theta,L\) have the meaning of A1. We exclude the elementary
+cases of A6 and A7.4 and the elementary case \(D/9\in\Q^{\times3}\)
+of V1 at \(n=2\).
+
+\subsection{Two elementary constructions}
+
+One can prescribe the Frobenius exponents of a cyclic cubic
+extension of \(\Q\) at a finite list of rational primes, all
+of them required to be unramified. Indeed distinct primes
+are independent modulo cubes over \(\Q(\zeta_3)\) by restriction
+and norm. Kummer theory and Chebotarev give a prime
+\(l\equiv1\bmod3\), outside any specified finite set, with
+the desired cubic residue readings at a place above \(l\).
+For a listed prime \(p\) the reduction of its reading is
+\(p^{(l-1)/3}\). This gives the prescribed exponents in the
+cubic subfield of \(\Q(\zeta_l)\) with a common choice of
+generator.
+
+In particular we can use a totally real cyclic cubic extension
+whose completion at three is \(C=\Q_3(\zeta_9)^+\) and which
+splits completely at all designated tame primes. Take the
+character of the real ninth cyclotomic subfield and add a cyclic
+cubic character with opposite readings at those tame primes,
+trivial at three. The local character at three is unchanged.
+
+\begin{lemma}\label{affine}
+Let \(\Omega/\Q\) be Galois with solvable group
+\(\Gamma\) of order supported on \(2,3\). Let \(V_0\) be any
+finite \(\F_7[\Gamma]\)-module. For any finite set of primes
+there is a field \(K\) of degree \(|V_0|\), with
+normal closure a subextension of one with group \(V_0\rtimes
+\Gamma\), whose completions at these primes are given by the
+orbits of the respective decomposition groups on \(V_0\).
+A stabilizer in a local decomposition group gives the fixed
+field of that stabilizer in the prescribed completion of
+\(\Omega\). The number of real places is
+\(\big|V_0^{c_\infty}\big|\), where \(c_\infty\) is the
+image of complex conjugation in \(\Gamma\).
+\end{lemma}
+
+\begin{proof}
+Put \(M=\Omega(\zeta_7)\) and \(G=\Gal(M/\Q)\), still of order
+prime to seven. Over \(M\) adjoin seventh roots of the conjugates
+of finitely many elements \(a_i\). Choose \(a_i\) by weak
+approximation to be seventh powers locally at every specified
+place, to have valuation one at a single place over a private
+rational prime split completely in \(M\), and valuation zero at
+every other place above all the private primes. We use distinct
+primes for distinct \(i\). The conjugate families are independent
+modulo seventh powers by these valuations. Thus the kernel over
+\(M\) is a direct sum of regular \(G\)-modules with a cyclotomic
+twist. Such a twist of the regular module is again regular, by
+rescaling its basis. With enough \(a_i\) this kernel has \(V_0\)
+as a quotient, using inflation from \(\Gamma\). The group
+extension splits since averaging kills second cohomology for
+these seven-groups of coefficients. Quotient first by the
+kernel of the module map, then by the subgroup of the complement
+acting trivially through \(G\to\Gamma\) and fixing \(\Omega\).
+This gives the desired affine group.
+
+Take the fixed field of its complement \(\Gamma\). The action
+on its embeddings is the affine action on \(V_0\).
+Over each specified prime the extension over \(M\) split
+completely. The local action is therefore conjugate to the
+linear one. In fact the local subgroup of order prime to
+seven has a fixed point by averaging an orbit, and its
+linear part is the original decomposition group in \(\Gamma\).
+The local field description follows. At infinity the
+same averaging conjugates the affine complex conjugation to
+the action of \(c_\infty\), proving the real place count.
+\end{proof}
+
+\subsection{The common tame prescription}
+
+We use Lemma~\ref{affine} with the two representations
+given below. In both, include a cubic character acting
+on the last six \(\F_7\) coordinates by a common scalar
+of order three, trivially on the first
+coordinate. It is trivial locally at three. At the finitely many
+initial tame primes we prescribe either trivial Frobenius or a
+generator. The other fields used for the representation split
+completely at all these tame primes. This follows from the
+preceding cyclic construction, quadratic approximation, and
+for cubic polynomials from simultaneous approximation by
+polynomials split with distinct roots at the indicated places.
+The action is a representation of the Galois group of the
+compositum. No independence among its global factors is needed.
+
+There are consequently two tame choices for \(K\).
+\begin{enumerate}
+\item Completely split, giving \(N\) rational completions.
+\item Seven rational completions and \((N-7)/3=274512\)
+unramified cubic completions.
+
+\end{enumerate}
+Use the second choice at tame toric primes, with one possible
+exception specified below for \(n=1\), and the first elsewhere.
+All finite lists, including the few extra inert adjustments,
+will be specified before field construction.
+
+The representations described in Sections 2 and 3 have
+totally real splitting fields, so by themselves give
+\(r_1(K)=N\). To obtain \(r_1(K)=1\), include in \(\Omega\)
+a further imaginary quadratic field splitting at every
+prescribed finite prime, including three, by square class
+approximation. Tensor the entire representation, including
+its first coordinate, by this quadratic sign. All finite
+prescriptions are unchanged. Complex conjugation now acts
+by \(-I\), fixing precisely the zero vector. This proves
+the second signature choice by Lemma~\ref{affine}.
+
+Choose \(k/K\) by square class approximation. Use a negative
+element at all real embeddings and prescribe the local splitting
+or quadratic extensions below. Unless stated otherwise take
+the extension split at rational sign-split tame primes and
+unramified quadratic at the inert ones. The latter choices
+split the sign since the base completions have odd degree.
+Above an additional good rational prime split in the line
+and sign field, give \(K\) the first tame prescription and
+make \(k/K\) ramified at one completion. This gives disjointness.
+Indeed the degree of \(K\) is prime to the order of the line
+and sign group of A and V, and the quadratic extension is
+ramified where the compositum with that group is unramified.
+The auxiliary prime may also be taken split on \(L\).
+All these auxiliary places have zero marks.
+
+\subsection{Removing the accumulating toric cost}
+
+A tame toric prime is one where
+\(v((3+a)/(3-a))\ne0\). We use the following modification
+on undesignated copies. All these copies split the sign.
+Here \(d=0\) and \(\theta\) is unramified. Take a unit
+\(T\) with nontrivial unramified character \(\psi=\tau\).
+In particular all the first local dimensions are unchanged.
+
+\begin{lemma}\label{neutral}
+On such a copy the two elliptic conditions are unramified
+and the surface condition is unramified separately on both axes.
+One may take \(s=-\theta\) in A11.2 and V8, and take
+\(s=0,\ A_{1,w}=0\) in A11.3--5. The local comparison A13.4
+is valid for the latter choices.
+\end{lemma}
+
+\begin{proof}
+The two elliptics are good and agree. On the surface the two
+torsions give independent unramified readings \(\tau t,\tau e\).
+This exhausts the first dimension by local duality. For
+\(s=-\theta\) take the unramified true difference-axis lift
+as in A1. The same first class is \(\eta=\theta y\).
+At this scalar the tame inertia action is unchanged from
+\(T=1\). In particular V5 still gives the saturated image
+\(b+k_0z\) on the first lattice of \(J\) for the toric slope
+\(k_0=\pm1\), and its perpendicular lifts
+\(h+k_0 b^*\) to the invariant lattice. Every first Kummer
+\(zv\) has \(v\) unramified, since the image line misses
+the \(z\)-axis. This also proves the local cups needed in V9.
+
+For \(s=0\) add \(\lambda W\) to the same two-layer
+difference-axis lift with \(W\) an unramified opposite first
+Kummer having
+\[
+                  W_h=\theta,\qquad W_{b^*}=k_0\theta.
+\]
+To get it, multiply the invariant lift above by the Frobenius
+value of \(\theta\), divide by \(\lambda\), and apply the
+inverse of Frobenius minus one on the rational invariant
+Tate space as in V5. This inverse exists by finiteness
+of local rational torsion. The change of unramified scalar
+can affect this inverse but leaves the invariant lattice
+unchanged. Thus \(u'=k_0\theta=-\mu\) on \(B^\dagger X'_2\)
+by the slope formula in A13.4, which uses the reference
+scalar. That formula applies even if \(L\) is unramified,
+since the saturated inertia line is nonzero at every toric
+copy. More explicitly the ratio of Frobenius on that line
+and on its quotient equals the residue cardinality. In
+the second reference digit this gives
+\(-2k_0\theta=2\mu\), independently of the depth of
+\(I-1\). The last entry \(A_{1,w}\) of the first projection
+is a first Kummer, hence unramified, and can be removed
+by a multiple of \(\lambda\partial h\) as in A8.
+This changes \(A_{1,w}\) by that multiple of \(\tau\).
+It leaves \(s,u'\) unchanged since \(d=0\). The resulting
+lower cochain is unramified, since inertia is trivial
+on the first lattice modulo \(\lambda\).
+
+For clarity we check the all-negative comparison.
+Use A13--14 notation locally, writing \(m_0\) for its \(m\).
+On the reference \(u=-\mu\), \(x=a_0+m_0\),
+\(r_0=a_0-m_0\), where \(a_0\) is unramified by good
+reduction. Thus \(P=0\) and \(C=(\psi,0)\) as in A14.
+Both twisted terms vanish because \(d=0\).
+Write \(x',j'\) for the new lower \(y,z\) entries,
+\(a'=-x'\), and \(r,r'_w\) for the reference torsion
+and the new local third letters. These four new entries
+\(x',j',a',r'_w\) and \(r\) can all be taken unramified,
+using the unramified two-layer representative and the
+good elliptic continuations. The formula of A14.1
+before the two elliptic cups then gives
+\[
+ \begin{split}
+ D_w\sim{}&-x\cup\mu-a'\cup\mu+(\psi\theta)\cup\mu
+      +(j'-j)\cup\psi-\psi\cup j\\
+           &-\theta\cup(r'_w-r)+\mu\cup r_0 .
+ \end{split}
+\]
+Only \(x,r_0,j\) might contribute ramified terms.
+The cochain \(j\) has unramified differential
+\(-\theta\cup\mu\), so
+\(-j\cup\psi-\psi\cup j\) is unramified modulo the
+coboundary of the pointwise product \(\psi j\).
+The characters \(x,r_0\) give
+\(\mu\cup(x+r_0)=2\mu\cup a_0\) modulo a coboundary,
+also unramified. The remaining closed sum factors
+through the unramified quotient, of cohomological
+dimension one. Thus \(D_w=0\). This is the required
+identity since \(\mu\cup r_0-\theta\cup L\) has zero
+invariant by the same inertia and slope calculation
+in A13.4. Scalar frames and lower local coboundaries
+preserve the unramified representatives used here. At
+\(d=0\) a lower coboundary supported off \(h\) cannot
+change \(u'\), and a frame changes \(u'\) by a multiple
+of \(d\). Thus the computation also applies after the
+restricted interpolation and the three-prime changes.
+\end{proof}
+
+At most one basic \(T=1\) copy for each slope with
+\(\theta\ne0\) suffices to retain all fixed-row tests
+of A11 and V8 at the toric primes. Indeed each such
+test only asks if the relevant pair of multiples of
+\(\theta\) lies on the indicated diagonal. Where
+\(\theta=0\) on an unmarked copy the test is void.
+The special marked copies and copies for the dimension
+bounds below still use \(T=1\). Apply Lemma~\ref{neutral}
+to all remaining split toric copies. In the mixed row
+of A9 the expression \(-a_0+k_0 b_0\) for the two
+coordinates of a surface witness is now unramified
+at these copies, hence gives a \(z\)-Kummer by the
+first elliptic. This is all that is used there. In
+A11.4 keep the private diagonal copy on \(T=1\).
+The new prescriptions thus cost zero on all four
+directions of the local dimension estimate, regardless
+of the number of toric primes.
+
+\section{Valuation one}
+
+For \(n=1\) take
+\[
+             V_0=\F_7\oplus\F_{7^6} .
+\]
+On both factors act by the chosen cubic character at three,
+as a scalar of order three. Multiply the second action also
+by the character of a real quadratic field giving
+\(\Q_3(\sqrt{-1})\) at three, and include the common tame
+scalar on that factor. The wild decomposition group acts
+through \(C_3\times C_2\). Its orbits give
+\[
+       \Q_3,\quad C,\quad C,\quad J\text{ copies of }
+       W=C(\sqrt{-1}),\qquad J=(N-7)/6=137256 .
+\]
+Indeed besides zero, the first coordinate alone has two
+orbits of length three, and a nonzero second coordinate
+has trivial stabilizer.
+
+Use D3 over these completions, with
+\(P_0=\Q_3(\zeta_9)\), \(P=P_0(\sqrt{-1})\),
+\(C_2=\Q_3(\sqrt3)\). Each \(W\) extends to \(P\).
+Over the first three base completions the table of extensions
+to \(k\) is
+\[
+\begin{array}{c|c|c|c}
+ &\Q_3&C&C\\ \hline
+ \text{A11.3, }r_F=0\text{ or A11.5}&\Q_3,\Q_3&W&P_0\\
+ \text{A11.3, }r_F=1&C_2&W&P_0\\
+ \text{A11.4}&C_2&C,C&P_0
+\end{array}
+\]
+Here \(r_F\) denotes the number of fixed additive surface rows,
+called \(r\) in A11 and I. Use \(T=9\) over the first base
+completion, a uniformizer and one on the two separate \(C\)
+copies in A11.4, and \(T=1\) elsewhere above three.
+The indices are exactly those of D3. For the single reciprocal
+elliptic use I3, taking \(b\sim2,1,6\) at three in the three
+rows in order. The middle row requires one extra type \(+\)
+inert prime as in I3, with just one ramified quadratic
+completion above the split base there.
+
+If a sign-split rational ramification of \(d\) exists
+use at least \(8J\) negative split copies there and,
+when required at the chosen ramification with \(\theta=0\),
+exactly \(J\) positive split copies. These fit, with \(2N=12J+14\) copies
+at a split prime, or \(N\) at an inert prime for the positive
+block. Use the other copies negatively. At a positive
+ramification in A11.3 with \(\theta=0\) this preserves
+the local zero-projection choices of D3. Use the special
+two active readings and the private \(P\) of A11.4 when
+required.
+
+If no rational ramification of \(d\) splits the sign, the
+opposite toric slope exists by A7.4 after the elementary
+exclusions. Take \(5J\) negative copies and the remaining
+\(J+7\) positive copies at one inert ramification.
+
+At the distinct opposite toric prime use the completely
+split base choice and unramified quadratic extensions of
+all its completions, regardless of the rational sign there.
+This gives \(N=6J+7\) sign-split copies with \(T=1\). Their unramified
+quadratic restrictions preserve the fixed-row tests by trace.
+They save one dimension each on the wild diagonal and cost
+one on its opposite in A11.6. Together with the \(P\) copies
+and the negative block, this gives savings of at least
+\[
+                   (5+6-7)J,\qquad
+                   (5-6+7)J-7 .
+\]
+In the preceding case with split ramification the savings
+are at least \((8-7)J\) on both. Here we count just those
+blocks. The other toric places together cost at most two
+by Lemma~\ref{neutral} and the fixed-row choices above.
+The remaining initial wild places and the one possible
+inert adjustment cost less than thirty more dimensions.
+
+The pure-axis and coordinate bounds of A11.6 persist by the
+same \(P\) and negative copies, with margins above \(100\)
+throughout. The choice of \(r_F\) uses the basic tests
+of D3 and can be made in advance.
+
+\section{Wild orbits away from valuation one}
+
+We now take \(n\ne1\). Write \(d_3\) for the local class of
+\(D\) at three. Choose \(u\in\{1,4,-2\}\), taking \(u=1\)
+when \(3\mid n\) or \(n<0\). When \(3\nmid n,\ n>1\)
+choose it so that \(D\) stays a noncube over
+\[
+                  C_u=\Q_3(\pi_u),\qquad \pi_u^3=3u .
+\]
+This is possible as only one of the three distinct lines
+\(\langle3u\rangle\) can contain \(D\) in the rational
+local cube group. The kernel of restriction is that line,
+as is seen by adjoining \(\zeta_3\) and applying Kummer
+theory.
+
+Take two global cubic polynomials with splitting fields
+giving the local splitting fields of \(x^3-3u,\ x^3-4\)
+at three, with the specified action on the roots. Choose
+the polynomials split at all prescribed tame primes and
+with three distinct real roots. This is simultaneous
+coefficient approximation, using local stability of finite
+separable algebras. Each global splitting field has group
+\(S_3\) by the local group at three. Take also the cubic
+character giving \(C\) at three. Together the wild
+decomposition group is
+\[
+       \Gamma_3=(C_3^2\rtimes\langle c\rangle)\times C_3 .
+\]
+Here \(c\) inverts the first two cubic generators, fixes
+the two chosen radicals, and fixes \(C\). Indeed over
+\(\Q_3(\zeta_3)\) the three radicals are represented by
+\(3u,4,\zeta_3\), independent by valuation and unit grades
+two and one. These span no unramified line by the grade
+three calculation of V8. In particular the fixed field
+of \(\langle c\rangle\) is the totally ramified degree-27 field
+\[
+               K_\circ=\Q_3(\sqrt[3]3,\sqrt[3]4,C)
+\]
+used there. Replacing \(3\) by \(3u\) gives the same field
+since \(\sqrt[3]u\) already belongs to \(\Q_3(\sqrt[3]4)\).
+
+Let \(Q=7\) and write \(R_1,R_2\) for the standard
+two-dimensional representations of the two \(S_3\)'s over
+\(\F_Q\). A cubic generator acts by
+\(\operatorname{diag}(\omega,\omega^{-1})\) for \(\omega\)
+of order three and the transposition exchanges the two
+entries. Use
+\[
+       V_0=\F_7\oplus R_1\oplus R_2\oplus(R_1\otimes\chi_C),
+\]
+where the first summand is trivial and \(\chi_C\) is the
+cubic scalar character with local field \(C\). The common
+tame scalar acts on the last three summands. Again
+\(|V_0|=N\).
+
+A base completion nonsplit for the sign has a stabilizer
+containing an involution, conjugate to \(c\) by the direct
+description of \(\Gamma_3\). Thus it has a representative
+\[
+                   (z,(x,x),(y,y),(v,v)).
+\]
+There are seven rational completions when \(x=y=v=0\).
+When only \(x\) of these three is nonzero, the field is
+\(C_u\), giving \(7(Q-1)\) such copies. If \(v\ne0\)
+the stabilizer on the cubic subgroup must kill both the
+first and last cubic exponents, by the two opposite
+eigenvalues on \(R_1\). A nonzero \(y\) kills the second
+exponent. In particular for \(yv\ne0\) the field is
+\(K_\circ\), and there are
+\[
+                         7Q(Q-1)^2/3
+\]
+such copies. Indeed each such orbit has stabilizer
+\(\langle c\rangle\) and contains exactly three \(c\)-fixed
+points by its normalizer. All other nonsplit completions
+besides the rational ones contain either \(C_u\) or
+\(\Q_3(\sqrt[3]4)\). The count of \(K_\circ\)'s is \(588\).
+
+Use the split quadratic algebra over these \(K_\circ\)'s.
+Denote the resulting number of nonsplit copies in \(k\)
+by \(M=14Q(Q-1)^2/3=1176\). The bounded exceptional choices above
+the rational and \(C_u\) completions are given next.
+At all other base completions nonsplit for the sign take
+the quadratic extension adjoining \(\zeta_3\). Above any
+base completion already split for the sign, make sure the
+extension to \(k\) contains \(\sqrt{-1}\), by quadratic
+extension if needed. Thus every remaining copy is split
+for the sign.
+
+\section{Bounded wild choices and scalar differences}
+
+We use \(+\) and \(-\) on a local copy to denote
+\(\tau=d\) and \(\tau=-d\), respectively.
+Write \(\Delta=k_1-k_2\) and \(i=k_1-h\), with
+\(h=1+N+l\) and \(l\) the number of recorded finite
+places split for the sign. Use the A11.2 mixed profiles
+when \(n<0\) or \(n\ge4,\ d_3\ne0\), and V8 at \(n=2\).
+For \(n\ge6,\ d_3=0\) use A11.3--5 just as in D3,
+including A11.3 whenever a tame ramification with
+\(\theta=0\) is available. This is possible even at
+a rationally inert prime since we split the sign by the unramified
+quadratic extension there. Thus no nonsplit ramification of \(d\)
+is needed.
+
+In mixed A11.2 we require \(i=-1\) and take the
+second additive dimension \(m_2=\Delta+2\). In V8
+take \(i=1\) and \(\Delta=m_2\), where \(m_2=1\)
+if \(\theta\) ramifies tamely and \(m_2=5\) otherwise.
+Each of the other profiles has \(\Delta=0\), with
+\(i=2\) in A11.4 and \(i=0\) otherwise. We also require
+equal odd dimensions for the two inverse auxiliaries
+of I in A11.2 and V8. They have parameters \(b/T,bD/T\).
+Only the second is needed in A11.3--5.
+
+\subsection{The cubic calculations}
+
+When \(D\) survives as a noncube on \(C_u\), its class
+and every rational local class there are multiples of
+the class of \(2\). In fact \(3\) is a unit modulo cubes
+there and the relation \(3u\sim1\) removes one rational
+direction. The odd first dimensions for the unit
+classes \(1,2,4\) are \(2,1,1\), respectively, as in
+A7.3. To check the dependence on \(u\), note that
+\(\pi_u^3=3u\equiv3\bmod\pi_u^6\) since \(u\equiv1\bmod3\).
+The unit grades modulo cubes are \(1,2,4\) and
+\[
+               -2/(1-\pi_u)^3\equiv1+\pi_u^4\bmod\pi_u^5 .
+\]
+The classes \(2,4\) therefore have opposite leading
+coefficients \(1,-1\) in grade four. For
+\(Y(Y+U)=X_0^3\), \(U=1,2,4\), nonunit cases give
+only that grade by valuation. With both factors units,
+\(z=2Y/U+1\) is small and \(1-z^2\sim4/U^2\). Depth
+one is impossible and depth two is possible precisely
+for \(U=1\), by the leading coefficient \(-1\) of
+\(-z^2\). Then \(z=\pi_u^2\) realizes the additional
+grade-two reading. Grade four is attained by torsion
+for \(U=2,4\), and by the small root with \(X_0=\pi_u\)
+for \(U=1\).
+
+On \(C_u\) both signs admit the required genuine
+two-layer lift whenever \(D\) survives. Indeed the
+two reference equations of V6 are
+\[
+             c_B+\alpha=d\mp L,\qquad
+             c_1+c_2+\beta_0=-r_0 .
+\]
+Both right hand sides are restrictions of odd rational
+characters. Thus we may use \(c_B,c_1\) alone, since
+the first elliptic torsion line is \(\langle d\rangle\).
+The projections are \(s=\theta\) on the positive sign
+and \(s=0\) on the negative sign. The elliptic dimension
+pairs \((k_{1,v},k_{2,v})\) are \((1,2)\) and \((1,1)\)
+respectively. For \(b\sim D\) over \(C_u\) the inverse
+auxiliaries have pairs \((2,1)\) and \((1,2)\).
+For \(b\sim D^2\) over \(C_u\) the positive sign gives
+\((1,1)\) on the inverse auxiliaries.
+
+\subsection{The choices}
+
+The following list prescribes the nonsplit exceptions
+besides the \(M\) copies of \(K_\circ\). A pair of the
+same field is supplied by the split quadratic algebra
+over that base completion. A rational copy has base
+completion \(\Q_3\). All values of \(b\) at three are
+rational cube classes.
+
+\begin{enumerate}
+\item For \(n<0\) use six rational copies, three
+positive and three negative, as in A7.2. The negative
+pairs are \((1,1)\) and the positive ones \((1,0)\).
+Thus \(\Delta=3\) and \(m_2=5\). Take \(b=3\)
+locally. Both inverse auxiliaries have valuation one
+modulo three on these copies and have equal dimensions.
+
+\item For \(n\ge4,\ n\equiv1\bmod3\) use just one pair
+of \(C_u\)'s, with one of each sign. This gives
+\(\Delta=-1,\ m_2=1\). Take \(b=D\) locally, so the two
+inverse counts agree on the pair by the preceding calculation.
+
+\item For \(n\ge2,\ n\equiv2\bmod3\) use that same
+opposite-sign pair of \(C_u\)'s. For \(n\ge5\) add
+two rational negative copies and for \(n=2\) add
+\(m_2+1\) rational negative copies. In both cases
+there are at most six rational copies, in pairs.
+The rational negatives have dimensions \((2,1)\)
+as in V8 and A11.2. Thus for \(n\ge5\) we have
+\(\Delta=1,\ m_2=3\), and at \(n=2\) we have
+\(\Delta=m_2\) as required. Choose
+\[
+                  b=2^\nu/D,\qquad \nu\in\{1,2\},\qquad
+                  2^\nu\sim D^2\ \text{over }C_u .
+\]
+Then \(b\sim D\) on the cubic pair. On the rational
+negative copies the two inverse parameters are
+\(2^\nu,2^\nu D\), both of odd dimension one, by the unit
+torsion line and valuation two modulo three respectively.
+
+\item Suppose \(n\ge6,\ 3\mid n,\ d_3\ne0\), so \(u=1\).
+Use \(\Q_3(\sqrt{-1})\) above all seven rational base
+completions. Use the geometric choice of A7.3 there
+with its unit scalar. For \(D\sim2\) its elliptic
+dimensions are \((2,2)\). Take one pair of \(C_1\)'s
+of opposite signs, where \(C_1=C_u\) at \(u=1\),
+and \(b=3D\). For \(D\sim4\) the quadratic dimensions
+are \((2,1)\). Take four pairs of \(C_1\)'s all
+positive and \(b=3D^2\).
+These choices give \(\Delta=0-1\) and \(7-8\)
+respectively, so \(m_2=1\) in both. The two inverse
+dimensions agree in total on the cubic copies, and
+at the quadratic copies both inverse parameters have
+valuation one modulo three.
+
+\item For \(n\ge6,\ d_3=0\) take no exceptions and
+\(b=1\) locally. Both original elliptic conditions
+coincide above three. Use zero lifts on scalar one
+away from the prescribed \(K_\circ\) copies.
+\end{enumerate}
+
+In all cases there are enough base completions. On the
+remaining rational base completions take the quadratic
+extension by \(\zeta_3\), except that the unit case in
+item 4 has already used all seven. The split places
+have equal elliptic dimensions. We explain the lifts
+there to ensure that no new local condition has been
+introduced.
+
+For \(n<0\) or \(3\nmid n\) use restrictions of the
+rational negative lift on the remaining wild places,
+with the required positive copy over \(\Q_3(\zeta_3)\)
+as well when \(n=2\). At \(n=2\) there is room for
+both signs over \(\Q_3(\zeta_3)\) since at most three
+of the seven rational base places have been used.
+In item 4 every remaining completion either contains
+\(\sqrt{-1}\), so admits the quadratic lift by restriction,
+or lies over \(C_1\) or \(\Q_3(\sqrt[3]4)\). On the former
+use a restriction of the cubic lift, and on the latter
+we have \(d=\theta=0\) and can take the zero lift.
+These choices cover every orbit described in Section 3.
+The \(K_\circ\) profiles use V5, V8 and A11.2 as before,
+with their counts specified below.
+
+\subsection{Checks on the projected and fixed rows}
+
+Keep the marks on the split tame toric copies of A7 and
+the \(K_\circ\) marks of V5 when called for in A11.2 or
+V8. For \(n=2\) keep the specific toric choice of V5.
+If the selected prime is rationally split, use a rational
+copy, available among the seven fixed base completions.
+If it is inert, take the split quadratic algebra at three
+unramified cubic base completions there. This gives six
+identical odd unramified copies killing \(\theta\),
+where V5 gives the mark. These six copies are the
+only nonsplit toric exceptions and contribute boundedly
+to \(k_F-2k_1\). On the remaining split tame copies
+use Section 1 and the marked choices of A7. In particular
+the unramified cubic base completions kill the unramified
+\(\theta\) on the toric sites. The opposite signs at
+a tame ramification of \(\theta\), when required, are
+available by A6. For \(n=2\) with \(\theta\) unramified
+away from three there is a tame ramification of \(d\)
+by the exclusion of \(D/9\) a cube.
+
+At \(n=2\) the rational negative and quadratic positive
+copies retain all fixed exclusions of V8, including
+those on \(d,L\). If \(m_2=5\), the additional cubic
+copies still give \(\theta\in D_2\), where \(D_2\)
+denotes the additive condition of the second elliptic.
+Indeed that assertion holds over the rational field
+for both signs at three, and the elliptic Kummer
+condition restricts. The changed field may have a
+split wild copy with \(d=0\) and \(\theta\ne0\). For
+the local cup in V9 the chosen negative restriction
+has \(s=0\). To check also the cup for the old
+\(\theta y\) shift, the two-layer Kummer along the true
+\(e_2-e_1\) direction exists at this place. In fact
+the two elliptics coincide and \(\theta\) belongs
+to their common additive condition by restriction of
+the negative second elliptic. This axis gives
+\(s=-\theta\) over the same first representative
+\(\theta y\) and with the same scalar. Subtract the
+negative restriction with \(s=0\) and shorten the
+difference to a first Kummer \(W'\) with \(W'_h=-\theta\).
+It follows from local duality against every first Kummer
+\(zv\) that \([\theta\cup v]=0\). This is precisely
+the extra local assertion used in V9. The ordered step
+may use A5 as in S4.
+
+In all the other mixed cases \(\theta=0\) above three.
+The exclusions on the fixed surface rows remain as in
+A11.2. At \(n<0\) the possible single-slope row
+\(s(t+k_0e)\), \(k_0=\pm1\), is allowed at every
+additional wild copy by the two pure-axis projections
+of A7.2 and restriction. At the zero-projection profiles
+\(d_3=\theta_3=0\) and the calculations of A8 and A13.4
+apply to the zero lifts, including over the extra
+extensions. The fixed surface dimension \(r_F\) is
+therefore determined by the original tests, including
+the basic toric tests kept in Section 1. The exclusion
+of \(L\) in A11.1 is retained on rationally split copies.
+These observations apply before choosing the repetitions.
+
+\section{Exact indices with fixed signature}
+
+In this section still assume \(n\ne1\). We account also
+for the auxiliary curve or curves of I. At the original
+tame places take the sign split except for the possible
+six toric copies of Section 4. On those six we have
+\(d=\theta=0\) and use \(b=1\) locally. For the two
+inverse curves in mixed A11.2 and V8 we have thus
+already checked equality of their total odd dimensions.
+Use \(k'\) for the common dimension, or for the sole
+inverse dimension on A11.3--5.
+
+Let \(w_0,c_0,a_0\) denote respectively the contributions to
+\[
+             k_1-l-N,\qquad k_F-2k_1,\qquad k'-k_1
+\]
+from all the places except the \(M\) copies of \(K_\circ\)
+and the supplementary inert places to be specified.
+In the first expression allocate \(N\) as half the sum
+of the local degrees at three. Split places contribute
+zero to each expression by local duality. Thus only
+the listed nonsplit exceptions enter these integers.
+In particular \(w_0\) is integral since \(M\) is even.
+For explicit bounds their values in the order of Section 4 are
+\[
+\begin{array}{c|rrr}
+ & w_0&c_0&a_0\\\hline
+ n<0&3&-3&6\\
+ n\ge4,\ n\equiv1\bmod3&-1&1&1\\
+ n\ge2,\ n\equiv2\bmod3&-1+3t/2&1-3t+c_t&1-t\\
+ n\ge6,\ 3\mid n,\ D\sim2&6&-6&8\\
+ n\ge6,\ 3\mid n,\ D\sim4&3&0&7\\
+ n\ge6,\ d_3=0&0&0&0
+\end{array}
+\]
+Here \(t=2\) or \(6\) counts the rational negative copies
+in item 3, and \(c_t\) is six when using the six nonsplit
+toric copies and zero otherwise. On the cubic pair the
+surface dimensions are \(2,3\) on the two signs from
+\(K(1/T)t\oplus K(TD)e\). On the rational copies at
+\(n<0\) the surface dimensions are two on the positive
+and one on the negative sign by A11.2. For the seven
+quadratic copies of item 4 use A7.3, giving surface
+dimension three or four respectively. The valuation-one
+inverse dimensions are two on a rational copy and three
+on the unramified quadratic by V5.
+
+On \(K_\circ\) write \(\pi\) for a uniformizer.
+Every rational class at three becomes a cube there.
+The entries in the next table are the local contributions.
+\[
+\begin{array}{c|rrr|rrr}
+  T& k_1&k_F&k'&
+    k_1-27/2&k_F-2k_1&k'-k_1\\ \hline
+  \pi&15&29&14&3/2&-1&-1\\
+  \pi^2&14&29&15&1/2&1&1\\
+  1&13&26&13&-1/2&0&0
+\end{array}
+\]
+This follows from V8 and A11.2, since inversion exchanges
+the first two elliptic dimensions. Give these rows
+multiplicities \(A_0,A_0+e,M-2A_0-e\), where
+\[
+                      e=3-2r_F-2i-c_0 .
+\]
+Take \(r_F=0\) in V8. We obtain \(k_F-2k_1=3-2r_F-2i\).
+Before the supplementary inert primes the other two
+expressions are
+\[
+            w_0+3A_0+e-M/2,\qquad a_0+e .
+\]
+
+For each supplementary prime \(\ell\) use a distinct
+good rational prime inert for the sign and killing
+\(d,\theta,L\), as in S2.1. The base \(K\) is completely
+split there. Choose a ramified quadratic extension above
+one completion and unramified quadratic extensions over
+the others. Only the first is nonsplit for the sign.
+Use the following prescriptions there and take \(T=1\)
+on the other completions.
+\[
+\begin{array}{c|cc|rrr}
+ \text{type}&T&b&
+ \Delta(k_1-l-N)&\Delta(k_F-2k_1)&\Delta(k'-k_1)\\ \hline
+ +&1&\ell&0&0&1\\
+ -&\ell&\ell&1&0&-1\\
+ 0&\ell&1&1&0&0
+\end{array}
+\]
+Here \(\Delta\) on an expression means its increment.
+These follow from torsion and the zero unramified
+odd scalar space exactly as in S2.1. The valuation of
+\(\ell\) in the ramified quadratic extension is two,
+so its class is nonzero. The choices leave \(k_1-k_2\)
+unchanged. Use zero marks by A2 and A3, including the
+universal first interpolation of A2 in the V8 case.
+
+Put
+\[
+                z_0=1-i-a_0-e,\qquad
+                t_+=\max(z_0,0),\quad t_-=\max(-z_0,0).
+\]
+Use \(t_+,t_-\) primes of their respective types. Finally set
+\[
+ \begin{split}
+       A_0&=\left\lfloor
+       \frac{1+i-w_0-e+M/2-t_-}{3}\right\rfloor,\\
+       t_0&=1+i-w_0-e+M/2-t_--3A_0 .
+ \end{split}
+\]
+Use \(t_0\) primes of type zero. There are at most two.
+By the table \(|w_0|,|a_0|\le8,\ |c_0|\le17\), so
+\(|e|\le22,\ t_++t_-\le32\). Hence \(175\le A_0\le207\),
+\(A_0+e\ge153\), and \(M-2A_0-e\ge740\).
+These counts allow all six marked copies and at least
+\(140\) unmarked balanced pairs.
+
+This constructs simultaneously
+\[
+        k_1-h=i,\qquad k_1-k_2=\Delta,\qquad
+        k_F-2h=3-2r_F,\qquad k'-h=1 .
+\]
+The supplementary-prime counts use only the prescribed
+finite local data and the known value of \(M\). Consequently
+the required rational primes can be chosen before applying
+Lemma~\ref{affine}. The global \(b\) realizing the prescribed
+local classes is chosen only after the first interpolation
+as in S2.3 and I2--3. In the initial product for this
+progression use the indicated valuations modulo three.
+The local classes on the initial support can then be
+met by unit congruences and a single correcting split prime.
+Include the unit noncube at the designated active
+ramification of A11.4 as in I3.
+
+\section{Simultaneous graph and terminal scalar}
+
+Consider \(n\ne1\). At one available toric prime use
+\(2048\) unmarked split copies with \(d=\theta=0\)
+and \(T=1\), from the unramified cubic base completions.
+The required prime exists as in A7 and V5. These
+copies save one dimension each on the pure axes in the
+rank-one estimate of A11.6 and V8. Keep also the fixed
+and marked toric tests, using at most six marks per slope,
+and the private copy when needed. By Section 1 the total
+cost on either diagonal is below \(2100\). At a tame
+ramification of \(d\) use at least \(10000\) negative
+copies, all split for the sign even if the prime itself is inert. As in
+A11.1 they save one dimension on each diagonal and cost
+nothing on the axes. At a required positive ramification,
+use \(10000\) positive copies there as well. If both blocks
+are at one rational prime there are at least \(N\) available
+copies. Positive copies have no cost on any direction.
+
+The ramification exists by A6 or, in V8, by the
+elementary exclusion above. In V8 the tame bound used
+here is the same negative split calculation of A11.1,
+with \(K_1=K_2=K_{F,t}=\langle d\rangle\) and
+\(K_{F,e}\) unramified. It replaces the growing negative
+quadratic wild block of the original V8 estimate.
+All further unramified good or common scalar graph
+places are neutral.
+
+On the new split wild copies the two pure surface axes are
+each a half-dimensional scalar condition, by V5 or A7.
+They are neutral on pure axes and incur no loss on either
+diagonal. Indeed the diagonal intersection has at most
+that same dimension. On the nonsplit \(K_\circ\)'s the
+balanced pairs save the original large margins on the
+diagonals with zero total axis cost. The \(T=1\) copies
+are neutral. The other nonsplit exceptions and the
+unbalanced excess have total local scalar dimension
+at most
+\[
+             7\cdot3+8\cdot4+6+32+2+22\cdot28=709.
+\]
+Indeed their local scalar dimensions are at most three
+on a rational or quadratic wild copy, four on a cubic
+wild one and one at tame sites. Thus on each of the
+four directions the savings exceed \(1000\) before
+quotients by the fixed spaces.
+
+The remaining A11.6 bounds are obtained on the same
+blocks as before. A nonscalar diagonal matrix moves the
+unmarked toric slope, and a nondiagonal matrix moves a
+pure coordinate out of its space on the nontrivial wild
+pairs, since the two additive conditions there are
+disjoint. A combination with nonzero \(e\) coefficient
+is detected off \(D_1+D_2\) by the negative tame block.
+For a pure \(t\) combination use the toric copies. The
+positive block separates the two elliptic spaces whenever
+this is required. The fixed intersections and ranks are
+unchanged by the local arguments of Section 4.
+Each bound has margin at least \(100\) before the
+fixed quotients and restrictions, which lose fewer
+than \(30\) dimensions in each comparison by the
+formulas of A11.6 with \(\dim B'\le5\), \(\dim A\le2\)
+and \(r_F\le2\). Thus the required margin of \(30\)
+holds. At \(n=1\) Section 2 supplies the margins separately.
+
+It follows that A11.6 and V8, with the conditioning
+arguments of S3 and I4, apply to these choices. The
+additional split primes of absolute degree one in I2
+are selected by Chebotarev over the fixed field and the
+first interpolation, exactly as there. Their number may
+be as large as needed after all the previous choices.
+The field \(K\) need not split completely at them.
+The inverse first spaces are therefore exhausted by
+their torsions. Use the movement A4 also in V8 and the
+retention argument S4, including the one-prime step V9
+and the ordered step A5. The split \(d=0\) cup used in
+V9 at the extra copies was checked in Section 4.
+For the final comparison one may use the direct argument
+of A10 also in V8. Its hypotheses there are the same
+projected letter of V9, the actual ordered point,
+\(U_z=0\), the additive primary dimensions \(1,1,0\)
+and the odd spaces of V8. In particular the number
+of negative rational copies is not used in that argument.
+The geometric input for the even working degree is the
+one in A6. Indeed first restrict the marked lattice
+over \(\Q\) of V2--4 and then twist by the scalar of
+\(k\), which multiplies the action by the common deck
+unit. The line group and the negative involution persist
+by disjointness. The closed-point descent uses only that
+\([k:\Q]\) is prime to three. All the steps still involve one terminal
+scalar \(T\). The conclusions of R and I1 now apply
+with the same two rational elliptic curves.
+
+\section{Parity fields}
+
+In both constructions \(\Gamma\) is a subgroup of a
+product of copies of \(S_3,C_3,C_2\). Its exponent
+divides six and its derived length is at most two.
+Adjoining the elementary abelian translation group
+therefore gives a normal closure of \(K\) of exponent
+dividing \(42\) and derived length at most three.
+Pass to the normal closure of \(k\), also adjoining
+\(\zeta_3\), by taking the conjugate quadratic extensions.
+This adds an elementary abelian two-group. Adjoining the
+conjugate cube roots over this compositum adds an
+elementary abelian three-group. Thus the exponent divides
+\(42\cdot2\cdot3=252\) and the derived length is at most
+five. These bounds persist on subquotients and on
+compositing with any cyclic cubic extensions of \(\Q\),
+by embedding the Galois group of a compositum in the
+product.
+
+The fields \(k(\sqrt[3]X)\) occurring in I1 have degree
+\(6N\) and are totally imaginary. To deduce the necessary
+parity over \(k\), use a cyclic cubic extension of \(\Q\)
+disjoint from the previous normal closures, as in S1.
+The compositum has degree \(6N\), is totally imaginary
+and still has the prescribed normal-closure property.
+The argument of I1 therefore gives the first alternative.
+
+For the second alternative, apply the calculation of
+I5 to the quadratic step \(k/K\) for every valuation.
+The fresh primes are of absolute degree one over distinct
+rational primes, by the appendix of A. They can still
+avoid three, the rational support of the recording data
+and all ramification in the fixed normal closures.
+Thus the two conjugate radical classes are independent
+as in I5. For either curve \(C_0\) and the corresponding
+radical \(X\) we have
+\[
+ q(k(\sqrt[3]X))-q(k)=q(P_9)-q(P_3^+)-q(P_3^-)+q(K),
+\]
+where \(q\) is the three-primary \(\Sha\) corank on
+\(C_0\). The fields on the right are disjoint from
+the line and sign field by the same inertia argument
+of I5. Their degrees are \(9N,3N,3N,N\), respectively.
+Pass from the lower degrees to \(9N\) by the disjoint
+cyclic cubic changes of I5, which preserve the required
+parities and the normal-closure property.
+
+For the signatures use I5's action
+\(\F_3^2\rtimes\langle c,t\rangle\) over \(K\).
+Write \(R_0=r_1(K)\). At each real place of \(K\),
+complex conjugation projects
+to \(ct\), since it acts nontrivially on both the
+cyclotomic sign and the totally imaginary quadratic
+extension \(k/K\). On the nine embeddings of \(P_9\)
+it acts affinely with linear part negative exchange.
+It has a fixed point by averaging and hence three
+fixed points. On the cubic quotient given by
+\(e_1+e_2\) it has one fixed point, and on the other
+cubic quotient it has three. Each cyclic cubic change
+triples both real and complex counts. Consequently
+the four fields used at degree \(9N\), in the order of
+the displayed identity on the right, have respectively
+\(3R_0,3R_0,9R_0,9R_0\) real places. Taking \(R_0=1\)
+or \(N\) proves the stated signature alternatives. The identity therefore
+gives all required parity differences, completing the
+proof of the theorem.
+\hfill\(\square\)
+\end{document}

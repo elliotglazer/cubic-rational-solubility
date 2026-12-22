@@ -1,0 +1,1096 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs}
+\usepackage[margin=1.06in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\F}{\mathbf F_3}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\C}{\mathbf C}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\zz}{\zeta}
+\newcommand{\la}{\lambda}
+\newcommand{\BB}{\widehat B}
+\newcommand{\EE}{\mathcal E}
+\newcommand{\DD}{\widetilde A}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\Pic}{Pic}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\Nm}{N}
+\DeclareMathOperator{\Jac}{Jac}
+\DeclareMathOperator{\divi}{div}
+\emergencystretch=2em
+\title{Two constant Kummer characters on one cubic twist}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Two prescribed first divisions on a cubic twist admit a common
+plane of parameters when the cup of their characters vanishes.
+The row and column products of nine lines give the two divisions
+directly.  Their cyclic cover is the blowup of an elliptic product
+at its nine fixed points.  On a rational parameter line, independent
+characters require at least nine geometric branches.  In the case
+of equality every branch order is one modulo three.  We prove the
+last assertion using the two polarization discriminant modules of
+a genus-seven Jacobian.  We also determine the possible numbers of
+cubic pencils in the four affine directions of the branches.  The
+one-pencil and zero-pencil examples use specializations of counts
+of rational plane curves of degrees four and seven.
+\end{abstract}
+
+\section{The paired plane}
+
+Let $k$ have characteristic zero. Fix a primitive cube root of
+unity $\zz$, put $K=k(\zz)$ and $\OO=\Z[\zz]$, and let
+$\chi$ be the sign describing the action on $\zz$.  Write
+$G_k$ for the absolute Galois group.  Use
+\[
+ E_t:\ Y^2=X^3+t^2,\qquad T_t=(0,t),\qquad
+ \zz(X,Y)=(\zz X,Y),\qquad \la=\zz^2-\zz .
+\]
+Here $t\ne0$, $\la^2=-3$ and $E_t[\la]=\langle T_t\rangle$.
+Write $E=E_1$, $T=T_1$, and $[a]_{\rm sc}$ for the transport
+$(X,Y)\mapsto(a^2X,a^3Y)$ from $E_t$ to $E_{a^3t}$.
+
+Take $y\in Z^1(k,\F(\chi))$ and
+$\delta\in H^1(k,\F)$.  We identify $\F(\chi)$ with $\mu_3$
+using $\zz$.  The ordered first divisions on one twist satisfy
+\begin{equation}\label{ord}
+  g Q=\chi_g(Q+y_g T_t),\qquad g R=R+\delta_g T_t .
+\end{equation}
+Thus $\la Q$ is rational and $\la R$ is rational on the
+quadratic twist, viewed on the same geometric elliptic curve.
+When $K=k$ both are ordinary first Kummer characters.
+
+\begin{theorem}\label{plane}
+Assume $\delta\cup y=0$ in $H^2(k,\mu_3)$.  There are a plane
+$B$ over $k$ and a homogeneous polynomial $F$ of degree nine
+such that the twist $t=-F/2$ carries both ordered divisions
+\eqref{ord}.  Up to transport this family gives every pair on a
+dense open.  Over local fields of characteristic zero it permits
+both divisions to be approximated independently. Over number
+fields the same parameter can approximate finitely many prescribed
+local pairs, allowing different local twists up to transport.
+
+If the two characters on $G_K$ are independent, $F$ has nine
+distinct linear factors over $\bar k$ forming one Galois orbit.
+It is the norm of a ternary linear form from a field of degree
+nine over $k$, up to a constant.  Conversely, any pair
+\eqref{ord} over a field of characteristic zero implies
+$\delta\cup y=0$.
+\end{theorem}
+
+\subsection{Coordinates and the two divisions}
+
+On $E$ use the ordered triple
+\[
+                 w_i(P)=\frac{2}{X(P+iT)},\qquad i\in\F.
+\]
+Writing $(X,Y)$ for the coordinates of $P$, these three
+functions are $2/X,X^2/(1-Y),X^2/(1+Y)$ in that order.
+They have sum zero and product $-2$.  Conversely
+$X=2/w_0$ and $Y=(w_1-w_2)/(w_1+w_2)$.  This identifies
+$E$ birationally with the trace-zero triples of product $-2$.
+The projective triple is the degree-three quotient by $\zz$,
+which scales all entries by $\zz^2$.  Kernel translation
+$P\mapsto P+T$ cycles the indices and negation reverses
+them.  The fixed point $-iT$ maps to the projective triple
+whose vanishing entry is $i$.  On $E_t$ replace the triple by
+$2t/X(P+iT_t)$, of product $-2t$.
+
+Choose $c_g\in\mu_3$ with
+\begin{equation}\label{heis}
+              c_{gh}=c_g\,g(c_h)\,\zz^{\chi_g\delta_g y_h}.
+\end{equation}
+This is possible for a continuous cochain by the cup
+hypothesis.  By linear Galois descent there are independent
+linear forms $v_i$ on a three-dimensional $k$-space, with
+coefficients in $\bar k$, satisfying
+\begin{equation}\label{coord}
+              g v_i=c_g\zz^{\chi_g i\delta_g}v_{y_g+\chi_g i}.
+\end{equation}
+Indeed \eqref{heis} and the two cocycle rules give a semilinear
+action on the space with basis $v_i$, and one uses an invariant
+basis for its $k$-coordinates.  Take $B$ to be the corresponding
+projective plane and form
+\[
+ \ell_{ij}=v_{i+1}-\zz^j v_{i+2},\qquad
+ U_i=\la\prod_j\ell_{ij},\qquad V_j=\la\prod_i\ell_{ij}.
+\]
+Both triples have sum zero.  For $U_i$ use
+$v_{i+1}^3-v_{i+2}^3$.  For $V_j$ expand in $\zz^j$.
+The constant and cubic terms cancel and the other powers
+sum to zero over $j$.  Write $F=\prod U_i=\prod V_j$.
+
+If $\chi_g=1$ the multiplier of
+$\ell_{y_g+i,j+\delta_g}$ in $g\ell_{ij}$ is
+$c_g\zz^{(i+1)\delta_g}$.  If $\chi_g=-1$ the multiplier of
+$\ell_{y_g-i,j+\delta_g}$ is
+$-c_g\zz^{-(i+2)\delta_g-j}$.  Consequently
+\[
+                gU_i=U_{y_g+\chi_g i},\qquad
+                gV_j=V_{j+\delta_g}.
+\]
+In particular $F$ has coefficients in $k$.  These two triples
+give the ordered divisions on $E_{-F/2}$ by the preceding
+formulas.  Changing a representative of a projective point
+by a scalar $a$ scales the triples by $a^3$ and the twist by
+$a^9$, giving precisely transport by $[a^3]_{\rm sc}$.
+
+The nine factors are visibly distinct.  Independence on
+$G_K$ gives every translation on their index set.  Normalizing
+one factor by one nonzero coefficient in the original
+$k$-coordinates gives its equation over its stabilizer field.
+Its nine conjugates give the asserted norm formula.
+
+\subsection{The cover and the product}
+
+We work geometrically.  The nine lines form the dual Hesse
+arrangement.  Its triple points comprise the three coordinate
+points and the nine points with all coordinates nonzero
+whose three successive ratios are cube roots of unity.
+At such a point the indices $j_i$ of the three incident lines
+satisfy $\sum_i j_i=0$, so $j_i=a i+b$ in $\F$.  The coordinate
+points give the remaining triples $i=b$.  These twelve triples
+are the four parallel partitions of the affine plane of labels.
+All intersections have been accounted for, since the
+$12\binom32$ pairs exhaust the pairs of lines.
+
+Blow up these twelve points to obtain $\BB$.  Write $L$
+for the pullback of a line and $\EE_I$ for the sum of the
+three exceptional curves for a parallel partition $I$.  The
+strict transforms of the nine lines are disjoint and have
+square $-3$.  Take the cyclic cover
+\[
+     \pi:\DD\longrightarrow\BB,\qquad s^3=-F/2 ,
+\]
+removing the triple multiplicities at the exceptional curves.
+Precisely, the branch divisor is in $|3M|$, with
+$M=3L-\sum_I\EE_I=-K_{\BB}$.  Taking its cubic root gives
+a smooth surface, locally a cubic root of a regular parameter
+along the branch.  The reduced preimages $D_{ij}$ of the lines
+have square $-1$.  On this surface the two triples $U_i/s,V_j/s$
+give a rational map
+\begin{equation}\label{map}
+                 p:\DD\longrightarrow E^2 .
+\end{equation}
+It is regular.  After resolving indeterminacy by point blowups
+every exceptional fibre maps to a point since an abelian variety
+contains no rational curve.  The closed graph therefore projects
+finitely and birationally to the smooth source and is its graph.
+The deck transformation $s\mapsto\zz s$ acts on the two targets
+by simultaneous $\zz$.  Each $D_{ij}$ maps to $(-iT,-jT)$.
+
+\begin{lemma}\label{product}
+The morphism $p$ is the blowup of $E^2$ at its nine points
+in $E[\la]^2$.
+\end{lemma}
+\begin{proof}
+On $\BB$ the two projective triples give pencils with classes
+\[
+                 F_I=3L-\sum_{J\ne I}\EE_J
+\]
+for the row and column directions $I$.  Indeed the base of
+the three products for a direction consists of the other
+nine centres, each simple since the three incident lines
+belong to distinct products.  One blowup resolves the pencil.
+The two classes have mutual intersection $9-6=3$.  Thus the
+map of $\BB$ to the two quotient lines has degree three.
+Composing with $\pi$ gives degree nine.  The same composite
+factors through $p$ and the degree-nine quotient of $E^2$ by
+the two independent rotations.  Hence $p$ is birational.
+
+The ramification formula gives
+\[
+           K_{\DD}\sim\pi^*K_{\BB}+2\sum D_{ij}
+                       \sim\sum D_{ij}
+\]
+since $\pi^*M\sim\sum D_{ij}$.  The pullback under $p$ of a
+nowhere vanishing two-form vanishes along every $D_{ij}$.
+The equality of divisor classes leaves no further zeros on
+the projective surface.  Thus $p$ has no other exceptional
+curves.  Its disjoint exceptional curves of square $-1$ lie
+over distinct smooth points, proving the claim.
+\end{proof}
+
+\subsection{Recovering the parameter}
+
+To see necessity of the cup condition, start with any pair
+\eqref{ord} and choose $r^3=t$.  The corresponding pair
+$P_0=([r^{-1}]_{\rm sc}Q,[r^{-1}]_{\rm sc}R)$ is on $E^2$.
+If both entries are in $E[\la]$, the restrictions of both
+characters to $G_K$ vanish, so the cup vanishes by restriction
+and corestriction.  Otherwise use Lemma~\ref{product} in the
+split geometric coordinates, without first imposing any descent
+rule.  For $a,b\in\F$, with $v$ a vector of geometric values and
+$g$ acting on the coefficients of the formulas, taking
+$\epsilon=\chi_g$ gives
+\[
+ (gU_i)\big((\zz^{\epsilon l b}v_{a+\epsilon l})_l\big)
+       =U_{a+\epsilon i}(v),\qquad
+ (gV_j)\big((\zz^{\epsilon l b}v_{a+\epsilon l})_l\big)
+       =V_{j+b}(v).
+\]
+Here the variables of the split formulas are formal $v_i$,
+and $g$ acts on $\zz,\la$.  These are exactly the product
+computations following \eqref{coord} with $c_g=1$.
+
+The pair $gP_0$ transforms by the affine laws \eqref{ord}
+and a simultaneous rotation from $g r/r$.  The latter
+rotation is a deck change, invisible on the plane.  Uniqueness
+of the inverse in Lemma~\ref{product}, followed by the plane
+blowdown, now gives a vector $v$ representing the inverse
+parameter with
+\[
+           g v_i=b_g\zz^{\chi_g i\delta_g}v_{y_g+\chi_g i}
+               \qquad(b_g\in\bar k^\times).
+\]
+These formulas also hold on the exceptional curves of the
+plane blowup since the transformations are regular there.
+Composition gives \eqref{heis} with $b_g$ in place of $c_g$.
+Hence $\delta\cup y$ vanishes in the Brauer group, and it
+vanishes in $H^2(k,\mu_3)$ by the Kummer sequence and
+Hilbert's Theorem 90.
+
+Return to coordinates descended by \eqref{coord}.  The
+inverse parameter is now rational over $k$.  Away from the
+exceptional divisors of the plane blowup, use a $k$-rational
+representative of that parameter.  If $s$ is the radical
+of the inverse point above the parameter, then
+$g s/s=g r/r$ since the inverse intertwines the simultaneous
+rotation with the deck change.  Thus $s/r\in k^\times$
+gives the required transport on the two ordered divisions.
+The argument works over any extension field by restriction.
+It also works at the generic point of a curve, using a
+rational trivialization of $M$ if the resolved model is
+required.
+
+For a local field, the exceptional conditions for this
+inversion may be avoided by arbitrarily small divisible
+translations in each coordinate.  Indeed a nonempty space
+of local solutions of the affine laws on a fixed twist is
+a translate of the product of the corresponding two local
+elliptic groups.  Every open neighbourhood in this product
+is Zariski dense by density on each factor.  Images of
+isogenies are open on local points, by the inverse function
+theorem at zero.  In a sufficiently small parameter ball
+the twist ratio remains a cube, and the same local choice of
+transport and both ordered divisions vary continuously.
+Weak approximation in the three linear coordinates over
+a number field now proves Theorem~\ref{plane}.
+\hfill$\square$
+
+\begin{corollary}\label{three}
+A rational parameter space cannot give simultaneous arbitrary
+local approximation of three ordered divisions on a common
+cubic twist with specified constant first characters, even
+over a field containing $\zz$.
+\end{corollary}
+\begin{proof}
+Over geometric constants let $s^3=t$ on the parameter
+space $\PP^m$.  After trivialization the three maps give a
+rational map of the cover to $E^3$ equivariant for simultaneous
+rotation.  If the cover is split, the maps on its components
+are constant.  Otherwise pull back a product of the three
+invariant elliptic differentials.  It descends to a rational
+three-form on $\PP^m$ since the rotation acts by $\zz^3=1$.
+The form is regular in codimension one.  Indeed the map from
+the normal cover to $E^3$ is defined at generic points of
+divisors by properness, and a pole downstairs would persist
+upstairs.  In local parameters a pole of order $b\ge1$ has
+pullback order at most $-eb+(e-1)<0$ for ramification index
+$e$, by separating terms with and without the normal
+differential and using separability in residue.  Thus the
+form is zero, since $\PP^m$ has no regular three-form.  In
+characteristic zero the geometric image has dimension at most
+two.  The finite choices of a common rotation do not change
+this bound, whereas arbitrary local approximation on any one
+admissible twist would give a Zariski dense subset of $E^3$.
+\end{proof}
+
+\section{The minimal branch degree}
+
+From now on $k$ is a number field. Consider a pair
+\eqref{ord} over $k(z)$ with the two first characters
+constant and independent on $G_K$. Both divisions are
+defined over $\bar k(z)$ since their geometric translation
+characters vanish. A branch is a geometric place where
+$\operatorname{ord}(t)$ is nonzero modulo three, including
+infinity when appropriate.
+
+\begin{theorem}\label{minimal}
+Every Galois orbit over $K$ of branches has size divisible
+by nine. The bound nine is attained. If the total is nine,
+then every branch order is one modulo three.
+\end{theorem}
+
+For the divisibility assertion, let $C$ be the smooth
+projective model of $s^3=t$. We consider the case of
+nonempty branch locus. Each branch yields a fixed point
+of the deck transformation. The two maps to $E$ after
+trivialization there have values in $E[\la]$. Their
+labels, the coefficients of $T$, transform over $K$ by
+all translations of $\F^2$ by \eqref{ord}, since Galois
+acts on the map coefficients by fixing $z,s$. This proves
+divisibility. A general $k$-line in Theorem~\ref{plane}
+has exactly nine branches, giving sharpness for the
+characters whenever the cup condition holds.
+
+It remains to prove the assertion about the orders.
+Transitivity makes their residues equal. Suppose they are
+two. For the rest of this section use instead $C:s^3=1/t$
+with deck generator $D:s\mapsto\zz s$. All its exponents
+are one, so $D$ acts on the nine fixed tangent lines by
+$\zz$. The given pair trivialized by $1/s$ has deck sign
+minus, meaning that the maps satisfy $\phi D=\zz^{-1}\phi$.
+Their labels still identify the fixed points with
+$G=\F^2$ with all translations over $K$.
+
+\subsection{Labels and the degree form}
+
+Let $\mathcal H^\pm$ be the modules over $\OO$ of geometric
+maps $C\to E$ of the two deck signs modulo constants.  A map
+equivariant modulo constants has an equivariant representative
+by subtracting its value at one fixed point. These modules are
+free of finite rank since maps modulo constants inject on integral
+first homology and $\OO$ is Euclidean. Use the integral Hermitian
+form, conjugate-linear in the first variable,
+\[
+                H(\phi,\psi)=\psi_*\phi^*\in\operatorname{End}(E)
+                              =\OO
+\]
+on the degree-zero Picard varieties. Its diagonal is the
+degree, with constants assigned degree zero. For opposite signs
+it vanishes since the composite would intertwine $\zz$ and
+$\zz^{-1}$.
+
+\begin{lemma}\label{labels}
+For either sign, labels modulo constants induce an injection
+\begin{equation}\label{inj}
+   \mathcal H^\pm/\la\mathcal H^\pm
+           \ \longrightarrow\
+   \{L:G\longrightarrow\F\mid\sum_{P\in G}L(P)=0\}/\F .
+\end{equation}
+For maps of either sign, writing $\epsilon$ for the sign of
+$\phi$, one has
+\begin{equation}\label{dot}
+ H(\phi,\psi)\equiv-\epsilon\sum_{P\in G}L_\phi(P)L_\psi(P)
+                                      \pmod\la .
+\end{equation}
+\end{lemma}
+\begin{proof}
+For the injection, equalize a constant label to zero by
+kernel translation, and pull back $\la:E\to E$ along
+the map. The resulting étale torsor has the action
+$(P,R)\mapsto(DP,\zz^\epsilon R)$, commuting with kernel
+translation. All points over a fixed point are fixed. The
+quotient is therefore an étale degree-three torsor over the
+quotient line. At each fixed point this follows by taking
+invariants in the three completed local rings, each isomorphic
+to the local ring of $C$ after completion. Away from them it is
+ordinary descent through a free action. This torsor is trivial
+over geometric constants by Riemann--Hurwitz, and a section
+gives an equivariant division.
+
+The local degree at each fixed source point of a nonconstant
+map is $\epsilon$ modulo three by the action on the local
+parameters. Over any of the three fixed target values other
+points in the fibre occur in threes. Thus the three label
+counts are congruent modulo three, proving the sum assertion.
+Apply $\psi_*\phi^*$ to $[T]-[0]$. Nonfixed orbits in the two
+fibres contribute zero by $1+\zz+\zz^2=0$. The fixed contribution
+in units of $T$ is
+\[
+  \epsilon\sum_P
+  \left(1_{L_\phi(P)=1}-1_{L_\phi(P)=0}\right)L_\psi(P).
+\]
+The indicator difference is $2-L_\phi(P)$ in $\F$, giving
+\eqref{dot}. Constants satisfy the same conclusions.
+\end{proof}
+
+The negative maps of the prescribed pair span the two
+linear functions on $G$. They are independent over $\OO$
+by \eqref{inj}. The genus of $C$ is seven by Riemann--Hurwitz.
+Geometrically write $1/t$ as a squarefree polynomial of degree
+nine up to cubes, moving infinity off the branches. The forms
+\[
+                 z^i\,dz/s\ (0\le i\le1),\qquad
+                 z^i\,dz/s^2\ (0\le i\le4)
+\]
+are regular by their orders at ramification and infinity and
+form a basis. The negative eigenspace thus has dimension two.
+Independent maps over $\OO$ induce a surjection of the Jacobian
+onto the corresponding power of $E$. Indeed any proper image
+would be killed by a nonzero map to $E$, by taking an isogeny
+complement using the polarization and a nonzero coordinate
+projection. Consequently $\mathcal H^-$ has rank two and is
+fixed pointwise by Galois over $K$.
+
+The connected kernel of the resulting surjection to $E^2$
+has scalar deck action $\zz$ on its tangent space. Its period
+lattice is free over $\OO$ of rank five. An $\OO$-basis is
+complex linearly independent since the periods span the
+whole real tangent space. Thus it is a product of five copies
+of $E$. The analytic homomorphisms here are algebraic by
+projectivity and descend to geometric constants since their
+graphs have dense algebraic torsion points. The polarization
+complement is deck-stable because the deck action preserves the
+canonical polarization. Extending the five projections up to
+isogeny therefore shows that $\mathcal H^+$ has rank five.
+
+Let $\mathcal R=\OO_\la^{\wedge}$ be the valuation ring
+completed at $\la$ and put $\mathcal L=\mathcal H^+\otimes_\OO
+\mathcal R$. By \eqref{inj} and orthogonality to the negative
+labels, its reduction is exactly the space
+\begin{equation}\label{space}
+ N_0\oplus Q_0
+  =\langle X,Y\rangle\oplus\langle X^2,XY,Y^2\rangle
+\end{equation}
+modulo constants, where $X,Y$ are coordinates on $G$. In
+fact the functions displayed are independent and orthogonal
+to the linears. The sum-zero space modulo constants has
+dimension seven and nondegenerate dot product, proving equality.
+On these column coordinates the Galois action and reduced
+Gram matrix are
+\begin{equation}\label{gram}
+  \begin{pmatrix}I&J_v\\0&I\end{pmatrix},\qquad
+  J_v=\begin{pmatrix}2v_1&v_2&0\\0&v_1&2v_2\end{pmatrix},
+  \qquad 0\oplus P,\qquad
+  P=-\begin{pmatrix}0&0&1\\0&1&0\\1&0&0\end{pmatrix}.
+\end{equation}
+Here every translation of the arguments $v\in G$ occurs.
+
+\subsection{Scalar action on the discriminant module}
+
+Write $\mathcal L^\#$ for the dual of $\mathcal L$ under $H$. We claim that each
+Galois element acts on $\mathcal L^\#/\mathcal L$ as multiplication by a unit of $\mathcal R$.
+This is a statement about the whole finite module, including
+the part killed by $\lambda^2$.
+
+For the proof embed $\bar K$ in $\mathbf C$, put $J=\mathrm{Jac}(C)$,
+and use the period lattice $\Lambda=H_1(J,\mathbf Z)$, with the
+perfect integral alternating form from its principal polarization.
+It is an $\mathcal O$-module via $D$ on $J$ induced by pushforward.
+The deck trace vanishes since the quotient has genus zero.
+Choose a generator $e$ of $H_1(E,\mathbf Z)$ over $\mathcal O$.
+The maps $\phi\mapsto\phi^*e$ for the two signs identify their
+integral modules with the two primitive sublattices
+$\Lambda_+,\Lambda_-$ in the corresponding complex tangent
+eigenspaces. Here we view periods as vectors in the tangent
+space. Indeed $D\phi^*=\phi^*\zeta^{\pm1}$ by polarization
+duality. Conversely if $w$ is a period in one eigenspace,
+the complex line map sending $e$ to $w$ sends the other period
+$\zeta e$ to $D^{\pm1}w$, so gives an elliptic homomorphism to
+$J$. It is algebraic and defined over $\bar K$ by the graph and
+torsion argument above. Taking the polarized
+dual and restricting along the Abel map gives the required
+map modulo constants. The identifications are respectively
+conjugate-linear and linear over $\mathcal O$.
+
+The two lattices are orthogonal, since $\psi_*\phi^*=0$ for
+opposite signs. Their ranks sum to the full rank. For each sign
+the dual with respect to the alternating form corresponds to
+the Hermitian dual. In fact the alternating form on
+$\phi^*e,\psi^*e$ equals the elliptic alternating form on
+$e,\phi_*\psi^*e$. Testing also with $\zeta\psi$ recovers
+integrality in $\mathcal O$ by perfectness on the elliptic
+periods. These statements persist upon completion at three.
+
+After completion $\Lambda$ identifies with the Tate module
+via the torsion points represented by periods divided by $3^n$.
+Each Galois element acts by a similitude of the alternating form,
+commutes with $D$ and preserves the two lattices. Indeed the
+elliptic Tate module has rank one over $\mathcal R$, so $\sigma e=r_\sigma e$
+for a unit $r_\sigma\in \mathcal R^\times$. Hence
+\[
+               \sigma(\phi^* e)=(\sigma\phi)^*(r_\sigma e).
+\]
+The right side differs from $(\sigma\phi)^*e$ by multiplication
+by $r_\sigma$ or $\bar r_\sigma$ under the deck module structure,
+according to sign. In particular the action on the entire
+negative space is scalar since its maps are Galois-fixed.
+
+By unimodularity, the discriminant modules of the two primitive
+orthogonal lattices are equivariantly isomorphic over $\mathcal R$. To
+see this, project $\Lambda\otimes\mathbf Z_3$ to the two summands
+over $\mathbf Q_3$. Each projection surjects onto the dual lattice because
+a linear functional on a primitive summand extends to the full
+lattice, where it is represented by an integral vector. The
+quotient by the sum of the two lattices thus maps isomorphically
+onto either discriminant module. The projections commute with
+Galois and $D$. This transfers scalar action to the positive
+discriminant. The unit factor $r_\sigma$ and the conjugation in
+the identification with $\mathcal L$ preserve scalarity, proving the claim.
+
+\subsection{Rescaling the linear and quadratic parts}
+
+Lift the decomposition \eqref{space} to free summands $\mathcal L=N\oplus Q$,
+orthogonal under $H$. This is possible by lifting a basis of
+$Q_0$ and subtracting the projections onto $Q$ from lifts of
+$N_0$, since \eqref{gram} is invertible on $Q_0$. The Gram matrix is
+$\mathrm{diag}(S,P')$, with $S\equiv0$ and $P'\equiv P$
+modulo $\lambda$. The Galois image in $\mathcal L$ is finite since a
+basis of the original module is defined over a finite extension.
+
+We will use the following congruence facts. In any finite
+matrix group over $\mathcal R$, an element congruent to the identity
+modulo $\lambda^2$ is the identity. Indeed for $I+\lambda^m B$
+with $m\ge2$ and $B$ nonzero modulo $\lambda$, cubing raises
+$m$ by exactly two, and a power prime to three leaves it
+unchanged. An element congruent to the identity modulo
+$\lambda$ therefore has cube the identity. Its first digit
+$B=(g-I)/\lambda\bmod\lambda$ satisfies $B^3=B$ by the
+binomial formula and $\lambda^2=-3$. In particular a nonzero
+nilpotent first digit is impossible.
+
+We first prove $S\equiv0\bmod\lambda^2$. If this fails,
+$A=S/\lambda\bmod\lambda$ is a nonzero two by two alternating
+matrix, hence invertible. Use a Galois element $g$ with
+$v=(1,0)$ in \eqref{gram}, and write its lower left block as
+$\lambda B$ with $B$ integral. The upper right block of
+$g^*\mathrm{diag}(S,P')g=\mathrm{diag}(S,P')$ gives, modulo
+$\lambda$ after division by $\lambda$,
+\[
+                        B^t P=A J_v .
+\]
+Putting $T=g-I$, one has
+\[
+        \frac{g^3-I}{\lambda}\equiv\frac{T^3}{\lambda}
+          \equiv\begin{pmatrix}0&J_v B J_v\\0&0\end{pmatrix}
+                          \pmod\lambda.
+\]
+Here $T$ reduces to the strictly upper block in \eqref{gram}, so the
+only order-one term in $T^3$ uses its lower left block once.
+But $J_v B J_v=J_v P^{-1}J_v^t A^t J_v$ is nonzero since
+$J_v P^{-1}J_v^t=\mathrm{diag}(0,-1)$ and $A^t J_v$ is
+surjective. This gives an impossible first digit of $g^3$.
+
+Thus $3$ divides $S$, and the same upper right equation shows
+that every lower left block of $g$ is divisible by $\lambda^2$.
+The sublattice
+\[
+                    \mathcal L'=N\oplus\lambda Q
+\]
+is Galois-stable with action congruent to the identity modulo
+$\lambda$. Its integral form $H/3$ has reduction
+$\mathrm{diag}(h,P)$, where $h=S/3\bmod\lambda$ is symmetric,
+possibly singular. Identify $\mathcal L'/\lambda \mathcal L'$ with $N_0\oplus Q_0$
+using the scaled basis on the second summand.
+
+In this basis every first digit has the shape
+\begin{equation}\label{firstdigit}
+         \frac{g-I}{\lambda}\bmod\lambda=
+              \begin{pmatrix}\kappa_g I_2&J_v\\ *&*\end{pmatrix}.
+\end{equation}
+For the scalar entry use the discriminant calculation. Since $3$ divides $S$,
+$\lambda^{-2}N$ is contained in $\mathcal L^\#$. Scalar action on the
+discriminant implies $(g-c_g)N\subseteq\lambda^2 \mathcal L$ for
+some $c_g\in \mathcal R^\times$, necessarily $1$ modulo $\lambda$
+by \eqref{gram}. This proves the upper left assertion with
+$\kappa_g=(c_g-1)/\lambda\bmod\lambda$. The upper right
+assertion follows directly from \eqref{gram} after rescaling.
+
+\subsection{Four lines cannot furnish five eigenvectors}
+
+The first digits in \eqref{firstdigit} commute. Indeed the Galois action
+on $\mathcal L'$ is congruent to the identity modulo $\lambda$, so
+every commutator is congruent to the identity modulo
+$\lambda^2$ and hence trivial by finiteness. The first digits
+are diagonalizable over $\mathbf F_3$ by $B^3=B$. They are
+self-adjoint for the reduced form $\mathrm{diag}(h,P)$ by
+expanding the isometry equation to first order, since
+$\bar\lambda=-\lambda$. In particular simultaneous eigenvectors
+with distinct eigenvalue functions are orthogonal, even when
+$h$ is singular.
+
+Take a simultaneous eigenbasis $(n_i,q_i)$, $1\le i\le 5$.
+By \eqref{firstdigit}, writing $\rho_i(g)$ for its eigenvalues,
+\begin{equation}\label{eigen}
+                  J_v q_i=(\rho_i(g)-\kappa_g)n_i .
+\end{equation}
+Interpret $n_i$ as a linear form and $q_i$ as a homogeneous
+quadratic. If $q_i\ne0$ then $n_i\ne0$ and all the derivatives
+of $q_i$ are multiples of $n_i$. By symmetry of the Hessian
+and invertibility of two, $q_i=a_i n_i^2$ for $a_i\ne0$.
+Here $\rho_i(g)-\kappa_g=2a_i n_i(v)$. Normalize $n_i$ by
+scaling the eigenvector to use one fixed representative for
+each projective direction.
+
+At least three of the $q_i$ are nonzero since they span $Q_0$.
+For different directions with $q_i,q_j\ne0$ the eigenvalue
+functions differ. Orthogonality and \eqref{gram} give
+\begin{equation}\label{offdiag}
+             h(n_i,n_j)=-P(q_i,q_j)
+                 =a_i a_j\det(n_i,n_j)^2=a_i a_j\ne0.
+\end{equation}
+A direction cannot occur twice among the nonzero quadratics.
+Otherwise the two normalized coefficients $a_i$ differ by
+independence, contradicting \eqref{offdiag} against any different direction.
+Consequently either three or four of the quadratics are nonzero.
+
+For each remaining eigenvector $q_i=0$, \eqref{eigen} gives
+$\rho_i(g)=\kappa_g$. Thus $n_i$ is orthogonal under $h$ to all
+directions of the nonzero quadratics. Those span $N_0$, so
+$n_i$ lies in the radical of $h$. With three nonzero quadratics
+the two remaining vectors force $h=0$, contrary to \eqref{offdiag}.
+With four, every projective direction occurs, including the
+line of the remaining radical vector, again contrary to \eqref{offdiag}.
+This contradiction proves Theorem~\ref{minimal}.
+\hfill$\square$
+
+\section{Four possible directions for a cubic pencil}
+
+Assume there are nine branches, with independent characters as
+above.  Restore $s^3=t$ and $D:s\mapsto\zz s$, so the two
+given divisions determine positive maps on $C$ fixed modulo
+translations over $K$.  Label the branches by $G=\F^2$ from
+this pair.  In each of the four parallel partitions of $G$
+form the three binary cubics with roots the corresponding
+triples of branches.  We call the partition a \emph{pencil}
+if these cubics span a space of dimension two. It is a
+property of the parameter line with its Galois action, since
+these partitions are precisely the four orbit partitions
+for the order-three subgroups of the translation group.
+
+\begin{theorem}\label{pencils}
+The number of pencils is zero, one, two or four.  All four
+counts occur over number fields containing $\zz$, with
+independent constant first characters.  Let $f,g$ denote
+the positive maps of the given pair.  If
+\[
+        D_0=\det H(f,g)_{\rm mat}/3
+\]
+is prime to three, the pencils correspond exactly to the
+directions of degree-three maps in the Galois-invariant
+module modulo constants.  That module has rank two over
+$\OO$, and the index of the span of $f,g$ is an Eisenstein
+norm dividing $D_0$.  Here $H(f,g)_{\rm mat}$ denotes
+the two by two Gram matrix, distinguished from the
+individual entry $H(f,g)$.
+\end{theorem}
+
+\subsection{Lifting a pencil}
+
+All the labels and pairings of Lemma~\ref{labels} apply
+since the source deck multipliers at the fixed points are
+$\zz$. In the positive module modulo constants let
+$\mathcal M$ denote the invariants of $G_K$. Any invariant
+class has an equivariant representative whose Galois
+translates differ by elements of $E[\la]$. Its label is
+therefore affine on $G$, since every first difference
+is constant. The module $\mathcal M$ is saturated in
+$\mathcal H^+$ by torsion freeness. Reduction modulo
+$\la$ injects $\mathcal M/\la\mathcal M$ into the two
+linears by \eqref{inj}, and the given pair spans those
+linears. Thus $\mathcal M$ has rank two. By \eqref{dot}
+the entries of its Hermitian form are in $(\la)$,
+and all degrees are divisible by three. Its Gram
+determinant is a positive integer divisible by three.
+The index of the given span is the norm of a determinant
+over $\OO$, and the Gram determinant of the pair is
+multiplied from that of $\mathcal M$ by this same index.
+This proves the index assertion.
+
+A positive equivariant map of degree three gives a degree-three
+map on the quotient lines. The three fixed target values
+receive all nine source branches, necessarily three each,
+with simple preimages. The three projective triple coordinates
+are therefore binary cubics with these roots and zero sum.
+If the labels are affine they give a pencil in the listed
+directions. Conversely a pencil gives a geometric map $u$
+to $E$ of degree three with this partition. Indeed scale
+the three cubics $A_i$ individually to give sum zero,
+possible with nonzero coefficients because their zero sets
+are disjoint. By Theorem~\ref{minimal} their product is
+$t$ times a cube over geometric constants, by the degree-zero
+Picard group of the line. After multiplying the triple by
+a common rational function and dividing by $s$ we have
+product $-2$ and hence the required map. It is unique
+modulo units in $\OO$ and kernel translation for a fixed
+partition. The relation is unique up to scale, the order
+is adjusted by sign and translation, and the fixed product
+leaves only a cube root of unity for the common multiplier.
+
+Each $u$ so obtained has a nonconstant affine label.
+Indeed any labeling of the three parallel fibres by
+three distinct values is affine. Every Galois element
+preserves the partition and on its labels acts by
+translation. The uniqueness just proved gives
+\begin{equation}\label{rotation}
+                     \sigma u=\zz^{\kappa(\sigma)}u
+                                        +x(\sigma)T ,
+\end{equation}
+for characters of $G_K$, with $x$ the translation on
+labels. The sign in the unit is positive since an affine
+translation on the three labels has no sign change.
+
+We use a simple observation on differences. If a function
+on $G$ has affine first differences in every direction,
+it is a polynomial of total degree at most two. The linear
+parts of the differences form a bilinear function of the
+direction and the argument. Commutativity of differences
+makes it symmetric. Subtract half its diagonal quadratic
+to leave constant first differences.
+
+Choose $F_0$ in the given span whose label agrees with that
+of $u$, translating by a kernel point as needed. Then
+$F_0-u=\la m$ by the proof of Lemma~\ref{labels}.
+The two translations in \eqref{rotation} and in the
+equation for $F_0$ are the same, so
+\[
+              \sigma m-m=
+                 \frac{1-\zz^{\kappa(\sigma)}}{\la}u
+                                    \pmod{\langle T\rangle}.
+\]
+Consequently the label of $m$ is quadratic of degree at
+most two. By \eqref{dot} it is orthogonal modulo $\la$
+to every invariant map, since quadratics and affine
+functions have zero dot product on $G$. If $\kappa$
+is nontrivial, $u$ is itself orthogonal to $\mathcal M$
+by Galois invariance of the Hermitian form. Thus
+$H(F_0,\mathcal M)\subseteq(3)$. Complete $F_0$ modulo
+$\la$ by an independent label. The resulting two maps
+span a sublattice of index prime to three in the given
+span, and their Gram determinant is divisible by nine.
+This is impossible if $3\nmid D_0$, proving the numerical
+criterion.
+
+\subsection{Why three pencils imply four}
+
+Suppose two different pencils have maps $u,v$ with nonzero
+cross entry $H(u,v)$. That entry is divisible by $\la$ by
+\eqref{dot}. Its squared norm is less than nine by positive
+definiteness on independent maps. The only nonzero
+Eisenstein norm divisible by three below nine is three,
+since two is inert. Adjust a unit so that $H(u,v)=\la$.
+Then $u+\zz^2 v$ and $u-\zz v$ both have degree three
+and their labels give the two remaining pencils.
+
+Suppose instead there are three mutually orthogonal pencil
+maps $u,v,w$. By sign and translation we can make their
+labels sum to zero, since any two directions are independent
+and the unique relation has all coefficients nonzero. For
+$j,l\in\F$ take the geometric lifts
+\[
+                 M_{jl}=(u+\zz^j v+\zz^l w)/\la
+\]
+given by Lemma~\ref{labels}. Every lift has degree three
+by orthogonality. Its label is quadratic of degree at most
+two by \eqref{rotation} and the difference observation,
+since the three translation characters sum to zero.
+Modulo constants the labels of the nine lifts differ by
+all linear forms by subtraction of the equations for $M_{jl}$
+and $M_{00}$ and independence of the labels of $v,w$.
+For some lift the label therefore has just a homogeneous
+quadratic and a constant. It is invariant under
+$P\mapsto-P$ on $G$. Such a function cannot take all three
+values three times, since that involution has only one
+fixed point. This contradicts degree three.
+
+\section{Realizing the pencil counts}
+
+We give examples over fields containing $\zz$. Start with
+$k=\Q(\zz)$ and the cubic characters of $3,-2$, which
+are independent by valuations and have zero cup. Indeed
+$-2$ is the norm of $1-\sqrt[3]3$ from $k(\sqrt[3]3)$,
+so the cup vanishes by the projection formula.
+More generally use any independent pair over such a field
+with zero cup. In what follows we allow finite extensions
+of degree prime to three, preserving independence.
+
+\subsection{Four pencils on the plane}
+
+The two other directions of the arrangement, beyond rows
+and columns, also give pencils. In the split formulas put
+\[
+                 W_h^\epsilon=\prod_i\ell_{i,\epsilon i+h}
+                             \qquad(\epsilon=\pm1).
+\]
+The three products for each sign have sum zero. To see this
+expand in $\zz^h$ as for the column products, observing
+that $\sum_i\epsilon i=0$. Thus each direction gives an
+elliptic map on $\DD$ by using the corresponding triple,
+including the factor $\la$, and dividing it by $s$.
+The quotient pencil has the class $F_I$ of
+Lemma~\ref{product}. The maps take fixed values on all
+the $D_{ij}$ and so give morphisms on $E^2$. Such a morphism
+is a translation plus a linear combination of the two
+coordinates over $\OO$. Indeed its lift to the complex
+universal covers has periodic bounded derivatives. The
+constant is in $E[\la]$ by equivariance.
+
+On restriction to the cyclic cover of a general parameter
+line, the degrees are all three by $F_I\cdot L=3$ and the
+two degree-three quotients. This already supplies the
+four-pencil example. Let $f,g$ be the two original coordinates
+on the product, also denoting their restrictions by $f,g$.
+Their cross term on this line cannot be zero. Otherwise
+the degree form would be three times the identity, giving
+only two degree-three directions in their span, whereas
+the four displayed maps belong to that span up to constants.
+By the norm argument above, up to multiplying $g$ by a unit,
+we have $H(f,g)=\la$. Then the other two degree-three maps
+are, up to units and translations,
+\begin{equation}\label{four}
+                       f+\zz^2 g,\qquad f-\zz g .
+\end{equation}
+Indeed these have degree three and the two remaining label
+directions, so the uniqueness of triples applies. The
+equalities persist on the entire product, since a linear
+combination constant on the line cover has degree zero and
+the form there is positive definite.
+
+Let $\Gamma$ be a geometrically integral rational plane curve
+with multiplicities $m_i$ at the three centres of each of the
+four groups, in the order $f,g$ and \eqref{four}. Write
+$d=\deg\Gamma$. Suppose it is not an arrangement line and
+\begin{equation}\label{one}
+                          d-\sum_{i=1}^4 m_i=1 .
+\end{equation}
+Its strict transform on $\BB$ meets each of the nine
+strict lines in a single transverse smooth point. They are
+distinct since those lines are disjoint. The degree-nine
+divisor they give on the normalization is rational over
+the field of definition. As the geometric genus is zero,
+adding four canonical divisors and using Riemann--Roch
+produces a rational point, so the normalization is a
+parameter line over that field.
+
+The restricted scalar has exactly nine branches, all with
+order one modulo cubes, since the exceptional multiplicities
+removed were three. The ordered divisions retain their
+constant first characters. The four degrees of the elliptic
+maps are the degrees of their quotient pencils, namely
+\begin{equation}\label{degrees}
+               F_i\cdot[\Gamma]=3d-3\sum_{j\ne i}m_j
+                                 =3(1+m_i)
+\end{equation}
+on the blowup, where $[\Gamma]$ now means strict transform.
+
+\subsection{Two pencils}
+
+Use $d=3$ and $m_i=(1,1,0,0)$ in the indicated order.
+The plane cubics $W_h^\epsilon$ give the anticanonical map
+on the plane blown up at the six row and column centres.
+Here are details to check the required linear system. In
+the plane the base of the three products of each partition
+is precisely the centres of the other three groups, each
+simple, as in Lemma~\ref{product}. Hence the six cubics
+together have just the stated six base points, and give
+a morphism after blowing up those points. In the expansion
+\[
+ W_h^\epsilon
+ =-\zz^h\sum_i\zz^{\epsilon i}v_i v_{i+2}^2
+      +\zz^{-h}\sum_i\zz^{-\epsilon i}v_i v_{i+1}^2
+\]
+the two Fourier characters on each of two disjoint sets of
+monomials give rank four. The image lies on the cubic surface
+in projective three-space given by the two trace-zero triples
+with equal products. This surface is smooth since either
+binary cubic product has distinct factors, so its gradient
+can vanish only at the origin. The pulled-back hyperplane
+has square $9-6=3$. Thus the image is the surface and the
+map has degree one. It is an isomorphism since the canonical
+classes agree by pullback, so there is no exceptional divisor.
+
+The construction descends since the complete system of cubics
+through the six centres does. Its dimension as a vector space
+is four, for a cubic through the three coordinate points has
+seven coefficients, and evaluation at the three column points
+has rank three on those monomials by the three Fourier characters.
+Take a tangent section at a general rational point of this
+rational surface. It is irreducible since a reducible singular
+plane cubic has a line through the singularity, whereas a
+general point lies on no line of the surface. Indeed lines
+on a smooth cubic surface have square $-1$ by adjunction and
+are isolated in the projective scheme of lines. The section
+misses any other prescribed finite set of points for a
+general choice since the points of tangency whose tangent planes
+contain a fixed point lie on its polar quadric, which cannot
+contain the smooth cubic. Projecting from the singular point
+gives rationality. Blowing down therefore gives the required
+plane cubic with the indicated multiplicities.
+
+By \eqref{degrees} the two maps in \eqref{four} have degree
+three. They are orthogonal since $f,g$ have degree six and
+both diagonal degrees equal three, giving $H(f,g)=3\la$.
+If there were another pencil, a nonorthogonal pair of the
+three pencil maps would generate all four degree-three
+directions by the preceding section. Its determinant would
+be six. The orthogonal pair of determinant nine would belong
+to its span by uniqueness, which is impossible since nine is
+not six times an integral norm. The case of three mutually
+orthogonal maps has already been excluded. This gives
+exactly two pencils.
+
+\subsection{One pencil and no pencil}
+
+For one pencil take $d=4$ with $m_i=(0,1,1,1)$. For no
+pencil take $d=7$ with $m_i=(1,1,2,2)$. The four degrees
+from \eqref{degrees} give respectively
+\[
+            \begin{pmatrix}3&\la\\-\la&6\end{pmatrix},
+            \qquad
+            \begin{pmatrix}6&\la\\-\la&6\end{pmatrix}.
+\]
+Indeed equality of the last two degrees implies the cross
+entry has zero real part and their value determines its
+imaginary part. Thus $D_0$ is respectively five and eleven.
+Both are inert primes in $\OO$, so no nontrivial Eisenstein
+norm divides them. The index criterion already proved in
+Theorem~\ref{pencils} shows the two displayed generators
+span the entire invariant module and every pencil must
+come from this module. In the quartic case
+\[
+       \deg(u f+v g)
+          =3|u+\la v/3|^2+5|v|^2 .
+\]
+The only degree-three maps have $v=0$, giving precisely
+one pencil. In the septic case the corresponding form is
+$6|u+\la v/6|^2+(11/2)|v|^2$, never three.
+
+\begin{proposition}\label{special}
+The quartic and septic of the preceding paragraph both exist
+after extensions of degree prime to three, of degrees at most
+$620$ and $4\,974\,460$ respectively. Each can also be required
+to contain any two further rational points in a dense open
+of the product of the parameter plane with itself, as smooth
+points.
+\end{proposition}
+
+\begin{proof}
+We use only general-position enumerative results. The
+number of rational quartics through eleven general points
+is $620$ by \cite[\S0.6, pp.~8--10]{FP}. The number of
+rational septics with six prescribed general double points
+through eight further general points is $4\,974\,460$ by
+\cite[Theorem~4.1, p.~12, and the table on p.~25]{GP}.
+In the latter case the expected number of additional
+points is $21-12-1=8$, so their theorem gives an enumerative
+count of immersions from the projective line on the
+six-point blowup. Each is birational onto its image since a
+higher-degree map to the normalization would ramify.
+Blowing down gives the stated plane curves. Both counts
+are prime to three.
+
+In the quartic case take the nine required centres and the
+two additional points. In the septic case use the six double
+centres and the other six centres together with the two
+additional points. Deform the prescribed finite sets over
+$k(t_0)$ to general position, keeping the multiplicity
+groups separate and specializing to the given positions
+at $t_0=0$. Explicitly place all points in an affine chart
+and write their coordinate pairs in the corresponding
+finite étale algebras. Add $t_0$ times two general elements
+of each algebra. After splitting, all velocities are
+independent and their $k$-points are Zariski dense. This
+puts the geometric generic configuration in the required
+general-position open. The characteristic-zero counts
+apply after embedding the geometric fields in $\C$.
+
+Galois permutes the finitely many geometric equations in
+the generic fibre. One equation, viewed projectively,
+therefore has field of definition of degree prime to three
+and bounded by the count. In that field extend the $t_0$-adic
+place so that the residue degree is still prime to three.
+This is possible since the sum of ramification index times
+residue degree equals the extension degree by finite
+normalization of the parameter line. Scale the coefficients
+to specialize the equation nontrivially. The resulting
+degree-$d$ cycle is over this residue field, and has at
+least the required multiplicities since vanishing of values
+and first partials specializes.
+
+Each geometric component of the cycle is rational. Indeed
+after a further extension solely to check this geometric
+assertion, parameterize the generic curve by a projective
+line. Resolve the resulting rational map from the ruled
+surface over the normalized parameter curve to the plane
+over that curve by point blowups above the special fibre.
+The image of the proper morphism is the closure of the
+generic curve by density. This closure is defined by the
+primitive equation, which has no vertical component. All
+components of the special fibre in the source are rational,
+so each nonconstant image is rational by Riemann--Hurwitz
+on normalizations.
+
+The residue field extension preserved transitivity on the
+nine lines. None can be a component since $d<9$. On the
+twelve-point blowup the total strict cycle meets each strict
+line with intersection at most $4-3=1$ or $7-6=1$, respectively.
+No rational component can be disjoint from all the lines.
+Otherwise the cubic cover pulled back to its geometric
+normalization would be étale, hence trivial. A rational
+component upstairs would map nontrivially to $E^2$, since
+by Lemma~\ref{product} the only curves contracted are the
+preimages of the nine lines.
+
+At least one geometric component has Galois orbit of size
+prime to three, as the total degree is prime to three.
+Passing to the field of definition of that component still
+preserves transitivity on the nine lines. Thus it meets all
+nine, exhausting the allowed intersections. Its multiplicity
+is one, and no other component can occur. Therefore the
+cycle over the original residue field is geometrically
+integral. All the required centre multiplicities are exact,
+since each centre belongs to at least one line.
+
+Finally the families of integral rational images of either
+class on $\BB$ have dimension at most two. For a general
+parameterization $h:\PP^1\to\BB$ birational onto its
+image, $\deg h^*T_{\BB}=3$ by \eqref{one}. The cokernel
+of the differential from $T_{\PP^1}$ has rank one and
+degree one, so its quotient by torsion has at most two
+independent sections. This bounds the dimension of the
+family of images. To justify the bound, parameterize the
+plane maps by triples of binary forms of degree $d$ and
+work on a smooth dense open of each family, lifting the
+generic map to the blowup and shrinking the base to spread
+it out. In characteristic zero the differential to the
+space of image equations has generic rank the dimension
+of the image family. A first variation inducing zero in
+the torsion-free normal sheaf is tangential along a dense
+open of the plane curve. Differentiating the equation shows
+that its variation vanishes there, hence is a multiple of
+that same irreducible form. Thus the variation in projective
+equation space is zero, proving the bound. There are
+only finitely many families since the degree is fixed.
+
+Each integral plane curve has finitely many singular points.
+Consequently the pairs lying on such a curve with one of
+the two points singular are contained in a closed subset
+of dimension at most $2+1=3$ in the four-dimensional product.
+Choosing the two further points outside that subset proves
+the last assertion.
+\end{proof}
+
+This finishes the proof of Theorem~\ref{pencils}. The
+constructions can be made successively and their fields
+extended together in a tower of degrees prime to three.
+For a number field without $\zz$ the plane construction
+and local approximation in Theorem~\ref{plane} apply with
+the original signs. The field extension in
+Proposition~\ref{special} need not preserve the absence
+of $\zz$. None of these constructions asserts prime values
+of the resulting norm polynomials.
+
+\begin{thebibliography}{9}
+\bibitem{FP}
+W.~Fulton and R.~Pandharipande,
+\emph{Notes on stable maps and quantum cohomology},
+\href{https://arxiv.org/abs/alg-geom/9608011}{arXiv:alg-geom/9608011},
+version 2, 1997.
+\bibitem{GP}
+L.~G\"ottsche and R.~Pandharipande,
+\emph{The quantum cohomology of blow-ups of $\PP^2$ and
+enumerative geometry},
+\href{https://arxiv.org/abs/alg-geom/9611012}{arXiv:alg-geom/9611012}.
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,1 @@
+Counter({'shifts': 59049, 'rows': 81})

@@ -1,0 +1,456 @@
+\section{Reference lifts and the first global change}\label{wild:first}
+We first construct reference cochains over \(\Q\). We then pull back
+to the field of Section~\ref{wild:dimsection} before solving the global
+equations. Every auxiliary field or scalar mentioned in the reference
+calculation is used only to specify these data.
+
+\subsection{Reference cochains}
+For \(\delta=\pm1\), set \(\tau^0=\delta d\), so \(T\sim D^\delta\).
+Write \(i=2\) for \(\delta=-1\) and \(i=1\) for \(\delta=1\).
+Thus \(E_i\) has parameter \(D\) modulo cubes.
+
+At a tame ramification of \(d\) we have
+\(\theta=c_0d,\ L=c_0^2d\) on the positive local group.
+Here are the elementary checks. At an odd \(p\ne3\) with \(v(a)>0\)
+or \(v(a^2+27)>0\) prime to three, local solubility of
+\eqref{wild:hesse} forces \(3\) to be a cube in the positive local
+field. In the first case the equal-valuation binary part is
+\(U^3+V^3/3\) on reduction, and in the second it is
+\(D^2y_0^3-h_0V^3\), with \(D^2/h_0\sim3\).
+Without the cube condition the valuation of that pair is its minimum
+and the other two pure terms have different residues modulo three.
+The mixed term has valuation bounded below by the average of the
+valuations of the pure terms in its three variables and is strictly
+above the minimum. This proves the cube test. When \(a\) vanishes
+the radical for \(\theta\) reduces to \(-1\) and \(h_0\) to \(-1/3\).
+When \(a^2+27\) vanishes, \(h_0\sim D^2\) by this cube test and
+the radical \(v=(a+3\ell)/(a-3\ell)\) has valuation
+\(\pm v(D)\). As \(v(v+1)\sim D\), Steinberg's relation and
+local duality give the proportionality. At odd primes negative valuations of \(a\)
+give no ramification. At two with \(a\) a unit, \(D\) has valuation
+three and is a cube. Otherwise \(h_0\) is a unit cube and
+\(\theta=0\). If \(d\) is unramified but \(L\) ramifies, then
+\(d=0\) and \(\theta\) is unramified. These are the toric cusps,
+where \(D\equiv\pm216\) at odd primes. These checks also show that
+a tame ramification of \(\theta\) requires a ramification of \(d\).
+
+On \(C\) take the torsion Kummer of \(\delta b^*\), with upper
+\(db^*+\delta Lb-\delta\theta e\). On \(E_i\) take the actual
+Kummer of \(\delta\theta\), choosing the unit sign appropriately.
+Indeed on the elliptic of parameter \(D\) one can take
+\[
+ X_0=-(a^2+27),\qquad Y_0=-(a^2+27)(a+3\ell).
+\]
+Then \(Y_0(Y_0+D)=X_0^3,\ Y_0+\overline Y_0=-D\), and
+\(Y_0/\overline Y_0=v\). Its anti-invariant sign and the factor
+two in taking the ratio give the required reading. Take both
+prescriptions through three layers. Add the image under \(B\)
+of the two-layer scalar cochain with first entry
+\(x=d-\delta L\) and lower \(u_B^0\) satisfying
+\(\partial u_B^0=-\tau^0\cup x\). This is possible because
+\([d\cup L]=0\). Indeed the tame checks prove local vanishing
+away from three, and \(H^2(\Q_3,\F_3)=0\). Restrict to
+\(\Q(\zeta)\), use Brauer injection and corestrict.
+
+The first two prescriptions together have upper in \(Q^\perp\)
+on the first neighbor. Thus their numerator lies in the intersection
+lattice and the map \(\lambda:J'\to J^\chi\), with the appropriate
+sign, shortens the three layers to two on \(J\).
+The resulting first representative after adding the \(B\) term
+differs from \(\eta\) by \(r_0 z\). The coefficient \(r_0\) is
+a global odd character because the two middle entries coincide.
+Subtract \(w_1r_0\), with an arbitrary lower cochain. We obtain a
+global reference \(X_2^0=\eta+\lambda\xi^0\) whose possible
+differential is confined to \(\lambda z\).
+
+We need the inertia of \(r_0\) at tame sites with \(d\) unramified.
+Over the positive local field choose a tame pro-three generator \(I\).
+In the formula of Section~\ref{wild:lattice} for the translate of
+\(b^*\), write \(w(I)=\lambda^2 m_I\bmod\lambda^3\).
+The true \(B\) axis is unramified. Hence
+\[
+ (I-1)t=\lambda^3\big(L(I)t+m_I e\big)\pmod{\lambda^4}.
+\]
+Inertia is unipotent on \(F\) by the argument of
+Section~\ref{wild:mark}. A nonzero saturated image line is isotropic
+since \((I-1)^2=0\) and the multiplier is one. Thus \(m_I=0\) if
+\(L(I)=0\), and otherwise \(m_I=kL(I)\) for the graph sign \(k\)
+there. The \(B\) uppers cancel on inertia, the elliptic is unramified,
+and the lower \(e\) entry of the torsion on \(C\) gives
+\(r_0(I)=\delta m_I\).
+
+\subsection{The local replacements}
+Keep the first two actual prescriptions. Use local odd Kummers
+\(c_B,c_1,c_2\) on the indicated elliptics and
+\((\alpha,\beta_0)\) on \(F\) such that
+\begin{equation}\label{wild:reference}
+ c_B+\alpha=x,\qquad c_1+c_2+\beta_0=-r_0 .
+\end{equation}
+Replace the rest by their lifts along \(B,w_1,w_2,\lambda F\).
+This gives local two-layer Kummers \(X_{2,v}\).
+The displacement \(V_v=(X_{2,v}-X_2^0)/\lambda\) has
+\begin{equation}\label{wild:displacement}
+ (V_v)_h=(V_v)_{b^*}=0,\quad
+ (V_v)_y=c_2-\beta_0,\qquad (V_v)_b=P_v=u_B+u_{F,t}-u_B^0 .
+\end{equation}
+Here \(u_B,u_{F,t}\) are the respective lower entries. The identities
+follow from \(\lambda t=B+\lambda^2 b^*\), \(e_2-e_1=y\) and
+\(e-e_1=-y\) on reduction. The differentials cancel in \(P_v\)
+by \eqref{wild:reference}. The shortened first elliptic reading
+is \(s=0\) for the negative reference, \(s=\theta\) for the positive.
+
+At tame sites with \(d,L\) unramified take \(c_B=x,c_1=-r_0\),
+other entries zero. At tame ramification of \(L\) alone take
+\(\alpha=x=-\delta L,\ \beta_0=k\alpha,\ c_1=-r_0-\beta_0\),
+other entries zero. The last elliptic reading is unramified by the
+inertia calculation. At tame ramification of \(d\), take \(c_B=x\).
+For the positive sign write \(-r_0=c_1+c_2\) in the torsion line
+of \(d\) and the unramified condition. For the negative sign use
+\(-r_0=c_1+\beta_0\) in the same decomposition. The odd elliptic
+at ramified parameter has the torsion line by the positive local
+dimension and restriction. For the last prescription, a pure
+unramified \(e\) direction is available on \(F\).
+After common cube scaling the roots \(r_i\) are units congruent on
+reduction and \(h_1^2/T\) is a cube. Take a nonzero unramified
+reading on \(Y_0(Y_0+1)=X_0^3\) over the positive local field by
+good reduction. Both \(Y_0,Y_0+1\) must be units, since otherwise
+Hensel and the equation give trivial reading. Use
+\(v'=Y_0/(Y_0+1)\) in the second chart of Lemma~\ref{wild:split}.
+Then \(r_1-r_2v'\sim1-v'\) and
+\(z_0=(r_1-r_2v')/(1-v')\) is a cube. This gives the pure
+unramified line and commutes with projection to the required sign.
+At three, on the negative reference use \(c_B=x,c_1=-r_0\), and
+on the positive one \((\alpha,\beta_0)=(x,-r_0)\), with other
+entries zero. This follows from Lemma~\ref{wild:split} and the
+full odd \(F\) space for \(T=D\).
+
+From now on use the \emph{negative} global reference.
+For the default local choices just made, the crucial identity is
+\begin{equation}\label{wild:torsion}
+ \sum_v\inv_v(d\cup P_v)=-\sum_v\inv_v(\theta\cup\beta_0).
+\end{equation}
+Indeed normalize the two-layer Weil forms by
+\([ (v,u),(v',u') ]=\langle u,v'\rangle-\langle v,u'\rangle\),
+using coefficient one on \(B\), and coefficients \(1,-1\) on
+\(t,e\). Use sign lifts so the upper--upper alternating term
+vanishes. Pair the torsion lifts
+\((\tau^0,H_B)\), \((\tau^0t,H_Bt-\theta e)\) with the local
+lifts of \(c_B,(\alpha,\beta_0)\). Subtract the global \(B\)
+cup with \((x,u_B^0)\). All \(H_B\) terms cancel and so do
+the terms from transporting the second cup factor, since the first
+digits on \(t\) and \(B\) coincide and \(c_B+\alpha=x\).
+The remaining cochain is \(\theta\cup\beta_0-\tau^0\cup P_v\).
+Local Kummer orthogonality and reciprocity give \eqref{wild:torsion}.
+
+\subsection{The affine equation and its three linear tests}
+Work over the field fixed for the local choices in
+Section~\ref{wild:dimsection}. We will justify all changes to those
+choices below. Use the affine module \(V=\F_3 r\oplus M\) with
+\(g r=r+\eta_g\), \(D_a=\chi V\), \(D_a^*=V^\vee\).
+The corresponding extra nilpotent entries are
+\(N_d r=b+b^*\), \(N_\theta r=y\). A change of the common
+twist and the lower entry has the form
+\[
+ U=(\psi,\psi\eta-\xi+\xi^0),\quad
+ \psi=\tau-\tau^0,\quad X_2=\eta+\lambda\xi .
+\]
+By the cocycle equation the required condition is
+\(\partial U=C_z\), where \(C_z\) is the fixed error of the
+reference divided by \(\lambda\), supported on \(z\).
+In fact the change of differential of \(\xi\) on positive elements
+is \(-\psi_g\rho_g\eta_h\) minus the reference error. The differential
+of \(\psi\eta\) in the affine expression cancels this first term.
+On default local choices \(U_v=(0,-V_v)\).
+
+Identify elements of \(V^\vee\) with \((a,m)\) acting by
+\(au+\beta(m,p)\) on \((u,p)\). The action is
+\[
+        g(a,m)=\big(a-\beta(\eta_g,\rho_gm),\rho_gm\big).
+\]
+In the dual infinitesimal action \(N_d b=N_d b^*=-r^\vee\)
+and \(N_\theta y=r^\vee\).
+Normalize a cocycle at \(c\) and use half the difference of the
+readings of a generator and its inverse. By the signs, the \(d\)
+reading is in \(\langle h,z,b,b^*\rangle\), and the \(\theta\)
+reading in \(\langle y,r^\vee\rangle\).
+The order-three relation kills the \(h\) entry and commutation
+identifies the \(b^*\) and \(y\) entries. The coboundary of \(y\)
+removes one parameter on \(z,r^\vee\).
+Thus the three classes in \(H^1(\Gamma,V^\vee)\) lift
+\(db,\eta,\theta r^\vee\), the first two having scalar entries
+\(-d^2/2,-\beta(\eta,\eta)/2\) respectively.
+All kill \(z\). The first and third tests on \(U_v\) vanish.
+The second, in the indicated cup order and up to an overall sign, is
+\[
+ \sum_v\inv_v\big(d\cup P_v-\theta\cup(c_2-\beta_0)\big)
+ =-\sum_v\inv_v(\theta\cup c_2)=0
+\]
+by \eqref{wild:torsion} and the actual \(\theta\) point on \(E_2\).
+These equalities persist under restriction by the total degree.
+
+Take a finite old set containing all ramification of the data and
+cochains, all bad and archimedean places and those above \(2,3\).
+Enlarge at good places to kill the class group modulo three outside
+that set in the line and sign field \(\mathcal L\), and to include
+Frobenius representatives of every cyclic subgroup of \(\Gamma\).
+A strict first dual class unramified off any enlargement and zero at
+the enlarged set restricts to a character on \(G_{\mathcal L}\)
+which vanishes by this class group condition. It therefore comes
+from the three classes just computed. Their cup with \(C_z\) is
+identically zero, so one may take the zero primitive in the strict
+Poitou--Tate test for the absolute equation. The three local sums
+above give a global \(U^a\) with \(\partial U^a=C_z\), unramified
+outside the set. In these assertions the local sums use the final
+prescriptions. Their invariance under replacement is proved below.
+
+For an old dual test invisible to all split prime residues
+\(r_p=(1,p)\) with \(p\in M\), the restriction to \(G_{\mathcal L}\)
+is zero by spanning and Chebotarev. Such tests are again the three
+just computed. Their sums on \(U_v-U^a\) vanish, since the pairing
+of \(U^a\) with each is a global cocycle. Consequently we can
+choose finitely many good primes \(Q_0\) split in \(\mathcal L\)
+and residues \(r_p\), using repetitions modulo three, to kill
+all other tests. Indeed the residue functionals span the annihilator
+of the invisible tests in the finite dual space. Poitou--Tate for
+the difference from \(U^a\) now gives the old classes and the
+prescribed residues with free unramified parts at \(Q_0\).
+At these sites we want actual coboundaries
+\((1-R_\tau)\widetilde p\) as local \(X_2\), with arbitrary
+scalar unit parts at first. Here \(R_\tau\) denotes the action on
+the twisted lattice. The upper entries vanish there. The next
+step supplies the missing unramified parts.
+
+\subsection{Supplementary split primes}
+We give the scalar construction, including the condition from
+reciprocity between the new primes. Write \(\Sigma\) for the old
+set with \(Q_0\) added, and \(U^0\) for the provisional affine
+solution. Over \(\mathcal L\) use the scalar groups
+\[
+ \mathcal H=H^1(G_{\mathcal L,\Sigma},\F_3),\qquad
+ \mathcal V=\bigoplus_{\nu\mid\Sigma}H^1(\mathcal L_\nu,\F_3).
+\]
+The first injects into the second by the class group condition and
+is its own annihilator by Poitou--Tate. For the summed alternating
+Tate form \(\Psi\), take the convention \(u m'-m u'\) in Frobenius
+and tame inertia coordinates. Transport with trivial scalar
+coefficients gives \(\Psi(gx,gy)=\chi(g)\Psi(x,y)\).
+
+At the places of \(Q_0\) write the unramified deficits in the desired
+affine classes as
+\[
+      \sum_i \cor_{\mathcal L/k}(h_i\otimes r_{p_i})\big|_{Q_0}.
+\]
+This is possible since the primes split and the \(r_p\) span.
+Here each \(h_i\in\mathcal V\) is supported at one place over
+\(Q_0\) and unramified. Include zero columns so that each \(r_p\)
+occurs at least twice. For each \(i\) choose a distinct new prime
+split in \(\mathcal L\), and a place \(\nu_i\) above it satisfying
+\[
+       x(\mathrm{Frob}_{\nu_i})=\Psi(h_i,x)\quad (x\in\mathcal H).
+\]
+The right side is an inertia functional at a prime of \(Q_0\), so
+we may prescribe trivial untwisted Tate action to any fixed precision
+there on the new Frobenius, as those data are unramified at \(Q_0\).
+This is Chebotarev in a finite normal compositum.
+
+There is a unique scalar character \(b_i\) upstairs unramified
+off \(\Sigma,\nu_i\), with old localizations \(h_i\) and unit
+residue at \(\nu_i\). With unramified part at \(\nu_i\) free the
+tests are exactly the old \(\mathcal H\) and the displayed formula
+kills them. Uniqueness is old injectivity. Set
+\[
+        U=U^0+\sum_i\cor_{\mathcal L/k}(b_i\otimes r_{p_i}).
+\]
+This realizes all the old classes and new residues. The only
+remaining condition at \(i\) is
+\[
+                    U(\mathrm{Frob}_i)=0\pmod{\F_3 r_{p_i}},
+\]
+since the reference and untwisted first digit can be made zero there
+by including the corresponding finite data in the initial conditions.
+For the reference lower cochain it is enough to split on its restriction
+to the line kernel. These data are unramified at \(Q_0\).
+Changing a Frobenius lift alters only the residue line.
+
+For \(i\ne j\) the readings of \(g b_j\) at \(\nu_i\), for \(j\)
+previously chosen and \(g\in\Gamma\), are independently prescribable
+by Chebotarev. Over \(\mathcal L\) their different inertia supports
+give independence modulo the finite old data. By reciprocity the
+reverse reading of \(g^{-1}b_i\) at \(\nu_j\) is \(\chi(g)\) times
+the forward reading. All old mutual terms vanish since the \(h_i\)
+are unramified. The transported column on \(\chi V\) acts by
+\(\chi(g)g\), so up to a common unit the possible changes to the
+two defects are
+\begin{equation}\label{wild:edges}
+             (g r_{p_j},\ \chi(g)g^{-1}r_{p_i}).
+\end{equation}
+
+These changes can be used while fixing all single-prime terms.
+For each of the finitely many positions take a pool of \(N_0\)
+candidates and color them by their self contribution including
+\(U^0\). The number of colors is bounded solely by the coefficient
+space. Prescribe all forward symbols on candidate pairs from distinct
+pools independently and uniformly, realizing the array successively
+as above. There is an array in which every fixed symbol pattern
+occurs on a transversal of any subpools of density at least the
+reciprocal of the color bound. Indeed for \(j_0\ge2\) positions
+one can greedily find \(\gg N_0^2\) transversals with disjoint
+edge sets. Each choice rules out \(O(N_0^{j_0-2})\) of
+\(\gg N_0^{j_0}\) initial transversals. The probability of missing
+a prescribed pattern is \(\exp(-\Omega(N_0^2))\), sufficient for
+the union bound over at most \(2^{j_0N_0}\) subpool choices and
+finitely many patterns. Take a largest color class in each pool.
+
+A family of functionals \(d_i\) killing \(r_{p_i}\) and all
+changes \eqref{wild:edges} satisfies
+\(d_i(r_{p_j})=-d_j(r_{p_i})\) at \(g=1\).
+Since the columns span, every linear relation on them holds on
+the functionals. Thus \(d_i=\Omega(r_{p_i},-)\) for an alternating
+form. Repetition of each column and the general equations give
+\(\Omega(gx,gy)=\chi(g)\Omega(x,y)\).
+Conversely every such form gives an annihilator.
+
+\subsection{The three alternating tests}
+The equivariant alternating forms are spanned by
+\(r^\vee\wedge\pi_h,\ r^\vee\wedge\pi_{b^*}\), with \(\pi\) the
+coefficient functionals, and
+\begin{equation}\label{wild:omega}
+ \Omega((u,p),(v,q))
+   =u\beta(c_1',q)-v\beta(c_1',p)+\beta(Pp,q),\qquad c_1'=b^*.
+\end{equation}
+Indeed the involution permits only pairings of \(r,y\) against
+\(h,z,b,b^*\). Invariance under \(d\) kills the \(y\) pairings
+against \(z,b,b^*\) and the \(r\) pairing against \(z\).
+Invariance under \(\theta\) identifies the \(r,b\) and \(y,h\)
+entries. Also \(P\eta_g=\rho_g c_1'-c_1'\) on positive elements.
+
+For the first two forms pair the provisional global \(X_2\)
+with the two-layer global Kummers of the first-kernel torsion
+points \(z,b\) on \(J^\chi\). These points are rational by their
+signs. Away from the supplementary primes both classes are
+Kummer. At a supplementary prime choose the Frobenius lift with
+scalar reading zero. The first inertia readings of these Kummers
+are the respective vectors up to a common unit, with zero Frobenius
+readings, by the chosen untwisted precision. Local cup evaluation
+and reciprocity give the required zero sums of the unramified
+lower defects.
+
+For \eqref{wild:omega} work over the positive field, so the final
+invariant sum is multiplied by two. Use the actual skew \(P\) from
+Section~\ref{wild:lattice}, and lift \(c_1'=b^*\) in the intersection
+lattice perpendicular to \(e_1,e_2,e\).
+For the action \(R^0\) on the negative reference define
+\[
+ Y_g=\big(PX_{2,g}^0-(R_g^0 c_1'-c_1')\big)/\lambda\bmod\lambda .
+\]
+This is a residual cocycle since \(Pz=0\) on reduction. Its \(h\)
+entry is zero and its middle equals
+\(\theta y-\tau^0 b^*-L b\).
+Indeed on \(J'\) the first numerator term is \(-\theta w_2\)
+modulo \(\lambda^2\Lambda_{J'}\), and the subtracted term has
+first digit \(\tau^0 b^*+Lb-\theta e\).
+
+Write \(H\) for the integral Hermitian form, \([\ ]_1\) for the
+coefficient of \(\lambda\) modulo \(\lambda^2\), and \(X=X_2^0\)
+temporarily. Put
+\[
+ a_g=-[H(X_g,c_1')+H(X_g,PX_g)/2]_1-\beta(\eta_g,Y_g),
+                 \qquad y_0=(a,Y).
+\]
+Then \(\partial a=\beta(\eta\cup Y)\).
+Indeed the positive multiplier is one modulo \(\lambda^2\).
+With \(A=H(R_g^0 X_h,PX_g)\), the differential of \(H(X,c_1')\)
+is \(A+\lambda\beta(Y_g,\rho_g\eta_h)\) modulo \(\lambda^2\),
+and that of \(H(X,PX)/2\) is \(-(A-\bar A)/2\).
+The reference error contributes nothing since
+\(\beta(z,c_1')=0\) and \(Pz=0\) on reduction.
+The first coefficient of their sum gives \(\beta(Y\cup\eta)\).
+The last pointwise product has differential the negative of the
+two cup orders. This proves the formula. In particular \(y_0\)
+is a dual cocycle killing \(z\). The global cochain
+\begin{equation}\label{wild:compact}
+            \tfrac12\Omega(U\cup U)+ U\cup y_0
+\end{equation}
+is closed, as both terms ignore the only possible differential
+on \(z\). Its local invariants depend only on the cohomology
+class of \(U\) modulo \(z\).
+
+On default old places the first term vanishes since
+\(U=(0,-V_v)\) with \((V_v)_h=0\). The second sums to
+\[
+ \sum_v\inv_v\big(-\tau^0\cup P_v-\theta\cup(c_2-\beta_0)\big)
+             =-\sum_v\inv_v(\theta\cup c_2)=0
+\]
+by \eqref{wild:torsion}. The following observations justify the
+local prescriptions used throughout.
+\begin{enumerate}
+\item Local replacements repeated identically in triples do not
+change any total, including \eqref{wild:compact}. The original
+local data are all restricted from the same reference over \(\Q\).
+At places where \(d=L=\theta=0\) and \(X_2=0\) the independence
+of this invariant from the choice of scalar is also verified after
+\eqref{wild:fillers}, so a triple may be redistributed there.
+\item At fixed default scalar replace the lift by \(X_{2,v}+\lambda W\)
+for any opposite first local Kummer \(W\) preserving the representative.
+The linear tests are unchanged by duality against the local Kummers
+\(db,\eta\) and the scalar test. Here \(db\) comes by the true
+\(B\) axis from the torsion on the reference. In
+\eqref{wild:compact} the change, using graded commutativity, is
+the pairing of \(Y+PV_v\) with \(W\), plus half the self term
+\(\beta(PW\cup W)\). The first class is the shortening
+\((P X_{2,v}-\partial c_1')/\lambda\) and is Kummer by the
+actual integral map and local exactness. Both terms vanish by
+Kummer orthogonality. Thus the split toric replacements of
+Section~\ref{wild:mark} may be imposed without any multiplicity
+condition.
+\end{enumerate}
+
+At a fresh split prime, including \(Q_0\), use Frobenius \(\sigma\)
+of scalar reading zero and inertia \(I\) of reading one.
+Write \(f_\sigma=(R^0_\sigma-1)/\lambda\bmod\lambda\) and let
+\(\Delta\) be the lower defect, so that
+\(\xi(\sigma)=-f_\sigma p+\Delta\) for center \(p\).
+The reference is unramified and \(\tau^0(\sigma)=0\). Thus
+\[
+\begin{aligned}
+ U_I&=(1,p),&
+ U_\sigma&=(0,f_\sigma p+\xi^0(\sigma)-\Delta),\\
+ y_0(I)&=0,&
+ y_0(\sigma)&=(-\beta(\xi^0(\sigma),c_1'),\
+                       P\xi^0(\sigma)-f_\sigma c_1').
+\end{aligned}
+\]
+The invariant of \eqref{wild:compact} up to a common tame sign is
+\[
+      \Omega(U_I,U_\sigma)+y_0(\sigma)(U_I)
+                        =-\beta(c_1'+Pp,\Delta).
+\]
+The cancellation uses that \(f_\sigma\) is self-adjoint by
+unitarity and commutes with \(P\), hence
+\(\beta(Pp,f_\sigma p)=0\).
+At \(Q_0\) the defect vanishes. At the supplementary primes this
+is precisely the remaining alternating test. The two positive
+contributions at a split prime agree by equivariance of
+\eqref{wild:omega} on the residue and defect modulo the residue
+line. Reciprocity for \eqref{wild:compact} and invertibility of
+two give the zero sum. Thus every defect can be killed by the
+changes \eqref{wild:edges}.
+
+\begin{proposition}\label{wild:firstlift}
+With the local choices and multiplicities of
+Section~\ref{wild:dimsection}, the preceding construction yields a
+single global scalar \(\tau\) and a locally Kummer two-layer class
+\(X_2=\eta+\lambda\xi\) with the prescribed old data. Further
+ramification is confined to good primes split on the lines and sign.
+The additive readings \(s=\xi_h,\theta\) are independent.
+\end{proposition}
+\begin{proof}
+The preceding tests prove existence. Equality of the local affine
+classes permits a local change of frame, since an affine coboundary
+changes the scalar frame and the lower representative by the
+corresponding coboundary. Such a change does not affect the
+cohomology class of \(s\), as \(\eta_h=0\).
+One negative rational wild copy has \(s=0,\theta\ne0\);
+the positive quadratic wild copies have \(s=\theta\ne0\) by
+restriction. This gives the independence.
+\end{proof}

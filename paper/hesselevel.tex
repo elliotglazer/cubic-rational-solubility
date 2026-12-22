@@ -1,0 +1,180 @@
+\subsection{A comparison elliptic curve with prescribed three-torsion}
+\label{hesse:subsection}
+
+In this subsection $T$ is a two-dimensional $\F_3$-representation
+of determinant $\chi$. We call an identification of
+$\bigwedge^2 T$ with $\mu_3$ an orientation. For a marking by
+$T$ of the three-torsion of an elliptic curve, the orientation is
+the one induced by the Weil pairing.
+
+\begin{lemma}\label{hesse:choice}
+Let $T$ be as above over a number field $K$. Fix an orientation.
+There is an elliptic curve $E/K$ with an oriented marking
+$T\simeq E[3]$. At any finite set of places one may approximate
+arbitrarily closely local curves with oriented markings.
+In particular one may preserve good reduction and the prescribed
+local Kummer subgroups, also after prescribed finite extensions
+of the local fields.
+\end{lemma}
+
+\begin{proof}
+Use the smooth part of the pencil
+\[
+ x^3+y^3+z^3=3txyz,\qquad t^3\ne 1,\qquad O=(1:-1:0).
+\]
+On this family take the ordered translations
+\[
+ V:(x,y,z)\longmapsto(y,z,x),\qquad
+ U=\operatorname{diag}(1,\zeta,\zeta^2).
+\]
+Indeed the two projectivities commute projectively, have no
+fixed points on a smooth member, and generate a group of order
+nine. An automorphism of an elliptic curve without a fixed
+point is a translation, since a nonzero endomorphism is onto.
+The points $V(O),U(O)$ thus give a basis on the three-torsion.
+When passing to a conjugate parameter the Galois action on these
+ordered bases is $d_g=\operatorname{diag}(1,\chi(g))$.
+
+For clarity, every marked elliptic curve over an algebraically
+closed field of characteristic zero arises in the pencil with this
+basis, up to a possible change of orientation. Embed it by
+$|3O|$. The translations by the marked generators induce
+projectivities, for which we choose linear lifts of order three.
+Their commutator is a nontrivial scalar. Indeed otherwise
+simultaneous diagonalization gives a projective group of order
+nine of diagonal cube roots, so some nonidentity element fixes
+a line pointwise, impossible for a translation. Up to exchanging
+the basis vectors the commutator is the same as for $V,U$.
+Diagonalizing the second lift and choosing a cyclic eigenbasis
+for the first puts the two projectivities in the displayed form.
+The cubic polynomial is invariant, since the linear lifts cube
+to one and have eigenpoints off the curve. The invariant cubics
+are spanned by $x^3+y^3+z^3$ and $xyz$. The nine base points of
+the pencil are flexes by the tangent calculation and exhaust
+the flexes since there are nine three-torsion points. A
+translation from the indicated group puts the origin at $O$.
+The commutator convention agrees with the Weil orientation
+up to a fixed sign. Indeed the latter is constant on the
+displayed marked pencil by connectedness, and exchanging
+the basis vectors inverts both conventions.
+
+Two curves with this marking can be isomorphic as marked curves
+only at equal parameters. The isomorphism is projective by the
+embedding, and centralizes $U,V$ projectively. Their projective
+centralizer is the group they generate, as follows by inspecting
+the three eigenlines of $U$ and then commuting with $V$.
+Thus the parameter is the same and fixing the origin forces
+the identity.
+
+The projectivities $\operatorname{diag}(\zeta^2,1,1)$ and
+$(\zeta^{ij})_{0\le i,j<3}$ send $t$ respectively to $\zeta t$
+and $(t+2)/(t-1)$ and conjugate the translations by
+\[
+ d=\begin{pmatrix}1&0\\1&1\end{pmatrix},
+ \qquad s=\begin{pmatrix}0&1\\-1&0\end{pmatrix}.
+\]
+Postcompose with translations making the maps pointed.
+By the uniqueness just proved and generation by elementary
+matrices these maps define an action of $\mathrm{SL}_2(\F_3)$.
+The parameter action lifts to a linear representation over
+$\Q(\zeta)$ via
+\[
+ d\longmapsto \operatorname{diag}(\zeta^2,\zeta),\qquad
+ s\longmapsto -\frac{1}{\zeta-\zeta^2}
+                \begin{pmatrix}1&2\\1&-1\end{pmatrix}.
+\]
+Indeed $d^3=s^4=1$, $(sd)^3=s^2$ and $s^2$ central hold.
+These relations present $\mathrm{SL}_2(\F_3)$, since they give
+at most twice the order of the tetrahedral triangle group
+$(2,3,3)$. To see the bound directly in the quotient by $s^2$,
+the three conjugates of $s$ by powers of $d$ are involutions
+with product one, hence generate a normal subgroup of order
+at most four. The lift is compatible with conjugation by $d_g$
+on the source, as entry conjugation inverts the first lifted
+matrix and negates the second.
+
+Write $\rho(g)$ for the matrices on $T$ in a basis matching
+the specified orientation with the one on the marked pencil.
+Then $a_g=\rho(g)d_g^{-1}$ is an $\mathrm{SL}_2(\F_3)$
+cocycle for the action by conjugation with $d_g$. The linear
+lift gives an ordinary $\mathrm{GL}_2(\ol K)$ cocycle.
+The twisted parameter line is thus a projective line over
+$K$ by Hilbert 90. The pointed family descends as well, since
+the pointed maps for $a_g$ are compatible by uniqueness.
+The basis action on the descended family is $a_gd_g=\rho(g)$.
+The same description over a completion puts each prescribed
+local curve with its marking at a local parameter, since
+the unique marked isomorphism descends. Weak approximation
+off the four omitted parameters gives the assertion.
+
+Good reduction persists on a sufficiently small neighbourhood
+by a local Weierstrass equation. For each class in the finite
+group $H^1(D,T)$ over a local field $D$ in the statement,
+twist the family by the corresponding translation cocycle.
+This remains a proper smooth family. Its local solubility
+locus is open by the implicit function theorem and closed by
+properness on local points. Solubility is precisely membership
+in the three-Kummer image. Intersect the finitely many required
+neighbourhoods.
+\end{proof}
+
+\begin{lemma}\label{hesse:three}
+Suppose $T$ is defined over $\Q_3$, and $D/\Q_3$ has odd degree
+with image on $T$ a two-group. There are two possibilities for
+the restriction to $D$.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item The characters on inertia are $1,\chi$. Then $T|_{G_D}$
+is the three-torsion of an unramified quadratic twist, possibly
+trivial, of
+\begin{equation}\label{hesse:ordinary}
+                 y^2+xy+y=x^3 .
+\end{equation}
+Both orientations are possible. The model is ordinary with
+split connected--\'etale sequence on the three-torsion.
+\item The inertia characters are primitive of order eight,
+conjugate over $\F_9$. Then $T$ over $\Q_3$ is the three-torsion
+of
+\begin{equation}\label{hesse:supersingular}
+                   E_s:\quad y^2=x^3-x
+\end{equation}
+or of its twist by $\chi$. In particular one can fix a single
+orientation over $\Q_3$ and use the same local model over any
+number of copies of $D$. Over $D(\mu_3)$ this is the
+supersingular model \eqref{hesse:supersingular}.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+The sign $\chi$ is ramified over $D$ by odd degree, so a tame
+inertia generator has determinant $-1$. Its eigenvalues give
+the two cases listed. In (i) the lines are stable under
+Frobenius, giving $\delta\oplus\delta\chi$ for an unramified
+sign $\delta$. The discriminant of \eqref{hesse:ordinary} is
+$-26$, and the point $(0,0)$ is a flex of exact order three
+reducing nontrivially. This gives ordinary reduction and a
+section of the \'etale quotient over the integers. The connected
+part is of multiplicative type by Cartier duality. Twist
+by $\delta$ and use a sign change on one line for the choice
+of orientation.
+
+In (ii) the original image over $\Q_3$ already has trivial wild
+inertia, since a nontrivial normal three-subgroup would fix a
+unique line and the entire image would preserve it.
+The tame inertia image is therefore cyclic of order eight.
+The curve \eqref{hesse:supersingular} has good supersingular
+reduction, directly by counting four points over $\F_3$.
+Its nonzero three-torsion points satisfy
+$3x^4-6x^2-1=0$, so $v_3(x)=-1/4$ and $v_3(y)=-3/8$.
+Thus $-x/y$ has valuation $1/8$, forcing inertia to be
+transitive on these eight points. As above its action is tame.
+
+On a fixed tame generator this leaves the two pairs of
+exponents $\{1,3\}$ and $\{5,7\}$ on a primitive eighth root.
+Multiplication by $\chi$ interchanges them. There is no further
+choice of Frobenius up to conjugacy. With inertia given by
+multiplications on $\F_9$, arithmetic Frobenius acts by
+$x\mapsto u x^3$ with $\Nm_{\F_9/\F_3}(u)$ determined by
+its determinant. The choices of $u$ are conjugate by
+multiplications, by Hilbert 90. This gives the assertion
+already over $\Q_3$.
+\end{proof}

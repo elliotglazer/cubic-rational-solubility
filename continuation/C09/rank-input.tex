@@ -1,0 +1,306 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,amssymb}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\F}{\mathbf F}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\corank}{\operatorname{corank}}
+\newcommand{\Res}{\operatorname{Res}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\allowdisplaybreaks
+\emergencystretch=2em
+\begin{document}
+\begin{center}
+{\bfseries Selmer ranks and a parity criterion for the additive Hesse pencil}\\[4pt]
+22 December 2026
+\end{center}
+
+Use the notation of the additive supplement (A, \texttt{48199967b66a}),
+its valuation-two paper (V, \texttt{6a19e278f649}), and the notes
+on field degrees (D) and elliptic finiteness (E).
+This note separates the Selmer-rank calculation from the remaining
+arithmetic input. For an abelian variety \(B/k\) write
+\[
+ R(B/k)=\corank_{\Z_3}\Sel_{3^\infty}(B/k),\qquad
+ r(B/k)=\rk B(k),\qquad
+ q(B/k)=\corank_{\Z_3}\Sha(B/k)[3^\infty].
+\]
+Thus \(R=r+q\). Rank parity below means \(r\equiv R\bmod 2\).
+We do not assume a relation with analytic root numbers in proving
+the reduction.
+
+\begin{theorem}
+Let \(X/\Q\) be smooth and everywhere locally soluble, of the
+additive Hesse form in A1.2. Exclude the cases already settled
+by elementary arguments in A6 and A7.4. Use the working field
+of D and the scalar construction of A17, with V at valuation two.
+Write
+\[
+ E(U):\ Y(Y+U)=X_0^3,\qquad E_1=E(T),\qquad E_2=E(T/D)
+\]
+where the subscript labels \(1,2\) on the factors denote their
+positions. Put
+\[
+ M_2=k(\sqrt[3]{T/D}),\qquad
+ E_a:\ v^2=u^3+(c-3u)^2,\qquad
+ c=\frac{4(1-a/3)^3}{(1+a/3)^3-(1-a/3)^3}.
+\]
+The following statements hold on each terminal outcome,
+without any Tate--Shafarevich finiteness hypothesis:
+\begin{align*}
+ R(E_2/k)&=1,\\
+ R(F_T/k)&=R(E_a/M_2)-R(E_a/k)=1 .
+\end{align*}
+In the mixed construction of A11.2 and the valuation-two
+construction of V one also has
+\[
+                    R(E_1/k)=2,\qquad r(E_1/k)\ge1 .
+\]
+The field \(k\) can be fixed before producing infinitely many
+distinct such scalar classes \(T\).
+
+For rational solubility of \(X\) it suffices that on one such
+outcome
+\[
+ r(E_2/k)>0,\qquad r(E_a/M_2)>r(E_a/k),
+ \qquad r(E_1/k)\ge2\quad\text{when the first factor is required}.
+\]
+In particular agreement of ordinary and \(3^\infty\)-Selmer
+rank parity suffices for the indicated elliptics, including
+\(E_a\) over both fields. For \(E_a\) one only needs this
+agreement on the rank difference. On A11.3--5, including all
+valuation-one cases with the choice in D, no first-factor
+hypothesis is required.
+\end{theorem}
+
+For a uniform version it suffices to assume rank parity for
+elliptics with a rational point of order three over fields \(K\)
+with \(4\nmid[K:\Q]\) and \(9\nmid[K:\Q]\). Indeed \(k\)
+has degree prime to three and valuation at two at most one by D,
+and \(M_2\) is cubic over \(k\). All elliptics in the statement
+have the indicated flex. The needed fields can also be taken
+disjoint from the line and sign field by D and E.
+
+This is a special case of the ordinary rank parity conjecture.
+Indeed T.~and V.~Dokchitser, \emph{Root numbers and parity of
+ranks of elliptic curves}, arXiv:0906.1815, Theorem~1.8,
+give \(w(E/K)=(-1)^{R(E/K)}\) for every elliptic curve used
+here, because its rational subgroup of order three gives a
+degree-three isogeny over that field. Therefore the root
+numbers on the terminal output satisfy
+\[
+ w(E_2/k)=-1,\qquad w(E_a/M_2)=-w(E_a/k),\qquad
+ w(E_1/k)=+1\quad\text{when required}.
+\]
+The additional premise concerns the parity of the actual
+Mordell--Weil ranks.
+
+\section{A signed dimension formula}
+
+For a single factor \(B\) let \(B^\chi\) denote the sign twist.
+The two deck differences, written \(\lambda\) in both directions,
+have composite \([-3]\). On \(B\) the first kernel is a constant
+group of dimension \(m=\dim B\) over \(\F_3\), and on \(B^\chi\)
+it has no nonzero rational points since the sign remains nontrivial.
+Let \(S\) denote the direct sum of the two first Selmer spaces,
+and \(S_0\) the direct sum of their primary radicals. These
+spaces include the torsion rows. Put
+\[
+ G=\Sha(B/k)[3^\infty]\oplus\Sha(B^\chi/k)[3^\infty],
+ \quad G_{\rm div}=G_{\mathrm{divisible}},\qquad
+ I=G[\lambda]\cap\lambda G .
+\]
+All coordinates below concern this same factor.
+
+\begin{lemma}
+Without finiteness one has
+\[
+   \dim S_0=m+r+\dim I,\qquad
+   G_{\rm div}[\lambda]\subset I,\qquad
+   \dim G_{\rm div}[\lambda]=q .
+\]
+If \(q=0\), then \(\dim I\) is even.
+\end{lemma}
+
+\begin{proof}
+The first Kummer spaces in \(S\) are the two Mordell--Weil
+quotients. Since \(\lambda:B^\chi(k)\to B(k)\) is injective,
+they fit in
+\[
+ 0\longrightarrow B^\chi(k)/\lambda B(k)
+ \xrightarrow{\lambda} B(k)/3B(k)
+ \longrightarrow B(k)/\lambda B^\chi(k)\longrightarrow0 .
+\]
+Also \(B(k)[3]=B[\lambda]\), since the \(\lambda\)-image of
+a rational three-torsion point belongs to \(B^\chi(k)[\lambda]=0\).
+Thus their sum has dimension \(m+r\). These Kummers lie in
+\(S_0\). Its image in \(G[\lambda]\) is \(I\) by the two-layer
+Kummer sequences and the primary lifting criterion of V1 and
+A10. Explicitly every element of \(I\) is the \(\lambda\)-image
+of an element killed by \(\lambda^2\), which has a two-layer
+Selmer lift. This proves the first identity independently of
+finiteness.
+
+The groups in \(G\) are cofinitely generated over \(\Z_3\)
+by finiteness of their three-torsion. Both have corank \(q\),
+since the maps in the two directions compose to \([-3]\).
+Their maximal divisible subgroups together are isomorphic to
+\((\Q_3/\Z_3)^{2q}\), and \(\lambda\) is onto on this subgroup
+since its square is onto. Thus
+\[
+ 0\longrightarrow G_{\rm div}[\lambda]\longrightarrow
+ G_{\rm div}[3]\xrightarrow{\lambda}G_{\rm div}[\lambda]
+ \longrightarrow0 .
+\]
+This gives the inclusion and the dimension. If \(q=0\),
+\(G\) is finite. The evenness argument in A10 for this
+single polarized factor gives the final assertion. Indeed
+\(|\lambda G|\) and \(|\lambda^2G|\) are squares by signed
+Cassels--Tate adjunction and perfection, and their ratio
+is \(|I|\).
+\end{proof}
+
+For later use, the lemma yields the following test. Suppose
+\(b\) independent classes of \(I\) stay independent modulo
+\(G_{\rm div}[\lambda]\), with \(b\) even. Write
+\(t=\dim S_0-m-b\). Then \(r+q\le t\). If \(r\ge t-1\),
+equality \(R=t\) is forced. In fact if \(q>0\) this follows
+from the upper bound, and if \(q=0\) we have \(r\equiv t\bmod2\)
+by evenness.
+
+\section{The first elliptic point}
+
+Let \(\delta^3=D\). In V10 the trace-zero element of
+\(L_d=k(\delta)\) used in the terminal construction has the form
+\[
+            w=\alpha\delta+\beta\delta^2,\qquad
+            T=-N_{L_d/k}(w)=-D\alpha^3-D^2\beta^3 .
+\]
+Here \(T\) denotes the \emph{terminal} parameter, using this
+representative of its cube class. The two coefficients are
+nonzero because \(T,D\) are independent modulo cubes by E,
+Section 3. On \(E_1\) the point
+\[
+                      (X_0,Y)=(-D\alpha\beta,D\alpha^3)
+\]
+has \(Y+T=-D^2\beta^3\), giving the equation directly.
+Its odd reading is \(d\) up to sign. The order-three point
+\((0,0)\) has regularized reading \(1/T\), up to the same
+orientation. Thus the two readings are linearly independent.
+
+For clarity the entire image of torsion in the odd first
+Kummers has dimension at most one. Indeed prime-to-three
+torsion maps to zero and
+\(\dim E_1(k)[3]=1\), so the three-primary torsion is cyclic.
+The nonzero reading of \((0,0)\) exhausts that image. The
+displayed point is therefore of infinite order. This gives
+\(r(E_1/k)\ge1\) independent of any parity conjecture.
+
+\section{Computing the Selmer ranks}
+
+The local and global construction is the one already given.
+We stop before each finite-group argument and use only the
+first spaces, primary radicals and, for the inactive profile,
+the exhibited secondary pairing. No choice of the primes uses
+finiteness. The table records dimensions of the additive and
+odd primary radicals on the terminal scalar. The two numbers
+\(b,t\) are as in the test after the lemma.
+\[
+\begin{array}{c|c|rrrr|r}
+ \text{factor}&\text{profile}&+&-&m&b&t\\ \hline
+ F_T&\text{all}&0&3&2&0&1\\
+ E_1&\text{mixed or V}&1&2&1&0&2\\
+ E_2&\text{mixed, V or A11.3}&1&1&1&0&1\\
+ E_2&\text{A11.4}&1&1&1&0&1\\
+ E_2&\text{A11.5}&2&2&1&2&1
+\end{array}
+\]
+
+Here are the inputs to the table. For the mixed profiles and
+V use A9--11 and V8--10. On the first elliptic the odd classes
+are generated by the torsion and \(d\), both genuine. The
+additive radical is the line of \(s\). On the second elliptic
+the odd line is torsion and the additive radical is the line
+of \(s-\theta\). This last description applies also to A11.3,
+where \(s=0\). On the surface the three odd classes include
+two torsion rows. Alternation therefore makes the entire odd
+space radical. Its additive radical is zero in every profile.
+
+In A11.4 the second elliptic has a single additive class up
+to scale and the pairing of \(d,\gamma_-\) is nonzero by
+A13.6. Only the torsion line is radical in the odd sign.
+In A11.5 both \(d\) and \(-\theta\) have two-layer lifts on
+that elliptic, respectively \(Q_2,Y_2\) in A16. Together with
+torsion and alternation on the additive plane this gives the
+last row. In this row we must justify \(b=2\) without assuming
+finiteness. The comparison in A15--16 gives
+\[
+                  \langle[Q_2],[x]\rangle_{\rm CT}\ne0,\qquad
+                  \lambda[Q_2]=[d]
+\]
+up to the fixed units. Here \(x\) is the other additive class.
+It admits a two-layer lift \(X_2^*\) by the primary radical
+calculation, so \(\lambda[X_2^*]=[x]\). Thus by adjunction
+\(\langle[X_2^*],[d]\rangle_{\rm CT}\ne0\).
+Each of \([Q_2],[X_2^*]\) is killed by three, so its pairing
+annihilates all divisible elements by bilinearity.
+The classes \([x],[d]\) in \(I\) are in the opposite sign
+summands, each nonzero modulo the divisible subgroup.
+This proves the required independence.
+
+For every row with \(t=1\) the lower bound \(r\ge t-1\)
+is automatic. The remaining row has the point constructed
+above. The lemma now gives \(R=t\) throughout. Finally
+\[
+           F_T\times E_a \ \sim_k\ \Res_{M_2/k}E_a
+\]
+by the degree-three map of E, Section 1, and the diagonal
+and trace maps. Mordell--Weil ranks and Selmer coranks both
+add under this isogeny and agree with the corresponding
+invariants over \(M_2\) on the right. For Selmer coranks
+this follows also from \(R=r+q\), Shapiro on the global
+and local groups for \(\Sha\), and the isogeny maps in
+both directions. This proves the two rank-difference
+identities used in the statement.
+
+There are infinitely many choices with fixed \(k\).
+Freeze the preliminary scalar, the ordered compatibility
+data and the auxiliary prime \(o\) of V10. Apply the prime
+assertion A, Appendix A to obtain the other two primes
+outside an arbitrary further finite set. This avoidance follows for the same fixed data
+from the two growing scales in the proof immediately after
+Theorem~A.1 of the appendix. In V10 the
+scalar change has residue one at the two new primes.
+By avoiding the finitely many previous supports each time
+one obtains distinct terminal cube classes, preserving the
+first spaces and all the retained pairings.
+
+\section{Returning to the surface}
+
+The rank bounds in the statement give \(q=0\) on each
+required factor, hence three-primary finiteness there.
+Indeed \(R=1\) forces \(r=1\) as soon as \(r>0\),
+and \(R=2\) forces \(r=2\) if \(r\ge2\). The rank
+difference on \(E_a\) is \(r(F_T/k)\). Parity agreement
+alone gives both positive ranks when \(R=1\). On \(E_1\)
+the even parity and the explicit nontorsion point together
+give rank two.
+
+By D, Section 1, these finiteness statements supply the
+input for V or A17 in the mixed cases. In the other cases
+the projection with \(s=0\) has genuine first elliptic
+entries \(0,-D_3\) before taking any finite groups, as in
+E, Section 2. A10, A13.6 and A16 then require finiteness
+only for \(E_2,F_T\). The same final twist gives the
+genuine mark and the descent of A17.
+
+The parity premise is left as a hypothesis. The
+Selmer-rank values and the explicit point above require
+none of that premise. They do use the arithmetic and
+prime-distribution arguments of the indicated papers.
+\hfill\(\square\)
+\end{document}

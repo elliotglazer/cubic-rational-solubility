@@ -1,0 +1,3 @@
+Permitted initial/target pairs reached in at most 2k pivots: 38820
+Dual inertia commutator calculations: 81
+Projected-test local contraction calculations: 6561

@@ -1,0 +1,486 @@
+\section{A tame bound for the three-dimensional factor}
+\label{sec:tamebalance}
+
+This is a local ingredient for varying the two Selmer dimension
+differences of an elliptic curve and a threefold independently.
+What matters is strictness in a bound for the differential, even
+at the places of potentially good reduction. We use the discriminant
+of a kernel of order $27$ to exclude equality.
+
+Let $D/\Q_3$ be a local field of ramification index $e$ and residue
+degree $f$. Write $\chi$ for the cyclotomic sign. Suppose $P$ is
+an abelian threefold with an action of the Eisenstein integers
+over $D(\zeta)$ on which $G_D$ acts by its action on the scalars
+$\Z[\zeta]$. Thus $\lambda=\zeta-\zeta^2$ gives morphisms
+\[
+                   P\xrightarrow{\phi}P^\chi
+                         \xrightarrow{\phi^\chi}P
+\]
+with both composites $[-3]$. The direction of $\phi$ here has
+\[
+               P[\phi]\simeq\F_3^{\,2}\oplus\F_3(\chi).
+\]
+We use the N\'eron Lie lattices and write
+$\partial_D(\phi)$ for the length over $\OO_D$ of the cokernel
+on these lattices.
+
+\begin{proposition}\label{tamebalance:strict}
+Suppose $e\equiv3\bmod4$ and $P$ acquires semistable reduction
+over a tamely ramified extension of $D$. Then
+\[
+                    \partial_D(\phi)\le \frac{3e+1}{2}.
+\]
+\end{proposition}
+
+\begin{proof}
+We may enlarge the residue field before computing the length.
+Take a totally tamely ramified cyclic extension $L/D$ of even
+degree $n$ divisible by four over which both varieties have
+semistable reduction and become identified. Assume $D$ contains
+$\mu_n$ and take a uniformizer $\pi$ with $\pi^n\in D$.
+Let $\sigma$ generate the group with
+$\sigma\pi=\omega\pi$ for a primitive $n$th root of unity $\omega$.
+The sign extension lies in $L$. In fact its ramification index
+is two and we can arrange that any requisite unramified quadratic
+extension was made beforehand.
+
+
+Write $0\le s_i<n$ for the weights of $\sigma$ on the special
+Lie algebra of the source over $L$, with weight $s$ meaning
+eigenvalue $\omega^s$. Lift an eigenbasis to the integral Lie lattice
+and apply the character projectors there. This gives an $\OO_L$-basis
+of weight vectors $v_i$, by Nakayama. Under the identification of the
+two varieties over $L$, the target weights are $s_i+n/2$. Put
+\[
+   a_i=[-s_i]_n,\qquad a_i'=[-s_i-n/2]_n
+\]
+with least nonnegative representatives. The invariant lattices have
+bases $\pi^{a_i}v_i$ and $\pi^{a_i'}v_i$. These are precisely the
+two N\'eron Lie lattices over $D$, by
+\href{https://arxiv.org/pdf/0902.3755}{Edixhoven's tame descent
+by fixed points of the Weil restriction}, applied to tangent vectors
+at the identity. The determinant valuation of the geometric
+endomorphism on the common lattice over $L$ is $3en/2$, by squaring.
+Changing bases therefore gives
+\[
+            \partial_D(\phi)=\frac{3e}{2}
+                       +\frac1n\sum_i(a_i-a_i').
+\]
+Each summand divided by $n$ is $\pm1/2$. To violate the proposed
+bound all three must be positive, so
+\begin{equation}\label{tamebalance:interval}
+                         0<s_i\le n/2\qquad(1\le i\le3).
+\end{equation}
+In particular the source and target special weights are disjoint,
+and the differential on the special fibre is zero.
+
+There is no torus in this case. Indeed the toric cocharacter
+lattice tensored with $\Q$ carries an invertible operator
+$\lambda$ interchanging opposite eigenvalues of $\sigma$.
+Their multiplicities are preserved on passing to the toric Lie
+algebra, since $\sigma$ has order prime to three. A nonzero torus
+would contradict \eqref{tamebalance:interval}. Thus the reduction
+over $L$ is good. The reduced $\lambda$ factors through relative
+Frobenius. For instance, zero differential forces pullbacks of
+rational functions to be cubes over the perfect residue field,
+and the resulting rational homomorphism extends on the abelian
+variety. Both maps have degree $27$ by the dimension and the square
+relation, so the remaining factor is an isomorphism. The factorization
+is equivariant by uniqueness. Thus the multisets satisfy
+\[
+                  \{3s_i\}=\{s_i+n/2\}\pmod n .
+\]
+On the interval in \eqref{tamebalance:interval}, whenever
+$3s-n/2$ reduces to a member of the same interval, no reduction
+is necessary. Its deviation from $n/4$ is three times that of $s$.
+Consequently all the weights are $n/4$.
+
+
+Let $H$ be the finite flat kernel over $\OO_L$ and $R$ its algebra.
+In the special fibre this is the Frobenius kernel. Choose local
+parameters at the zero section lifting an eigenbasis on the special
+cotangent space, with exact weights $-s_i$ for the semilinear action
+on functions, using the same projectors. One may work in the completed
+local ring, as the special kernel is supported at the identity.
+The $27$ monomials in these parameters with each exponent in
+$\{0,1,2\}$ are an integral basis of $R$, since they give a basis
+after reduction. Every generic point of $H$ is $L$-rational.
+Form the square evaluation matrix of this basis at these points
+and call its determinant $d$. The permutation of the points under
+$\sigma$ has sign $-1$, since it interchanges nine pairs and fixes
+nine points. The exponent sum for each parameter is $27$.
+Thus
+\[
+       \sigma(d)=-\omega^{-27\sum_i s_i}d,\qquad
+       v_L(d)\equiv n/2-81n/4\pmod n .
+\]
+The congruence follows by dividing out the uniformizer power and
+reducing the unit.
+
+On the other hand $d^2$ is the discriminant in this basis.
+The kernel is a finite flat complete intersection, obtained by
+pulling back the zero section by an isogeny of abelian schemes.
+Its K\"ahler different is generated by the determinant of the
+map on invariant differentials. This follows from the conormal
+presentation on the kernel and translation of invariant differentials.
+It has valuation $3en/2$. By the
+\href{https://stacks.math.columbia.edu/tag/0BWB}{different formula
+for a complete intersection} and the
+\href{https://stacks.math.columbia.edu/tag/0BTC}{norm formula
+for the discriminant},
+\[
+          v_L(d)=\frac12\cdot27\cdot\frac{3en}{2}
+                 =81en/4\equiv -81n/4\pmod n .
+\]
+This contradicts the congruence obtained from the permutation.
+\end{proof}
+
+
+\subsection{Two local indices}
+
+Write $E_t$ for $y^2=x^3+t^2$ with the isogeny to its quadratic
+companion $y^2=x^3-27t^2$ of constant kernel. Denote by $P_t$
+the simultaneous cubic twist of the threefold, twisted with the
+same choice of generator on the majority tangent space. We take
+$P=P_1$. Write
+\[
+ d_D(A)=\log_3\frac{\#\coker(\phi:A(D)\to A^\chi(D))}
+                              {\#\ker(\phi:A(D)\to A^\chi(D))}
+\]
+for either direction just specified. We will use the excess
+\[
+        \Delta_D(t)=d_D(P_t)-d_D(E_t)-[D:\Q_3].
+\]
+For the local claims we assume the threefold comes by base
+change from a geometric factor of the type in
+Lemma~\ref{partition:minority}, with lattice self-dual at three,
+and that the hypotheses about the first kernel hold before
+the cubic twist. The cubic twist does not change the first kernel.
+
+\begin{lemma}\label{tamebalance:two}
+At scalar $1$ in Proposition~\ref{tamebalance:strict},
+\[
+       d_D(E_1)=[D:\Q_3]/2+f/2,\qquad
+       \Delta_D(1)\le O(1)
+\]
+where the upper bound is uniform over unramified extensions
+of a fixed such $D$.
+\end{lemma}
+
+\begin{proof}
+For the elliptic curves translate the $x$-coordinate by $-1$
+and $3$ respectively, giving the right sides $x^3-3x^2+3x$
+and $x^3+9x^2+27x$. Rescale by a uniformizer to powers
+$\lfloor e/4\rfloor$ and $\lfloor 3e/4\rfloor$ with weights two
+and three on $x$ and $y$. The integral equations have discriminant
+valuations nine and three, so are minimal.
+
+The coefficient of $x$ has valuation three on the source
+and one on the target. The $x^2$ coefficient on the source
+has valuation at least two. Tate's algorithm gives
+$\mathrm{III}^*$ and $\mathrm{III}$ respectively. On the
+source the auxiliary cubic reduces to $x^3$ and the next
+quadratic has a double zero. The coefficient of $x$ divided
+by the cube of the uniformizer is a unit. Thus both component
+numbers are prime to three, and the map
+$x\mapsto(x^3+4)/x^2$ has differential valuation
+$\lfloor3e/4\rfloor-\lfloor e/4\rfloor$ on minimal differentials.
+
+For either isogeny the change of variables formula on the compact
+local groups gives
+\[
+ d_D(A)= f\partial_D(\phi)+
+              \operatorname{ord}_3\frac{c_D(A^\chi)}{c_D(A)}
+\]
+with $c_D$ the number of rational points of the component group.
+Indeed one can normalize Haar measure by the integral Lie lattices.
+The connected special fibres have equal numbers of rational points.
+Their abelian and torus parts are isogenous by the two square
+relations, and their unipotent radicals have equal dimension.
+Lang's theorem and the point counts for isogenous groups over
+finite fields give the claim. Unramified extension leaves the
+geometric component groups unchanged. Applying
+Proposition~\ref{tamebalance:strict} gives the second bound.
+\end{proof}
+
+
+\begin{lemma}\label{tamebalance:wild}
+By first making a fixed odd-degree extension of the given local
+field, and then adjoining a cube root of a uniformizer, one can
+arrange the following. We again call the resulting field $D$.
+For $t$ a uniformizer of $D$ or its inverse, the two values of
+$\Delta_D(t)$ are $-f,+f$ if $e$ is odd, and both zero if $e$
+is even. The same choices work after unramified extensions of
+odd degree, with $f$ taken in the final field. In the odd case
+$d_D(E_t)$ takes the values $-1+f(e-1)/2,-1+f(e+1)/2$
+in that order.
+\end{lemma}
+
+\begin{proof}
+Over the algebraic closure give $P$ a principal polarization
+up to a prime-to-three isogeny commuting with the Eisenstein
+action. Here are details of this step. Start with the polarization
+of degree prime to three compatible with the action. At each
+prime $l\ne3$ we need a maximal isotropic Eisenstein-stable
+subgroup in the polarization kernel. At split primes take one
+of the two eigenspaces. At inert primes the alternating
+pairing is the trace of the skew-Hermitian pairing, with
+an unramified quadratic ring of scalars. Diagonalize the
+corresponding Hermitian lattice. Multiplying the polarization
+by $l$ if necessary makes the sum of the three elementary
+lengths even, since their number is odd. Thus the number of
+odd lengths is even. On each elementary discriminant summand
+of length $a$ take the subgroup of multiples of
+$l^{\lceil a/2\rceil}$. The remaining orthogonal quotient
+is an even-dimensional nonsingular Hermitian space over
+the residue field. It has a Lagrangian since the residue
+norm on nonzero elements is surjective. Pull this subgroup
+back. This works also at two, using a trace generator of
+the inverse different and the unramified Hermitian form.
+
+The resulting principally polarized threefold is a Picard
+Jacobian by the argument following
+Theorem~\ref{picardrestriction:curve}, since the absence
+of proper Eisenstein factors is unchanged.
+
+Take a finite Galois extension supporting these data, the
+marked points and a split model, and containing $\zeta$.
+Take first the fixed field of a Sylow two-subgroup and
+make the prescribed further totally ramified cubic extension.
+Thus the data still require at most an extension $H/D$ of
+two-power degree, of ramification index $a$. The valuations
+over $H$ of nonzero elements of the original splitting
+field are divisible by three. We can take an arbitrarily
+large odd unramified extension at the outset to guarantee
+sufficient ordinary residue points in the calculation below.
+The isogeny over $H$ identifies the Kummer images at three,
+since it and its prime-to-three inverse commute with the
+twisting automorphisms. It need not descend to $D$.
+
+We recall the changes in the computation accompanying
+Lemma~\ref{prymparity:cartier}. The equations over $H$ take
+the form
+\[
+             Y^3=t^{-1}c\prod_{i=1}^n(x-x_i)^{a_i}.
+\]
+All points are finite and $(a_i)$ is $(1,1,1,1,2)$ for
+the threefold and $(1,1,1)$ for the elliptic curve.
+The model on the elliptic side comes from
+$(x_{\rm old}/t)^3=t^{-1}((y_{\rm old}/t)^2-1)$.
+The two generators agree on majority differentials, which
+in both cases have denominator $Y^2$. All constants and
+marked coordinates before twisting may be chosen over
+the original splitting field.
+
+
+On the quotient of the zero-sum space by the weight vector
+$(a_i)$ use the form $\sum_i c_i d_i/a_i$. It is perfect,
+and agrees up to scalar with the polarization form on the
+first kernel. To see the latter assertion, deform the marked
+line over $\C$, allowing all permutations of the four
+equal weights. Their action on the quotient is that on the
+zero-sum subspace of four letters. An invariant form is unique
+up to scalar, by adding the trivial summand and using the two
+orbits on ordered pairs. The elliptic assertion is immediate.
+The geometric polarization chosen above pulls back to
+a scalar multiple of the original one, so the transported
+inertia action is orthogonal even when the isogeny is defined
+only over $H$.
+
+Use the evaluations of $x-x_i$ multiplied by $a_i$ in
+additive notation. Their weighted form against a zero-sum
+flow is exactly the unweighted evaluation against that flow.
+The principal relation on the branch points is now the
+weight vector, the divisor relation from $Y$. Valuation still
+gives the whole quotient, since the leading coefficient
+at $x_i$ before multiplication has valuation
+$v_H(t)/a_i\bmod3$. At each vertex use the sum of the
+$a_i$ in a given direction instead of the number of leaves.
+This replaces the constant flow by the weight flow, still
+in the kernel by the logarithmic differential computation.
+All vertex computations of the Cartier ranks are unchanged.
+The nonzero internal edge contributions remain complementary.
+The final leaf contribution $jn/3$ in that proof becomes
+$\sum_i[ja_i]_3/3$, with least nonnegative residues.
+In the orthogonality identity each direction again contributes
+its weight, by the weighted form. Consequently the two spaces
+have dimensions $1,2$ for the threefold and $0,1$ for the
+elliptic curve. The type-two space is the orthogonal complement
+of the type-one space. The dimension argument by change of
+variables over $H$ proves saturation just as before.
+
+
+More precisely the Kummer coefficient module, when written
+against $H^\times/H^{\times3}$, is the kernel twisted by
+$\chi$. It is $1\oplus\chi^{\oplus 2}$ for $P$ (one trivial
+character and two copies of $\chi$) and $\chi$ for $E$.
+On the valuation quotient this is the whole action. For
+each unit grade multiply the residue action on its type
+space by the action on the grade. The same inertia weights
+occur on the type spaces for either twist. Indeed the
+quotient identification on the first kernel does not see
+the cubic twist, and the spans from the row computation
+do not depend on the scalar after the type has been fixed.
+Descent is exact over the two-group extension and a dimension
+over the residue field surviving inertia contributes $f$,
+by semilinear descent.
+
+If $e$ is odd, $\chi$ is ramified. For uniformizer $t$ and
+$e=2b+1$, the two types $j=1,2$ use grades
+\[
+       1\le m<3ae/2,\qquad m\equiv-ja\bmod3 .
+\]
+Among these the counts with $m=0\bmod a$ are $b,b+1$,
+respectively, and with $m=a/2\bmod a$ are $b+1,b$.
+This follows by subtracting $b$ periods of length $3a$.
+Let $\epsilon$ be one if inertia acts by $\chi$ on the type-one
+line, and zero otherwise. The orthogonal complement has
+the remaining characters with multiplicity. Valuation minus
+kernel dimension is $-1$ in each case, so
+\[
+    d_D(P_t)=-1+f(3b+2\epsilon),\qquad
+    d_D(E_t)=-1+fb .
+\]
+
+Taking the inverse exchanges the two grade counts for each
+character. The two parentheses thus become $3b+3-2\epsilon$
+and $b+1$, proving the claim. If $e$ is even, the sign is
+unramified or trivial and each type contributes $e/2$
+invariant grades per dimension. The valuation terms less
+kernel dimensions cancel between the two problems, proving
+the remaining assertion.
+\end{proof}
+
+
+\subsection{Global numerical preparation}
+
+We record what this gives for the two first Selmer groups.
+There is no assertion here about the lifting conditions at higher
+levels. Take $k$ of odd degree over $\Q$ and the line group of
+exponent three and order $27$, independent of $\chi$.
+Write $\alpha,\beta$ for a basis of its additive characters.
+Suppose all first kernels and the polarizations used above
+are defined over $k$ in the indicated directions, with
+polarizations prime to three. At a large finite set $S$ of
+places, including infinity, two, three, bad reduction and line
+ramification, prescribe local scalars over quadratic \'etale
+algebras for which $\alpha,\beta$ are in the local elliptic
+Kummer conditions for the constant kernel.
+
+\begin{proposition}\label{tamebalance:indices}
+One can pass to an odd extension $k'/k$ of degree prime to three,
+disjoint from any given finite extension, retaining two copies of
+each prescribed algebra with its scalars, and choose a scalar $t$
+over $k'$ with the following properties. At all other places over
+$S$ the lines split. Scalar ramification outside $S$ can be
+confined to line-split primes. For the dimensions of the Selmer
+groups for $\phi$ less the dimensions for the dual we get
+\[
+        d(E)=1,\qquad d(P)\ \text{even and arbitrarily negative}.
+\]
+Moreover $\alpha,\beta$ remain in the elliptic Selmer group.
+\end{proposition}
+
+\begin{proof}
+By the isogeny Selmer dimension formula the two differences
+are one plus the sum of the respective local indices, including
+infinity, since the kernel and dual invariant dimensions differ by
+one in each case. At a real place the two local indices for $P,E$
+are $-2,-1$, at a complex place $-3,-1$. Thus
+\[
+ d(P)-d(E)=\sum_{w\mid 3}\Delta_{k'_w}(t)
+    +\sum_{w\nmid3,\infty}(d_{k'_w}(P_t)-d_{k'_w}(E_t)).
+\]
+
+
+We describe how to fill the local degrees left over after the
+two copies. Require $[k':k]=4+M$ with $M$ an odd multiple of
+three. Outside three at finite places in $S$, take odd-degree
+fields splitting the lines and killing the action on the
+untwisted three-torsion of both factors apart from a possible
+involution. This is possible by passing to the fixed field of
+a Sylow two-subgroup in the joint torsion and line field. The
+action on the second layer over the first and the sign is
+a three-group. If the sign is present the inertia at these
+places acts trivially since $\chi$ is unramified. After a twist
+by a uniformizer there is no local three-primary torsion beyond
+the first kernels, since the twist acts with a unit first
+digit on inertia. Hence each index is $-1$ if the sign is
+present and zero otherwise. Indeed the local point group has
+an open pro-$p$ subgroup for residue characteristic $p\ne3$,
+so that the index divided by kernel size is the ratio
+of the sizes of the three-primary torsion groups. In particular
+there is no contribution to the difference. At each real
+place fill the remaining degrees with one real and the rest
+complex, and at each complex place use complex places.
+
+For all places above three take one copy as in
+Lemma~\ref{tamebalance:wild}, splitting the lines by including
+them in the original Galois extension there. Make its degree
+a multiple of three. Use the sign of the excess giving
+$-f$ when the absolute ramification index is odd. The sum
+of these excesses is odd because the number of places of
+odd local degree in $k$ over three is odd. We can make the
+sum as negative as desired by odd unramified enlargement.
+
+
+At one three-adic place of odd absolute degree prepare a pair
+of further odd extensions as in Lemma~\ref{tamebalance:two}.
+First split the lines and acquire semistable reduction over a
+two-power extension by again passing to a Sylow fixed field.
+If necessary take a further ramification of degree three to
+make the absolute index $3\bmod4$. The residual extension
+is tame. Take two copies with scalar one and arbitrarily
+large odd unramified enlargement. Their total contribution
+to the excess is even and bounded above independently of
+the enlargement. Choose the preceding negative contributions
+large enough to cover this bound. We can now make the
+elliptic surplus as large as desired. In this computation
+subtract half the local degree at three in each summand
+of the elliptic formula, leaving just $-r_1(k')/2$ from
+infinity, where $r_1$ counts real places. This number is
+fixed by the choices above.
+
+At each three-adic place use for filler the quadratic algebra
+splitting $\chi$ over a fixed odd extension splitting the lines.
+It contributes zero to the excess and the adjusted elliptic
+index by the square relation. These choices are compatible with
+one $M$. Use multiplicities making the degrees of both the
+wild field and each field of the tame pair divisible by the
+corresponding odd filler base degree, by taking unramified
+extensions. Choose $M$ a sufficiently large odd common multiple
+of these base degrees, of three and of the degrees chosen at
+the other finite places. The leftover degrees at three are
+even multiples of the filler base degrees. Outside three use
+repeated copies as necessary. The desired number field exists
+by approximation on polynomials, imposing total ramification
+at an additional place unramified in the given Galois data.
+
+
+To decrease the elliptic surplus to one, prescribe as many
+line-split negative primes with twist valuation one as needed.
+As in the calculation outside three each gives equal indices
+$-1,-1$ because both factors have good reduction before
+twisting. Add a further line-split positive prime of valuation
+one, harmless for both indices, to match the desired ray class.
+Indeed, choose first any global approximation $t_0$ at the old
+places. The outside ideal of $t_0$ has zero Artin projection
+to the abelianized line group. At the old places both
+$\alpha,\beta$ are locally Kummer, so they pair trivially
+with the dual torsion Kummer $\kappa(2t_0)$ up to inversion
+from $(0,t_0)$. This formula follows by evaluating $y-t_0$
+with leading coefficient at that point. Away from the old
+places the pairing reads the unramified characters times
+the valuation, so apply reciprocity. The already chosen
+negative primes have trivial projection too. The exponent-three
+ray field meets the joint line and sign field only in the
+abelianized lines. Chebotarev therefore gives the last prime
+in the required class modulo cubes for a ray modulus deep
+enough to ensure local cubes. The ratio of ideals is principal
+up to a cube with generator one modulo the modulus. Correct
+$t_0$ by that generator. All other local indices vanish
+and the two constant characters satisfy the remaining local
+conditions by line splitting or good reduction. This gives
+the required differences, with $d(P)$ even by the odd excess.
+\end{proof}
+

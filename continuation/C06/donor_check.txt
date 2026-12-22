@@ -1,0 +1,3 @@
+Paired offsets verified, root compensation D depth 19
+Grade-22 mixed products [(52, 2), (52, 1)]
+All 18 local input triples verified, including paired Hensel roots and the scalar sum.

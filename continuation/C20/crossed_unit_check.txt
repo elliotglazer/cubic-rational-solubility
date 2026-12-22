@@ -1,0 +1,11 @@
+central cube identity verified
+modulus, j, s 9 0 1
+modulus, j, s 7 0 2
+modulus, j, s 97 76 5
+p,r,Y,s,x,y,d 97 45 47 5 38 10 79
+traces 12 -24 -777
+Frobenius polynomial, descending (1, -12, 84, -173, 8148, -112908, 912673)
+irreducible mod 53
+no eigenvalue ratios of torsion, certified mod 53
+j= 21 / 1163 s mod 9,7,97 [4, 2, 5]
+j= 21 / 484 s mod 9,7,97 [7, 2, 5]

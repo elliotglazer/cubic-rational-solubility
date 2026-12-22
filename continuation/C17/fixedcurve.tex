@@ -1,0 +1,297 @@
+\section{Varying the surface while fixing the elliptic curve}
+
+Let \(k\) be a number field and \(C/k\) an everywhere locally
+soluble smooth plane cubic with Jacobian \(E\).
+We allow \(C(k)\ne\varnothing\) and rational three-torsion on \(E\).
+
+\begin{theorem}\label{thm:fixed}
+There are mutually linearly disjoint Galois extensions
+\(L_1,L_2,\ldots\) of \(k\) with Galois group \(W(E_6)\)
+and with the following properties. Each \(L_i\) is the line field
+of a smooth cubic surface containing the specified \(C\), and
+\(C\) has a point over each of its 27 individual line fields.
+Write
+\[
+   r_i=\rk E(L_i)-\rk E(k),\quad
+   T_i=\Sha(E/L_i)[3^\infty],\quad D_i=(T_i)_{\rm div}.
+\]
+Then \(r_i\ge6\), and at least one of the following holds:
+\[
+   r_i\ge12,\qquad
+   \operatorname{corank}_{\ZZ_3}D_i\ge6,\qquad
+   \dim_{\FF_3}(T_i/D_i)[3]\ge10 .
+\]
+If \(C\) has no \(k\)-point and
+\(\Sha(E/k)[3^\infty]\) is not divisible, the last bound
+can be increased to twelve.
+Moreover for \(F_m=L_1\cdots L_m\) one has
+\[
+ \begin{split}
+     \rk E(F_m)&\ge \rk E(k)+6m,\\
+     \dim_{\FF_3}\operatorname{Sel}_3(E/F_m)
+            &\ge \rk E(k)+\dim_{\FF_3}E(k)[3]+12m .
+ \end{split}
+\]
+The sequence may be chosen with its compositum linearly disjoint
+from any prescribed finite extension of \(k\).
+For any fixed such prescription the individual surfaces
+can be taken from a positive lower density of parameters in
+expanding integral boxes with a fixed denominator, in the family
+below.
+\end{theorem}
+
+\subsection{The family of marked surfaces}
+
+Write \(f=0\) for the fixed plane equation, \(w=0\) for the plane.
+Vary the surface
+\[
+                            f+wQ=0
+\]
+over the open of smooth surfaces in the affine ten-space of
+quadratic forms in the four coordinates. Marking the surface means
+ordering six pairwise skew geometric lines. The scheme of markings
+is finite \'{e}tale, since each line is rigid with normal bundle
+of degree minus one on the surface. There are 72 sets of six skew
+lines and \(W(E_6)\) acts simply transitively on the 51,840
+orderings. See for example
+\href{https://www.math.uchicago.edu/~farb/papers/RD.pdf}{B.~Farb
+and J.~Wolfson, \emph{Resolvent degree, Hilbert's 13th problem
+and geometry}}, the discussion of six skew lines on a cubic
+surface.
+
+We verify that this marking cover is geometrically integral even
+with \(C\) fixed. Write \(H_0=\mathcal O_C(1)\).
+Contracting the marked lines gives a plane embedding of \(C\)
+with line bundle \(D\) of degree three and six points \(P_i\)
+on this same abstract curve. The anticanonical formula gives
+\[
+                         3D-\sum_{i=1}^6 P_i=H_0 .
+\]
+Thus \((D,P_1,\ldots,P_5)\) belongs to
+\(\Pic^3(C)\times C^5\), and \(P_6\) is uniquely determined
+by its degree-one class. Conversely take this tuple generically.
+The six points are distinct, no three are collinear for \(D\),
+and they do not lie on a conic. Indeed each coincidence or
+three-point sum equal to \(D\) is a proper equation, and the
+conic condition would give \(D=H_0\). The degree-three class
+defines an actual line bundle over the generic field since \(P_1\)
+is rational there.
+
+Embed by \(D\), blow up these six points, and use the anticanonical
+embedding of the resulting del Pezzo surface. The restriction of
+the four-dimensional system to \(C\) is exactly the system of \(H_0\).
+Choosing coordinates that give the fixed embedding on the plane
+leaves three shears and a nonzero normal scalar. This yields the
+marked surface. There is no further identification, since an
+automorphism preserving the marking and fixing \(C\) pointwise
+descends to a plane automorphism fixing the embedded cubic pointwise.
+This construction and contraction are inverse generically. In
+particular the parameter construction over the open of tuples
+recovers all geometric markings, and the generic marking field
+is purely transcendental of degree four over the function field
+of \(\Pic^3(C)\times C^5\). The cover is geometrically integral,
+and its generic Galois group is all of \(W(E_6)\) by the degree.
+The marking field is the line splitting field since each marking
+determines all the lines.
+
+\subsection{The only potential divisibility relation}
+
+The six roots used in Theorem~\ref{thm:large} give the sections
+\[
+                 P_i-P_{i+1}\quad (1\le i\le5),\qquad
+                 D-P_1-P_2-P_3
+\]
+of the fixed elliptic curve over the generic marking field.
+Over the algebraic closure of the constants choose a flex as origin.
+In coordinates \(d,p_1,\ldots,p_5\) on \(E^6\) this means
+\(p_6=3d-\sum_{i=1}^5 p_i\). The integral matrix of the six
+displayed sections has determinant of absolute value three.
+Indeed its kernel on the elliptic product consists of all
+\(p_i=t,\ d=3t,\ 3t=0\), of size nine.
+Modulo three its single relation is the nonzero class
+\(3e_1-(-K_X)\) in \(V/3V\), restricting to \(3P_1-H_0\).
+
+No other nonzero direction can become divisible by three,
+even after adding any \(k\)-rational torsion point.
+Otherwise, after extending the constants, fix the remaining
+variables generically and vary one whose coefficient \(a\) is
+prime to three. A division would give a rational map \(g:E\to E\)
+with \(3g(x)=a x+b\) for a constant \(b\). Taking degrees gives
+\(9\deg g=a^2\), impossible. For the exceptional direction,
+a division of \(3P_1-H_0+T\) by three, for \(T\in E(k)_{\rm tors}\),
+would give a point \(P\) with \(3P=H_0-T\) over the generic marking
+field, by subtracting the division point from \(P_1\).
+Such a point is algebraic over \(k\), so would be rational over
+\(k\) by regularity.
+This is impossible when \(C(k)=\varnothing\).
+In all cases the possible kernel of reduction modulo three is
+contained in the line generated by \(3e_1-(-K_X)\). This class
+is invariant modulo three since every two line classes differ
+by an element of \(V\).
+
+At any prime \(l>3\) the matrix is invertible modulo \(l\), so
+the same degree argument gives independence modulo \(l\) even
+over the geometric marking field.
+
+\input{fixedspecialization}
+
+\subsection{Passing to composita}
+
+For brevity write \(G_i=\Gal(L_i/k)\), \(A_i\subset G_i\)
+for the even sign changes, \(W_i=E(L_i)\otimes\QQ_3\), and
+\(M_i=T_3(D_i)\otimes_{\ZZ_3}\QQ_3\) for the rational Tate
+module of the divisible group. Put
+\[
+ d_i=\dim M_i-\dim M_i^{G_i},\qquad
+ f_i=\dim (T_i/D_i)[3]-\dim (T_i/D_i)[3]^{A_i}.
+\]
+Lemma~\ref{lem:normalizer} gives \(r_i+d_i+f_i\ge12\). Indeed if
+\(r_i<12\), it gives either \(d_i\ge6\) or \(f_i\ge10\).
+
+The Galois group of \(F_m\) is the product of the \(G_i\).
+The noninvariant parts of the \(W_i\) contribute a direct sum
+inside \(E(F_m)\otimes\QQ_3\), since the other factors act
+trivially and averaging over \(G_i\) separates each summand.
+This proves the rank bound. The same argument works for the
+\(M_i\) inside the rational Tate module of the divisible part of
+\(\Sha(E/F_m)[3^\infty]\). Indeed restriction on that module is
+injective after tensoring with \(\QQ_3\), by corestriction.
+
+We detail the mod-three dimension count to account also for finite
+parts. Let \(P=\prod_i A_i\). All subgroups of \(P\) have
+order prime to three, so their invariants are exact. In particular,
+for a free \(\ZZ_3\)-lattice the dimension of the invariants modulo
+three is the rank of the invariant lattice. The analogous assertion
+holds for the three-torsion of a divisible group by passing to its
+Tate module. In the Kummer exact sequence
+\[
+ 0\longrightarrow E(F_m)/3E(F_m)
+ \longrightarrow \operatorname{Sel}_3(E/F_m)
+ \longrightarrow \Sha(E/F_m)[3]\longrightarrow0
+\]
+the preceding rational direct sums therefore give at least
+\[
+  \rk E(k)+\dim_{\FF_3}E(k)[3]+
+  \sum_i\bigl(\dim W_i^{A_i}-\dim W_i^{G_i}
+             +\dim M_i^{A_i}-\dim M_i^{G_i}\bigr)
+\]
+dimensions of \(P\)-invariants.
+
+The compositum is disjoint from the three-torsion field, so
+\(E(F_m)[3]=E(k)[3]\). The group
+\(\Gal(F_m/L_i)\) is generated by involutions, and hence
+\(H^1(\Gal(F_m/L_i),E(F_m)[3])=0\).
+Inflation--restriction on the three-torsion module therefore embeds \(\operatorname{Sel}_3(E/L_i)\) into
+\(\operatorname{Sel}_3(E/F_m)\). Its nontrivial \(A_i\)-characters
+are trivial on all other \(A_j\), so these spaces add independently
+of one another and of the invariant space just counted.
+Their dimensions are
+\[
+         \dim W_i-\dim W_i^{A_i}
+          +\dim M_i-\dim M_i^{A_i}+f_i ,
+\]
+by the same Kummer sequence and exactness on three-torsion in
+\(0\to D_i\to T_i\to T_i/D_i\to0\), using divisibility of \(D_i\).
+Adding yields at least
+\(\rk E(k)+\dim_{\FF_3}E(k)[3]+\sum_i(r_i+d_i+f_i)\) dimensions, as claimed
+in Theorem~\ref{thm:fixed}.
+
+\subsection{A concrete curve}
+
+For example take
+\[
+ \begin{split}
+ C&\colon 4A(A^2-b^2)=X^3-9A^2X+4b^3,\\
+ E&\colon y^2=x^3-144x+10192.
+ \end{split}
+\]
+This is the first example of Section~10 of the companion note
+\emph{Rational points on cubic norm--trace surfaces with a reducible
+cubic}. We give a direct verification on the curve here.
+
+For the Jacobian, take \(\lambda^3=-4\), put \(A=1\) and
+\(X=\lambda b+z\). The resulting quadratic in \(b\) has discriminant
+\[
+ -3\lambda^2 z^4-16z^3+54\lambda^2z^2
+       +(144+48\lambda^2)z+64+81\lambda^2.
+\]
+Its binary quartic invariants are \(I=6912,\ J=-27648\cdot637\)
+with \(4I^3-J^2\ne0\), by substitution in the formulas of
+Fisher, \emph{On binary quartics and the Cassels--Tate pairing},
+Section~2. Thus the normalization has genus one and the plane
+cubic is smooth. The Jacobian \(y^2=x^3-27Ix-27J\) scales to
+\(E\) by six over \(\QQ(\lambda)\). Since neither invariant is zero,
+descent to \(\QQ\) could introduce only a quadratic twist, trivial
+by the odd extension degree. Good reduction at five gives four
+points over \(\FF_5\), hence \(E(\QQ)[3]=0\).
+
+There are points at every completion. At infinity take a real
+root with \(A=1,\ b=0\); at two use these same choices and lift
+\(X=0\) modulo two. At three take \(A=1,\ X=-1\) and lift
+\(b=1\) by its nonzero derivative. For \(q\ge5\) the reduction
+is absolutely irreducible. Any line would have \(X=kb+lA\),
+and comparison would force \(k^3=-4,\ 3k^2l=-4,\ l^2=3\) and
+\(-6l=4\). Thus \(k^2=2,\ k=-2\), impossible. The Hasse
+bound or the normalization in the singular case gives a smooth
+residue point.
+
+Let \(v^3-v+1=0,\ \Delta^2=-23,\ M=\QQ(\Delta)\), and
+\[
+                 e=(2-\Delta)/3,\qquad e'=(2+\Delta)/3 .
+\]
+The field \(M(v)\) is the splitting field of this irreducible cubic
+and is cyclic of degree three over \(M\). Write \(\chi\) for one
+rotation character. On \(C\) use the Brauer class
+\[
+      \mathcal A=\operatorname{Cor}_{M/\QQ}
+         \left(\chi,\frac{e(X+2b)+3A}{X}\right).
+\]
+Indeed \(e e'=3\). The denominator cuts the orbit of
+\((1:-1/v:0)\). The numerator cuts the orbit of
+\((1:1/v-e':e'-2/v)\), as is also seen by putting
+\(X_0=-2b-e'A\). If \(f\) is the cubic on the left minus the
+right in our equation for \(C\), one has
+\[
+ f(A,b,X_0)=4\big((b+e'A)^3-A(b+e'A)^2+A^3\big)
+            =4\operatorname{N}_{M(v)/M}(b+e'A-A/v).
+\]
+This follows from \(3(e')^2-4e'+9=0\).
+The divisor of the ratio is therefore a norm and the algebra
+is unramified.
+
+Where the cubic of \(v\) has a local root its rotation vanishes.
+Otherwise \(q\ne23\) and it is unramified inert, with \(M\)
+split. At 23 there is a simple residue root in addition to the
+double one. The two rotations above a split place of \(M\) are
+opposite. For \(q\ge5\) in the inert case both linear forms
+are units on every primitive integral point. Indeed a zero on
+reduction would give a root of the cubic or of its reciprocal,
+by the two orbit calculations. At two and three the cubic is
+inert, and the norm of \(A+bv\) is a unit on a primitive solution,
+since \(A,b\) cannot both vanish on reduction. Thus
+\[
+                      X(X^2-9A^2)=4\operatorname N(A+bv).
+\]
+At two this forces \(A\) odd and \(X\) of order two. The numerators
+are units for both choices of \(\Delta\), so the invariants cancel.
+
+At three \(X\) is a unit. The two choices of \(e\) have orders
+\(-1,2\). For the first choice the numerator has order \(-1\),
+since \(X+2b\) is a unit by the equation modulo three.
+For the second choice the order is one if \(A\) is a unit.
+Otherwise write \(A=3a\); then \(b\) is a unit, \(X\equiv-b\bmod3\)
+and the equation modulo nine gives \(a\equiv-b\bmod3\).
+As \(\Delta\equiv2\bmod3\), we get
+\(X_0=-2b-(2+\Delta)a\equiv X\bmod3\). Now
+\[
+ f(A,b,X_0)=(X-X_0)(X^2+XX_0+X_0^2-9A^2).
+\]
+The second factor has order one by reduction modulo nine.
+The norm identity gives the order of \(X-X_0\) congruent to
+\(-1\bmod3\), and that of the numerator \(e(X-X_0)\)
+congruent to one. Thus the opposite readings at three contribute
+a constant nonzero sum. All other sums vanish. The proof of
+Lemma~\ref{lem:pair} applied directly to this order-three class
+on \(C\) gives the required partner in \(\Sha(E/\QQ)[3]\).
+
+Thus this fixed \(E\) satisfies Theorem~\ref{thm:fixed} over \(\QQ\).

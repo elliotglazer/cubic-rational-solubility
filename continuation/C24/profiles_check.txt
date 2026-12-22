@@ -1,0 +1,5 @@
+Even-degree index checks: 117 mixed, 54 fixed, 90 valuation one
+Failure bound for fixed rank 0 = 30502389939949/45753584909922 < 1
+Failure bound for fixed rank 1 = 297398301915149/549043018919064 < 1
+Failure bound for fixed rank 2 = 70390130635799/137260754729766 < 1
+Independent row pairs over the 81 graphs: 6240

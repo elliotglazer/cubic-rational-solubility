@@ -1,0 +1,3 @@
+profile index checks 27
+witness and mixed-row checks 5346
+upper bounds, r=0,1,2 [0.6666666666666885, 0.5416666666678615, 0.512820512858031]

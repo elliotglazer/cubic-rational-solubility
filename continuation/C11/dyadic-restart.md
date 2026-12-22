@@ -1,0 +1,3 @@
+# Dyadic computations, 22 December
+
+These are work in progress. Run from this directory. The two input and output pairs are plain numerical text. The shared routines in six_dyadic.cpp and six_norm2.cpp are included by the specialized drivers. Preserve the supplied data before regenerating. The four transcripts six_check2.txt, six_ram2.txt, six_reduce2.txt and six_comb2.txt are worker outputs for comparison with the respective drivers, without an independent reproduction at the cutoff. The combined driver uses six_contact2.hpp. The input generator for six_max2.in is six_refine2.py. A finite search here does not exclude arbitrary heights.

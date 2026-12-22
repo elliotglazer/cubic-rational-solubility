@@ -1,0 +1,1 @@
+4871 rational identities, 3671 wild profiles, 344 split grids, 6192 nongrid line incidence tests passed.

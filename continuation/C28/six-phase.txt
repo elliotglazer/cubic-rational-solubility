@@ -1,0 +1,1 @@
+Counter({'quadratic identities': 4374, 'phase quadruples': 486, 'pair classes': 36, 'triangle classes': 24})

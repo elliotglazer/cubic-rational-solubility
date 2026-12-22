@@ -1,0 +1,3 @@
+Degree 2 units 18 K(1) grades [] tested valuations []
+Degree 6 units 13122 K(1) grades [4, 5, 7, 8] tested valuations [0, 3, 6]
+Signature, indices, growing block capacities: 20 profiles

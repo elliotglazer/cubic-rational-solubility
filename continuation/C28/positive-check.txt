@@ -1,0 +1,1 @@
+{'H diagonal': 3222, 'adapted phase': 28998, 'reciprocal samples': 11606, 'short-cover bounds': 1045, 'index schedule': 20000, 'long tilt': 108}

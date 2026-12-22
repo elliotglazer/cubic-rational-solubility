@@ -1,0 +1,7 @@
+order 3: trace, centralizer size, Sylow size, #subgroups 3 216 8 10
+order 3: trace, centralizer size, Sylow size, #subgroups 0 108 4 5
+order 3: trace, centralizer size, Sylow size, #subgroups -3 648 8 6
+ranks: ordinary14, all Sylow subgroups, +quotient, +all 11 11 12 12
+ranks with semidihedral before and after the new quotient: 12 13
+dynamic-program minima [94, 100, 100, 94, 102, 102, 94, 141, 171]
+all semidihedral normalizer checks passed

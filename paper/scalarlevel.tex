@@ -1,0 +1,454 @@
+\section{An elliptic obstruction at level twenty-seven}
+\label{sec:scalarlevel}
+
+We exclude the exchanged triple left by
+Lemma~\ref{scalarell:exchangefield}. Put $k=\Q(\zeta)$,
+$F=\Q_3(\zeta)$ and $\OO=\Z_3[\zeta]$. In this section
+$\lambda=\zeta-\zeta^2$ and $\kappa$ is the three-adic cyclotomic
+character. The nonzero additive character
+$\nu=(\kappa-1)/3\bmod3$ on $G_k$ cuts out $k(\zeta_9)$.
+We use compatible identifications of cubic Kummer characters
+with classes in $k^\times/k^{\times3}$, and likewise over
+function fields containing $k$. Say a class is supported at
+three if its valuations away from three vanish modulo three.
+
+\begin{theorem}\label{scalarlevel:exclude}
+The exchange hypotheses of Lemma~\ref{scalarell:exchangefield}
+are impossible.
+\end{theorem}
+
+We first give the elliptic obstruction. The key point is the
+off-diagonal coefficient at level twenty-seven. Keeping only
+the two conditions at level nine would lose the second
+of the two cubic equations below.
+
+\subsection{Three characters}
+
+Consider the subgroup $\Gamma_0\subset\mathrm{GL}_2(\Z_3)$ of
+matrices $M=\left(\begin{smallmatrix}A&B\\ C&D\end{smallmatrix}\right)$
+with $A,D\equiv1$ and $B\equiv0\bmod3$. Use the homomorphism
+\[
+       \theta_0(M)=C+B/3\bmod3,\qquad
+       \Gamma_1=\ker\theta_0 .
+\]
+On $\Gamma_1$ use the homomorphism
+$\theta_1(M)=(A-D)/3\bmod3$. These assertions follow by matrix
+multiplication, using $B/3\equiv-C\bmod3$ for the second.
+For the third write the action of $M$ on $\OO$ in the basis
+$1,\lambda$ as $x\mapsto a x+b\ol x$, where
+\begin{equation}\label{scalarlevel:coeff}
+     a=\frac{A+D+\lambda(C-B/3)}2,\qquad
+     b=\frac{A-D+\lambda(C+B/3)}2.
+\end{equation}
+On $\Gamma_1$ we have $b\in3\OO$. Consequently $a\bmod9$
+is multiplicative and $a\equiv1\bmod\lambda$.
+There is a unique expression
+\[
+             a\equiv\zeta^j\bigl(1+3(s+\lambda h)\bigr)\pmod9,
+                      \qquad j,s,h\in\F_3 .
+\]
+Indeed the three cube roots of unity give the three possibilities
+modulo $3$ for a unit congruent to one modulo $\lambda$. Define
+$\theta_2(M)=h$, again an additive character.
+
+\begin{proposition}\label{scalarlevel:elliptic}
+There is no elliptic curve over $k$ with $j$-invariant nonzero
+and a basis of its three-adic Tate module such that
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item the Galois image lies in $\Gamma_1$,
+\item $\theta_1=\nu$ or $\theta_1=-\nu$ on this image, as
+characters of $G_k$,
+\item the Kummer class of $\theta_2$ is supported at three.
+\end{enumerate}
+\end{proposition}
+
+\subsection{The parameter with a point of order three}
+
+For the proof let the second basis vector reduce to the rational
+point $P$ of order three. The elliptic curve has the form
+\begin{equation}\label{scalarlevel:family}
+   Y^2+3XY+\frac{1}{1+v}Y=X^3,\qquad
+             P=(0,0),\qquad v\in k\setminus\{0,-1\}.
+\end{equation}
+Indeed take a Weierstrass equation with the point at the origin
+and its tangent $Y=0$. The point is a flex, so setting $Y=0$
+leaves just $X^3$. The coefficient of $XY$ is nonzero since
+otherwise $j=0$, and rescaling gives the equation.
+A direct calculation gives
+\[
+       \Delta=\frac{27v}{(1+v)^4},\qquad
+       j=\frac{27(1+v)(1+9v)^3}{v}.
+\]
+
+For the moment take $v$ transcendental and choose a basis at
+the geometric generic point inducing the specified basis at our
+given value of $v$. This can be done by identifying the finite
+torsion fibres along an \'etale path on the smooth locus of the
+family, compatibly at every level. Equivalently use a place of
+the torsion tower over the given parameter, where the division
+points specialize bijectively by good reduction in residue
+characteristic zero. Thus the specialized characters are obtained
+by ordinary Kummer evaluation at the parameter whenever the
+displayed representative is a unit there. The generic image lies
+in $\Gamma_0$ by $P$ and the determinant.
+
+We recall the inertia calculations at $0,\infty,-1$.
+At zero and infinity the curve has split multiplicative reduction
+over the local Laurent series field. In fact both equations have
+nodal reduction and unit fourth invariant. A nonsplit quadratic
+sign on the Tate module would negate both diagonal characters
+modulo three, impossible over a field containing $\mu_3$ with
+$P$ rational. We use
+\href{https://www.pdmi.ras.ru/~lowdimma/BSD/Silverman-Arithmetic_of_EC.pdf\#page=456}%
+{Tate uniformization, Silverman, \emph{The Arithmetic of
+Elliptic Curves}, C.14}. The two parameters, by $j(q)=q^{-1}+O(1)$,
+are
+\begin{equation}\label{scalarlevel:cusps}
+     q_0=\frac{v}{27}(1+O(v)),\qquad
+     q_\infty=\frac{1}{3^9 v^3}(1+O(v^{-1})).
+\end{equation}
+In the basis of compatible roots of unity and compatible roots
+of $q$ the matrix is upper triangular with diagonal
+$\kappa,1$ and off-diagonal the Kummer cocycle of $q$.
+In particular geometric inertia acts by a transvection
+of width $1$ and $3$ respectively, up to unit multiples.
+At $-1$ the change of variables
+$X=(1+v)^{-2/3}X'$, $Y=(1+v)^{-1}Y'$ gives good reduction
+over the cubic extension with equation
+\[
+           Y'^2+3(1+v)^{1/3}X'Y'+Y'=X'^3.
+\]
+The inertia action has exact order three since its action on
+the smooth special fibre multiplies $X'$ by a primitive cube
+root. Its trace is $-1$ and determinant one.
+
+At zero the image of inertia modulo three fixes exactly the line
+of $P$, so $C$ is a unit on a generator. The transvection has
+trace two and determinant one, hence $BC$ is divisible by nine.
+Thus $\theta_0$ ramifies there. At $-1$ we have
+$(A-1)(D-1)-BC=3$, so $BC/3\equiv-1\bmod3$ and
+$\theta_0$ vanishes on inertia. At all other finite places in
+the parameter there is good reduction. A rational function
+with these Kummer orders is a constant times $v$ or $v^{-1}$
+modulo cubes, since the parameter line has trivial degree-zero
+Picard group. The constant is a cube. Indeed at zero, on
+adjoining $\sqrt[3]{v}$, the local action becomes the identity
+modulo three by~\eqref{scalarlevel:cusps}. To see also that
+$B/3$ vanishes modulo three, use a Tate basis ordered with
+the toric vector second, with its reduction equal to $P$.
+The matrices are lower triangular in this basis. Any change
+to the chosen basis is lower triangular modulo three,
+so it preserves lower triangularity of $(M-1)/3$ modulo three.
+This proves the claim on $\theta_0$ over $k((\sqrt[3]{v}))$,
+where a constant that is a cube is already a cube in $k$.
+
+Condition (i) therefore gives $v=t^3$ at the specified point,
+with $t\in k^\times$. We now work on this parameter line,
+where the generic image lies in $\Gamma_1$.
+
+\subsection{The two remaining Kummer equations}
+
+On the $t$-line the character $\theta_1$ is unramified at both
+cusps. On the arithmetic decomposition groups there its characters
+are respectively $-\nu$ and $\nu$. At zero this follows from
+the same Tate basis as above, whose diagonal is $1,\kappa$.
+At infinity the toric line cannot reduce to the line of $P$.
+Indeed before base change $\theta_0$ ramifies at infinity by
+its formula, whereas a width-three transvection with toric line
+reducing to the line of $P$ would have $C\equiv0$ and
+$B\equiv0\bmod9$. After base change take the toric vector first,
+and the second vector reducing to $P$. The local matrices are
+upper triangular with diagonal $\kappa,1$ and $B\equiv0\bmod9$
+since $\theta_0=0$. In each case a basis change lower triangular
+modulo three preserves the diagonal of the lower triangular
+matrix $(M-1)/3$ modulo three.
+
+At the three roots of $t^3=-1$ the three inertia values of
+$\theta_1$ are distinct, using compatibly oriented generators.
+Indeed the generators are conjugated cyclically by a lift $H$
+of a generator of the geometric covering group for $v=t^3$,
+since the covering is unramified over $-1$. Take a lift on the
+original torsion tower. Its matrix belongs to $\Gamma_0$ with
+$\theta_0(H)\ne0$. For each inertia matrix $M$ the lower left
+entry $C\bmod3$ is nonzero and unchanged by this conjugation,
+and multiplication gives
+\[
+         \theta_1(H M H^{-1})
+                  =\theta_1(M)+2C\theta_0(H).
+\]
+Here the geometric generators can equivalently be chosen by
+using the same roots of the uniformizer $v+1$ at all three
+places. Rescale $t$ by a cube root of unity so that the
+unramified root for $\theta_1$ is $-1$.
+Consequently $\theta_1$ is represented by a constant times
+\[
+               \left(\frac{t+\zeta}{t+\zeta^2}\right)^{\pm1}
+\]
+modulo cubes. By (ii) its specialization is equal to its value
+at one of the two cusps. If that cusp is zero replace $t$
+by $1/t$ in the conclusion, since the indicated quotient
+under inversion is its reciprocal times its value at zero.
+We obtain
+\begin{equation}\label{scalarlevel:ratio}
+                 \frac{t+\zeta}{t+\zeta^2}\in k^{\times3}.
+\end{equation}
+
+Here is the calculation at the next level. Inertia at zero
+and infinity on the $t$-line has nonzero $\theta_2$ at each.
+In the respective Tate bases a generator has off-diagonal
+entry $3$ times a unit in the lower position, or $9$ times
+a unit in the upper position. In the first case after a
+basis change lower triangular modulo three, $C$ is still
+$3$ times a unit and $B$ is divisible by $27$, since the upper
+right entry in the conjugate of the lower matrix unit involves
+the square of the upper right coefficient. In the second
+case $B$ is still $9$ times a unit and $C$ is divisible by
+nine. Since the trace is two,~\eqref{scalarlevel:coeff}
+proves the assertion.
+
+For an order-three generator at a root of $t^3=-1$ write
+\[
+       l=(A-D)/3,\qquad m=(C+B/3)/3,\qquad u=C-B/3.
+\]
+Trace and determinant give
+\[
+         a=(-1+\lambda u)/2,\qquad
+         b=3(l+\lambda m)/2,\qquad
+         u^2=1+3l^2+9m^2 .
+\]
+At $-1$ this gives $u\equiv\pm1\bmod9$ and $a$ is a cube
+root of unity modulo nine. At $-\zeta,-\zeta^2$ we have
+$u\equiv\pm2\bmod9$, with the same choice of sign, since
+$u\equiv2C\bmod3$ is unchanged under the above conjugation.
+In these two cases $a\bmod9$ differs from the cube root of unity
+agreeing with it modulo three by $3\lambda$ times a unit.
+Thus the values of $\theta_2$ are equal and nonzero.
+The four nonzero orders of the Kummer function must sum to
+zero modulo three. Hence the two cuspidal orders are equal
+and opposite to the other two. This proves the formula
+\begin{equation}\label{scalarlevel:second}
+        \theta_2\ \longleftrightarrow\
+             c\left(\frac{t}{t^2-t+1}\right)^{\pm1}
+                     \quad\bmod k(t)^{\times3} .
+\end{equation}
+This expression is unchanged by the inversion used
+in~\eqref{scalarlevel:ratio}.
+
+The constant $c$ is supported at three. To see this use the
+Laurent series field at zero before any such inversion.
+Its torsion field at level $27$ is contained in
+\[
+              k(\mu_{27},\sqrt[27]{3})((t^{1/27}))
+\]
+by~\eqref{scalarlevel:cusps}. The unit series with constant
+one has a $27$th root already in the base field by Hensel's
+lemma. This argument still holds after multiplying $t$ by a
+cube root of unity, as $v=t^3$ is unchanged. The displayed
+extension contains $\sqrt[3]{c}$ by~\eqref{scalarlevel:second},
+so its residue field does also. This is unramified away from
+three, proving the assertion. Condition (iii) now gives
+\begin{equation}\label{scalarlevel:supp}
+             [\,t/(t^2-t+1)\,]\text{ supported at three}.
+\end{equation}
+
+\subsection{A small descent in the Eisenstein field}
+
+\begin{lemma}\label{scalarlevel:diagonal}
+Let $d\in k^\times$ have class $3^j\zeta^i$ with
+$i\not\equiv0\bmod3$. Then
+\[
+                 E_d\colon\quad Y^2=X^3+d^2/4
+\]
+has no $k$-point with $X\ne0$.
+\end{lemma}
+
+\begin{proof}
+By scaling, take $d=\lambda^r\zeta^i$ with $0\le r\le2$.
+Use the map to $k^\times/k^{\times3}$ given by
+$Y+d/2$, with the origin sent to $1$ and $(0,-d/2)$ sent
+to $d^{-1}$. This is a homomorphism. On any nonvertical
+line $Y=m X+n$ avoiding $(0,-d/2)$ the product of the
+three values with multiplicities is $(n+d/2)^3$, by substitution.
+The vertical case follows from $(Y-d/2)(Y+d/2)=X^3$.
+For a nonhorizontal line through $(0,-d/2)$ the product
+of the two other $X$-coordinates is $md$, so their two values
+multiply to $m^3d$. The horizontal tangent there gives the
+triple point case in the chord law.
+
+The kernel is the image of a degree-three endomorphism.
+Indeed it is the image on rational points of
+\[
+     U^3-V^3=d,\qquad
+        (U,V)\longmapsto \left(UV,\frac{U^3+V^3}{2}\right).
+\]
+This follows by extracting the two cube roots, using the
+coordinate $X$ for their product. At the two points with $X=0$
+the criterion is also immediate. The three points at infinity
+map to the origin. The source is isomorphic to $E_d$ with
+$[1:1:0]$ as origin, by the coordinates
+\[
+       X=\frac{12d}{(2\lambda)^2(U-V)},\qquad
+       Y=\frac{36d(U+V)}{(2\lambda)^3(U-V)} .
+\]
+The morphism sending origin to origin is an isogeny, of degree
+three by its general fibre.
+
+Away from $\lambda$ the values of the homomorphism have
+valuations divisible by three. Indeed the two factors
+$Y\pm d/2$ differ by a unit there and their product is a cube.
+By unique factorization the image lies in
+$\langle\lambda,\zeta\rangle$. When $r=0$ it lies in
+$\langle\zeta\rangle$ by the same valuation argument. When
+$r=1,2$ it cannot contain $\zeta$. Otherwise, over
+$k_\lambda$ there would be a solution of
+\[
+           \zeta U^3-\zeta^{-1} V^3=d,\qquad
+           U^3-\zeta V^3=\lambda^r\zeta^{i-1}.
+\]
+To check impossibility, divide out the common least valuation
+of $U,V$. The primitive difference has valuation zero or one.
+For valuation one the entries are units with the same residue,
+and a unit cube is its sign modulo $\lambda^3$, by expansion
+of $(1+\lambda x)^3$. Thus $r=2$ is impossible. For $r=1$
+both entries were units and their difference of cubes with
+the indicated coefficient is
+$\pm(1-\zeta)=\pm\lambda\zeta^2\bmod\lambda^3$.
+This is incompatible with $i\ne0\bmod3$, as the three cube
+roots are distinct modulo three.
+
+The image therefore has dimension at most one in every case.
+But the kernel isogeny is multiplication by an Eisenstein
+integer of norm three on the complex elliptic curve, since
+the complex lattice is stable by $\zeta$ and has rank one
+over the Eisenstein integers. Its three kernel points are
+rational. Consequently the index of its image on $E_d(k)$
+is three times three to the power of the Eisenstein rank
+of the free part, by the Mordell--Weil theorem. The rank
+is zero.
+
+Finally $E_d$ has no rational point of order two, by the
+valuation of $-d^2/4$ at two. It has good reduction there
+in the equation $Y'^2+dY'=X^3$. The residue of $d$ in
+$\F_4$ is a nontrivial cube root of unity, since
+$\lambda\equiv1\bmod2$. The left side takes only the values
+$0,d^2$ whereas a nonzero cube is one. Thus the reduction
+has just three points, and injectivity on odd torsion
+proves the lemma.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{scalarlevel:elliptic}]
+Use the parameter $t$ obtained in
+\eqref{scalarlevel:ratio} and~\eqref{scalarlevel:supp}.
+The two quantities $t+\zeta,t+\zeta^2$ are nonzero with equal
+cube class. Hence for either $e=1,2$ the class of
+$t(t+\zeta^e)$ is supported at three, and the two classes
+are the same. A class supported at three is a product of
+powers of $3,\zeta$ by unique factorization, since
+$\lambda^2=-3$. Choose $e=1$ or $2$ so that
+\[
+                   d=t\zeta^e(t+\zeta^e)
+\]
+has nonzero $\zeta$ exponent modulo cubes. But for $A=t$ and $B=\zeta^e$ the identity
+\[
+            4(-AB)^3+\bigl(AB(A+B)\bigr)^2
+                         =\bigl(AB(A-B)\bigr)^2
+\]
+gives a point of $E_d$ with $X=-AB\ne0$, contradicting
+Lemma~\ref{scalarlevel:diagonal}.
+\end{proof}
+
+\subsection{The elliptic representation in the surface factor}
+
+\begin{proof}[Proof of Theorem~\ref{scalarlevel:exclude}]
+We work throughout over $k$. By Lemma~\ref{scalarell:detchar},
+a common cubic twist makes the determinant on the Eisenstein
+Tate space of $W$ exactly $\kappa$. Indeed the quotient
+character has order dividing three and twisting multiplies
+it by the square of a cubic character. This leaves the residual
+line action unchanged. We explain how to extract an actual
+elliptic Tate lattice from the resulting representation.
+
+On the Eisenstein Betti space of $W$ the negative of the
+Hermitian determinant is a norm from $k$. In fact the determinant
+on the whole lattice in a unimodular basis is $-1$. That
+on the three primitive pure axes in their rational orthogonal
+basis is $m_1m_2m_3$, a norm by
+Proposition~\ref{scalarell:norms}. The determinant of a change
+of basis contributes another norm. The volume construction of
+Lemma~\ref{scalarell:detchar} therefore gives a conjugate-linear
+rational endomorphism $j_0$ with $j_0^2=1$. Explicitly in an
+orthogonal basis of norms $c_1,c_2$, a volume taking value $u$
+on that basis gives square $-u\ol u/(c_1c_2)$, and we choose
+$u\ol u=-c_1c_2$. This endomorphism is defined over $k$ by
+the normalized determinant. The idempotent $(1+j_0)/2$ gives
+an elliptic curve over $k$ up to isogeny. Its Tate space is the
+fixed space of $j_0$ of dimension two over $\Q_3$. The opposite
+idempotent gives an isogenous elliptic curve by multiplication
+by $\lambda$.
+
+Use the basis of $L_W$ from the proof of
+Proposition~\ref{scalarell:norms}, with norms $9c,c'$,
+$c\equiv-1$, $c'\equiv1\bmod3$. By rescaling by three-adic
+units these norms become $-9,1$, since units congruent to one
+modulo three are squares in $\Z_3$. Divide the first basis
+vector by three. In the resulting basis the form is
+$\mathrm{diag}(-1,1)$, and the linear Galois matrices have
+the form
+\[
+                    \begin{pmatrix}
+                       a& b\\ \ol b&\ol a
+                    \end{pmatrix},
+                 \qquad a\ol a-b\ol b=\kappa .
+\]
+This follows by equating the inverse from the determinant
+with the inverse from the similitude. Moreover $b\in3\OO$
+by integrality in the old basis. The conjugate-linear
+involution $j_*(x,y)=(\ol y,\ol x)$ is the volume involution
+in this basis up to a scalar. It differs from $j_0$ by a scalar
+of norm one in $F$. Thus their fixed spaces are equivariantly
+isomorphic by scalar multiplication by Hilbert 90. Here only
+the rational three-adic representations are identified.
+
+In the fixed space of $j_*$ take the stable lattice of
+$(x,\ol x)$ with $x\in\OO$. Its action on $x$ is
+$x\mapsto ax+b\ol x$. This lattice is the Tate module of
+an elliptic curve over $k$ isogenous to the curve just obtained.
+Indeed after an overall homothety it contains that curve's
+Tate lattice, and the quotient is a finite stable subgroup of
+three-power torsion. Take the isogeny with that kernel.
+The elliptic curve has nonzero $j$-invariant. Otherwise it has
+potential good reduction everywhere, as it is a geometric twist
+of $y^2+y=x^3$. This contradicts the positive toric rank at two
+of the surface isogenous to its square, by
+Proposition~\ref{scalarell:dyadic}. The common scalar twists
+become trivial over finite extensions, so they do not change
+the potential reduction in this argument.
+
+It remains to check the three characters. In the old orthogonal
+basis the upper left coefficient was also $a$. By the
+discriminant computation in
+Proposition~\ref{scalarell:inertia} with $d=2$, it is congruent
+modulo nine to the first pure character $\rho_1$. This character
+agrees up to a cube root of unity with the reference elliptic
+character of $y^2+y=x^3$, since the first kernels are rational
+over $k$. Thus $a\equiv1\bmod\lambda$ and the class of
+$a\bmod9$ up to $\mu_3$ is unramified outside three.
+Together with $b\in3\OO$, formula~\eqref{scalarlevel:coeff}
+now gives (i) and (iii) of Proposition~\ref{scalarlevel:elliptic}.
+Indeed the character defining (iii) ignores the $\mu_3$
+factor, and an unramified cubic character has valuation zero
+modulo three away from three in its Kummer class.
+
+Finally the upper right coefficient in the old basis was
+$b/3$. Its reduction modulo $\lambda$ is a nonzero multiple
+of the scalar line character. This follows from the action
+on $L_W/\lambda L_W=Z+\langle e_3\rangle$ in
+Proposition~\ref{scalarell:inertia}. By
+Lemma~\ref{scalarell:exchangefield} it is therefore $\pm\nu$.
+Since $B/3+C\equiv0\bmod3$ in~\eqref{scalarlevel:coeff},
+\[
+                 (A-D)/3\equiv 2b/3\bmod\lambda .
+\]
+This is condition (ii). Proposition~\ref{scalarlevel:elliptic}
+gives the contradiction.
+\end{proof}

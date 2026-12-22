@@ -1,0 +1,382 @@
+\section{Unramified characters on bisections of the signed model}
+\label{sec:signedbidegree}
+
+\begin{theorem}\label{signedbidegree:main}
+Under the hypotheses of Theorem~\ref{signeddegrees:main},
+if $1\le\deg(s)\le3$, then $Y$ is a cube in $E(\Gamma)$.
+\end{theorem}
+
+We prove this by reduction at $13$. The key is to retain both the
+four branch points of a double cover and the \emph{nontrivial}
+unramified cubic character on that cover under changes of scale.
+
+\subsection{The possible graphs}
+\label{signedbidegree:graphs}
+
+Suppose the conclusion fails. Replacing $\Gamma$ by the normalization
+of the image in the model preserves the genus bound and nontriviality
+and can only decrease $\deg(s)$. By
+Corollary~\ref{signeddegrees:involution} the new $\Gamma$ has genus one,
+$\deg(s)=2$, and $Z$ is rational over $E(s)$, with $z\in\Q(u)$.
+Moreover the class of $Y$ defines a geometrically connected
+unramified cubic cover. We work with
+\[
+ v=\frac1{3u}=-\frac1{\lambda s},\qquad
+ R=1+3v^2=1-s^{-2},\qquad
+ t=\frac{D}{sZ}=\frac{p(v)}{q(v)}\in\Q(v),
+\]
+where $p,q$ are coprime. The square class for the double cover over
+$E(v)$ is given by
+\begin{equation}\label{signedbidegree:disc}
+ F(t,v)=t\big(t^3(t^3+6R-9)^2-4R^3\big),\qquad
+ W^2=\frac{D^6}{t^{10}} F(t,v).
+\end{equation}
+In particular $t$ is nonconstant. For a constant $t$, putting
+$h=t^3$, the cubic $h(h+6R-9)^2-4R^3$ has discriminant
+$-3888h^2(h-9)^3(h-1)$ and value $(h-1)^2(h-4)$ at $R=1$.
+Thus there are six geometric branch points unless $h=1,4,9$.
+Only $h=1$ is a rational cube and in that case
+$F(1,v)=-108v^2(v-1)^2(v+1)^2$.
+
+We claim that the possibilities are contained in two lists.
+\begin{align}
+ &p=R L,\quad \deg L\le1,\quad\deg q\le2 ,
+       \label{signedbidegree:A}\\
+ &\deg p\le2,\quad\deg q\le1,\quad R\nmid p .
+       \label{signedbidegree:B}
+\end{align}
+In the first list $t$ vanishes at both roots of $R$ and in the
+second at neither. To verify the lists, apply
+Section~\ref{signeddegrees:s4} with $d=2$ and $m=\deg_v(t)$, giving
+\[
+ 2m=2I+4-b',\qquad I_*=3I+2+e_0+h_O-b'\le5.
+\]
+The divisor formula for $t$ applies here since $t$ is nonconstant.
+At $s=\pm1$ the graph $Z(s)$ has equal orders by the rational
+structure. If these orders are nonpositive, all the points of $\Gamma$
+above both values lie on the outer components away from their joins. Thus $b'=0$ and $t$
+vanishes there. Otherwise $Z/D$ is regular, so $b'=4$ and
+$t$ does not vanish there. In the first case $I\le1$ and
+$m\le3$, in the second $I\le2$ and $m\le2$.
+If the upper bound for $m$ holds with equality in either case,
+$h_O\le1$. A pole of $Z$ at $s=0$ would give $h_O=2$.
+Indeed after $r^3=s$ the coordinate $rZ$ tends to infinity,
+and the parameter $W/(rZ)^5$ there has order in $r$ at least
+one, so the exceptional chart dividing this parameter by $r$
+contains all specializations, away from $E_0$.
+Therefore $Z$ is regular at $s=0$ and $t$ has a pole at $v=\infty$.
+This gives the denominator bounds.
+
+\subsection{The residue calculation}
+\label{signedbidegree:residue}
+
+Use the embedding $E\hookrightarrow\Q_{13}$ with
+$\lambda\equiv6\bmod13$. Tildes denote reduction, with common
+factors removed for rational functions. Normalize $p,q$ by a
+common scalar so that their joint coefficient maximum is one.
+The reduced map can be identically zero or infinity. Otherwise
+we obtain precisely the following necessary list, with
+$\epsilon^3=1$ in the residue field,
+\begin{equation}\label{signedbidegree:list}
+        \widetilde t=\epsilon
+       \quad\text{or}\quad \epsilon(1\pm6v).
+\end{equation}
+
+Here are details of the small enumeration in
+\texttt{checks/signed-bidegree.py}. After cancellation the two
+degree patterns still suffice, dropping $R\nmid p$ from the second.
+Indeed if any factor was removed in the first pattern the remaining
+degrees are at most two and one. With monic denominator $q_0$
+enumerate all nonzero reduced pairs $p_0,q_0$ over $\F_{13}$ in
+these patterns. Keep a pair if
+\[
+ f=p_0\big(p_0^3(p_0^3+(6R-9)q_0^3)^2-4R^3 q_0^9\big)
+\]
+is zero or its factors of odd multiplicity have total degree at most
+four. This is necessary since $q^{10} F(t,v)$ in characteristic
+zero is a scalar times a square times a polynomial of degree at
+most four by Hurwitz, and any common factor removed from the
+tuple has tenth power in this expression. The bound for a
+nonzero reduction follows by primitive factorization over the
+valuation ring. The odd-degree test is that of
+Section~\ref{signeddegrees:s5}, with $13$ replacing $59$.
+The nine outputs are exactly \eqref{signedbidegree:list}, all with
+$q_0=1$ and odd-part degree zero.
+
+\subsection{Reduction on a disc}
+\label{signedbidegree:discs}
+
+Work over finite extensions of $\Q_{13}$ as needed, using
+$|13|<1$. A change of scale $v=b+c y$ or $s=b+c y$
+gives the valuation defined by the coefficient maximum in $y$,
+extended to rational functions. We also use reduction at $y=\infty$.
+The following details justify the changes of scale in the proof.
+
+\paragraph{Choosing the radius.}
+On shrinking concentric discs, the norm of a nonzero rational
+function is continuous and piecewise a constant times an integral
+power of the radius, by the maximum formula. If its norm crosses
+one, we may choose a radius with norm one and nonconstant
+reduction, by taking an endpoint of an interval with nonzero
+slope. Indeed a constant nonzero reduction would have the same
+order in numerator and denominator at both zero and infinity,
+giving zero slope on both sides. Radii can be taken in
+$13^{\Q}$. If the centre and coefficients are in a field of
+residue degree at most two, the scaling can be made in a totally
+ramified extension, by adjoining a root of a uniformizer.
+The residue field then still has degree at most two.
+
+\paragraph{Detecting the genus and the character.}
+Normalize the equation for the double cover on any such disc by
+removing a scalar square so that the rational function on its right
+has norm one. Suppose the reduction defines a connected double
+cover of the residual line whose smooth normalization has positive
+genus. This forces genus exactly one and good reduction after
+finite extension. Indeed write the generic square class as a
+product of the four geometric linear factors of the branch points
+in homogeneous coordinates. Normalize each factor separately
+before reduction. There are at most four residual points of odd
+multiplicity, with four only if the four reductions are distinct.
+In that case the double cover of the projective line branched at
+the four disjoint sections is a smooth model.
+In particular all four generic branch points must specialize in
+distinct directions on this disc. On a proper subdisc, at least
+three of the branch points must then lie inside the corresponding
+open residue disc of the original line, since there is only one
+direction to the outside.
+
+In this situation the function $Y$, after division by any cube
+giving it norm one, cannot reduce to a cube in the geometric
+function field of the residual genus-one curve. Otherwise
+$\mathrm{div}(Y)/3$ would give a nonzero three-torsion class
+specializing to zero, impossible by good reduction. In detail,
+the normalized function on the smooth model has no vertical
+divisor, so restricting its divisor divided by three computes the
+specialized class. Injectivity on three-torsion holds since the
+residue characteristic is $13$.
+
+
+\paragraph{Finite $v$.}
+There can be no disc over a finite value $\bar v=a$, of radius
+strictly below one, on which $t$ reduces to a nonconstant function.
+Here and below, for this assertion at $R(a)=0$ we consider discs
+chosen over fields of residue degree at most two.
+
+First assume $R(a)\ne0$. The reduction of
+\eqref{signedbidegree:disc} is obtained by pullback from the
+curve with variable $t$ at $v=a$. The latter has normalization
+of genus four or one. In fact its right side is $t$ times
+the cubic in $h=t^3$ from \eqref{signedbidegree:disc}.
+The latter cubic has nonzero constant term, with three distinct
+roots generically and at least one root of odd multiplicity.
+The resulting number of branch points is ten or four.
+Thus the pullback is connected, since a split pullback would
+give a nonconstant map from the line to a positive-genus curve.
+Its genus is at least that of the target by Hurwitz.
+Only the genus-one case can remain.
+
+In that case $Y$ reduces to a cube, giving the prohibited
+specialization. For $a\ne0$ we have $s,D$ units, and the three
+roots fail to be distinct precisely when the cubic
+$(D^3-3(s^2+2)X)^2+4X^3$ has a multiple root.
+Indeed $X=D^3/(s^2h)$ is a change of variable on the punctured line.
+Thus with $A=-3(s^2+2)$ we have $A^3=27D^3$ in the residue
+field. The two roots for $Y$ are $b_1^3,b_2^3$ where
+$b_1+b_2=-A/3$ and $b_1b_2=-X$, as is seen from their sum
+and product. A cube after a quadratic extension is already a
+cube by taking norms. At $a=0$ use $Y'=Y/s^6$ and
+$X'=X/s^4$. The reduced $X'$ is nonzero and nonconstant,
+and the same argument uses $b_1+b_2=1,\ b_1b_2=-X'$.
+
+Now assume $R(a)=0$. For the reduced nonconstant map
+$\widetilde t$ of degree $j\le3$ there are at least
+$3j-2(2j-2)=4-j$ simple inverse images of the roots of
+$T^3=9$ by Hurwitz. These target roots are conjugate even
+over $\F_{13^2}$, so there are at least three simple inverse
+images. None is a cancelled numerator or denominator zero.
+Each inverse image has residue degree at least three over
+the field in use, whereas a cancelled factor has degree
+at most two. The same degree bound shows none lies over
+a zero of $R$ in the disc coordinate, after scaling $R$ to
+have nonzero reduction. In particular we may use finite
+coordinates at these inverse images.
+
+Near each, $H=t^3+6R-9$ is a local coordinate, with a simple
+zero lifting the inverse image. Throughout the small residue
+disc, $R$ has a fixed nonzero size strictly less than one
+and fixed leading residue. In the coordinate $H$ the relevant
+factor is $t^3 H^2-4R^3$. Dividing $H$ by a constant of
+size $|R|^{3/2}$ gives two distinct simple zeros on reduction
+after normalizing this factor. Both lift, giving at least six
+branch points, a contradiction.
+
+\paragraph{The disc $s=0$.}
+On any smaller disc inside $|s|<1$ where $X$ has nonconstant
+reduction, the double cover maps on reduction to
+\[
+                        Y^2+(1-6X)Y=X^3 ,
+\]
+a smooth elliptic curve. As above it must have good genus-one
+reduction and the map must be étale, of degree
+$j=\deg(\widetilde X)$. The three points $O,(0,0),(0,-1)$
+on this elliptic curve are the support of the divisor of $X$,
+with all three orders nonzero modulo three.
+There are therefore $3j$ points with this property on the
+reduced double cover. But $X=sZ^3$, and normalizing $s,Z$ by
+constants shows these points lie among the zeros and poles of
+the normalized reduction of $s$. Off-centre, on a disc not
+containing zero, this reduction is constant. On a disc
+containing zero we can use $s=c y$ and there are at most
+four such points, since $y$ has degree two on the double cover.
+Thus only a disc containing zero is possible and $j=1$.
+In that case $\widetilde X$ is a constant times $y$,
+since its orders modulo three force its only zero and pole to
+be at zero and infinity in that order. In particular the
+normalized reduction of $Z$ is constant.
+
+We will use one consequence of this last test. On $|s|<1$
+write $Z$ as a unit with constant reduction times a polynomial
+ratio. Suppose that one side of the ratio has two roots in
+this disc and the other has at most one, all counts including
+multiplicities. Common roots can be cancelled. Suppose also
+that $|X|>1$ on concentric radii just below one when the
+numerator has the two roots, or $|X|<1$ there when the
+denominator does. This is impossible. In the first case shrink
+concentrically until reaching the largest radius of a remaining
+numerator root. Up to and including this radius the normalized
+reduction of $Z$ is nonconstant, since the reduced numerator
+has strictly more roots counted with multiplicities than the
+denominator in the closed unit disc of the rescaled coordinate.
+Thus a crossing to $|X|=1$ is impossible by the preceding
+paragraph. If still $|X|>1$ there, the largest radius is
+positive, and shrinking about such a root gives the prohibited
+off-centre crossing. If all roots are at zero, the crossing
+has to occur on concentric discs since $X(0)=0$.
+The denominator case is identical using a pole, at which
+$X=sZ^3$ still has a pole even when $s=0$.
+
+
+\subsection{Excluding the reductions}
+\label{signedbidegree:exclusion}
+
+We show that none of the reduced possibilities lifts.
+The following uses of the finite-$v$ test all involve centres
+defined over extensions of degree at most two.
+First, if $\widetilde t$ is zero or one of
+\eqref{signedbidegree:list}, there is no pole at finite
+$13$-integral $v$. Indeed such a pole is a root of $q$.
+Shrinking around it gives a crossing to norm one with
+nonconstant reduction on a smaller disc. In the list case
+the initial norm is already one, but on radii just inside
+the unit disc it is at most one, since $\widetilde t$ is
+a polynomial. Thus $\widetilde q$ is a nonzero constant.
+If $\widetilde t=\infty$, the analogous test rules out any
+zero at finite integral $v$. Such a zero is a root of $R L$
+or a quadratic, hence again of degree at most two. In this
+case $\widetilde p$ is a nonzero constant.
+
+\paragraph{The first list \eqref{signedbidegree:A}.}
+There are two zeros of $t$ at the roots of $R$, so reduction
+to infinity is impossible. A reduction from
+\eqref{signedbidegree:list} is likewise impossible since the
+denominator reduces to a constant and the numerator would
+reduce to a multiple of $R$.
+If $\widetilde t=0$ then $\widetilde q$ is constant nonzero.
+In terms of $s$,
+\[
+                 Z=-\frac{s q(v)}{L(v)}
+                   =-\frac{s^2 q(-1/(\lambda s))}
+                           {s L(-1/(\lambda s))}.
+\]
+The displayed numerator has both roots in $|s|<1$ and
+the denominator has degree at most one.
+On radii just below one we have $|X|>1$ since $t$ reduces to zero.
+This contradicts the two-root test at $s=0$.
+
+\paragraph{The second list \eqref{signedbidegree:B}, reductions
+zero and infinity.}
+If $\widetilde t=\infty$ then $\widetilde p$ is constant
+nonzero. Here
+\[
+                  Z=D\,\frac{s q(-1/(\lambda s))}
+                                  {s^2 p(-1/(\lambda s))}.
+\]
+The denominator has both roots in $|s|<1$, the numerator
+apart from the unit $D$ has degree at most one and $|X|<1$
+on radii just below one. Again the two-root test applies.
+
+If $\widetilde t=0$ consider the two discs above the roots of $R$.
+At the actual roots, $t$ is nonzero and finite, so $t/R$
+has a pole in each disc. From norm less than one it crosses to
+norm one with nonconstant reduction on a smaller disc in each.
+Here $Z=-s R/t$ reduces to a nonconstant function.
+With $s=\pm1$ in the residue field the double cover maps to
+\[
+                 (W/Z^3)^2=81s^2+4s^3 Z^3 ,
+\]
+a smooth elliptic curve. Thus at least three branch points are
+required in each of two disjoint discs, which is impossible.
+
+\paragraph{The second list, section reductions.}
+After multiplying $t$ by a cube root of unity we may assume that
+the reduction is that of
+\[
+                          t_0=1\quad\text{or}\quad 1\pm\lambda v .
+\]
+This change leaves $X$ unchanged.
+In either case there is a smaller disc on which the residual
+double cover has genus one. For the linear case take the root
+of $R$ where $t_0$ vanishes. The argument with $t/R$ just given
+works in this disc, since $t$ itself does not vanish at the
+actual root and has absolute value less than one throughout
+the disc. For precision, on the boundary of this residue disc
+$t/R$ has norm one and its reduction at the indicated root is
+a unit. On radii sufficiently close to one from below its norm
+therefore stays one. As it has a pole, there is a scale strictly
+inside with nonconstant reduction.
+
+For $t_0=1$, work instead near $s=0$. On concentric discs of
+radius just below one, $X$ has norm greater than one by
+$X=D^3/(s^2t^3)$. There is a zero of $X$ inside $|s|<1$.
+Indeed if $\deg p>\deg q$, zero itself works. Otherwise
+$q$ is linear since $t$ is nonconstant, and its root is at
+$|v|>1$, giving a zero of $X$. Shrinking toward a zero gives
+a scale with nonconstant reduction of $X$, as required by
+the test at $s=0$.
+
+Thus at most one branch point can remain outside the indicated
+residue disc. We finish by examining three double zeros of
+$F(t_0,v)$ elsewhere. In the residue field these are at $0,1,-1$
+for $t_0=1$, and at $0,3,4$ for $t_0=1+\lambda v$.
+For the other sign negate $v$. For direct verification put
+$l=\lambda v$ for the plus sign. One obtains
+\[
+   F(1+\lambda v,v)= (1+l)^4 l^2(l^2-3l+3)^2.
+\]
+At the two nonzero indicated double zeros the partial
+derivative $F_t$ is nonzero on reduction by substitution
+in \eqref{signedbidegree:disc}. Each lifts to a double zero
+of the characteristic-zero section.
+
+If $t(0)\ne1$, put $b=t(0)-1$ and $v=b y$. Dividing
+$F(t,v)$ by $b^2$ gives on reduction
+\[
+                   -27\big((1+t_0'(0)y)^2+4y^2\big).
+\]
+Indeed this is the quadratic term at $(1,0)$.
+It has two distinct simple roots, both lifting to branch points.
+This is impossible, so $p-t_0 q$ vanishes at zero.
+
+Suppose $p-t_0 q$ is not identically zero and divide it by a
+constant of its coefficient norm to give a nonzero reduction.
+That reduction must vanish at both remaining double zeros.
+Otherwise at the corresponding lifted double zero use a local
+coordinate scaled by the square root of the constant and divide
+$F(t,v)$ by the constant. The resulting reduction has nonzero
+quadratic term from the section and a nonzero constant term from
+$F_t(t-t_0)$, and no linear term. This again gives two branch
+points. Since $\deg(p-t_0q)\le2$, three distinct zeros of the
+nonzero reduction are impossible. Thus $t=t_0$, which gives
+a geometrically split double cover. This final contradiction proves
+Theorem~\ref{signedbidegree:main}.\hfill$\square$
+

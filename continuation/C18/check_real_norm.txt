@@ -1,0 +1,5 @@
+7 99 points, six exceptional lines, exact bijection
+13 261 points, six exceptional lines, exact bijection
+19 495 points, six exceptional lines, exact bijection
+31 1179 points, six exceptional lines, exact bijection
+37 1629 points, six exceptional lines, exact bijection

@@ -1,0 +1,2 @@
+ordered alpha False 24 (9, 5)
+ordered alpha True 24 (9, 3)

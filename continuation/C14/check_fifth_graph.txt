@@ -1,0 +1,2 @@
+f deficit 0 24 (10, 14)
+f deficit 1 24 (9, 6)

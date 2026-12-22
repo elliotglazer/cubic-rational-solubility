@@ -1,0 +1,409 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\F}{\mathbf F}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\allowdisplaybreaks
+\emergencystretch=2em
+\begin{document}
+\begin{center}
+{\bfseries Degree-nine wild choices for the two-curve criterion}\\[4pt]
+22 December 2026
+\end{center}
+
+Use U for \emph{A fixed degree for the two-curve parity criterion}
+(source \texttt{c05dbe9a5c68}), F5 for \emph{A five-dimensional
+affine choice for the two-curve criterion}
+(\texttt{9a39ee1f20ba}), and the labels A, V, D, E, R, S and I
+of U. In particular we keep the geometric and arithmetic inputs
+there. The calculation below permits a smaller degree by keeping
+a nonzero cubic character at some places above three.
+
+\begin{theorem}
+For the smooth everywhere locally soluble additive Hesse
+surfaces of A1.2, the sufficient ordinary rank parity
+hypothesis of U can use \(N=7^4=2401\). Thus the fields
+for the two curves of I may be restricted to totally
+imaginary fields of degree \(14406\). Alternatively one may
+use fields of degree \(21609\) with three or nine real
+places, or fields of this latter degree with \(3N\) or
+\(9N\) real places. They are disjoint from the line and
+sign field, and their normal closures have derived length
+at most five and exponent dividing \(252\).
+\end{theorem}
+
+This result remains conditional on ordinary rank parity for
+the specified base changes. It is enough to establish the
+indices, marks and incidence estimates of U with the new \(N\).
+
+\section{The local fields}
+
+Use the affine construction U1, keeping both choices at
+infinity, the disjointness prime and the treatment of
+undesignated toric copies. At \(n=v_3(a)=1\) use U2 with the
+module \(\F_7\oplus\F_{7^3}\) and \(J=(N-7)/6=399\). This
+permits all the same prescriptions. At a tame prime with
+nontrivial scalar on the second summand there are seven
+rational and \(798\) cubic completions. The smaller
+diagonal margin before bounded corrections in U2 is at
+least \(399\). In the absence of a split ramification
+the two margins are at least \(4J,6J-7\).
+
+For the rest of the argument \(n\ne1\). As in U3 choose
+the two cubic polynomials and the parameter \(u\), using
+\(u=4\) at \(n=2\). Write
+\[
+ C_u=\Q_3(\sqrt[3]{3u}),\quad B=\Q_3(\sqrt[3]4),\quad
+ P=C_u B=\Q_3(\sqrt[3]3,\sqrt[3]4).
+\]
+Use \(R_1\oplus R_2\) from U3 with the tame cubic scalar
+on \(R_2\) only. Thus the nontrivial tame prescription
+gives \(49\) rational and \(784\) unramified cubic
+base completions. At three the decomposition group acts
+through \(C_3^2\rtimes\langle c\rangle\), with inversion
+by \(c\), and the sign field is cut out by the quotient
+of order two. In an orbit with stabilizer containing an
+involution there is exactly one representative
+\(((x,x),(y,y))\) fixed by \(c\). In fact a rotation
+preserving the equality of a nonzero pair must act
+trivially on that pair. Nonzero \(x,y\) impose the
+corresponding cubic fields in the fixed field of the
+stabilizer. The base completions nonsplit for the sign
+are therefore
+\[
+              \Q_3,\qquad 6C_u,\qquad 6B,\qquad 36P .
+\]
+Use split quadratic algebras over every \(P\), giving
+\(72\) copies in \(k\).
+
+\section{New elliptic conditions}
+
+Let \(K(U_0)\) be the local odd reading space of
+\(Y(Y+U_0)=X^3\), in the multiplicative group modulo
+cubes. Use the depth normalized by a uniformizer at each
+local field. On \(B\) put \(b_0=\sqrt[3]4-1\). Then
+\(b_0^3=3(1-b_0-b_0^2)\), so \(b_0\) is a uniformizer
+and \(3\) has unit class of grade one. We have
+\[
+            \dim K(1)=1,\qquad
+            \dim K(3)=1,\qquad \dim K(9)=2\qquad\text{on }B .
+\]
+The first is the \(e_0=3\) count of F5. For the others
+take a unit representative \(U_0\) of grade one. Torsion
+gives its line. Both factors cannot be units, since
+\(z=1+2Y/U_0\) would be small and
+\(1-z^2\sim4/U_0^2\) would have grade one modulo cubes.
+Here \(\sim\) means equality modulo cubes. The other
+readings modulo torsion contribute only grade four.
+Indeed a small factor has valuation divisible by three,
+and the large-factor ratio in the pole case differs
+from one to depth at least three. Grade three is
+eliminated by cubes. Write \(U_0\equiv1+\epsilon b_0\bmod b_0^2\), so
+\(\epsilon=1\) for \(3\), \(-1\) for \(9\). For \(X=b_0 w\)
+and \(Y\) the small root, the reading modulo torsion is
+represented, up to inversion, by
+\[
+ \frac{1+Y/U_0}{(1+b_0w)^3}\equiv
+        1+b_0^4(\epsilon w^3-w)\pmod{b_0^5}.
+\]
+Interchanging factors uses inversion. At a pole put
+\(s_0=Y/X^2,\ g=1+U_0/Y\), so that
+\[
+                   g=1+U_0 s_0^3g^2,\qquad Y\sim g .
+\]
+Then \(s_0=b_0 w\) and the same formula holds with \(g\)
+in the numerator. The coefficient vanishes for all
+residues precisely for \(\epsilon=1\), proving the count.
+
+\subsection{The degree-nine table}
+
+The field \(P\) is totally ramified by U3. Put
+\[
+ \pi=1-b_0/\sqrt[3]3,\qquad
+ V_0=\pi(1-\pi-\pi^2),\qquad U=1+\pi^5.
+\]
+The polynomial of \(\pi\) is
+\[
+ f(X)=(X-1)^9+3(X-1)^6+15(X-1)^3+1
+             \equiv X^9+3X^3-3\pmod9 .
+\]
+Indeed for \(q=(1-\pi)^3=1-b_0-b_0^2\) we have
+\((2-q)b_0=1+2q\), giving \(q^3-3q^2+15q-1=0\).
+The polynomial is Eisenstein, so \(\pi\) is a
+uniformizer, with \(3/\pi^9\equiv1\bmod\pi\).
+The unit grades modulo cubes are the nine positive
+integers below \(27/2\) prime to three. We claim
+\[
+ \begin{array}{c|rrrrr}
+ T&V_0&1/V_0&U&1/U&1\\ \hline
+ \dim K(T)&6&5&3&4&5 .
+ \end{array}
+\]
+For the first two entries use V5. The valuation
+line and all grades congruent to the valuation modulo
+three occur. These lower bounds are exact since the
+two spaces meet just in the torsion line and the
+ambient dimension is ten. For \(K(1)\) use the proof
+in V8 with \(e_0=9\) and \(2\) a cube. It gives the
+five grades \(7,8,10,11,13\).
+
+For \(T=U,1/U\) write
+\(T=1+\epsilon\pi^5+O(\pi^{10})\), with
+\(\epsilon=1,-1\), respectively. Two unit factors
+are impossible. Indeed \(1-z^2\sim4/T^2\) would
+have grade five, whereas a small \(z\) gives grade
+two or four or has square of depth at least six.
+Thus modulo the torsions at the two points with
+\(X=0\), every point reduces to infinity. To justify
+this last statement one can translate a point with
+small \(Y\) by subtracting \((0,0)\). Its chord with
+\((0,-T)\) has slope \((Y+T)/X\) of negative
+valuation, hence the resulting point reduces to
+infinity. Interchange the factors for small \(Y+T\).
+
+In the pole chart \(s_0=Y/X^2\) is a local parameter
+and ranges over \(\pi\mathcal O_P\). Indeed
+\(g=G(Ts_0^3)\), where \(G(t)=1+tG(t)^2\) is the
+unique integral power series with constant term one.
+It supplies \(Y=T/(g-1)\), \(X=1/(s_0^2g)\).
+For \(j=v(s_0)\ge1\) compare the reading \(g\)
+with the cube \(G(s_0)^3\). Since
+\(G(t)^3\equiv G(t^3)\bmod3\), the result is
+\[
+ \frac{g}{G(s_0)^3}=1+\epsilon\pi^5s_0^3-3s_0+
+     O\big(\pi^{\min(9+2j,\,5+6j,\,10+3j)}\big).
+\]
+For \(j=1\) the leading grade is eight. For \(j=2\)
+the grade eleven coefficient is
+\(\epsilon w^3-w\), \(s_0=\pi^2 w\). This vanishes
+identically for \(U\), and is nonzero for any unit
+\(w\) for \(1/U\). Grade twelve can be removed by
+cubes. For \(j=3,4\) at most grade thirteen remains
+after removing cubes, and grade thirteen occurs at
+\(j=4\). Higher terms give trivial readings.
+These leading counts give upper bounds as well.
+Indeed each step of the formal group filtration at
+infinity has successive quotient the additive residue
+field, and \(s_0\) differs up to sign from the usual
+parameter \(X/Y\) by a factor that is one at infinity.
+Thus the \(j=1\) step contributes at most one dimension,
+and likewise for \(j=2\). For \(U\) the entire subgroup
+of depth at least two already has image in grade
+thirteen. Including the torsion of grade five proves
+the table.
+
+\subsection{The surviving character}
+
+At \(n=2\) we have \(D\sim9\) and the restriction of
+\(\theta\) to \(\Q_3\) is the cubic cyclotomic
+character by V8. Normalize its pairing with \(4\) to
+be one. On \(P\) its evaluation is given by the norm.
+Since \(N(\pi)=12\), and by evaluating \(f\) at
+\(-1\) and at the two square roots of \(-1\),
+\[
+ \theta(\pi)=1,\qquad
+ \theta(1+\pi)=-1,\qquad \theta(1+\pi^2)=1.
+\]
+It kills all units of depth at least three. Indeed
+for \(j\ge3\), the resultant gives
+\[
+ N(1+\pi^j)\equiv
+ \prod_{\rho^j=-1}(1+3(\rho^{-6}-\rho^{-9}))
+                    \equiv 1\bmod9 .
+\]
+Each sum of powers vanishes unless \(j\) divides the
+exponent, and in the latter case \(3\mid j\).
+These units generate the required closed subgroup
+by the residue field filtration.
+
+Modulo depth three use the additive coordinate
+\(x-x^2/2\) on \(1+x\). The two unit evaluations
+above give value one on each of \(\pi,\pi^2\) in
+this coordinate. It follows that
+\[
+ \theta(V_0)=0,\quad
+ \theta\big(K(V_0)\big)=0,\quad
+ \theta\big(K(1/V_0)\big)\ne0 .
+\]
+For the first equality the coordinate of
+\(1-\pi-\pi^2\) is \(-\pi\). For the second only
+the grade-one generator remains to check. Take
+\(Y=V_0 w,\ X=V_0,\ w(1+w)=V_0\) with small \(w\).
+The unit reading \(1+w\), up to inversion and torsion,
+has coordinate \(w-w^2/2\equiv V_0\equiv\pi-\pi^2\)
+modulo depth three. The last assertion uses the
+grade-two generator. Also \(\theta\) kills
+\(K(U),K(1/U),K(1)\), by their depths.
+
+Thus the nonzero character at these nonsplit places
+causes no obstruction. Use only \(V_0,U,1/U,1\)
+at \(n=2\). Since \(d=0\) on \(P\), both elliptic
+conditions agree and \(\theta\) lies in their
+additive condition. The true \(e_2-e_1\) axis of V5
+gives \(s=-\theta\), \(s-\theta=\theta\). At a
+\(V_0\) copy this excludes \(s-\theta\) from the
+additive \(t\) projection of the surface, as required
+for the wild mark. No local \(H^2(P,\F_3)\)
+correction is needed, since this group is zero.
+
+For \(n\ne2\) the character \(\theta\) already
+vanishes over \(\Q_3\). When \(n\ge4\) is mixed,
+take one marked \(1/V_0\) copy. The proof of the
+mark lemma in V5 applies because the additive
+elliptic space now has odd dimension \(10-5=5\)
+and is disjoint from the other additive surface axis.
+It supplies \(s\ne0\) outside the additive \(t\)
+condition. Use the zero lift at all other \(P\)
+copies, including all of them for \(n<0\) and
+the zero-projection cases.
+
+\section{Counts and simultaneous incidence}
+
+For \(P\) the two elliptics have the same odd
+dimension \(k_{1,v}\), and either inverse auxiliary
+has the dimension \(k'_v\) of \(K(1/T)\). Indeed every
+rational class is a cube on \(P\). By V5 and A7
+the surface has \(K(T),K(1/T)\) as its odd axes,
+in one order or the other. The local table is therefore
+\[
+\begin{array}{c|rrrrr}
+ T&V_0&1/V_0&U&1/U&1\\ \hline
+ k_{1,v}=k_{2,v}&6&5&3&4&5\\
+ k_{F,v}&11&11&7&7&10\\
+ k'_v&5&6&4&3&5\\
+ k_{F,v}-2k_{1,v}=k'_v-k_{1,v}&-1&1&1&-1&0
+\end{array}
+\]
+
+For the other places use the following bounded choices.
+The signs are \(\tau=\pm d\), with \(\pm\) denoting
+one of each. The fields \(W=\Q_3(\sqrt{-1})\),
+\(Z=C_1(\sqrt{-1})\) have the same choices as in F5.
+The parameters \(i,\Delta,w_0,c_0,a_0\) are those
+of U4--5, omitting the toric correction in \(c_0\) for now.
+\[
+\begin{array}{c|l|c|rr|rrr}
+\text{case}&\text{copies}& b&i&\Delta&w_0&c_0&a_0\\ \hline
+ n<0&\Q_3^\pm&3&-1&1&1&-1&2\\
+ n\ge4,\ 3\nmid n&C_u^\pm&D&-1&-1&-1&1&1\\
+ n=2,\ m_2=1&\Q_3^\pm,C_u^\pm&1&1&1&1&0&0\\
+ n=2,\ m_2=5&\Q_3^\pm,C_u^\pm,4B^+&1&1&5&3&-8&-4\\
+ n\ge6,\ 3\mid n,\ D\sim2&W,Z^-&1&-1&1&1&-2&-1\\
+ n\ge6,\ 3\mid n,\ D\sim4&W&1&-1&1&1&0&0\\
+ n\ge6,\ d_3=0&\text{none}&1&0\text{ or }2&0&0&0&0
+\end{array}
+\]
+Use \(i=2\) only in A11.4. On the mixed rows use
+\(m_2=\Delta+2\), so in particular the two \(W\)
+rows have \(m_2=3\). All initial entries use the local
+counts of F5 with one new type, \(B^+\) at \(n=2\).
+This has
+\[
+       (k_{1,v},k_{2,v},k_{F,v},k'_{0,v},k'_{1,v})
+                           =(2,1,2,1,1)
+\]
+by the \(B\) calculation, since \(D\sim9\) and
+\(K(3)\) is both of dimension one and the entire
+odd image on either surface axis. The pair \(W,Z^-\)
+has rows \((2,2,3,2,1),(3,2,5,2,3)\) for \(D\sim2\).
+For \(D\sim4\) the \(W\) row is \((2,1,4,2,2)\).
+Hence the two inverse indices agree wherever both are needed.
+
+Take the split quadratic algebra for each pair and
+the indicated extensions for \(W,Z\). This fits the
+base multiplicities. At remaining places use the
+split-sign choices of F5. On \(B^+\) in valuation
+two use restriction of the rational positive lift,
+so \(\theta\) still belongs to the second additive
+condition. The other fixed tests are retained as in
+F5. In particular the two rational signs in valuation
+two exclude \(\theta\) from the first elliptic and
+force each potential fixed surface component to be a
+multiple of \(s-\theta\). The \(V_0\) test and the
+toric mark in U4.3 then exclude them both. At the
+remaining split places with \(d=0,\theta\ne0\)
+the argument in U4.3 using the two different lifts
+establishes the required cup for V9. In the other
+cases the original fixed tests and marks of U4.3
+apply unchanged. All marks are prescribed before
+A2 or its restricted version.
+
+Write \(r_F\) for the fixed surface dimension of U,
+zero in V8. Add \(c_t=6\) to the toric contribution
+only if using the six nonsplit toric copies in V8,
+and zero otherwise. Put
+\[
+ e=3-2r_F-2i-c_0-c_t,\qquad
+ z_0=1-i-a_0-e,\qquad
+ t_+=\max(z_0,0),\quad t_-=\max(-z_0,0) .
+\]
+In the order of the \(P\) table let the multiplicities
+be \(x,y,z,w,72-x-y-z-w\), where
+\[
+\begin{split}
+ x&=15,\qquad y=0\text{ if }n=2,\quad y=9\text{ otherwise},\\
+ z&=w+e+x-y,\\
+ 3w-t_0&=36-x+2y-2e+w_0+t_- -1-i,
+                         \qquad 0\le t_0\le2 .
+\end{split}
+\]
+Take \(t_+,t_-,t_0\) supplementary inert primes of
+the types of U5. Indeed the \(P\) copies contribute
+\(e\) both to \(k_F-2k_1\) and \(k'-k_1\), and
+\[
+             36+x-2z-w=36-x+2y-2e-3w
+\]
+to \(k_1-l-N\). These formulas therefore give
+\(k_1-h=i,\ k_2-h=i-\Delta,\ k_F-2h=3-2r_F,\ k'-h=1\).
+Substitution gives
+\[
+  3\le w\le14,\qquad 17\le z\le27,\qquad
+  12\le72-x-y-z-w\le27,\qquad t_++t_-+t_0\le8 .
+\]
+For these bounds one allows \(0\le r_F\le2\) at
+\(n<0\), \(0\le r_F\le1\) elsewhere outside V8,
+and both toric choices in V8. As in U5 the inert
+primes can be specified in advance and \(b\) itself
+is chosen after first interpolation.
+
+Finally use \(350\) unmarked split toric copies from
+the \(784\) cubic base places, retaining also the
+bounded tests of U6. Use \(1100\) negative tame
+copies and, when required, \(1100\) positive ones.
+These fit even above a single rationally inert ramification.
+Each \(P\) copy costs at most one on a pure direction
+since the additive axis dimensions differ by at most
+one, and never costs on a diagonal since one axis
+is \(D_1\). The other exceptional nonsplit places
+cost at most
+\[
+             2\cdot2+6\cdot4+3+7+6+8=52
+\]
+on any direction by their local scalar dimensions.
+The bounded toric tests outside the unmarked block
+cost fewer than thirty on either diagonal. Thus
+the first margin of A11.6 and V8 exceeds \(200\)
+before fixed quotients. For the nonscalar matrix
+bound needed at \(n<0\), a nondiagonal matrix costs
+at least four on each of the \(24\) unmarked
+\(V_0,1/V_0\) copies by disjointness of the two
+additive axes. Nonscalar diagonal matrices are
+detected at the unmarked toric copies. The remaining
+margins use those same toric and tame blocks as
+in U6. In particular all margins exceed thirty
+after the bounded losses there.
+
+We may now apply A11.6 and V8 with the same
+conditioning from S3 and I4, followed by the
+movement, witness and terminal steps of U6 and F5.
+These use one scalar and give precisely the parity
+reduction of I. Section 7 of U applies to both
+representations here and proves the stated
+normal-closure bounds.
+\hfill\(\square\)
+\end{document}

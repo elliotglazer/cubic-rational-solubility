@@ -1,0 +1,3 @@
+{2: [204, 75, 28, 54], 4: [441, 165, 55, 58], 6: [441, 150, 50, 123], 3: [420, 180, 60, 89], 11: [141, 33, 11, 10], 9: [192, 89, 0, 52], 5: [54, 0, 27, 24], 1: [33, 0, 0, 0], 10: [30, 0, 0, 0], 8: [51, 33, 34, 15], 7: [102, 63, 74, 0], 0: [24, 6, 0, 21]}
+No solution via paired global symbols. rank 59 inconsistency key 13 5
+No solution via paired global symbols. rank 15 inconsistency key 19 9

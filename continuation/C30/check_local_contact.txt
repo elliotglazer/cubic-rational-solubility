@@ -1,0 +1,2 @@
+Four contact-plane identities verified.
+800 additional dyadic and triadic tests.

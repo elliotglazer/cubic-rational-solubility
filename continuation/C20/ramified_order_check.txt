@@ -1,0 +1,20 @@
+a,k,ell,s,m 181 1 2 2 9
+tame p,s 13 2
+tame p,s 26209 15394
+97 R,s 39 5
+a,k,ell,s,m 173 2 3 35 81
+tame p,s 7 2
+tame p,s 20353 16696
+97 R,s 57 5
+a,k,ell,s,m 20 3 5 80 243
+tame p,s 13 6
+tame p,s 48487 35035
+97 R,s 38 5
+p,r,Y,s,x,y,d 97 83 47 5 38 10 79
+traces 12 -24 -777
+Frobenius polynomial, descending (1, -12, 84, -173, 8148, -112908, 912673)
+irreducible mod 53
+no eigenvalue ratios of torsion, certified mod 53
+C, residue choice lifting zeta (0, 0, 1, 2, 0, 0) (0, 0, 4, 5)
+C, residue choice lifting zeta (0, 0, 2, 1, 0, 0) (0, 0, 5, 4)
+first scalar sign spaces checked, A, zeta, N (0, 0, 1, 2, 0, 0) (0, 2, 0, 2, 0, 0) (0, 0, 0, 0, 0, 1)

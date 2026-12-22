@@ -1,0 +1,530 @@
+\section{A curve test on the Picard modular surface}
+\label{sec:picardrestriction}
+
+Here we give a finiteness argument for one of the two numerical
+possibilities of Proposition~\ref{deepexchange:nine}. The argument
+will use weak Bombieri--Lang for surfaces. Its geometric step,
+excluding curves of genus at most one, is unconditional.
+
+\subsection{The test}
+
+Work over the function field of a smooth projective connected
+complex curve $B$. By monodromy we mean monodromy over a
+nonempty open of $B$, reduced further whenever necessary.
+Put $\OO=\Z_3[\zeta]$, $\lambda=\zeta-\zeta^2$.
+Consider a principally polarized abelian threefold $P$ with
+an Eisenstein action compatible with the polarization and of
+signature $(2,1)$. Suppose it is geometrically simple among
+nonzero Eisenstein-stable subvarieties. Use the lattice $K'$
+of its three-adic homology with the Hermitian form in our
+majority convention. The argument works for any such locally
+constant lattice obtained from integral homology. In particular
+one can use comparison with Tate modules.
+
+\begin{theorem}\label{picardrestriction:curve}
+Suppose $K'$ has an orthogonal basis $e_0,e_1,e_2$ with norm
+residues $-1,1,1$ respectively, and for every monodromy $G$ the
+matrix of $G-1$ has entries
+\begin{equation}\label{picardrestriction:orders}
+              (G-1)_{ij}\in \lambda^{1+i+j}\OO ,
+                      \qquad 0\le i,j\le2 .
+\end{equation}
+It suffices to have this property up to multiplication of $G$
+by a cube root of unity. If $g(B)\le1$, the polarized threefold
+with its action is geometrically constant.
+\end{theorem}
+
+The distinction between the two positive basis directions
+in \eqref{picardrestriction:orders} is essential to the proof.
+First-order information confines the periods to a cube-root
+cover. One entry at the next precision relates the phases of
+two elliptic maps at all the ramification points of that cover.
+
+\subsection{The five branch points}
+
+The principal polarization is geometrically indecomposable.
+Otherwise the order-three automorphism would preserve a proper
+factor, or cycle three elliptic curves, in the latter case
+giving a nonzero invariant in homology. By
+\href{https://ir.cwi.nl/pub/27912/27912.pdf}
+{Oort--Ueno} the principally polarized variety is geometrically a
+Jacobian. By the strong Torelli theorem its order-three
+automorphism is induced by a curve automorphism. Indeed the
+possible extra factor $-1$ gives no obstruction in odd order.
+The invariant differentials have dimension zero. Riemann--Hurwitz
+therefore gives a cyclic triple cover of a projective line with
+five branch points. Their local exponents are one and two,
+four of one type and a singleton of the other type, since the
+sum is zero modulo three. Choose a generator and put the singleton
+at infinity. A geometric model is
+\begin{equation}\label{picardrestriction:picard}
+             Y^3=\prod_{i=1}^4(T-t_i).
+\end{equation}
+
+Write $P_i$ for the four finite ramification points and
+$P_\infty$ for the fifth. The classes of $P_i-P_\infty$
+generate the first kernel, with just the relation that their
+sum is zero. In fact $T-t_i$ has divisor $3(P_i-P_\infty)$,
+and the relation comes from $Y$. A function with divisor
+supported on these points is an eigenfunction for the deck
+action, hence a rational function in $T$ times $Y^j$. This
+proves independence modulo the relation, giving the full order
+$3^3$. Thus on $K'/\lambda K'$ we may use
+\[
+           V=\{(a_1,a_2,a_3,a_4)\in\F_3^4:
+                                      \textstyle\sum a_i=0\}
+\]
+by projecting away the constants. The permutation action of
+$S_4$ on this space is projectively faithful. By Torelli,
+the possible sign in isomorphisms of Jacobians has no effect
+here. It follows that an ordering of the branch points is
+defined over the function field, since the projective
+monodromy in the hypothesis is trivial modulo $\lambda$.
+In more detail, choose the ordered geometric model over a finite
+extension. The descent isomorphisms on the Jacobian are induced,
+up to sign, by curve isomorphisms preserving the deck action.
+Their permutations on the four labels are detected on the
+first kernel, hence trivial. The two cross ratios making
+three chosen branch points $\infty,0,1$ therefore belong to
+$\C(B)$. With this normalization the geometric model differs
+in monodromy from the given family by deck powers and possibly
+sign. The sign is trivial modulo the given comparison, since
+the ordered model already has trivial action on the first
+kernel and \eqref{picardrestriction:orders} implies the same.
+
+In these coordinates the residual form is minus the dot
+product. Indeed it is permutation-invariant, by varying the
+unordered branch points, and a permutation-invariant form on
+$V$ is proportional to the dot product, as is seen by extending
+by zero on the constants. The latter has square determinant,
+whereas our determinant is nonsquare. In $V$ the lines of norm
+$-1$ are precisely the three partitions, represented by two
+$1$'s and two $-1$'s. The two orthogonal directions of norm
+$1$ in their perpendicular plane are the two within-pair
+differences. We may order the four points so that
+\begin{equation}\label{picardrestriction:labels}
+    \ol e_0=(1,1,-1,-1),\quad
+    \ol e_1=(1,-1,0,0),\quad
+    \ol e_2=(0,0,1,-1)
+\end{equation}
+up to signs, with $(t_1,t_2,t_3,t_4)=(x,y,0,1)$.
+
+\subsection{Two digits of monodromy}
+
+For a pure braid of the four finite points denote by $l_{ij}$
+the winding number of $t_i-t_j$ about zero, reduced modulo three.
+If its action on the three-adic lattice is $R$, then modulo
+a scalar matrix the first digit is
+\begin{equation}\label{picardrestriction:first}
+      (R-1)/\lambda\bmod\lambda
+          =c\sum_{i<j}l_{ij}
+             (\mathbf e_i-\mathbf e_j)
+             (\mathbf e_i-\mathbf e_j)^t\big|_V,\qquad
+           c\in\F_3^\times ,
+\end{equation}
+where $\mathbf e_i$ are the standard four coordinate vectors,
+and $c$ is the same for all pairs.
+
+Here are details of the local calculation. Over a small disk
+about two colliding points the inverse image in the cyclic cover
+is an oriented surface of genus one with one boundary component.
+Indeed the two order-three ramification points give Euler
+characteristic $-1$, and total local exponent two gives connected
+boundary. Integral homology splits orthogonally as the homology
+of this piece and that of the complementary piece, since the
+common circle separates. For a full turn of the two-point
+configuration there is a lift fixing the exterior; over the
+inner disk one can take the points to be $0,s$ and absorb the
+other factors by a holomorphic cube root. In the coordinates
+$T=sU$, $Y=s^{2/3}V_0$ on that piece, a full turn acts by a
+nontrivial deck power. Interpolation near the separating circle
+does not change either homology action. The inner Eisenstein line
+reduces to the direction of $P_i-P_j$: the action on the exterior
+is trivial and the class of a path between the two ramification
+points minus its deck translate is supported on the inner piece.
+Under the identification of first kernels by division by the
+deck difference, this is exactly the difference of the points,
+up to a unit. Thus the first digit is a fixed nonzero multiple
+of orthogonal projection onto that line. Permutation of labels
+gives the same multiple at every pair. Finally the first digit
+is additive, and small meridians generate the abelianization
+with coordinates the six winding numbers. The latter fact follows
+also by bounding a loop by a disk in $\C^4$ transverse to the
+diagonals and avoiding their intersections. This proves
+\eqref{picardrestriction:first}; multiplying the lift by a deck
+power only adds a scalar.
+
+The six displayed rank-one matrices are linearly independent
+on $V$. They kill the constant vector, and each off-diagonal
+entry on the full four-space detects just one coefficient.
+Their sum is the identity on $V$. The off-diagonal entries
+of $\ol e_0\ol e_0^t$ distinguish the two pairs from the four
+cross pairs. Hence \eqref{picardrestriction:orders} at the
+first digit, with $t_3-t_4$ constant, gives
+\begin{equation}\label{picardrestriction:classes}
+  [x-y]=0,\qquad [x]=[y]=[x-1]=[y-1]
+         \quad\text{in }\C(B)^*/\C(B)^{*3}.
+\end{equation}
+Indeed the differences of these winding characters vanish on
+every loop, which is the triviality of the corresponding
+cube-root covers, not merely divisibility of the divisors.
+
+
+\paragraph{A common choice of phase.}
+Let $B'$ be the smooth connected curve given by adjoining
+a cube root of $x$, taking $B'=B$ if $x$ is already a cube.
+Choose a cube root
+\[
+                \Delta=\left(\frac{xy}{(x-1)(y-1)}\right)^{1/3}
+                         \in\C(B).
+\]
+At every branch point of $B'\to B$, the functions
+\[
+                     s=1/x,\qquad t=(x-y)/x
+\]
+both vanish. Indeed the orders of $x,y,x-1,y-1$ are all
+congruent to the same nonzero residue modulo three, so $x,y$
+both have poles. Their orders agree since that of $x-y$ is
+zero modulo three. Its order must be strictly larger than the
+common order. This proves the assertion, and the orders of
+$s,t$ agree modulo three. In particular $\Delta$ has a value
+in $\mu_3$ there.
+
+We claim that this value is the same at \emph{all} branch points.
+For this use the second digit. In a punctured bidisk
+$0<|s|,|t|<\epsilon$ in the ordered configuration space the
+points, after scaling, are
+\[
+                         1,\ 1-t,\ 0,\ s .
+\]
+The two disjoint inner pieces in the preceding calculation
+give orthogonal Eisenstein lines. The two meridians act,
+projectively, as the respective rotations by the same primitive
+cube root. Their common perpendicular is an Eisenstein line
+reducing to $\ol e_0$. Call it the central line in this chart.
+The line is independent of transport within the bidisk because
+both meridians preserve it.
+
+Take paths on the base from a fixed reference fibre to points
+near the respective branch points. Transport the central lines
+back to the reference lattice. A small loop about a branch point
+acts projectively by a nontrivial rotation on the transported
+line and identity on the other two directions: the two winding
+numbers are equal and nonzero modulo three. Write $w$ for a
+primitive generator of the transported line. It has unit norm
+and reduces to $\ol e_0$ up to sign. The operator of the loop
+is a scalar times
+\[
+            1+(\xi-1)\,w\,\frac{H(-,w)}{H(w,w)}
+                             \quad(\xi\in\mu_3,\ \xi\ne1).
+\]
+Its entry at $(2,0)$ must be divisible by $\lambda^3$
+by \eqref{picardrestriction:orders}. Since
+$v_\lambda(\xi-1)=1$, the $e_2$ coefficient of $w$ is divisible
+by $\lambda^2$.
+
+For any two branch points form a closed path in the ordered
+configuration space by the first approach, a connector inside
+the punctured bidisk, and the second approach in reverse.
+Its projective monodromy takes one transported line to the
+other. It is scalar modulo $\lambda$, so the preceding
+divisibilities force its $(2,0)$ entry to vanish modulo
+$\lambda^2$. By \eqref{picardrestriction:first} and
+\eqref{picardrestriction:labels} this is precisely
+\[
+                   l_{13}+l_{23}-l_{14}-l_{24}=0
+                                  \quad\text{in }\F_3 .
+\]
+The loop thus preserves a chosen cube root of the function
+defining $\Delta$. Inside the bidisk this function extends
+to the origin with value one and has three disjoint local
+roots. Following the chosen root along the two approaches
+therefore gives the same limiting value. This proves the claim.
+
+\subsection{The two differentials}
+
+We finish the proof of Theorem~\ref{picardrestriction:curve}.
+Let $r$ be the number of branch points and suppose first
+that $r>0$. On $B'$ all six differences have cube roots by
+\eqref{picardrestriction:classes}. In particular we have
+maps to the smooth cubic $F_0:U^3+V^3=1$ with first coordinate
+respectively
+\[
+       U_1=\left(\frac{x-y}{x}\right)^{1/3},\qquad
+       U_2=\left(\frac{x-y}{x-1}\right)^{1/3}.
+\]
+Their other coordinates can be taken to be cube roots of
+$y/x$ and $(y-1)/(x-1)$, respectively. Use as differentials
+$\omega_i=dU_i/V_i^2$, pullbacks of a nonzero regular
+differential. Both maps are nonconstant since $U_i$ vanish
+at the branch points and are not identically zero.
+
+At a ramification point let $a,b$ be the orders of $s,t$
+downstairs. Upstairs $s$ has order $3a$, and $U_1,U_2$
+have order $b$. Put
+\[
+             c_{12}=\frac{U_2}{U_1}\frac{V_1^2}{V_2^2}.
+\]
+Its cube is
+\[
+              c_{12}^3=\frac{x}{x-1}
+                        \left(\frac{y(x-1)}{x(y-1)}\right)^2
+                      =\Delta^{-3}\left(\frac{y}{y-1}\right)^3 .
+\]
+Consequently $c_{12}$ tends to the same nonzero constant $c_0$
+at all ramification points, and $c_{12}-c_0$ vanishes there
+to order at least $3a$. Indeed the functions $1/x$ and
+$1/y$ vanish to that order and the local cube root defining
+$\Delta$ has nonzero value. Since
+$U_2^3/U_1^3=(1-s)^{-1}$, the identity
+\[
+        \omega_2-c_0\omega_1=(c_{12}-c_0)\omega_1+
+                    c_{12}\frac{U_1}{V_1^2}\frac{ds}{3(1-s)}
+\]
+shows a zero of order at least $3a+b-1\ge3$ at each of the
+$r$ points. The canonical degree on $B'$ is
+$3(2g(B)-2)+2r\le2r$. Hence $\omega_2=c_0\omega_1$.
+
+Fix one ramification point. Multiply the coordinates of the
+second map separately by cube roots of unity so that
+$U_2/U_1$ tends to one there and $V_2,V_1$ have equal values
+there. The two pullback differentials are now equal, by
+comparison of their leading coefficients. The maps have equal
+values at that point, so they are equal everywhere: subtract
+them in the elliptic group and use characteristic zero.
+Cubing the first coordinates would give
+$(x-y)/x=(x-y)/(x-1)$, which is impossible.
+
+\paragraph{The unramified case.}
+When $r=0$, $B'$ has genus at most one.
+The functions $x,y$ lift to morphisms $P,Q:B'\to F_0$
+by their cube roots and those of $1-x,1-y$. If either morphism
+is nonconstant, $B'$ has genus one and the nonconstant morphism
+is a translate of an isogeny. The map
+$F_0\to\Pj^1$, $(U,V)\mapsto U^3$, has degree nine.
+For the intersection argument below use instead the quotient
+$F_0\to F_1$ by $(U,V)\mapsto(\zeta U,\zeta^{-1} V)$.
+This action is free, as is seen also at infinity. Thus $F_1$
+is elliptic and its map $\pi:F_1\to\Pj^1$ has degree three,
+branched only over $0,1,\infty$, with one point over each.
+Denote the resulting two morphisms to $F_1$ by $P_1,Q_1$.
+Choose an origin fixed by a generator $\rho$ of the deck group
+of $\pi$. If one map is constant and the other nonconstant,
+then $x-y$ has simple zeros, since the constant value is
+not a branch value. This contradicts \eqref{picardrestriction:classes}.
+
+Suppose both maps are nonconstant. For $i=0,1,2$ consider
+$P_1-\rho^i Q_1$. None is identically zero. If a zero occurs
+over an unbranched value of $\pi$, it is simple since a
+nonconstant elliptic map is unramified. The same then holds
+for $x-y$, again impossible. Thus the zero sets for all three
+maps coincide: if one equation holds above a branch value,
+it holds for all three. All nonempty fibres considered here are
+reduced. The three degrees must therefore agree, counting a
+nonzero constant map as having degree zero. But if $p,q$
+are the two nonzero complex slopes of $P_1,Q_1$ on universal
+covers, the degrees are proportional to
+$|p-\zeta^i q|^2$ with a common positive factor, up to
+reordering. Equality would require $p\ol q=0$.
+This contradiction proves that both maps are constant.
+The ordered branch points are now constant, which proves the
+theorem.\hfill$\square$
+
+
+\subsection{The finite cover of the configuration plane}
+
+The first-digit condition alone also controls a two-dimensional
+family. Let $U$ be the configuration plane of $0,1,x,y$ with
+all entries distinct. Over $U$ adjoin the cube roots of
+$x,y,x-1,y-1,x-y$, then divide by the order-three automorphism
+multiplying the first four roots by $\zeta$ and fixing the last.
+Call the resulting surface $V_0$.
+
+\begin{lemma}\label{picardrestriction:type}
+A smooth projective model of $V_0$ is of general type.
+\end{lemma}
+
+\begin{proof}
+Take homogeneous coordinates $[X:Y:Z]$ and the six lines
+$X,Y,Z,X-Z,Y-Z,X-Y=0$, meaning the zeros of the six respective
+forms. They have the incidence of the six pairs of four labels,
+with four triple points and three ordinary double points.
+Blow up the four triple points to get $Y_0$, and call the union
+of the ten boundary curves $D_0$. Then
+$D_0\sim-2K_{Y_0}$ and $-K_{Y_0}$ is ample of square five,
+since the four points are in general position.
+
+The full cover before the final quotient has group
+$\F_3^6/\langle(1,\ldots,1)\rangle$, of order $243$.
+Indeed the five ratios of linear forms have independent
+classes by orders on the lines. On the blow-up its inertia
+generators are the six coordinate vectors and the four sums
+over triples. At every intersection the two generators are
+independent: the intersection is either two disjoint pairs
+of labels or a triple with a member of that triple. Hence the
+normalization $Y_1$ is smooth, locally obtained by taking cube
+roots of the one or two boundary coordinates. Its canonical
+class is pulled back from $K_{Y_0}+\tfrac23 D_0=-K_{Y_0}/3$.
+In particular $K_{Y_1}^2=135$.
+
+The last quotient generator is the negative of the sum of
+the two coordinates $12,34$ for $X-Y,Z$. It belongs to no
+individual inertia and to just one crossing group, at the
+intersection of those two lines. Indeed a triple sum with a
+coordinate in it can only give a two-entry support on pairs
+sharing an index, after subtracting constants if necessary.
+Thus the quotient has precisely $243/9=27$ singularities,
+each a scalar quotient of order three. The canonical square
+before resolution is $45$. Resolving each singularity inserts
+one curve of square $-3$ and discrepancy $-1/3$, as follows
+by blowing up the covering plane at the origin and using
+adjunction on the quotient. The resolved canonical square
+is therefore $45-27/3=36$. Its intersection with the pullback
+of the ample canonical class of the singular quotient is
+positive. Riemann--Roch and Serre duality now show that its
+pluricanonical dimensions grow quadratically.
+\end{proof}
+
+\subsection{The degree-nine application}
+
+\begin{proposition}\label{picardrestriction:finite}
+Assume weak Bombieri--Lang for smooth projective surfaces over
+number fields. Among the surfaces of
+Proposition~\ref{deepexchange:nine} with $m_*=9$ there are
+only finitely many geometric isomorphism classes.
+\end{proposition}
+
+\begin{proof}
+\paragraph{A bounded marking.}
+Put $L=\Q(\zeta_{27})$. By the earlier calculation all the lines
+are defined over $L$, and the two characters of the majority
+pair over $L$ agree. For the reference curve $E_*$, the action
+on $\Hom_{\rm deck}(E_*,C)$ over $L$ is a common cube root
+of unity. Indeed the ratio is trivial by
+\eqref{deepexchange:sum}, and any sign is trivial by the
+common reduction in the marked first kernel. Equivalently,
+in the notation of that equation the character $\psi$
+vanishes on $G_L$: its cubic field is $\Q(\zeta_9)^+$.
+The geometric polarized Eisenstein surface $C$ is constant
+up to finitely many possibilities. Here one can see this directly.
+The two primitive elliptic axes have Gram matrix $9I_2$.
+Away from three they already span the integral Hom lattice
+by integrality of the projections. At three their sum has
+index three in that lattice by the nonsplit description
+in Lemma~\ref{definitepair:glue}. Thus there are just finitely
+many possible overlattices.
+
+Work on the moduli of cubics marked by their lines. This can
+be realized by six ordered disjoint exceptional lines, using the
+plane model with the first four contracted points in a projective
+frame. Over the splitting field the plane is split since the
+contracted points are rational. On a finite collection of charts
+use a representative equation from a basis of anticanonical
+sections. Changing the scalar of that equation affects the
+fivefold only by a deck twist. Fix one of the possible
+polarized surfaces $C_0$ over a number field, increasing $L$
+by a fixed finite extension if necessary. Add to the marking
+the orbit of a polarized deck embedding $C_0\hookrightarrow J$
+under the three deck powers. These data form a finite-type
+space with finite fibres over the marked cubics. For example
+one can use graphs in a relative Hilbert scheme, since the
+fixed pullback polarization fixes the Hilbert polynomial,
+imposing the homomorphism and embedding conditions and taking
+the finite quotient. Finiteness in each fibre also follows
+from positivity of the Rosati form on the Hom lattice.
+All surfaces under consideration have points over the same
+fixed number field on these spaces by the character calculation.
+Over their function fields the embedding can be made literal
+by changing the cubic scalar: the ambiguity is a $\mu_3$-torsor,
+so a scalar twist cancels it. The marking on first kernels
+is unaffected.
+
+Suppose the set of such marked points has positive-dimensional
+Zariski closure. Take an irreducible component $Z_0$ of positive
+dimension with dense points of the specified kind. One can
+work over a fixed finite extension so that all geometric
+components are defined. The geometric generic fivefold still
+has $m=3$. Any additional pure elliptic direction at the
+generic point would spread over a finite cover of an open
+subset and give larger pure part on that subset, contrary
+to density. We have a literal constant polarized pair after
+the indicated twist. Work over a smooth open of $Z_0$.
+
+\paragraph{The threefold lattice.}
+Write $K$ for the three-adic lattice in the orthogonal factor
+$W$ and $L_C$ for the three-adic lattice of $C_0$.
+Their discriminant modules, with values in $F/\OO$,
+are opposite by unimodular gluing. The two vectors
+$(w_+-w_-)/\lambda,w_++w_-$ are an orthogonal basis of $L_C$
+with norms $6,18$. Thus the elementary lengths of $K$
+are $0,2,4$. It has an orthogonal basis $f_i$ with
+\[
+        H(f_i,f_i)=3^i u_i,\qquad
+                 (u_0,u_1,u_2)\equiv(-1,1,1)\pmod3 .
+\]
+Indeed one splits a shortest-length diagonal entry at each
+step: at even least length divide by the corresponding power
+of three and use that a nonzero residual symmetric form has
+a nonzero diagonal value on some vector. On the length-four
+summand the self-pairing of a generator of the dual quotient,
+multiplied by nine and reduced modulo three, gives the unit
+class inverse to $u_2$. Its opposite on $L_C$ is $1/2$.
+Similarly the length-two class is read on the subgroup killed
+by three after multiplying the pairing by three. The order-three
+part from the longer summand pairs integrally there.
+This gives $u_2,u_1\equiv1$. The unit class of the remaining
+summand follows by determinants: rescaling a basis changes the
+determinant by a norm, whose unit part is one modulo three.
+The ambient determinant has unit class $-1$ and that of
+$L_C$ has unit class one.
+
+Since the marking kills the residual action on the full
+fivefold and the twist fixes $C_0$, every monodromy satisfies
+\begin{equation}\label{picardrestriction:mark}
+                       (G-1)K^\#\subset\lambda K .
+\end{equation}
+Indeed the orthogonal projection of the ambient lattice onto
+$W$ is $K^\#$. The difference of a lift and its translate lies
+in $W$ and in $\lambda$ times the ambient lattice. Take
+$K'=\sum_i\OO e_i$ with $e_i=f_i/\lambda^i$.
+It is self-dual. In this basis $K=\sum_i\lambda^i\OO e_i$
+and $K^\#=\sum_i\lambda^{-i}\OO e_i$. This proves stability
+and the entry conditions \eqref{picardrestriction:orders}.
+Away from three the original pairing on $W$ is perfect.
+The stable enlargement therefore gives a principally polarized
+threefold $P$ with the indicated deck action, by quotienting
+by the corresponding maximal isotropic subgroup. This construction
+can be made over the geometric function field without adjoining
+any functions: the enlargement is invariant by
+\eqref{picardrestriction:mark}, and finite geometric monodromy
+is detected by topological monodromy. Equivalently use the
+finite kernel of the polarization in the abelian family and its
+finite \'etale subgroups. All data descend to a finite extension
+of the number field of constants.
+
+\paragraph{Dimension and the two exclusions.}
+The family is generically finite over its image in the ordered
+configuration plane of \eqref{picardrestriction:picard}.
+Indeed knowing $P$ with its action leaves finitely many choices
+for $W$ by the bounded isogeny degree and polarization,
+then finitely many choices for $J$ by the bounded gluing.
+The polarized fivefold with deck recovers the cubic by Torelli
+as in Section~\ref{sec:cmfour}, and the remaining markings are
+finite. In particular $\dim Z_0\le2$.
+
+If $\dim Z_0=1$, the normalization of its projective completion
+has genus at most one by Faltings. This is impossible by
+Theorem~\ref{picardrestriction:curve}. If $\dim Z_0=2$,
+the arguments through \eqref{picardrestriction:classes}
+apply word for word on its smooth open, using loops there.
+Thus the dominant map to the configuration plane lifts to
+$V_0$. Indeed a cube root of each ratio of the four cross
+differences and a cube root of $x-y$ suffice to define this
+lift. Trivial monodromy of the finite covers gives the roots
+over the geometric function field. Enlarge the number field
+of constants once more for these finitely many choices.
+The dense set of rational points would give a dense set on
+a smooth projective model of $V_0$, contrary to
+Lemma~\ref{picardrestriction:type} and weak Bombieri--Lang.
+\end{proof}
+

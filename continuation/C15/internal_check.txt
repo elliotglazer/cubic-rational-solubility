@@ -1,0 +1,5 @@
+involution 1 torsion / trace / conjugation [3, 3, 0]
+involution -1 torsion / trace / conjugation [1, 0, 1]
+depth at least two with distinct spaces 20
+residue degree 1 unequal unit coefficients 2
+residue degree 2 unequal unit coefficients 182

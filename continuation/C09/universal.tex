@@ -1,0 +1,257 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,amssymb,mathtools}
+\newcommand{\F}{\mathbf F}
+\newcommand{\Z}{\mathbf Z}
+\DeclareMathOperator{\inv}{inv}
+\newtheorem{lemma}{Lemma}
+\allowdisplaybreaks
+\emergencystretch=2em
+\begin{document}
+\begin{center}
+{\bfseries Arbitrary local Kummers in the first change of twist}\\[4pt]
+A comparison for the additive Hesse calculation
+\end{center}
+Use the notation of \texttt{wild.tex}, Sections 2 and 6. Here we
+write \(s\) for the change of scalar \(\psi\), independent of the
+notation for a projected Kummer in that argument.
+All calculations are on the positive group. The finite places of
+the positive field contribute the original reciprocity sum
+multiplied by two, by restriction and corestriction. Thus the
+positive calculation suffices, including at split places, where
+both extensions of a place are to be counted.
+
+\begin{lemma}
+Suppose the global reference \(X^0=\eta+\lambda\xi^0\)
+on the scalar \(\tau^0\) has differential confined to
+\(\lambda\langle z\rangle\bmod\lambda^2\). At each of the
+old places take any scalar \(\tau'\) and any true local
+two-layer Kummer \(X'=\eta+\lambda\xi'\) on that scalar,
+with the indicated first representative.
+Include all ramification of the reference and all bad places
+in this finite set. Then all affine tests have total invariant
+zero, without any further restrictions on the projected digits
+or on the choices of scalar. Subject to the line group and the
+auxiliary prime hypotheses of Section 6, these data can be
+interpolated by a single global scalar and a locally Kummer
+two-layer class.
+\end{lemma}
+
+\begin{proof}
+Write \(R\) for the reference action. Its multiplier in the
+Hermitian form \(H\), linear in its first entry, is cyclotomic
+and one modulo \(\lambda^2\). Write \(X=X^0\) with any lifts
+modulo \(\lambda^3\). For \(s=\tau'-\tau^0\) the new action
+is \(R'_g=D_s R_g\) with
+\[
+             D_s=1+\lambda s_g+\lambda^2s_g^2/2
+                                          \pmod{\lambda^3}.
+\]
+Indeed the twisting unit is a cube root of unity with first
+digit \(s_g\). Write \(\rho\) for the common reduction and
+\(\beta\) for the residual symmetric form.
+The affine cochain is \(U=(s,p)\), with
+\(p_g=s_g\eta_g-\xi'_g+\xi^0_g\). Thus
+\(X'_g=D_s(X_g-\lambda p_g)\bmod\lambda^2\).
+The cochain \(U\) is a cocycle modulo \(\langle z\rangle\).
+Here the action
+in the affine module on the positive group is
+\(g(t,q)=(t,\rho_gq+t\eta_g)\). The dual action is
+\(g(a,Y)=(a-\beta(\eta_g,\rho_gY),\rho_gY)\).
+
+We denote by \([\,]_1\) the coefficient of \(\lambda\)
+modulo \(\lambda^2\). For a value modulo \(\lambda^3\)
+whose reduction is zero write \([\,]_2\) for its even part
+divided by \(\lambda^2\) modulo \(\lambda\). Here even part
+means \((u+\bar u)/2\). This convention avoids any choice
+of lifts of a nonzero constant coefficient to \(\Z/9\).
+
+\paragraph{Two linear tests.}
+For \(\eta\) use the global cocycle
+\([H(X\cup X)]_1\). Its differential vanishes since the
+only error is in \(\lambda z\) and
+\(\beta(z,\rho_g\eta_h)=\beta(z,\eta_g)=0\).
+Use the same expression with \(X'\) on the new local action.
+Its local invariant vanishes by Kummer orthogonality at three,
+since the coefficient of \(\lambda\) gives the alternating
+Weil form up to a unit. For \(x=\eta_g,\ z_1=\rho_g\eta_h\),
+\(s=s_g,\ t=s_h,\ p=p_g,\ q=\rho_gp_h\), the difference
+of the two cocycles is
+\[
+             -\beta(p,z_1)+\beta(x,q)-t\beta(x,z_1).
+\]
+With \(a^\eta_g=-\beta(\eta_g,\eta_g)/2\) and
+\(y_\eta=(a^\eta,\eta)\), this equals
+\[
+         -U\cup y_\eta+y_\eta\cup U-\partial(s a^\eta).
+\]
+Here dual cups mean evaluation and \(s a^\eta\) is pointwise.
+This follows by using
+\(\partial a^\eta(g,h)=\beta(x,z_1)\). Both cups ignore
+the error on \(z\), so by graded commutativity this gives
+\(-2U\cup y_\eta\) in cohomology.
+The same calculation on the true elliptic projection
+\(B^\dagger X\) uses residual coordinate
+\(d=\beta(b,\eta)\) and correction \(\beta(b,p)\).
+This projection kills the reference error because
+\(\beta(b,z)=0\). Taking the norm-one Hermitian form on
+the elliptic gives the dual cocycle
+\((-d^2/2,db)\). Both linear sums therefore vanish by global
+reciprocity for the two reference cocycles.
+
+\paragraph{The quadratic comparison.}
+Let \(P\) be the actual skew map of Section 2, and let
+\(c=b^*\) denote a fixed integral lift, with
+\(\partial c_g=R_gc-c\). In particular
+\(P\eta_g=\rho_gc-c\) modulo \(\lambda\).
+For either action and cochain define
+\begin{equation}\label{u:K}
+ \mathcal K_R(X)=H(X\cup PX)-H(X\cup\partial c)
+                                  +H(\partial c\cup X).
+\end{equation}
+All three terms have zero reduction since
+\(P\eta_g\in\langle z\rangle\). Its class modulo
+\(\lambda^3\) depends only on \(X\) modulo \(\lambda^2\).
+Indeed changing \(X\) by \(\lambda^2 W\) gives the two
+cross terms against \(PX-\partial c\) by skew adjunction,
+and that cochain is divisible by \(\lambda\).
+Moreover
+\[
+  \partial\mathcal K_R(X)
+    = H(\partial X\cup(PX-\partial c))
+                         +H((PX-\partial c)\cup\partial X).
+\]
+Write \(Y=(PX-\partial c)/\lambda\bmod\lambda\).
+It has zero \(h\)-coefficient, so \(\beta(z,Y)=0\).
+Indeed \(X\in\Lambda_{J'}\) because \(\eta_h=0\), and
+\(P\) acts by multiples of \(\lambda\) on the first two
+elliptics of \(J'\) and vanishes on their complement.
+Also \(\partial c\) is in \(\lambda\Lambda_{J'}\), since
+the positive action on the first quotient of \(J'\) is trivial.
+The numerator after division therefore lies in
+\(\Lambda_J\cap\Lambda_{J'}\), whose reduction on \(J\)
+has zero \(h\)-coefficient.
+Since \(\partial X\) has first possible digit along \(z\),
+the displayed differential vanishes modulo \(\lambda^3\).
+Thus \([\mathcal K_R(X)]_2\) is a global cocycle with values
+in the residual cyclotomic module.
+
+For the new local cochain lift the true Kummer through four
+layers, matching \(X'\) literally through two by lifting any
+required coboundary. In that precision the cochain is closed,
+and modulo \(\lambda^3\)
+\[
+ \mathcal K_{R'}(X')
+       =H(X'\cup PX')+
+               \partial\big(H(X',c)+H(c,X')\big).
+\]
+The even part takes values in \(\Z/9(1)\), since
+\(\lambda^2=-3\) and the even part of \(\lambda^3\mathcal O\)
+is divisible by nine. In this module the first term has
+zero local class. In fact up to a unit its even part is the
+ordinary Weil cup at nine of \(X'\) and \(\lambda P X'\),
+as the coefficient of \(\lambda\) in
+\(H(v,\lambda Pw)=-\lambda H(v,Pw)\) is the negative of
+the even part of \(H(v,Pw)\).
+These are both local Kummers, since \(P\) is an actual map
+on the positive field. Finally
+\(H^2(k_v,\mu_3)\to H^2(k_v,\mu_9)\) is injective by
+the Brauer group description, here writing \(k_v\) for a
+completion of the positive field. Thus
+\([\mathcal K_{R'}(X')]_2\) has zero local invariant.
+
+\paragraph{Expansion of the difference.}
+Use the global cochain \(y_0=(a,Y)\) of Section 6, namely
+\[
+ r_g=[H(X_g,c)]_1,\qquad l_g=\beta(\eta_g,c),\qquad
+ a_g=-r_g-[H(X_g,PX_g)/2]_1-\beta(\eta_g,Y_g).
+\]
+Here \(\partial a=\beta(\eta\cup Y)\) as in that section,
+and \(l\) is additive since \(\rho_g c-c\) pairs trivially
+with every \(\rho_g\eta_h\).
+We claim the cochain identity
+\begin{align}\label{u:change}
+ [\mathcal K_{R'}(X')-\mathcal K_R(X)]_2
+   &=\Omega(U\cup U)+U\cup y_0-y_0\cup U\notag\\
+   &\quad+\partial\big(s(r+a)+s^2l/2\big).
+\end{align}
+All products inside the last differential are pointwise.
+To verify this, use \(s,t,p,q\) as in the linear comparison,
+now with \(x=X_g,\ z_1=R_gX_h\) lifted.
+Put \(A=R_gc,\ B=R_{gh}c\) and
+\[
+   K_1=H(x,P z_1)-H(x,B)+H(A,z_1),\qquad K_2=H(c,z_1).
+\]
+The unprimed expression is \(K_1+H(x,A)-K_2\).
+For the primed one substitute \(x-\lambda p,z_1-\lambda q\)
+in these three pieces and multiply them by \(D_t^{-1},1\)
+and \(D_{s+t}^{-1}\), respectively. This follows by cancelling
+the common twist factors in each Hermitian product.
+Under substitution, before these multipliers, the first piece
+increases by
+\begin{align*}
+ &\lambda\big(H(p,A)+H(c,q)\big)\\
+ &\qquad+\lambda^2\big(\beta(p,\rho_gY_h)
+                -\beta(Y_g,q)+\beta(Pp,q)\big)
+                                      \pmod{\lambda^3}
+\end{align*}
+using \(Px=A-c+\lambda Y_g\) and
+\(Pz_1=B-A+\lambda\rho_gY_h\) modulo \(\lambda^2\).
+The other two pieces \(H(x,A),K_2\) increase by
+\(-\lambda H(p,A),\lambda H(c,q)\).
+Thus the difference at coefficient two is
+\begin{align*}
+ &\beta(Pp,q)-t\beta(p,A)+s\beta(c,q)
+          +\beta(p,\rho_gY_h)-\beta(Y_g,q)\\
+ &\quad-t[K_1]_1+(s+t)[K_2]_1
+             +t^2(l_h-l_g)/2-(s+t)^2 l_h/2 .
+\end{align*}
+Here \(K_2\bmod\lambda=l_h,\ K_1\bmod\lambda=l_h-l_g\).
+For the linear coefficients use
+\begin{align*}
+ [K_2]_1&=r_g-r_{gh},\\
+ [K_1]_1&=-[H(x,A)]_1-\beta(x,\rho_gY_h)-r_h,\\
+ [H(x,A)]_1+r_g&=-2a_g-\beta(x,Y_g).
+\end{align*}
+The first identity uses that the reference error at order one
+pairs trivially with \(c\). The second uses the formula for
+\(Pz_1\) and that the multiplier is one modulo \(\lambda^2\).
+Finally
+\[
+  \Omega(U_g,gU_h)
+      =\beta(Pp,q)-t\beta(p,A)+s\beta(c,q)+st\,l_g
+\]
+for the affine action. Substitution and
+\(\partial a(g,h)=\beta(x,\rho_gY_h)\) give \eqref{u:change}.
+
+The cups in \eqref{u:change} factor through the quotient by
+\(\langle z\rangle\) on the affine side. Graded commutativity
+therefore identifies the right side in cohomology with
+\(2(\Omega(U\cup U)/2+U\cup y_0)\).
+The global reference has total invariant zero by reciprocity,
+and the true local Kummers give zero by the preceding argument.
+At unrecorded good places all cochains used in the test may be
+taken unramified. This proves the asserted cancellation.
+\paragraph{The last linear test.}
+It pairs \(U\) with \(\theta r^\vee\), giving
+\((\tau'-\tau^0)\cup\theta\). At any old place let \(q\)
+be the first projected additive reading on \(E_1\).
+By the projection lemma, \(q-\theta\) is an additive Kummer
+on \(E_2\), and the projection along the repeated first
+elliptic gives the odd Kummer \(d\) on \(E_1\).
+The odd torsion readings are \(\tau'\) and \(\tau'-d\).
+Local orthogonality therefore gives
+\[
+ [q\cup\tau']=[q\cup d]=[(q-\theta)\cup(\tau'-d)]=0,
+ \qquad [\theta\cup\tau']=[\theta\cup d].
+\]
+The desired sum vanishes by reciprocity for the two global
+characters \(d,\tau^0\) paired with \(\theta\). In fact
+\([\theta\cup d]=0\) already by the Steinberg relation
+on the positive field, using \(v=(a+3\ell)/(a-3\ell)\)
+and \(v(v+1)=D/(a-3\ell)^3\). The other
+two alternating tests are automatic by the torsion Kummers
+on the provisional global twist, as in Section 6.
+The interpolation now follows from that section.
+\end{proof}
+\end{document}

@@ -1,0 +1,3 @@
+Y^2=X^3+1 over F_7: 12
+Y^2=X^3+1 over F_13: 12
+Counter({'point identity': 32388, 'rescaled pairs': 28458, 'rescaled passes': 1176})

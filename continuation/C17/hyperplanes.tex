@@ -1,0 +1,444 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\FF}{\mathbf F}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\AAQ}{\mathbf A_{\QQ}}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Br}{\operatorname{Br}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\inv}{\operatorname{inv}}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\Large\bfseries Hyperplane sections of cubic surfaces, paired classes\\[4pt]
+and rank growth over the fields of the lines\par}
+\medskip
+Working note \enspace $\cdot$ \enspace 22 December 2026
+\end{center}
+
+\begin{abstract}
+For a smooth cubic surface over the rationals with points everywhere
+locally but a Brauer--Manin obstruction, a positive proportion of its
+rational hyperplanes give locally soluble genus-one curves whose
+Jacobians have two independent paired classes of order three.
+Both classes split over every field of definition of a line.
+The rank increases by at least two over each such field. The
+Jacobians can simultaneously have full three-adic Galois image.
+For a surface with full Weyl group we show that a locally soluble
+section in a specified positive-density family with no rational
+point forces either a rank gain of twelve over the splitting field
+of the lines or a large three-primary Tate--Shafarevich group there.
+Fixing the section instead gives mutually disjoint Weyl extensions
+with rank and Selmer lower bounds for one elliptic curve.
+These results require no finiteness conjecture.
+\end{abstract}
+
+\section{Statements}
+
+Let \(X\subset\PP^3_{\QQ}\) be a smooth cubic surface with
+\(X(\AAQ)\ne\varnothing\). Let \(L\) be the splitting field of its
+27 lines. For each geometric line \(\ell\) let \(D_\ell\subset L\)
+be its field of definition. The height of a rational hyperplane
+is the largest absolute value of its primitive integral coefficients.
+Write \(C_H=X\cap H\), and write \(E_H\) for the Jacobian of a
+smooth \(C_H\).
+
+\begin{theorem}\label{thm:main}
+There are \(\gg_X B^4\) rational hyperplanes of height at most \(B\)
+with \(C_H\) smooth, \(C_H(\AAQ)\ne\varnothing\) and
+\(E_H(L)[3]=0\). The Galois image on the three-adic Tate module
+can simultaneously be taken to be \(\mathrm{GL}_2(\ZZ_3)\) over
+\(\QQ\), containing \(\mathrm{SL}_2(\ZZ_3)\) over \(L\). In fact
+one may require the latter inclusion over any fixed finite extension
+of \(L\), allowing dependence of the implicit constant on this
+extension. The following properties hold.
+\begin{enumerate}
+\item If \(X(\QQ)=\varnothing\), then \([C_H]\) is nonzero in
+\(\Sha(E_H/\QQ)[3]\) and, simultaneously for every line \(\ell\),
+\[
+             \rk E_H(D_\ell)\ge \rk E_H(\QQ)+1 .
+\]
+\item If \(X(\AAQ)^{\Br X}=\varnothing\), the class \([C_H]\)
+belongs to a two-dimensional subspace of \(\Sha(E_H/\QQ)[3]\)
+with nondegenerate Cassels--Tate pairing. Every class of this
+subspace becomes zero over every \(D_\ell\), and
+\[
+             \rk E_H(D_\ell)\ge \rk E_H(\QQ)+2
+                   \qquad\text{for every }\ell .
+\]
+For a cyclic cubic \(D_\ell\) the two rank gains in parts 1 and 2
+can respectively be replaced by two and four.
+\item If \(X(\AAQ)^{\Br X}\ne\varnothing\), the sections can be
+chosen with \(C_H(\AAQ)^{\Br X}\ne\varnothing\), where the
+superscript denotes the pullback from \(X\).
+\end{enumerate}
+In all cases the indicated sections have \(\gg_X B\) distinct
+geometric \(j\)-invariants.
+\end{theorem}
+
+Theorem~\ref{thm:extra} treats sections chosen compatibly with a
+Brauer--Manin point, and Theorem~\ref{thm:large} sharpens the
+result in the full Weyl group case. If a compatible section lacks
+a rational point, the latter theorem forces either a rank gain of
+at least twelve, an element of order 81 in the Tate--Shafarevich group,
+or at least twelve independent classes of order three, all over
+\(L\). Corollary~\ref{cor:localdegree} gives a further bound using
+the local degrees of \(L\). These are necessary conditions.
+They leave open Brauer--Manin sufficiency for arbitrary cubic
+surfaces.
+
+\section{Producing the sections}
+
+\begin{lemma}\label{lem:cusp}
+Fix a finite extension \(F\) of \(L\). At two primes greater
+than three splitting completely in the normal closure of \(F\),
+one can prescribe open conditions on hyperplanes ensuring that
+each corresponding section is smooth and locally soluble there
+and that its Jacobian has three-adic image containing
+\(\mathrm{SL}_2(\ZZ_3)\) over \(F\). The primes may avoid any
+given finite set.
+\end{lemma}
+
+\begin{proof}
+First work over \(\overline{\QQ}\). There is a tangent plane with
+irreducible cuspidal section. To see this, the determinant of the
+four by four Hessian of a cubic equation restricts to a quartic
+section on \(X\). At a point its vanishing says precisely that
+the tangent cone of the tangent plane section is a degenerate
+binary quadratic. This follows in coordinates with point
+\((1:0:0:0)\) and tangent plane \(x_3=0\), by expanding the
+determinant on its first row and column.
+
+No line on \(X\) is contained in this Hessian locus. Indeed the
+tangent planes along a line form a separable degree-two map from
+the line to the pencil through it. In coordinates with line
+\(x_2=x_3=0\) this is the ratio of the two normal derivatives,
+quadratics without common zero by smoothness. Its generic fibre
+consists of the two distinct intersections of the residual conic
+with the line. Thus at a general point the line and the residual
+conic cross transversally. The Hessian cuts out a nonempty divisor
+on \(X\), so we may take a point \(P\) on it off all the lines.
+The tangent section there is irreducible. Otherwise a line and a
+residual conic could be singular at \(P\) only if a line passed
+through \(P\), including the case of a singular residual conic.
+An irreducible plane cubic with degenerate quadratic tangent cone
+at a singular point is cuspidal.
+
+At a point off both the lines and the Hessian we similarly obtain
+an irreducible nodal section. Over some number field define these
+points, their tangent planes and choices of coordinates giving the
+respective plane models
+\[
+       Y^2Z=X^3,\qquad Y^2Z=X^3-3XZ^2+2Z^3.
+\]
+These normal forms follow by putting a smooth flex at infinity.
+In both cases \((0:1:0)\) is a transverse intersection with the
+Hessian, as is also seen by direct differentiation. Choose distinct
+primes \(q,p>3\) by Chebotarev, split completely in this field,
+in \(F\) and in the normal closures, avoiding all bad reductions
+of these data. Require also splitting in \(\QQ(\sqrt3)\).
+
+At each plane use \(W\) as an ambient complementary coordinate,
+so its equation is \(W=0\). In the corresponding affine chart
+\(Z=1\) the normal derivative of the ambient cubic is a unit at
+the singular point by smoothness of the surface. Impose the
+following congruences on primitive hyperplane equations,
+respectively at the cusp and at the node:
+\[
+                  W=qX\bmod q^2,\qquad W=pZ\bmod p^2 .
+\]
+The smooth flex lifts in both families by Hensel's lemma applied
+to the cubic and its Hessian. This gives a rational local point.
+Put the lifted flex and its tangent back at \((0:1:0)\) and
+\(Z=0\) by an integral change reducing to the identity. The cubic
+then has Weierstrass form after rescaling coefficients, completing
+the square and removing the quadratic term, again using changes
+reducing to the identity. Write the result as \(y^2=x^3+ax+b\).
+
+At the cusp the first-order change of the affine equation has a
+unit coefficient of \(x\) and zero constant term, since it is
+\(x\) times the normal derivative. Neither coefficient can change
+under the indicated normalization. Infinitesimal coordinate and
+scalar changes add terms in the ideal \((x^2,y)\) of the original
+equation and its derivatives. Hence
+\[
+                \operatorname{ord}_q(a)=1,\qquad
+                \operatorname{ord}_q(b)\ge2 .
+\]
+The discriminant has order three. The three-division polynomial
+\(x^4+2ax^2+4bx-a^2/3\) has a single Newton slope \(-1/2\).
+In particular there is no stable line in the three-torsion over
+\(\QQ_q\), since the two nonzero points of such a line would have
+a common rational \(x\)-coordinate.
+
+At the node \((1,0)\) the first-order change has nonzero value,
+again preserved by normalization since the equation and its gradient
+vanish there. Thus \(a=-3+p\alpha,\ b=2+p\beta\) with
+\(\alpha+\beta\) a unit. The discriminant has order one, and the
+reduction is split multiplicative by the square root of three.
+By Tate uniformization
+(J.~H.~Silverman, \emph{The Arithmetic of Elliptic Curves},
+Appendix C, Theorem 14.1), the Tate parameter has order one.
+Inertia therefore gives an entire upper unipotent subgroup on the
+three-adic Tate module. Indeed the \(3^n\)-th roots of unity are
+unramified, and a \(3^n\)-th root of the Tate parameter has degree
+\(3^n\) over the maximal unramified extension by its valuation.
+Pass to the inverse limit.
+
+Both local groups occur over \(F\) by complete splitting.
+Irreducibility modulo three at \(q\) gives a conjugate of the
+unipotent subgroup with a different fixed line on reduction.
+Primitive vectors on the two integral fixed lines form a basis.
+The two full elementary subgroups in this basis generate
+\(\mathrm{SL}_2(\ZZ_3)\) by elimination over the local ring.
+Over \(\QQ\) the cyclotomic determinant gives the whole
+\(\mathrm{GL}_2(\ZZ_3)\).
+\end{proof}
+
+\begin{lemma}\label{lem:many}
+Given finitely many places \(v\) and nonempty local opens in
+\(X(\QQ_v)\), there are \(\gg B^4\) rational hyperplanes of height
+at most \(B\) with smooth everywhere locally soluble section meeting
+each specified open and with \(E_H(L)[3]=0\). The implied constant
+may depend on these opens.
+\end{lemma}
+
+\begin{proof}
+At a specified place take a local point in the open and impose a
+small ball of hyperplanes near a transverse hyperplane through it.
+The implicit function theorem gives a point in the desired open.
+Add the two balls of Lemma~\ref{lem:cusp} at fresh primes. At any further
+finite list of places use the same transverse construction from
+local points. These choices can be expressed by congruences on
+primitive coefficients at finite places, and a bounded real box
+of nonempty interior away from zero at infinity. Take the box inside
+the unit cube in absolute value and inside a projective chart.
+
+Away from a finite set of primes the surface has smooth reduction,
+the 27 lines and 45 tritangent planes specialize with their usual
+incidences, and the characteristic is greater than three. We may
+include all exceptions in the previous local conditions. At every
+other prime \(p\) avoid the tritangent planes on reduction. Then
+the section has a smooth residue point. For a smooth cubic this
+follows from the Hasse bound. For a geometrically integral singular
+cubic the normalization has \(p+1\) points and loses at most two
+over the singularity. If the section is reducible it has a rational
+line component and an irreducible residual conic, since a sum of
+three geometric lines would be a tritangent section. A repeated
+line cannot occur, since the tangent plane would be constant along
+it. Choose a point of the line off the conic. In all cases Hensel's
+lemma applies.
+
+Here are details of the simultaneous avoidance. In the affine
+four-space of coefficients, exclude zero and the cones on the
+45 special points in the dual projective space. At a good prime
+these exclude \(O(p)\) residue vectors. Move all small primes into
+the initial set. Sieving through a fixed cutoff \(K\) leaves a
+limiting positive proportion bounded below independently of \(K\),
+by the Chinese remainder theorem and convergence of
+\(\sum_p p^{-3}\). In the real box dilated by \(B\) the excluded
+proportion for \(K<p\le B\) is \(O(\sum_{p>K}p^{-3})\).
+
+For larger primes choose two coprime integral forms vanishing on
+the finitely many projective points over \(\overline{\QQ}\).
+For example use two products of Galois conjugates of linear forms
+through the points, with no proportional factors in common.
+After a fixed integral unimodular change the first has nonzero
+coefficient of the pure power of the last coordinate.
+The resultant in that coordinate is nonzero in the first three
+variables. Only \(O(B^2)\) triples annul it, and their contribution
+is \(O(B^3)\). At each remaining triple the resultant has only
+\(O(1)\) prime factors greater than \(B\) by its polynomial size,
+and for each such prime the first form leaves \(O(1)\) possible
+last coordinates. This range thus contributes \(O(B^3)\) vectors
+as well. All exceptions of the integral forms are harmless after
+enlarging the original finite set. This sieve guarantees primitivity
+at every prime. Removing the \(O(B^3)\) vectors giving singular
+characteristic-zero sections and allowing for the two possible
+signs proves the lemma.
+\end{proof}
+
+\section{Pulling back the obstruction}
+
+For clarity we record two facts about the coefficient groups.
+Hochschild--Serre and geometric rationality give
+\[
+ B_X=\Br(X)/\Br(\QQ)
+      \simeq H^1(\QQ,\Pic\overline X).
+\]
+This is finite. We use Swinnerton-Dyer's classification that its
+three-primary part is killed by three
+(\emph{The Brauer group of cubic surfaces}, Math.\ Proc.\ Cambridge
+Philos.\ Soc.\ \textbf{113} (1993), 449--460, also independently
+computed by
+\href{https://math.uni-paderborn.de/fileadmin-eim/mathematik/AG-Computeralgebra/Publications-elsenhans/BM_Trie2s.pdf}{A.-S.~Elsenhans
+and J.~Jahnel, \emph{On the order three Brauer classes for cubic
+surfaces}}).
+For any field \(D_\ell\) the corresponding quotient has trivial
+three-primary part. Here is a direct proof of the latter assertion.
+
+Over \(D_\ell\) project from the line \(\ell\) to get the conic
+bundle given by the planes through it. Over the algebraic closure
+there are five reducible fibres. Their ten components are the ten
+other lines meeting \(\ell\), paired in the five tritangent planes.
+There is a geometric section given by a skew line.
+In \(\Pic\overline X\) the degree on the generic conic gives
+a surjection to \(\ZZ\). Its kernel is generated by one fibre and
+one component from each pair. Indeed a divisor of degree zero
+becomes principal on the generic conic, leaving only vertical
+components. The six generators are independent by intersecting
+with the chosen components, of self-intersection minus one, and
+then the section. Restrict to a Sylow three-subgroup of the finite
+image over \(D_\ell\). One can choose the components equivariantly
+since each fibre stabilizer has odd order. The kernel is therefore
+a permutation module with vanishing first cohomology. The same holds
+for the degree quotient. Restriction and corestriction prove the
+claim over \(D_\ell\).
+
+\begin{lemma}\label{lem:pair}
+Suppose \(C=C_H\) is smooth and everywhere locally soluble but
+\(C(\AAQ)^{\Br X}=\varnothing\). Write \(E=E_H\). Then
+\(\xi=[C]\) and some \(\eta\) in \(\Sha(E/\QQ)[3]\) have
+nonzero Cassels--Tate pairing, and both split over every
+\(D_\ell\).
+\end{lemma}
+
+\begin{proof}
+The set of total Brauer evaluations on \(C(\AAQ)\) is a coset
+of a subgroup of \(B_X^\vee=\operatorname{Hom}(B_X,\QQ/\ZZ)\).
+In fact choose a local origin at every place. The difference of
+evaluations between two local points depends additively on the
+point difference in \(E(\QQ_v)\), by the Brauer pairing with
+degree-zero divisor classes. Thus the local differences form
+subgroups. Only finitely many places need be included by spreading
+out fixed representatives of the finite group on a proper model.
+The total coset does not contain zero, so by finite group duality
+there is a class \(\alpha\in B_X\) annihilating its difference
+subgroup and nonzero on the coset. A representative of \(\alpha\)
+has constant evaluation on every \(C(\QQ_v)\), with nonzero sum.
+
+The sum has order three. Indeed, evaluate instead at a fixed
+rational divisor of degree three. At each place the local divisor
+class is a sum of three local point classes, since the local curve
+has genus one and a point. The resulting total is three times the
+original sum and vanishes by reciprocity. We may thus take
+\(\alpha\) in the three-primary part of \(B_X\).
+
+Now \(\xi\) has order three since \(C\) has no rational point
+and has a rational divisor of degree three. It vanishes over each
+\(D_\ell\) by intersecting the line with the section plane.
+The degree sequence for the Picard group and Hochschild--Serre give
+\[
+            \Br(C)/\Br(\QQ)
+                     \simeq H^1(\QQ,E)/\langle\xi\rangle.
+\]
+Choose a lift \(\eta\) of the pullback of \(\alpha\).
+We have \(3\eta\in\langle\xi\rangle\) by the exponent bound for
+\(B_X\), so \(9\eta=0\). The lift is locally trivial.
+Indeed at a finite place the local
+Brauer class, after subtraction of its value at the local origin,
+pairs trivially with the Picard group, generated by rational points.
+Apply \href{https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0007/PPN356556735_0007.pdf\#page=129}{S.~Lichtenbaum,
+\emph{Duality theorems for curves over \(p\)-adic fields}},
+Invent.\ Math.\ \textbf{7} (1969), 120--136.
+At the real place this follows from the odd order of the class.
+The Brauer formula for the Cassels--Tate pairing now gives
+\[
+         \langle \xi,\eta\rangle =
+          \sum_v\inv_v \alpha(P_v)\ne0
+                   \qquad ((P_v)_v\in C(\AAQ))
+\]
+up to the orientation convention. See
+\href{https://www.dpmms.cam.ac.uk/~taf1000/papers/bq-ctp.pdf}{T.~Fisher,
+\emph{On binary quartics and the Cassels--Tate pairing}},
+equations (9)--(10).
+
+If \(3\eta\) were nonzero then \(\xi\) would be a multiple of \(\eta\),
+contradicting alternation. Hence \(\eta\) has order three. Over
+\(D_\ell\) the pullback of \(\alpha\) is a constant class by the
+line calculation, and \(\xi\) vanishes there. This proves
+\(\eta_{D_\ell}=0\) as well.
+\end{proof}
+
+\section{The rank calculation}
+
+\begin{lemma}\label{lem:rank}
+Let \(L/\QQ\) be a finite Galois extension with group \(G\), let
+\(D=L^J\) for a subgroup \(J\), and suppose \(E(L)[3]=0\) for
+an elliptic curve \(E/\QQ\). If \(s\) independent elements of
+\(H^1(\QQ,E)[3]\) become trivial over \(D\), then
+\[
+                     \rk E(D)-\rk E(\QQ)\ge s .
+\]
+If \(D\) is a cyclic cubic field the lower bound is \(2s\).
+\end{lemma}
+
+\begin{proof}
+Inflation--restriction identifies these elements with classes in
+\(H^1(G,E(L))\) restricting to zero on \(J\). Quotienting by
+torsion preserves independence because the torsion has order prime
+to three. Set \(W=E(L)/E(L)_{\rm tors}\) and \(m=[G:J]\).
+There is an injection
+\[
+  \ker\big(H^1(G,W)\longrightarrow H^1(J,W)\big)
+       \ \hookrightarrow\ W^J/(W^G+mW^J).
+\]
+Indeed choose a cocycle \(c\) zero on \(J\). It is constant on
+each \(gJ\), and \(u=\sum_{gJ}c(g)\) satisfies
+\(gu=u-mc(g)\). Thus \(u\in W^J\). Changing \(c\) by a coboundary
+preserving this normalization changes \(u\) by an element of
+\(W^G+mW^J\). Conversely if \(u\) maps to zero then \(c\) is a
+coboundary by torsion-freeness. The quotient is generated by at
+most \(\rk W^J-\rk W^G\) elements since \(W^G\) is saturated.
+This gives the first claim.
+
+For cyclic cubic \(D\) work directly with \(W=E(D)/E(D)_{\rm tors}\)
+and generator \(\sigma\). Put \(W_0=\ker(1+\sigma+\sigma^2)\).
+The first cohomology is \(W_0/(\sigma-1)W\) and
+\([W_0:(\sigma-1)W_0]=3^{\rk(W_0)/2}\) by the eigenvalues.
+Here \(\rk W_0=\rk E(D)-\rk E(\QQ)\), giving the second claim.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Use Lemma~\ref{lem:many}. When an adelic point orthogonal to
+\(\Br X\) exists, prescribe small opens near its coordinates at
+all places relevant for the finite evaluation table, preserving
+all values by local constancy. This proves part 3.
+If \(X(\QQ)=\varnothing\), every one of these curves represents
+a nonzero class of order three split by each line field. Apply
+Lemma~\ref{lem:rank} to prove part 1. Under the stronger obstruction
+hypothesis in part 2, apply Lemmas~\ref{lem:pair} and~\ref{lem:rank}
+in turn.
+
+It remains to count the geometric invariants. The \(j\)-function
+on the dual projective space is nonconstant. Indeed, at a general
+point of \(X_{\overline\QQ}\) off the lines and the Hessian the
+tangent plane gives an irreducible nodal section. Along a general
+pencil through this section, a smooth flex of the nodal cubic lifts
+over the completed parameter ring. This follows directly from
+\(Y^2Z=X^2(X+Z)\), where the flex \((0:1:0)\) is a transverse
+intersection with the Hessian. The Weierstrass equation at the
+lifted flex has discriminant reducing to zero with nonzero \(c_4\),
+so \(j\) has a pole. Write the rational function \(j\) as a quotient
+of fixed homogeneous forms. Outside its indeterminacy set any one
+value is given by a nonzero polynomial equation of bounded degree.
+It therefore accounts for \(O_X(B^3)\) integral coefficient vectors
+by counting roots. The same bound removes indeterminacies, proving
+the final assertion.
+\end{proof}
+
+\input{lattice}
+\input{strongbound}
+\input{normalizer}
+\input{fixedcurve}
+\end{document}

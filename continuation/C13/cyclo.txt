@@ -1,0 +1,11 @@
+pairs, degree 1 movement (0, 0, 0, 1, 0, 0) count 6
+pairs, degree 1 movement (1, 0, 0, 0, 0, 0) count 2
+pairs, degree 1 movement (1, 0, 0, 1, 0, 0) count 2
+pairs, degree 1 movement (1, 0, 0, 2, 0, 0) count 2
+pairs, degree 2 movement (0, 0, 0, 1, 0, 0) count 6
+pairs, degree 2 movement (1, 0, 0, 0, 0, 0) count 2
+pairs, degree 2 movement (1, 0, 0, 1, 0, 0) count 2
+pairs, degree 2 movement (1, 0, 0, 2, 0, 0) count 2
+6 1 Counter({(6, 2, (0, 0, 0, 0), False, 0): 15, (9, 3, (0, 0, 0, 0), False, 0): 14, (9, 3, (0, 0, 0, 0), True, 0): 2})
+6 -1 Counter({(6, 2, (0, 0, 0, 0), False, 0): 15, (9, 3, (0, 0, 0, 0), False, 0): 14, (9, 3, (0, 0, 0, 0), True, 0): 2})
+9 1 Counter({(6, 2, (0, 0, 0, 0), False, 0): 15, (9, 3, (0, 0, 0, 0), False, 0): 14, (9, 3, (0, 0, 0, 0), True, 0): 2})

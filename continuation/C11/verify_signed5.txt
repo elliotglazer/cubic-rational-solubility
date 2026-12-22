@@ -1,0 +1,149 @@
+Branch profiles and search bounds 2978 448 (8, 8, 6, 4)
+Branch profiles and search bounds 2978 448 (8, 8, 6, 4)
+all nonzero test spaces 1931 vectors 66
+reducible spans 207 discriminant trials 539 rank-two 1185
+odd degree histogram [(11, 58), (12, 23), (14, 3), (17, 12), (18, 63), (20, 30), (24, 6), (26, 38), (30, 4), (32, 77), (36, 29), (38, 26), (40, 44), (42, 2), (44, 3), (48, 16), (50, 13), (54, 26), (56, 18), (57, 4), (58, 6), (60, 22), (61, 4), (62, 12)]
+left after e=1 forces h positive 940 vectors 44 k [(6, 4), (7, 9), (8, 14), (9, 32), (10, 47), (11, 46), (12, 77), (13, 113), (14, 100), (15, 149), (16, 197), (17, 152)]
+all checks passed
+exact pencil norm verified
+Branch profiles and search bounds 2978 448 (8, 8, 6, 4)
+small (6, 0, 1, 2, 1, 0, 0, 1, 2, 2, 1) (0, 1, -1, 0) 6 [[2, 1000000007, 1, 0], [2, 2, 0, 1]]
+small (7, 1, 2, 0, 1, 1, 0, 1, 2, 2, 1) (0, 1, -1, 0) 10 [[2, 1000000007, 0, 1, 0, 0], [2, 2, 0, 0, 0, 1]]
+small (7, 0, 3, 1, 0, 1, 1, 0, 2, 1, 2) (1, 1, -1, -1) 8 [[750000007, 1000000008, 884618612, 1, 0], [0, 0, 115381398, 0, 1]]
+small (7, 0, 3, 1, 0, 1, 1, 1, 1, 2, 1) (1, 1, -1, 0) 8 [[1000000008, 1000000008, 0, 1, 0], [0, 0, 1, 0, 1]]
+small (7, 0, 3, 1, 0, 1, 1, 0, 1, 2, 1) (1, 1, 0, -1) 8 [[1000000008, 1000000008, 115381397, 1, 0], [0, 0, 115381398, 0, 1]]
+Counter({'large': 852, 'odd': 60, 'fixed': 28}) remaining k [(6, 1), (7, 4), (8, 14), (9, 26), (10, 35), (11, 45), (12, 66), (13, 92), (14, 95), (15, 143), (16, 179), (17, 152)]
+odds Counter({11: 24, 54: 9, 12: 6, 17: 6, 38: 5, 40: 4, 50: 2, 30: 2, 42: 1, 20: 1})
+remaining k>=8 847 vectors 44
+parameter 1 odd-part lower bound 12
+parameter -1 odd-part lower bound 14
+chart None quotient degree 433 common degree 433
+chart 2 quotient degree 433 common degree 0
+at 2 odd part degree 12
+chart None degree 546 infty 14 orders [32, 0, 0]
+chart 2 degree 547 infty 13 orders [28, 0, 0]
+rho (1, 0) reduced principal gcd one after saturation
+chart None degree 545 infty 15 orders [32, 0, 0]
+chart 2 degree 547 infty 13 orders [28, 0, 0]
+rho (0, 1) reduced principal gcd one after saturation
+degree eight cases Counter({'Bplane': 6, 'Cpair': 2, 'Aplane': 2, 'Apair': 2, 'Bpair': 2})
+A 31 3 [(1, 1, 1, 0), (0, 1, 0, 10), (0, 0, 1, 10)]
+four simple-root pairs, derivative unit, parameter 1
+s 1 special orders [0, 0, 0] simple away 6
+s -1 special orders [6, 0, 0] simple away 6
+s 0 special orders [0, 12, 0] simple away 4
+B 31 1 [(1, 0, 0, 0)]
+four simple-root pairs, derivative unit, parameter 0
+s 1 tangent [20, 20, 14, 27, 6, 25, 18] simple 6
+s -1 tangent [20, 11, 14, 4, 6, 6, 18] simple 6
+C 31 1 [(1, 0, 0, 0)]
+four simple-root pairs, derivative unit, parameter 0
+s 1 tangent [1, 1, 10, 6, 22, 9, 4] simple 6
+s -1 tangent [1, 6, 19, 25, 23, 17, 4] simple 6
+pair A 97 [(1, 0)]
+integral multiplier 3
+sign 1 tangent [36, 96, 29, 20, 94, 46, 53, 10, 78, 65, 31] simple off origin 8
+sign -1 tangent [36, 23, 26, 46, 10, 4, 96, 14, 31, 78, 33] simple off origin 8
+pair B 97 []
+pair C 97 []
+k=8 tests passed
+checked branch profiles through k=8
+Branch profiles and search bounds 2978 448 (8, 8, 6, 4)
+profiles Counter({'C': 152, 'D': 74, 'B': 45, 'A': 24}) remain 538 38
+both A and B tables verified at 24 fibres
+A infinite parameter odd part 8
+sign 1 odd values 8 ratio one evaluation 0
+sign -1 odd values 8 ratio one evaluation 0
+A mode 0 rho 1 tested 6725201 odd survivors 800 time 25.8758
+ratios Counter({((1,), ()): 400, ((1,), (1,)): 400})
+B infinite parameter odd part 12
+sign 1 tangent [0, 1, 6, 6, 3, 3, 1]
+sign -1 tangent [0, 6, 6, 1, 3, 4, 1]
+B mode 1 rho 1 tested 6722800 odd survivors 400 time 20.8266
+ratios Counter({((1,), ()): 400})
+B mode 2 rho 1 tested 823543 odd survivors 49 time 2.91761
+ratios Counter({((1,), ()): 49})
+C infinite parameter odd part 11
+sign 1 tangent [0, 1, 6, 6, 3, 3, 1]
+sign -1 tangent [0, 5, 3, 1, 6, 2, 1]
+C mode 1 rho 2 tested 6722800 odd survivors 400 time 21.0403
+ratios Counter({((1,), ()): 400})
+C mode 2 rho 2 tested 823543 odd survivors 49 time 2.94662
+ratios Counter({((1,), ()): 49})
+D infinite parameter odd part 18
+sign 1 odd values 8 ratio one evaluation 0
+sign -1 odd values 4 ratio one evaluation 2
+D mode 3 rho 3 tested 960743 odd survivors 400 time 5.71862
+ratios Counter({((1,), (1,)): 400})
+seven tests complete
+group 0 ((0, 1, -2, -1), (2, 1, 2)) profiles 4 fast 56 dim 3 degree 14 tested 57 odd survivors 0 time 0.0210211 Counter()
+group 1 ((0, 1, -2, -1), (1, 3, 1)) profiles 1 fast 56 dim 2 degree 16 tested 8 odd survivors 0 time 0.0226984 Counter()
+group 2 ((0, 1, -2, 0), (1, 2, 1)) profiles 8 fast 57 dim 5 degree 14 tested 2801 odd survivors 0 time 0.0363467 Counter()
+group 3 ((0, 1, -2, 0), (3, 1, 2)) profiles 8 fast 57 dim 4 degree 16 tested 400 odd survivors 0 time 0.025566 Counter()
+group 4 ((0, 1, -2, 1), (2, 2, 1)) profiles 1 fast 57 dim 2 degree 16 tested 8 odd survivors 0 time 0.0217169 Counter()
+group 5 ((2, 1, 0, -1), (2, 1, 2)) profiles 70 fast 57 dim 8 degree 14 tested 960800 odd survivors 0 time 3.81902 Counter()
+group 6 ((2, 1, 0, -1), (1, 3, 1)) profiles 40 fast 57 dim 7 degree 16 tested 137257 odd survivors 0 time 0.997416 Counter()
+group 7 ((0, 2, -2, 0), (2, 2, 2)) profiles 15 fast 57 dim 5 degree 16 tested 2801 odd survivors 0 time 0.053654 Counter()
+group 8 ((2, 0, 0, -1), (2, 2, 1)) profiles 36 fast 57 dim 7 degree 16 tested 137257 odd survivors 400 time 1.02326 Counter({(((1, 1), (6, 1)), -1): 400})
+group 9 ((0, 2, -1, 0), (2, 1, 2)) profiles 24 fast 57 dim 7 degree 14 tested 137257 odd survivors 0 time 0.563585 Counter()
+group 10 ((0, 2, -1, 0), (1, 3, 1)) profiles 24 fast 57 dim 6 degree 16 tested 19608 odd survivors 0 time 0.169381 Counter()
+group 11 ((0, 2, 0, -1), (2, 1, 2)) profiles 16 fast 57 dim 5 degree 14 tested 2801 odd survivors 0 time 0.0375282 Counter()
+group 12 ((0, 2, 0, -1), (1, 3, 1)) profiles 12 fast 57 dim 4 degree 16 tested 400 odd survivors 0 time 0.0261975 Counter()
+group 13 ((0, 2, 0, 0), (3, 1, 2)) profiles 24 fast 73 dim 6 degree 16 tested 402234 odd survivors 197 time 5.82597 Counter({(((1, 2, 1), (1, 11, 1)), -1): 183, (((4, 8, 0, 1), (4, 5, 0, 12)), -1): 14})
+group 14 ((0, 2, 0, 0), (1, 2, 1)) profiles 16 fast 73 dim 6 degree 14 tested 402234 odd survivors 2381 time 2.51496 Counter({(((1, 1), (12, 1)), -1): 2380, (((9, 9, 8, 12, 1), (4, 9, 5, 12, 12)), -1): 1})
+group 16 ((1, -2, 1, 0), (2, 1, 2)) profiles 2 fast 57 dim 4 degree 14 tested 400 odd survivors 0 time 0.0247848 Counter()
+group 17 ((1, -2, 2, 0), (1, 2, 1)) profiles 1 fast 57 dim 2 degree 14 tested 8 odd survivors 0 time 0.0211715 Counter()
+group 18 ((1, -1, 2, 0), (2, 2, 2)) profiles 1 fast 57 dim 2 degree 16 tested 8 odd survivors 0 time 0.0216318 Counter()
+group 19 ((1, 2, 0, -1), (2, 2, 2)) profiles 28 fast 57 dim 6 degree 16 tested 19608 odd survivors 57 time 0.182602 Counter({(((6, 1), (1, 1)), 0): 57})
+group 20 ((1, 1, -2, -1), (2, 2, 2)) profiles 3 fast 57 dim 4 degree 16 tested 400 odd survivors 0 time 0.0256945 Counter()
+group 21 ((1, 1, -2, 0), (2, 1, 2)) profiles 10 fast 57 dim 5 degree 14 tested 2801 odd survivors 0 time 0.0363733 Counter()
+group 22 ((1, 1, -2, 0), (1, 3, 1)) profiles 6 fast 57 dim 4 degree 16 tested 400 odd survivors 0 time 0.0259128 Counter()
+group 23 ((1, 1, -1, -2), (2, 2, 2)) profiles 2 fast 57 dim 2 degree 16 tested 8 odd survivors 0 time 0.0218891 Counter()
+group 24 ((1, 1, -1, 1), (2, 2, 1)) profiles 9 fast 57 dim 4 degree 16 tested 400 odd survivors 0 time 0.024648 Counter()
+group 25 ((1, 1, 0, -2), (2, 1, 2)) profiles 1 fast 56 dim 3 degree 14 tested 57 odd survivors 0 time 0.022664 Counter()
+group 26 ((1, 1, 0, -2), (1, 3, 1)) profiles 1 fast 56 dim 2 degree 16 tested 8 odd survivors 0 time 0.0207123 Counter()
+group 27 ((1, 1, 1, -1), (2, 2, 1)) profiles 3 fast 57 dim 4 degree 16 tested 400 odd survivors 0 time 0.0247886 Counter()
+group 28 ((1, 2, -1, 0), (2, 2, 2)) profiles 30 fast 57 dim 7 degree 16 tested 137257 odd survivors 57 time 0.927894 Counter({(((6, 1), (1, 1)), 0): 57})
+group 29 ((1, 2, 0, 0), (2, 1, 2)) profiles 24 fast 73 dim 6 degree 14 tested 402234 odd survivors 197 time 2.51433 Counter({(((1, 2, 1), (1, 11, 1)), -1): 183, (((4, 8, 0, 1), (4, 5, 0, 12)), 0): 14})
+group 31 ((1, 2, 0, 0), (1, 3, 1)) profiles 7 fast 73 dim 6 degree 16 tested 402234 odd survivors 2381 time 4.3249 Counter({(((1, 1), (12, 1)), -1): 2380, (((9, 9, 8, 12, 1), (4, 9, 5, 12, 12)), 0): 1})
+group 32 ((2, 0, -1, 0), (2, 2, 1)) profiles 13 fast 57 dim 6 degree 16 tested 19608 odd survivors 400 time 0.16216 Counter({(((1, 1), (6, 1)), -1): 400})
+group 33 ((2, 0, 0, -2), (1, 2, 1)) profiles 1 fast 57 dim 2 degree 14 tested 8 odd survivors 0 time 0.021485 Counter()
+group 34 ((2, 1, -2, 0), (2, 2, 2)) profiles 3 fast 57 dim 3 degree 16 tested 57 odd survivors 0 time 0.0214381 Counter()
+group 35 ((2, 1, -1, 0), (2, 1, 2)) profiles 16 fast 57 dim 7 degree 14 tested 137257 odd survivors 0 time 0.606554 Counter()
+group 36 ((2, 1, -1, 0), (1, 3, 1)) profiles 6 fast 57 dim 6 degree 16 tested 19608 odd survivors 0 time 0.148767 Counter()
+group 37 ((2, 1, 0, -2), (2, 2, 2)) profiles 4 fast 56 dim 3 degree 16 tested 57 odd survivors 0 time 0.0229522 Counter()
+group 38 ((2, 1, 0, 0), (3, 1, 2)) profiles 14 fast 73 dim 6 degree 16 tested 402234 odd survivors 197 time 3.03839 Counter({(((1, 2, 1), (1, 11, 1)), -1): 183, (((4, 8, 0, 1), (4, 5, 0, 12)), 0): 14})
+group 39 ((2, 1, 0, 0), (1, 2, 1)) profiles 8 fast 73 dim 6 degree 14 tested 402234 odd survivors 2381 time 1.72173 Counter({(((1, 1), (12, 1)), -1): 2380, (((9, 9, 8, 12, 1), (4, 9, 5, 12, 12)), 0): 1})
+group 41 ((2, 1, 1, -1), (1, 2, 1)) profiles 4 fast 56 dim 3 degree 14 tested 57 odd survivors 0 time 0.0222968 Counter()
+group 42 ((2, 1, 1, -1), (3, 1, 2)) profiles 1 fast 56 dim 2 degree 16 tested 8 odd survivors 0 time 0.0207004 Counter()
+group 43 ((2, 3, -3, -1), (2, 2, 1)) profiles 1 fast 57 dim 2 degree 16 tested 8 odd survivors 0 time 0.0223804 Counter()
+group 44 ((2, 3, -2, -2), (2, 2, 1)) profiles 4 fast 56 dim 3 degree 16 tested 57 odd survivors 0 time 0.0232404 Counter()
+group 45 ((2, 4, -2, -2), (2, 1, 2)) profiles 1 fast 56 dim 2 degree 14 tested 8 odd survivors 0 time 0.0204968 Counter()
+group 46 ((3, 3, -2, -2), (1, 2, 1)) profiles 1 fast 57 dim 3 degree 14 tested 57 odd survivors 0 time 0.0229123 Counter()
+group 47 ((3, 3, -2, -2), (3, 1, 2)) profiles 1 fast 57 dim 2 degree 16 tested 8 odd survivors 0 time 0.0219145 Counter()
+group 48 ((3, 3, -2, -1), (2, 2, 1)) profiles 9 fast 57 dim 4 degree 16 tested 400 odd survivors 0 time 0.0250993 Counter()
+group 49 ((3, 3, -1, -2), (2, 2, 1)) profiles 2 fast 57 dim 2 degree 16 tested 8 odd survivors 0 time 0.0213536 Counter()
+finite search totals Counter({'direct': 316, 'mixed': 107, 'pure': 93, 'outer': 22}) Counter({13: 2413404, 7: 1740416}) Counter({2: 12, 6: 10, 4: 8, 3: 7, 7: 5, 5: 4, 8: 1})
+mixed 8 [(22, 8, 1), (22, 6, 2)]
+mixed 19 [(22, 8, 1), (22, 4, 0)]
+mixed 28 [(22, 8, 1), (22, 8, 1)]
+mixed 32 [(22, 8, 1), (22, 8, 1)]
+pure 14 at second ratio [(20, 8, 1), (20, 8, 1)] near one [(12, 4, 2), (12, 4, 2)]
+secondary 14 1 6 4 [0, 0, 0, 0, 0, 0, 12, 0, 0, 11]
+secondary 14 -1 6 4 [0, 0, 0, 0, 0, 0, 12, 0, 0, 2]
+other disc 14 (0, 0) 3 52 4 [0, 0, 10, 11, 10, 0, 2]
+other disc 14 (Fraction(-1, 3), Fraction(-2, 3)) 1 20 6 [0, 0, 9, 12, 3, 11, 5, 10, 12, 4, 7, 2, 3, 12, 1, 1, 12]
+other disc 14 (Fraction(1, 3), Fraction(2, 3)) 1 20 6 [0, 0, 9, 12, 3, 11, 5, 10, 12, 4, 7, 2, 3, 12, 1, 1, 12]
+other disc 14 None 0 0 10 [0, 0, 0, 0, 1, 6, 12, 5, 3, 9, 12, 5, 6, 9, 2, 2, 9]
+ordinary lower bounds [((1, 6), 2), ((1, 8), 2), ((1, 10), 2), ((1, 12), 2), ((2, 12), 2), ((2, 14), 76), ((3, 14), 728)] fail []
+pure 29 at second ratio [(12, 6, 0), (12, 6, 0)] near one [(20, 6, 2), (20, 6, 2)]
+pure 39 at second ratio [(20, 8, 0), (20, 8, 0)] near one [(12, 6, 1), (12, 6, 1)]
+secondary 39 1 6 4 [0, 0, 0, 0, 0, 0, 1, 0, 0, 2]
+secondary 39 -1 6 4 [0, 0, 0, 0, 0, 0, 1, 0, 0, 11]
+other disc 39 (0, 0) 3 52 8 [0, 8, 8, 2, 2, 5, 0, 9]
+other disc 39 (Fraction(-1, 3), Fraction(-2, 3)) 1 18 10 [0, 10, 8, 3, 7, 6, 12, 11, 9, 5, 10, 7, 10, 8, 4, 9, 12]
+other disc 39 (Fraction(1, 3), Fraction(2, 3)) 1 18 10 [0, 10, 8, 3, 7, 6, 12, 11, 9, 5, 10, 7, 10, 8, 4, 9, 12]
+other disc 39 None 0 0 6 [0, 0, 12, 6, 0, 0, 7, 9, 9, 8, 4, 1, 5, 4, 1, 10, 2]
+ordinary lower bounds [((1, 10), 4), ((1, 14), 4), ((2, 14), 2), ((2, 16), 76), ((3, 16), 728)] fail []
+all 538 residual profiles checked
+all geometrically branched degree-five systems checked

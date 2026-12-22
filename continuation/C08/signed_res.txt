@@ -1,0 +1,28 @@
+res 14 14 479
+bad 0 30
+bad 1 174
+normal 3 3 gcd 3
+bad 4 12
+normal 9 6 gcd 4
+normal 10 7 gcd 2
+normal 12 7 gcd 2
+gcd step 0 degree 240
+gcd step 1 degree 144
+gcd step 2 degree 48
+gcd step 3 degree 6
+residual [1, 1, 10, 6, 12, 3, 1] test [(14, 1, [1, 1, 10, 6, 12, 3, 1])]
+gcd step 4 degree 4
+res 39 15 537
+bad 0 24
+bad 1 174
+normal 3 3 gcd 3
+bad 4 12
+normal 9 3 gcd 3
+normal 10 3 gcd 1
+normal 12 3 gcd 1
+gcd step 0 degree 315
+gcd step 1 degree 184
+gcd step 2 degree 53
+gcd step 3 degree 2
+residual [3, 1, 1] test [(15, 1, [3, 1, 1])]
+gcd step 4 degree 0

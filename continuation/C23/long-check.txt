@@ -1,0 +1,5 @@
+Paired root ratio tests over the exact local field: 567
+Weighted reversals and contracted Galois identities: 72
+Ordinary height comparisons: 625
+Six-label ordered equality patterns: 8
+Sign-stable negative unit vectors perpendicular to V: 2

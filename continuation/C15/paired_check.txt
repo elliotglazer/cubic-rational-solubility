@@ -1,0 +1,3 @@
+signed frame states 6561
+rank-two and rank-three configurations [32, 3888]
+direct trial corrections 72

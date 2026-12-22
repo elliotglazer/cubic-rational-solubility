@@ -1,0 +1,520 @@
+\section{A genus bound for the mixed surface}
+\label{sec:repeatedgenus}
+
+Here is a more explicit variant of the period-curve argument in
+the case $m=2$. The distinction between marking the entire
+polarized pure factor and marking it only up to isomorphism is
+essential. The smaller marking group imposes a level structure
+that can raise the genus.
+
+Use the notation of Section~\ref{sec:repeatedmixed} and suppose
+that the positive action on the two character spaces of $C$ is
+separately scalar. Let $D$ be the reduced discriminant of the
+indefinite rational quaternion algebra associated to the
+binary Hermitian space of $W$. Explicitly, if the form up to
+scale has diagonal entries $1,-d$, use
+\[
+             B=E+Ej,\qquad j^2=d,\qquad jx=\bar xj
+                      \quad (x\in E=\Q(\zeta)).
+\]
+It is split over the reals and contains $E$, so every prime
+dividing $D$ other than three is $2$ modulo three.
+We allow $D=1$. Write $(\alpha,\beta)$, in increasing order,
+for the elementary lengths at $\lambda$ of the Hermitian
+lattice of the minority surface. In particular the length
+of a factor $\OO/3$ is two. The same lengths are obtained
+from its polarized Betti lattice by comparison or from the
+three-adic lattice $K$. The common sign twist has no effect.
+
+\begin{proposition}\label{repeatedgenus:list}
+Fix the geometric polarized pure factor with deck action.
+In the following cases the geometric classes of surfaces
+over $\Q$ form a finite set.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item In the nonradical case, $(\alpha,\beta)=(0,2b)$ with
+$b=v_3(m')$. The assertion holds outside
+\[
+        b=1,\ D\in\{6,15,33\},\qquad
+        b=2,\ D\in\{1,6\}.
+\]
+\item In the radical case suppose the ratio of the characters
+is unramified away from three over $E$. The assertion holds
+outside $(\alpha,\beta)=(2,2)$ and $D=1$.
+\item In the radical case suppose that on some element of
+the positive pro-three Sylow the ratio is a primitive cube root,
+and that after dividing by the repeated character the
+action on the minority three-adic lattice is a unitary
+operator with eigenvalues $1$ and the inverse of that
+ratio. Then $\alpha=2$, $\beta=2b$, and the assertion holds
+outside $b=1,\ D\in\{1,6,10\}$.
+\end{enumerate}
+\end{proposition}
+
+In (iii) the action after division is required to be an
+isometry, as it is for the normalized inertia in
+Corollary~\ref{repeatedmixed:radicalhecke}.
+The proposition asserts no infinitude in its exceptions.
+If the exponent of the gluing is bounded, fixing the pure
+factor costs only finitely many choices: the degree of its
+polarization is bounded by the size of its kernel, a subgroup
+of bounded torsion, and there are only finitely many positive
+definite integral Hermitian lattices of bounded rank and
+determinant over the Eisenstein integers. The latter follows
+also by bounding the possible underlying positive integral
+trace lattices and their finite isometry groups.
+Proposition~\ref{repeatedforms:finite} applies to the resulting
+finite geometric sets in the noncyclic case.
+
+\begin{proof}
+We give the details of the arithmetic marking and of the
+volume and ramification calculation.
+
+\paragraph{The marking.}
+Use a fixed geometric model $C_0$ as a power of $E_*$ with its
+polarization and deck action. It and the endomorphisms of
+the power are defined over $E$. There are only finitely many
+possibilities for the two character subspaces inside this
+model: they are the eigenspaces of some element of the finite
+polarized deck-linear group, as the characters are distinct.
+Fix such a choice with its two integral intersection
+lattices. Mark each pure factor by an isometry from $C_0$
+modulo the group of pairs of scalar units
+\[
+             (\xi,\xi')\in\mu_6^2,\qquad
+                         \xi'\equiv\xi\bmod\lambda .
+\]
+Such pairs preserve the lattice, since it is obtained by
+adjoining $(w'-w)/\lambda$ at three and is split at every
+other prime. The marking is rational over $E$: by hypothesis
+Galois acts separately by scalars, necessarily units by
+preservation of the definite lattices; the common reduction
+follows from the shared $z$. In case (ii) work instead
+modulo common scalar units only, over a single finite
+extension of $E$. Indeed all possible ratio characters are
+cubic and unramified away from three and so are killed by
+one finite extension, by the finiteness of the group of
+three-units modulo cubes and of the class group.
+This step uses neither a bound on arbitrary quadratic twists
+nor a field depending on the point of the period curve.
+
+Here and below this marking can be imposed on an algebraic
+incidence space of finite type. To recall the construction,
+order six disjoint lines and use configurations of six plane
+points after contraction, normalizing the first four as a
+projective frame. Locally choose a basis of anticanonical
+sections and a cubic equation; use the polarized Hom scheme
+of closed embeddings of $C_0$ into the Fano Albanese with
+the indicated pullback form and deck action. The Hilbert
+polynomial of the graph for the product polarization is
+fixed by the pullback form, which gives finite type.
+Take the finite quotient on the source by the allowed
+scalar group and forget the ordered marking of lines.
+Changes of equation by a factor are handled by adjoining
+a cube root of that factor. The ambiguity is exactly
+a deck power and is already among the allowed scalar units.
+Thus the resulting coarse data and the preceding rational
+points are well defined. Equivalently one can use the
+finite group of changes of the six-line marking on the
+quotient charts. Each geometric fibre of the incidence
+over cubic classes is finite: the polarization fixes a
+positive definite norm on the relevant Hom lattice and
+bounds the images of a basis.
+
+If the claimed set is infinite we therefore have an
+irreducible component of the closure of the chosen marked
+points with dense rational points over a fixed number field.
+The points lift with the asserted marking since the
+geometric source is the whole pure part at the chosen points.
+The dimension is one. Indeed after finite base extension
+and analytic marking of homology locally, the period of
+the pure part is constant and the remaining period varies
+in the one-dimensional disk of negative lines of the
+binary Hermitian space. Orthogonality determines the other
+Hodge subspace from that line. The Torelli theorem with
+deck action gives the dimension bound and also shows that
+the period map is nonconstant. One can argue on smooth
+charts with a genuine family after a generically finite
+cover; extra pure factors at the generic point cannot
+occur, since their embeddings would spread to an open
+set, contradicting density. Fix the integral topological
+data on a connected such chart.
+
+The resulting map from an open set of the normalization of
+the marked curve to the disk modulo integral isometries of
+the minority lattice is defined using just those isometries
+whose action on its discriminant is induced by the allowed
+marking group. Indeed parallel transport preserves the gluing
+graph in the unimodular total lattice. This suffices also in
+the presence of stabilizers: after a finite Galois cover of
+an open curve on which the data are represented by a family,
+two representatives of the same marked point differ by an
+isometry with precisely the stated gluing property. Thus the
+map to the indicated quotient descends. We will enlarge
+the target group further and prove that the compactified
+quotient still has genus at least two. This is impossible:
+a holomorphic map to a compact curve of genus at least two
+extends over the punctures by the big Picard theorem, and
+Riemann--Hurwitz and Faltings then contradict density.
+
+\paragraph{Local restrictions at three.}
+The special unitary group of the binary form is the group
+of reduced norm one of $B$; in the displayed diagonalization
+its elements are the matrices
+\[
+             \begin{pmatrix}r&d s\\ \bar s&\bar r\end{pmatrix},
+                  \qquad r\bar r-ds\bar s=1.
+\]
+An integral unitary matrix has determinant a sixth root
+of unity. Multiplication by a common scalar in $\mu_3$
+allows its determinant to be normalized to $1$ or $-1$.
+In the latter case an additional scalar $\lambda$ gives
+the projectively equivalent quaternion matrix of reduced
+norm three. At all primes other than three the resulting
+operators lie in units of a maximal order, since their
+locally generated groups are bounded (the scalar $\lambda$
+is a unit there). In a split matrix algebra one simply
+takes the endomorphisms of a stable lattice. We discard
+all other restrictions at these primes.
+
+In case (i) the discriminant is cyclic with scalar marking
+action by Proposition~\ref{repeatedmixed:inertia} and its
+proof, which applies to all pairs of allowed units.
+For (ii) and (iii) one has $\alpha\ge2$. Indeed a unit-norm
+vector $y$ splits off in $L$, as $\bar y$ is nonconstant
+and has coordinate sum zero in the residual space denoted $E$ in
+Section~\ref{sec:repeatedmixed}. The repeated binary Gram
+matrix is divisible by three as seen in
+Proposition~\ref{repeatedmixed:hecke}. Pairings of $y$
+with that plane belong to $(\lambda)$, so the orthogonal
+Schur complement is still divisible by three. By gluing
+this gives the asserted lower bound. Consequently the
+action on $K/3K$ is a quotient of the discriminant action,
+using $3^{-1}K/K$. Each allowed action is a scalar unit
+times an operator of order dividing three. Its determinant
+modulo $\lambda$ is one, so the negative determinant
+coset does not occur. Moreover after determinant
+normalization to one and passage to the projective group,
+the action on the discriminant up to sign is determined
+by the ratio: two actions with the same ratio differ by
+a scalar whose square is one modulo three, hence by a sign.
+
+In (iii) the specified local isometry, multiplied by a
+suitable scalar cube root, is a determinant-one operator
+with the two distinct eigenvalues $\zeta,\zeta^{-1}$.
+It acts as the identity modulo $\lambda$ on $K$ by
+$D_W=D_0$ and the rotation action there. This last
+assertion also follows directly for the normalized
+operator: the common scalar on $z,u$ is removed on
+dividing by the repeated character. Dividing the
+difference from the identity by $\lambda$ now gives
+two distinct residual eigenvalues. The orthogonal
+eigenlines split the lattice integrally and their
+elementary lengths are even. In fact one of them has length two.
+The normalized action on the whole lattice reduces to
+a rotation in $A$ with nontrivial ratio, hence of support
+two, since the ratio is proportional to $x_2-x_1$ there.
+The argument with
+$1+\xi^{-1}R+\xi^{-2}R^2$ in
+Corollary~\ref{repeatedmixed:radicalhecke} applies to
+either nontrivial eigenvalue, including the one on $W$.
+It produces a primitive eigenvector with norm of
+three-adic valuation one. This proves $\alpha=2$.
+The determinant-normalized isometry realizes a generator
+of all allowed projective discriminant actions, by the
+uniqueness up to sign for a given ratio. Thus in an
+integral eigenbasis the only discriminant actions to
+allow are the powers of
+$\operatorname{diag}(\zeta,\zeta^{-1})$ and their negatives.
+In (ii) only the two scalar signs can occur.
+
+\paragraph{Congruence subgroups for even elementary lengths.}
+Write the lengths as $2a,2b$ with $0\le a\le b$ and
+$b\ge1$. An integral orthogonal basis exists by dividing
+the form by $3^a$ and splitting off a unit norm vector:
+the reduction is a nonzero symmetric form. The standard
+form in the quaternion description may be taken locally
+to be $\operatorname{diag}(1,-\epsilon)$ with
+$\epsilon=1$ in the split case at three and $-1$ in the
+division case. Indeed three is a norm, and any
+three-adic unit congruent to one modulo three is a square.
+The original lattice in the new basis is
+\[
+                    \OO e_1+\lambda^{b-a}\OO e_2
+\]
+with form scaled by $3^a$ times a unit. Use the local order
+$\mathcal R_3=\OO+\OO j$, $j^2=\epsilon$. For
+$\epsilon=-1$ it is maximal, since $\lambda$ is a
+uniformizer in the division algebra and reduction gives
+$\F_9$. For $\epsilon=1$ it is the Eichler order of level
+three preserving the two lattices
+$\OO,\lambda\OO$ in the model
+$(r+sj)x=rx+s\bar x$. Indeed it is contained in this
+order and has index three in the endomorphisms of $\OO$,
+by writing the matrices in the basis $1,\lambda$.
+
+The norm-one group we must allow at three is
+\begin{equation}\label{repeatedgenus:level}
+      r+sj\in\mathcal R_3^1,\qquad
+      s\in\lambda^{a+b}\OO,\qquad r\bmod 3^b\in U ,
+\end{equation}
+where $U=\mu_6$ in (i),(iii) and $U=\{\pm1\}$ in (ii).
+This follows by applying the matrix to both generators
+of $K^\sharp$, namely $3^{-a} e_1$ and
+$3^{-b}\lambda^{b-a} e_2$ up to units. In (i) the norm-three
+coset must also be allowed, locally the product of $\lambda$
+in the quaternion algebra and the group in
+\eqref{repeatedgenus:level}. Indeed the determinant-minus-one
+unitary matrices differ from determinant-one matrices
+by $\operatorname{diag}(1,-1)$, which acts by a sign
+on the cyclic discriminant. Multiplication by the
+coefficient scalar $\lambda$ converts that diagonal matrix
+into the quaternion element $\lambda$.
+
+Use the global order $\mathcal R$ with these local
+components and denote the quotient by $\mathcal R^1$
+by $X_*$, with compactification understood. Its level
+is $N=3$ in the split case at three and $N=1$ otherwise.
+Write $Y$ for the cover defined by
+\eqref{repeatedgenus:level}. All indicated local cosets
+are realized, by strong approximation for the norm-one
+group of an indefinite rational quaternion algebra,
+\href{https://jvoight.github.io/quat-book.pdf\#page=493}%
+{Voight, \emph{Quaternion Algebras}, Main Theorem 28.5.3}.
+For (i) a rational element of norm three with the
+specified coset exists as well: start with the element
+$\sqrt{-3}$ in a global copy of $E$ and multiply by a
+norm-one element approximating the required open conditions.
+It normalizes the level subgroup, its square is projectively
+in that subgroup, and it induces the Atkin--Lehner
+involution $w_3$ on $X_*$. These statements follow locally
+from conjugation by $\lambda$ in $\mathcal R_3$ and the
+norm condition at the other primes. The quotient of $Y$
+by this involution is our target in (i), since its
+square class of norms is nontrivial. In (ii),(iii) the
+target is $Y$.
+
+The degree $I$ of $Y\to X_*$ is
+\[
+   I=\begin{cases}1&3\nmid D,\\2&3\mid D\end{cases}
+      \cdot 3^{a+b-1}
+      \cdot\begin{cases}
+                3^{b-1}&U=\mu_6,\\
+                3^{b}&U=\{\pm1\}.
+             \end{cases}
+\]
+Indeed $r\bar r-\epsilon s\bar s=1$ reduces modulo
+$\lambda$ to $r^2-\epsilon s^2=1$ over $\F_3$.
+Only the division case requires the first factor two
+to impose $s=0$ there. Thereafter $s$ varies freely
+in $\lambda\OO$, and $r$ is a principal square root
+of $1+\epsilon s\bar s$ times a norm-one unit.
+The square root is one modulo $3^b$ at the required
+depth. The norm-one units have image of order
+$2\cdot3^b$ modulo $3^b$: use the sign of the
+constant coefficient and the arbitrary coefficient
+of $\lambda$ in the basis $1,\lambda$. These counts
+also follow by counting the two coordinates modulo a
+common sufficiently deep power of three, so there is
+no measure normalization in the degree formula.
+
+\paragraph{The odd elementary lengths.}
+If the initial length is odd, the reduction of the form
+after removing its common power of $\lambda$ is alternating
+and nonzero, hence invertible. Thus
+$\alpha=\beta=2c+1$, $c\ge1$, in case (ii) only.
+The form is, up to a unit scaling and change of basis,
+$\lambda^{2c+1}\left(\begin{smallmatrix}0&1\\-1&0
+\end{smallmatrix}\right)$. Indeed after division the
+skew-Hermitian form has a primitive isotropic vector:
+start with one basis vector, add $\lambda t$ times
+the other for $t\in\Z_3$, and solve the norm-zero
+equation divided by $\lambda$ by Hensel's lemma, since
+the derivative is a unit by the alternating cross pairing.
+Pair to one and adjust the second vector to isotropic in
+the same way. Now the special unitary group equals
+$\mathrm{SL}_2(\Q_3)$ with lattice group
+$\mathrm{SL}_2(\Z_3)$, by comparing the skew-Hermitian
+identity with the determinant identity. The required
+level is projectively principal modulo $3^{c+1}$.
+It suffices to use level nine. This has index $324$
+projectively, has no torsion and, in the split global
+case, has $36$ cusps since the widths are nine. Here
+and subsequently torsion means nonidentity torsion
+in the projective group.
+
+\paragraph{The genus calculation.}
+Put $s_D=\#\{p\mid D:p\ne3\}$ and
+\[
+                  A_D=\prod_{p\mid D,\ p\ne3}(p-1),
+                  \qquad R_D=2^{s_D}.
+\]
+We use hyperbolic area divided by $2\pi$, so that for
+a quotient $Y$ with $c_Y$ cusps and $e_i(Y)$ elliptic
+points of order $i$ the area is
+\[
+           \operatorname{vol}(Y)=2g(Y)-2+c_Y+
+                      \sum_i (1-1/i)e_i(Y).
+\]
+The area for the norm-one group of a maximal order is
+$\varphi(D)/6$, multiplied by four for Eichler level
+three when $3\nmid D$. In particular the odd-length
+calculation already gives genus greater than one.
+In the even-length cases the order-three elliptic
+point count for $X_*$ is $R_D$. The fixed points of
+$w_3$ on $X_*$ have CM discriminants $-3$ and $-12$,
+with counts at most $R_D$ for each and none of the
+latter when $2\mid D$. These are the standard genus
+and fixed-point formulas, for example
+\href{https://arxiv.org/pdf/2509.25368\#page=4}%
+{Padurariu--Saia, \emph{Shimura curve Atkin--Lehner
+quotients of genus at most two}, Propositions 2.2--2.3}
+and the embedding count there. Indeed $E$ is ramified
+at three and inert at the other discriminant primes,
+both orders have class number one, and conductor two
+precludes optimal embedding at a division prime two.
+For $D=1$ the base in the even-length case is the ordinary
+$X_0(3)$ with one order-three point, two cusps and two
+fixed points of $w_3$.
+
+No order-two elliptic point occurs on $Y$ because
+$r+\bar r$ is nonzero modulo three. There are no other
+orders besides three for a norm-one group with rational
+trace, and the order three is absent in (ii) as
+$a\ge1$ and the level is projectively trivial modulo
+three on the original lattice. For cusps, present only
+when $D=1$, suppose $b\ge2$ or $U=\{\pm1\}$. In the
+model on $\OO$ a unipotent along a primitive vector $x$
+has the form
+\[
+                  y\longmapsto
+                  y+t x(\bar x y-x\bar y)/(2\lambda)
+\]
+for a rational parameter $t$. For a primitive integral
+generator at the maximal split order $t$ is a unit at
+three. We can take $v_\lambda(x)=0$ or $1$. The
+order $\mathcal R_3$ at the base requires
+$v_3(t)\ge1-v_\lambda(x)$ by the formula. To be in
+\eqref{repeatedgenus:level} the trace-two condition
+forces $r\equiv1\bmod3^b$ by the list of traces of
+sixth roots, and this requires
+$v_3(t)\ge b+1-v_\lambda(x)$. Thus both cusp widths
+increase by $3^b$ (the condition on $s$ then holds
+also). It follows that $c_Y=2I/3^b$.
+
+\paragraph{Elliptic points and the extra involution.}
+Let $l=3^{b-1}$. We claim
+\[
+\begin{array}{ll}
+ \text{(i)} & e_3(Y)\le R_D l\quad(b\ge2),\qquad
+              e_3(Y)\le2R_D\quad(b=1),\\
+ \text{(iii)}&e_3(Y)\le 3R_D l ,
+\end{array}
+\]
+\[
+ \#\mathrm{Fix}_Y(w_3)
+       \le R_D l(1+\mathbf1_{2\nmid D})\quad\text{in (i)}.
+\]
+Here is a local verification, including the distinction
+between embeddings at a division prime and at a split one.
+
+At three any embedding at a relevant CM point on the base
+is conjugate to the standard copy of $\OO$ by some
+$c=A+B'j\in\mathcal R_3^\times$. In the division case
+adjust an arbitrary conjugator on the right by powers of
+$\lambda$ to have unit norm. In the split case the lattice
+$\OO$ is free of rank one for the embedded ring, and its
+unique stable sublattice of index three must be the given
+$\lambda\OO$. Thus a conjugator can be chosen preserving
+the chain. Changing a lift of the point to $Y$ multiplies
+$c$ on the left by a norm-one unit, modulo the level
+subgroup and the stabilizer of the point. To bound
+the number of elliptic lifts, count the cosets for which
+$c\zeta c^{-1}$ belongs to the level subgroup.
+The off-diagonal coefficient and the diagonal differences
+from $\zeta$ and $\bar\zeta$ have valuations, respectively,
+\[
+  1+v_\lambda(A)+v_\lambda(B'),\qquad
+  1+2v_\lambda(B'),\quad 1+2v_\lambda(A).
+\]
+This follows by quaternion multiplication, using that
+the reduced norm of $c$ is a unit. At least one of $A,B'$
+is a unit. In (i) for $b\ge2$ the diagonal coefficient
+must agree with $\zeta$ or $\bar\zeta$ modulo $3^b$
+by its trace, forcing $A$ or $B'$ into $\lambda^b\OO$.
+In (iii) the condition on the off-diagonal coefficient
+alone forces the same. For a fixed one of these alternatives
+the number of cosets is at most $l$ in (i) and $3l$
+in (iii): the quotient of any two conjugators of equal
+reduced norm satisfying that alternative has the
+off-diagonal entry divisible by $\lambda^b$, leaving just
+the norm-one diagonal index $l$ and in (iii) one further
+factor three from the next off-diagonal digit.
+
+For a fixed point of $w_3$ upstairs the same argument
+requires $c\lambda c^{-1}$ to be in the allowed norm-three
+coset projectively. Indeed a norm-three element fixing
+the point has trace an integer divisible by three and
+of absolute value less than $2\sqrt3$, so is either
+trace zero or projectively of order six. In the latter
+case take its cube and divide by three to obtain a
+trace-zero representative of the same coset.
+The element of trace zero is $\lambda$ up to sign in
+the CM field at the point. The off-diagonal condition
+on $(c\lambda c^{-1})\lambda^{-1}$ requires
+$A$ or $B'$ in $\lambda^b\OO$. Again there are at
+most $l$ cosets for either alternative.
+
+In the split case at three the norm residue of $c$
+distinguishes the two alternatives, so there is at most
+one for any fixed base point. In the division case both
+alternatives require norm residue one. Only half the
+base points of the given CM type have that residue.
+Indeed it is well defined even on unoriented embeddings:
+conjugation of the chosen copy by $j$ has norm one, and
+its centralizer units have norm one modulo three. Since
+the discriminant has an even number of prime factors,
+choose $p\mid D$ different from three. The Atkin--Lehner
+involution $w_p$ preserves the set of CM points of the given
+order, and in the fixed-point count commutes with $w_3$.
+It changes that norm residue by $p\equiv-1\bmod3$,
+as its local conjugating unit has reduced norm $p$.
+This cancels the possible factor two from the alternatives.
+When $b=1$ in (i), simply bound the number of elliptic
+lifts by the covering degree two: this is the division
+case by Proposition~\ref{repeatedmixed:inertia}.
+This proves the claims.
+
+\paragraph{Bounds.}
+In (i) we have $\operatorname{vol}(Y)=2A_D l^2/3$.
+By Riemann--Hurwitz the quotient $Y^+$ by the norm-three
+involution satisfies
+\[
+ 4(g(Y^+)-1)=2A_D l^2/3-c_Y-\tfrac23 e_3(Y)
+                                      -\#\mathrm{Fix}_Y(w_3).
+\]
+For $b\ge3$ this is positive even for $D=1,6$,
+using $c_Y=2l/3$ at $D=1$. For $b=2$ it is positive
+except possibly at those two discriminants. Indeed
+$A_D/R_D$ is the product of $(p-1)/2$ at inert
+discriminant primes; once a prime at least five occurs
+this ratio is at least one, and at least two unless
+two also occurs. For $b=1$ the lower bound is positive
+if the sole inert prime is at least seventeen or if
+there are at least three such primes; in the latter
+case the ratio is at least five. This is the claimed
+list.
+
+In (ii) for even lengths, the area is
+$2\cdot3^a A_D l^2$ and $Y$ has no elliptic points.
+At $D=1$ there are $2\cdot3^a l$ cusps. This gives
+the assertion, the odd lengths having been treated above.
+In (iii) the area is $2 A_D l^2$, and there are $2l$
+cusps at $D=1$. Thus
+\[
+              2g(Y)-2\ \ge\
+                 2 A_D l^2-2 R_D l-2l\,\mathbf1_{D=1}.
+\]
+For $b\ge2$ this is positive, and for $b=1$ the only
+exceptions to positivity are $D=1,6,10$. This proves
+the proposition.
+\end{proof}

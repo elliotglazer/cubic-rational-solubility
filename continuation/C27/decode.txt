@@ -1,0 +1,12 @@
+gen 9 (14, 2)
+gen 0 (32, 2)
+gen 0 (23, 2)
+gen 0 (54, 1)
+expected (23, 2)
+reduced 14 2 [1, 0, 0, 0, 0]
+reduced 32 2 [0, 1, 0, 0, 0]
+reduced 23 2 [0, 0, 1, 0, 0]
+reduced 54 1 [0, 0, 0, 1, 0]
+subtract 23 2 expr [0, 0, 2, 0, 1]
+subtract 54 1 expr [0, 0, 2, 1, 1]
+reduced 55 0 [0, 0, 2, 1, 1]

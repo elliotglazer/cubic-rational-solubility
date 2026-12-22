@@ -1,0 +1,1306 @@
+\section{Specialization with a prescribed marking}\label{sec:specialization}
+
+We make two specializations.  The first produces a single locally soluble
+plane cubic, together with its ordering and the arithmetic action on the
+branch labels.  The second cuts the auxiliary surface by a curve.  The
+degree of this last curve will be fixed before any new twist supports are
+chosen, but the curve itself will be chosen afterwards.  In particular,
+conditions at the new primes may involve individual branch letters on the
+curve.
+
+\subsection{The first specialization}
+
+Let $k_0$ denote the number field after the preliminary prime-to-three
+extension giving the internal rotations, the cyclic permutation $\rho$,
+and simultaneous negative conjugation coupled to $\chi$.  Assume
+$X(\A_{k_0})\ne\varnothing$.  In this subsection the field called $k$
+elsewhere in the argument has yet to be chosen.
+
+\begin{proposition}\label{specialization:mark}
+There is a prime-to-three extension $k_1/k_0$ preserving the line and
+cyclotomic image, and a one-vertex marking over $k_1$ with plane section
+\[
+                 \mathcal E_{t_0}:\quad t_0 x^3+g(y,z)=0
+\]
+smooth and everywhere locally soluble over $k_1$.  The binary roots have
+group $S_3$ independent of the line and cyclotomic fields.  One may
+prescribe two arbitrarily large finite places, selected by Chebotarev,
+with degree-one completions upstairs.  At both, $\chi=\epsilon=1$
+locally.  The line action is unramified with Frobenius $\rho$ at the
+first and rotation $(0,1,-1)$ at the second, up to choice of the place in
+the splitting field.  In local coordinates the plane equation, up to
+scale, is
+\begin{equation}\label{specialization:localform}
+       t_* x^3+y^3+c_*z^3=0,\qquad
+       v(t_*)=v(c_*)=2,\qquad t_*/c_*\in k_{1,v}^{\times3}.
+\end{equation}
+The marked points reduce at these two places to ordinary cusps on the
+ordered boundary $\Gamma_2$, with transverse parameter of valuation one.
+Here $c_*$ is a local coefficient, distinct from the notation $c$ for a
+cohomology class.
+\end{proposition}
+
+\begin{proof}
+By Lemmas~\ref{geometry:incidence} and~\ref{geometry:binary}, take the
+preliminary system $|L_V+3m_0H_V|$ on the finite one-vertex model
+$\mathcal V$, with $m_0$ sufficiently large.  We use the contraction
+at any unrelated nodes, so that $H_V$ is ample and $L_V$ is Cartier
+there.  The general curve $C_V$ misses the nodes and all nonintegral
+sections.  It meets both boundary types transversely, and its plane
+incidence degree is
+\[
+                         d_0=16+36m_0.
+\]
+The system may be required to separate any fixed bounded number of jets.
+Over the smooth-section locus the ordering of the binary roots is a
+geometrically connected cover of degree six on the general $C_V$.
+We give the specialization argument in a way that allows a further
+geometrically integral finite cover of this open curve as well.
+
+Fix $m_0$ first.  All the fixed geometric data and incidence conditions
+in this paragraph have models outside a finite set of places.  We may
+enlarge that set to accommodate the fixed geometric covers in
+Lemma~\ref{specialization:translation} below.  In choosing the two
+places, both the permutation and the displayed rotation have order
+three and are in the kernel of $\chi$.  They are available by
+Chebotarev with arbitrarily large residue fields.  The open of
+$\Gamma_2$ excluding the tacnodes and the finitely many other exceptional
+points has a rational residue point for all sufficiently large such
+fields, since it is geometrically integral.  The ordered-to-one-vertex
+map, the quotient by $(23)$, is \'etale here since vertex 2 survives and
+vertices 1 and 3 coalesce.  Require the reduction of $C_V$ to pass through
+the image of that point transversely to the boundary, to be smooth,
+and to avoid all nonintegral sections.
+
+These are nonempty open conditions on a vector space of sections with
+one prescribed vanishing.  The jet conditions and Bertini give
+nonemptiness geometrically.  The large-field assertion can be made
+uniform in the residue point.  The spaces of sections with this
+vanishing form a vector bundle on the permitted locus.  In finitely
+many trivializations take finitely many generators of the ideal of
+the closed bad set.  At least one restricts to a nonzero polynomial
+of bounded degree on the given fibre.  A polynomial of this degree cannot
+vanish on the full vector space when the residue field is large enough.
+The two local conditions therefore hold simultaneously for a curve
+over $k_0$ satisfying the geometric open conditions, by approximation.
+
+Write $r_*$ for the local transverse parameter on the ordered surface.
+On the selected local sheet, choose vertex lifts with the coalescing
+ones in the same affine chart.  With the vertices ordered as above put
+\[
+             \alpha=\frac{F_X(v_1)}{F_X(v_2)},\qquad
+             \beta=\frac{F_X(v_3)}{F_X(v_2)},
+\]
+where $F_X$ is an equation for $X$.  Both functions vanish to order
+two along $\Gamma_2$, and $\alpha/\beta$ restricts to one.  Indeed the
+two values in the cusp chart have the same leading term.  Intrinsically
+the transposition $(13)$ acts as minus one on the normal line and
+interchanges the two lifts in the common chart.  These statements
+persist integrally after the fixed spreading exclusions.  Taking
+$v(r_*)=1$ gives \eqref{specialization:localform} by Hensel's lemma,
+with $(t_*,c_*)=(\alpha,\beta)$.  The cubic is soluble already on
+$y=0$.  The binary sign is split since the field contains $\mu_3$ and
+the binary form is diagonal.  A different common scale of the binary
+form divides both the coefficient of $x^3$ and any later parameter
+$t$ by that scale.  In particular the condition $t/t_0$ a local cube
+is independent of this normalization.
+
+At either place the transverse condition permits a nonempty local
+open of parameters of $C_V$ as just described.  Choose one with
+immersive plane map and with no other parameter of $C_V$ representing
+the same plane.  For the latter assertion, the ordered pairs of
+distinct one-vertex markings above a smooth plane form a correspondence
+of dimension two.  Requiring both points to lie on a general $C_V$
+imposes two independent conditions, giving only finitely many such
+pairs.  Immersivity holds generically in characteristic zero.  As a
+point $x_v$ varies in the chosen plane, the linear system on $C_V$ of
+planes containing $x_v$ has only the prescribed base point.  It is
+simple for general $x_v$ since immersivity gives a nonzero derivative.
+Bertini gives a reduced incidence divisor of degree $d_0$, avoiding the
+other exceptional parameters.  A small neighborhood of this $x_v$ in
+the ambient $\Pj^3(k_{0,v})$ retains a degree-one local factor with
+the specified marking.  All other factors are soluble, since every
+member of the reduction of $C_V$ parametrizes a geometrically integral
+cubic, and such cubics have smooth points over every sufficiently large
+finite field.  This last assertion follows from the genus-one bound
+for smooth curves and normalization in the singular case.
+
+After choosing $C_V$, the same integral-reduction argument handles
+all but finitely many other places since the proper curve avoids the closed
+bad set generically and therefore so does its reduction outside a finite
+set.  At each remaining place choose a general $x_v\in X(k_{0,v})$.
+The incidence of points of the plane sections on $X$ over $C_V$ is
+integral, since the family is flat with geometrically integral fibres.
+It is generically finite and separable over $X$.  In fact for a general
+point of $X$ the incidence is the divisor of planes through it of degree
+$d_0$, and the finitely many singular sections sweep only curves on $X$.
+Local points are Zariski dense by smoothness and local solubility.
+Consequently one can take the incidence divisor to be reduced and all
+its sections smooth.  Every such section contains $x_v$.  Hensel's
+lemma or the local implicit function theorem, applied over each factor
+of its finite \'etale algebra, preserves that algebra and solubility
+on a small neighborhood in the \emph{ambient} projective space.
+
+The incidence over ambient space is a plane bundle over $C_V$, hence
+geometrically integral and generically of degree $d_0$ over $\Pj^3$.
+After the binary ordering cover it is still geometrically integral.
+Use Hilbert irreducibility with the finitely many ambient neighborhoods,
+requiring irreducibility also after adjoining any prescribed finite
+Galois field $M/k_0$ containing the line field and $\mu_3$.  Concretely,
+compose the incidence cover over $M$ with the projection to $\Pj^3_{k_0}$
+and require a field fibre.  The exceptional specializations are thin,
+by passage to the finite Galois closure and its proper subgroups.  The
+local conditions are compatible by
+\href{https://indico.math.cnrs.fr/event/11410/attachments/4760/7351/SerreTopicsGaloisTheory.pdf\#page=45}{Serre,
+\emph{Topics in Galois Theory}, Theorem 3.5.3}
+and weak approximation on projective space.  The same argument works
+with the further cover below.  The field of the one-vertex parameter
+has degree $d_0$ and is disjoint from $M$.  The six orderings remain
+transitive over its compositum with $M$, which gives the asserted
+independent $S_3$.  Choose $g$ as the actual binary form of the section
+in a basis over this marked field.  The identity on the triples is
+then the mark on $S_g$.
+\end{proof}
+
+\begin{lemma}\label{specialization:translation}
+The preceding choice can be made so that the Galois image on the
+$3^6$ branch labels contains all translations over the kernel of the
+linear action.  In particular the two coordinates of the affine
+cocycle $\theta=(c,b)$ together have full image on that kernel.
+\end{lemma}
+
+\begin{proof}
+Use the reference triple of roots of $y^3+z^3$ in the binary ordering
+construction.  Above it take its geometric elementary cover of degree
+$3^5$.  Enlarge $M$ to define this latter cover, its translations and
+all the labelled geometric branch components on the reference surface.
+The composite is geometrically connected over the one-vertex open.
+
+Here is why the larger cover remains geometrically connected on a
+general preliminary curve.  Normalize the finite projective model of
+$\mathcal V$ in its function field.  The resulting normal integral
+surface is finite over $\mathcal V$.  The general pullback of our
+preliminary system avoids the finite singular locus of the normalization
+and is smooth by Bertini.  It is connected by ampleness.  Alternatively,
+resolve away from the divisor.  Two disjoint nonempty parts would have
+positive self-intersections since each has positive intersection with
+the total divisor, contrary to the Hodge index theorem.  The resulting
+smooth curve remains irreducible on deleting its boundary.  These are
+geometric open requirements on the earlier choice of $C_V$.
+
+Use this tower in the Hilbert step.  Over $M k_1$ the remaining
+specialized fibre is a field of degree $6\cdot 3^5$.  Fixing a binary
+ordering gives the field $K_1=M k_1(\text{roots of }g)$.  Over $K_1$
+the remaining $3^5$ points form a transitive torsor for a constant
+elementary abelian group.  The ordering identifies $S_g$ over $K_1$
+with the reference surface, taking its identity mark to the chosen
+ordering above that parameter.  The pointed elementary cover $Y$ is
+the pullback of the reference elementary cover with its descent
+translated by the negative of the cocycle of a point in this torsor.
+Indeed this twist fixes that point, and the pointed cover is unique,
+by the characteristic elementary quotient and uniqueness of a lift
+fixing a given point.  Before translating, all the geometric branch
+labels are fixed over $K_1$.  The action after translating therefore
+supplies the entire five-dimensional translation group.  Over
+$M k_1$ with just the sign of the binary permutation adjoined, the
+linear part on the labels is trivial by
+Proposition~\ref{geometry:labels}, and the binary rotations give the
+remaining one-dimensional quotient.  This proves the assertion.
+\end{proof}
+
+\paragraph{The last quadratic extension.}
+One may now pass from $k_1$ to a quadratic extension $k$ split locally
+at any prescribed finite list of places where $\chi=1$, including
+the two chosen places, and locally the cyclotomic extension at the
+specified places where $\chi\ne1$.  Include all archimedean places,
+all places above $2,3$, and those below bad reduction or ramification
+of the initial companion, the two signed elliptic factors over the
+permutation field and the line and binary data.  Prescribe ramification
+at one more odd place unramified in the finite joint extension just
+constructed.  Approximation gives the quadratic extension, disjoint
+from that joint extension.  Thus the sign $\chi$ remains nontrivial
+globally, independently of $\epsilon$, and the field is totally
+imaginary.  This gives the local split-cyclotomic conditions at the
+specified old places without losing any of the marked data.  We use
+$k$ from now on.
+
+\subsection{A complete system with scalar restriction pairing}
+
+Write $\Psi:Z_t\to A$ for the incidence evaluation, allowing a
+translate of the target, and $p$ for the lift of the mark on $Y$.
+The curves to be considered are $D\subset Y$ through $p$, with
+$C_t=Z_t\times_Y D$.  Write $J_{C_t}$ and $J_D$ for the Jacobians and
+\[
+ P=\ker(\Nm:J_{C_t}\longrightarrow J_D),\qquad
+ Q=J_{C_t}/\pi^*J_D=P^\vee,\qquad j:P\longrightarrow Q .
+\]
+Here $\pi:C_t\to D$ is branched, so $\pi^*$ is injective.  Indeed
+a nonzero kernel point would be killed by three by the norm relation
+and give an \'etale triple cover through which $\pi$ factored.  Duality gives connectedness of the norm kernel.  The
+homomorphism $\Psi_*$ on Jacobians factors through $s:Q\to A$, since
+on the three sheets the sum of the evaluations is constant, by
+$1+\sigma+\sigma^2=0$ on the linear part.  Put $r=sj$ and $I=s^\vee$
+using the principal polarization on $A$.
+
+\begin{proposition}\label{specialization:polarization}
+Let $H$ be the pullback of the plane hyperplane class on $S$, let
+$E_{\rm exc}$ be the reduced sum of the 54 exceptional curves of the
+tacnode blowups on $B'$, and let $U_0$ be the reduced exceptional
+divisor above any unrelated ordinary nodes.  Fix $m$ sufficiently
+large.  The pullback to $Y$ of
+\[
+                       L_m=mH-5E_{\rm exc}-U_0
+\]
+is an ample class $\mathcal H$ defined over $k$.  Use the complete
+system of $a\mathcal H$ through $p$, or equivalently subtract the
+marked exceptional once on blowing up $p$.  For any smooth transverse
+member, the common number $n$ of letters per block and the restriction
+scalar are
+\begin{equation}\label{specialization:scalar}
+            n=a(24m-270),\qquad rI=[N],\qquad N=8748a(m-5).
+\end{equation}
+The genus of $D$ grows quadratically in $a$.  The multiplier $a$ can
+run through all sufficiently large multiples of a fixed integer
+divisible by six.
+\end{proposition}
+
+\begin{proof}
+On curves contracted over $S$ the degrees of $L_m$ are 5 on the
+ordinary exceptional lines and 2 on the unrelated $(-2)$-curves.
+This gives relative ampleness by the fibre criterion, hence ampleness
+after adding a sufficiently large hyperplane multiple.  The labelling
+changes in the binary twist preserve the actual divisors of the two
+exceptional sums and the hyperplane bundle from $S$.  The class thus
+descends as a line bundle.  Finite pullback preserves ampleness.  A
+fixed high multiple can be used first to give very ample bundles
+both on the elementary cover $\wt B'$ of the ordered surface and on
+$Y$.  Each branch component $\mathcal R_{i,v}^{\mathrm{br}}$ maps
+isomorphically to $\Gamma'_1$.  Its hyperplane degree is 24 by the
+quadratic Gauss map on the degree-twelve parabolic curve.  It meets
+each tacnode exceptional once and misses the unrelated ones.  This
+proves the formula for $n$.  The genus assertion follows by adjunction.
+
+We compute the homomorphism $rI$ over $\C$, using geometric Fermat
+coordinates.  Write $b_X$ for minus intersection on $R_X$.  The
+evaluation lattice and its Hermitian form are
+\[
+       J=\Lambda_{\OO}+\lambda^{-1}(R_X)_{\OO},\qquad
+       h=3b_X,\qquad \OO=\Z[\zeta_3],
+\]
+as in Proposition~\ref{geometry:labels}, with Hermitian extension of
+$b_X$.  For $w\in J$ let $\phi_w$ denote the corresponding map
+from $Z_t$ to the fixed Fermat elliptic curve $E$.  For a divisor
+class $L$ on $Y$ let $G_L$ be the Hermitian pairing obtained on a
+smooth inverse curve by
+\[
+     (w,w')\longmapsto
+       (\phi_w|_{C_t})_*\,(\phi_{w'}|_{C_t})^*:E\longrightarrow E .
+\]
+To extend it additively in $L$, observe that the diagonal is the intersection of
+the inverse divisor with $\phi_w^*[0]$, and polarization using
+$w+w'$ and $w+\zeta_3 w'$ gives both parts of the pairing.
+In particular a reducible inverse cycle contributes its component
+pairings with multiplicities.  The identity $G_L=Nh$ is equivalent to
+$rI=[N]$, by adjunction and the defining polarization of $A$.
+It suffices to compute the full pairing for $w,w'\in R_X$, which
+span $J$ over $\Q(\zeta_3)$.
+
+\paragraph{The hyperplane term.}
+Take a general hyperplane curve $D_0$ on $S$ avoiding all exceptional
+images.  Its family of plane sections is an integral smooth surface
+$W_0$ with irreducible fibres.  At each cusp the parameter of the
+transverse smoothing $x^3+y^2 z+qz^3$ is simple.  Evaluation
+$W_0\to X$ is generically of degree four, since planes containing a
+general point cut $D_0$ in four points.  Thus the pullback of
+$w\in R_X$ has fibre degree zero and square $-4b_X(w,w)$.
+
+The inverse curve on $Z_t$ has total degree $6\cdot 3^7$ over $D_0$.
+On each component $D_1$ the generic plane cubic becomes constant.
+Compare the base change of $W_0$ with $E\times D_1$ on a common
+smooth resolution.  The first divisor just described is orthogonal
+to every vertical curve, by projection to $W_0$ and irreducibility
+of its fibres.  The same holds for the pullback from the product of
+the graph of $\phi_w|_{D_1}$ minus the zero section.  The restrictions
+on the generic fibre are linearly equivalent by construction, so the
+difference is linearly equivalent to a vertical divisor and their
+squares agree.  Both sections on the product have square zero, and
+their intersection gives the degree of the map, also with degree
+zero for a constant map.  Summing gives
+\[
+             2G_H(w,w)=4(6\cdot 3^7)b_X(w,w).
+\]
+
+We justify why the imaginary part on $R_X$ vanishes.  For these
+undivided evaluations the elementary factor $3^5$ can be removed.
+Sum over \emph{all} orderings and both independent cube roots of
+ratios, of total degree $6\cdot 9$.  As the marked smooth surface
+and the general transverse hyperplane vary, the summed pairing is
+locally constant.  Indeed at a cusp the fixed Fermat identification
+cover is locally a disjoint union of sixth-root covers of the
+transverse parameter, by the two coalescing vertices and the
+order-two vanishing on their ordered chart.  Thus its normalized
+curves form a smooth proper family.  The induced maps on homology
+are locally constant, by transporting loops off the boundary, where
+the section evaluations are algebraic.  The good pairs with an ordered
+blowdown marking are parametrized by six ordered points in
+general position on the plane, a projective frame for the
+anticanonical system, and the general hyperplane.  These choices
+range over a nonempty open of an irreducible parameter space, hence a connected family.
+Allow all pairs with the specified transverse hyperplane avoiding
+exceptional images, without requiring constancy of the number of
+unrelated nodes.  Every marking by six skew lines on our fixed
+surface is obtained by such a blowdown.  The summed form is
+therefore invariant under permutations and the Cremona reflection,
+hence under $W(E_6)$.  An endomorphism commuting with the simple
+reflections preserves their root lines and has equal scalars on
+adjacent lines.  The invariant form is a scalar multiple of $b_X$,
+with real scalar by Hermitian symmetry.  This proves $G_H=8748h$.
+
+\paragraph{The exceptional terms.}
+Above an unrelated nodal exceptional the covers are unramified,
+giving rational components and zero contribution.  At an ordinary
+tacnode let $L$ be the line component of its plane cubic.  In the
+root chart write the three roots as $s_0 t_j$, with $\sum t_j=0$,
+and scale $x=s_0^2 X_1$, $y=s_0 X_2$ in the model
+$x^2 z+xy^2+p_1 y^2 z+q_1 yz^2+r_1 z^3$, with $p_1=s_0^2 p_2$.
+The limiting columns of the vertices are
+$(t_j^2-p_2,t_j,1)$, with cubic values $\Delta_j^2/3$ in the scaled
+equation, where $\Delta_j=\prod_{\ell\ne j}(t_j-t_\ell)$.
+The simultaneous extraction of two cube roots of ratios of these
+values has degree nine on the exceptional parameter line.  Indeed
+the ratios have independent valuations modulo three at the three
+pairwise coincidences.  The cover ramifies with index three at each
+of these three points and nowhere else, so its genus is one.  The
+elementary cover splits over the exceptional line, giving $3^5$
+such components.
+
+A line $L'$ skew to $L$ meets the limiting plane off $x=0$, so the
+scaled limit is $[1:0:0]$.  Its coordinates in the limiting vertex
+basis are $1/\Delta_j$ by the Vandermonde identities.  The cubes of
+the resulting Fermat coordinates are therefore proportional to
+$1/\Delta_j$.  This is a degree-one map to the line of triples with
+sum zero, since $\Delta_2/\Delta_1=-(t_2-t_3)/(t_1-t_3)$ is fractional
+linear.  The two maps to the parameter line and from the Fermat
+cubic to the line of cubes both have degree nine.  Thus every skew
+line gives the same degree-one evaluation on each elliptic component.
+
+Identify this common map on Jacobians with the identity.  A line
+distinct from $L$ meeting it belongs to a tritangent not containing
+$L$.  The two other lines there must be skew to $L$, by intersecting
+the tritangent divisor with $L$.  Hence that line has multiplier
+$-2$.  A tritangent containing $L$ now gives multiplier 4 for $L$
+itself.  The multipliers on lines $L'$ are exactly $1-3(L\cdot L')$.
+On $w\in R_X$ the multiplier is $-3(w\cdot L)$.  Finally
+\[
+        \sum_{L}(w\cdot L)(w'\cdot L)=6b_X(w,w')
+\]
+by Weyl invariance and trace, since the 27 projected lines have
+squared norm $4/3$ in rank six.  There are two tacnodes per line.
+The full exceptional contribution is therefore
+$3^5\cdot 9\cdot12 b_X=8748h$.  Subtracting the exceptional terms
+with the indicated coefficients gives \eqref{specialization:scalar}.
+The marked exceptional contributes nothing since the maps are
+constant on its preimages.
+\end{proof}
+
+\subsection{Old local conditions}
+
+For a local field $\mathbb K$ write $M^{\wedge 3}$ for the pro-three
+completion of a compact group of local points $M$.  The two defects
+at a place are the three-primary kernels in cohomology for the two
+embeddings of $A$.  Local duality identifies the duals of $G^P,G^Q$
+respectively with the pro-three quotients
+\[
+    (A(\mathbb K)/sQ(\mathbb K))^{\wedge 3},\qquad
+    (A(\mathbb K)/rP(\mathbb K))^{\wedge 3}.
+\]
+In this discussion either simultaneous quadratic grade is allowed.
+
+\begin{proposition}\label{specialization:old}
+At a fixed finite set of old places there is an integer $c_{\rm old}$
+independent of $a$ such that the following holds for all sufficiently
+large allowed $a$.  On a nonempty open set of local parameters at
+each of these places, both defects for every local cubic twist and
+both grades are killed by $3^{c_{\rm old}}$.  At places away from
+three the bound can be used with any nonempty open prescription of
+smooth transverse slices.
+\end{proposition}
+
+\begin{proof}
+It suffices to bound the second quotient, by $r=sj$.  The claim away
+from three follows from finiteness of $A(\mathbb K)^{\wedge 3}$ there
+and the finiteness of the local twist set.  The archimedean completions
+are complex.
+
+Suppose $\mathbb K$ lies over three.  Fix a local twist and a grade,
+and let $L/\mathbb K$ be a finite Galois splitting field for the deck
+action and all needed identifications of the twists and the target.
+We may enlarge $L$ before fixing $a$.  The images of the geometric
+differentials $d\Psi_z$ span $\operatorname{Lie}(A)$, already for $z$
+avoiding the exceptional loci, branch curves and the fibre of $p$.
+Indeed a linear form vanishing on these images would give an invariant
+differential pulling back to zero on $Z_t$.  On any one smooth ample
+slice as in Proposition~\ref{specialization:polarization}, pullback is
+injective by the nonzero scalar and characteristic zero.
+
+Choose finitely many such $z_i$ giving this span, defined over $L$
+after enlargement.  Trace to the prescribed grade over $\mathbb K$ the
+map on a product of local neighborhoods of the $z_i$ given by
+\[
+ (z'_i)\longmapsto
+ \sum_i\bigl(\Psi(z'_i)-\Psi(\sigma z'_i)
+                       -\Psi(z_i)+\Psi(\sigma z_i)\bigr).
+\]
+Before trace its derivative is onto over $L$, since one minus the
+linear part of the deck action on $A$ is an isogeny.  On Lie algebras
+the trace for either form over $\mathbb K$ is surjective, by restriction
+to that form and multiplication by $[L:\mathbb K]$.  The local
+submersion theorem thus gives a neighborhood of zero in $A(\mathbb K)$.
+Its image in the finitely generated $\Z_3$-module
+$M=A(\mathbb K)^{\wedge 3}$ contains $3^{c_{\rm old}}M$ for some
+$c_{\rm old}$.  Increase this exponent to a common one for all the
+finitely many fields, twists and grades.  In each case choose finitely
+many tuples with traced values generating $3^{c_{\rm old}}M$ modulo
+$3^{c_{\rm old}+1}M$.
+
+Interpolate a slice on $Y$ through all the projected points at that
+place, and through $p$.  This is a fixed finite set of closed points,
+with repetitions discarded.  Sufficiently high powers separate its
+jets and give by Bertini a smooth geometrically integral slice
+transverse to all the branch curves.  Each traced summand is now the
+evaluation of the transfer, taken in the prescribed grade, of
+\[
+             [z'_i]-[\sigma z'_i]-[z_i]+[\sigma z_i].
+\]
+This divisor has zero norm over $L$, hence gives a point of $P(L)$.
+The transfers therefore belong to $P(\mathbb K)$ in the given grade.
+
+For nearby slices in the full marked system we can move the projected
+points over the same $L$ by smoothness, and the covering points by
+\'etaleness.  Their traced images stay fixed modulo $3^{c_{\rm old}+1}M$.
+Nakayama's lemma in $3^{c_{\rm old}}M$ proves that the closed image
+still contains this full submodule.  Thus no additional base points
+are imposed on the global system.
+\end{proof}
+
+Once $a$ is fixed one may shrink the old neighborhoods to fix all the
+finite kernel actions, Kummer images for any fixed finite list of
+isogenies, and restriction images modulo a fixed power of three.
+Indeed finite \'etale data are locally constant.  Representatives
+of Kummer images persist by smoothness, and the reverse inclusion
+follows by imposing the same condition for the dual isogeny and using
+local duality.  For maps to a fixed quotient one can alternatively
+use properness over a compact parameter neighborhood.  Any sequence of
+forbidden images tending to the original slice would have a subsequence
+of preimages converging to a point there.  This also fixes the indicated
+defect quotients using their common exponent.  If $t/t_0$ is a local
+cube the mark has a local lift.  This gives both local index one and a
+degree-one class of norm $[p]$.
+
+\subsection{A local condition at the first mixing place}
+
+At both auxiliary places of Proposition~\ref{specialization:mark}
+the coordinate $c$ has nonzero inertia and the five-dimensional
+coordinate $b$ is unramified.  We give the local geometry, including
+an additional requirement at the first place.
+
+\begin{proposition}\label{specialization:mixing}
+At the place with line Frobenius $\rho$ the final marked system admits
+a nonempty open prescription, for all sufficiently large allowed
+multiples $a$, on which
+\[
+          sQ(\mathbb K)^{\wedge3}=A(\mathbb K)^{\wedge3}
+                   \qquad (t/t_0\in\mathbb K^{\times3}).
+\]
+In particular $G^P=0$ there.  Here and below an equality on completions
+denotes equality of images.
+\end{proposition}
+
+\begin{proof}
+Use the local form \eqref{specialization:localform}.  The binary roots
+give a ramified cyclic cubic since $v(c_*)=2$.  As $\chi=\epsilon=1$,
+the ordered base has no transposition twist.  On it take the elementary
+cover $\wt B'$ pointed above the image of the mark.  Its pullback
+to the binary surface is the pointed elementary cover used to
+construct $Y$ since the geometric elementary groups are identified by
+pullback, and descent fixing a chosen point is unique.  This description
+on the ordered base is unramified.  Indeed the geometric cover with
+its deck system has good \'etale models here, and the twist at the
+mark comes from the fibre over an integral section of the proper
+base.  This argument works with a nonconstant \'etale deck group.
+In particular the translations of the five-dimensional labels are
+unramified.  The binary rotations leave this coordinate unchanged,
+by the common pullback description.  This proves the assertions
+about $c,b$ at both places.
+
+At the first place write $M_{\rm el}$ for the geometric elementary
+deck group and $g_*$ for Frobenius acting on it.  The lifted section
+has reduction $\bar b_0$ on the inverse image of $\Gamma'_2$.  Include
+$\bar b_0$ and the distinct translates $\bar b_0+y$ for a basis of
+$M_{\rm el}^{g_*}$.  These are rational points over the residue field.
+On the special fibre of $\wt B'$ choose a smooth curve of the class
+$aL_m$ pulled back there, passing through these points, transverse
+to every lifted boundary curve, and avoiding the finitely many
+exceptional intersections.  This works for a \emph{fixed} residue
+field and all sufficiently large multiples of a fixed very ample
+class, by \href{https://math.mit.edu/~poonen/papers/bertini.pdf\#page=3}{Poonen,
+\emph{Bertini theorems over finite fields}, Theorem 1.3}.
+In detail use the indicated very ample embedding, require vanishing
+and a nonzero derivative along the boundary at the selected points,
+and require nonvanishing at the excluded points.  Elsewhere at a
+closed point with residue cardinality $q$ the bad probability is
+$q^{-3}$ off the boundary and at most $q^{-2}$ on its smooth part.
+The local factors are positive and their product converges to a
+positive number, by the dimensions two and one respectively.  The
+smooth curve is geometrically connected by ampleness.  Lift the
+defining section over the local ring through the marked lift, using
+Serre vanishing with its ideal sheaf.
+
+Over $\mathbb K'=\mathbb K(\sqrt[3]{c_*})$ one can undo the two cubic
+twists simultaneously, using the local cube condition and
+\eqref{specialization:localform}.  The two normalized covers over
+the ordered base have equations
+\[
+                      s_*^3=\beta,\qquad u_*^3=\alpha
+\]
+in the cusp chart.  Impose on $D$ the \emph{reduction} obtained
+by pulling back the chosen curve.  It is smooth and geometrically
+integral by transversality and genuine ramification over the other
+boundary families.  The same holds for the further normalized
+cover $C_t$ by the remaining branch family.  Indeed the local Kummer
+charts, after removing cubes, are units off the branch and units
+times a transverse parameter or its square at the branch.  Their
+normalizations are smooth in residue characteristic different from
+three.  These geometric charts, their finite \'etale elementary
+covers and the divided evaluations spread out from the fixed
+untwisted model, as allowed in the preliminary exclusions.  For the
+evaluations one can equally extend differences by the N\'eron
+property over the good model.  Pullback of the lift above supplies
+one actual local parameter.  The same reduction in the model over
+$\mathbb K'$ is an open condition on the full system over $\mathbb K$.
+
+At each prescribed point over $\Gamma'_2$ there are three rational
+special points of $C_t$, indexed by the three values of $u_*/s_*$,
+whose cube $\alpha/\beta$ has value one there.  Inertia acts on
+$s_*,u_*$ by equal primitive multipliers and fixes their ratio.
+Each special point lifts to a point over $\mathbb K$.  Inductively,
+the lifts of an invariant section through the next infinitesimal
+thickening over $\mathbb K'$ form a nonempty affine space over the
+residue field with affine inertia action.  Averaging gives a fixed
+lift since three is invertible.  Pass to the limit and descend.
+
+The good reduction realization of $A$ over $\mathbb K'$ has descent
+inertia acting on prime-to-residue-characteristic Tate modules by
+a primitive CM scalar.  In fact the two equal rotations on the
+diagonal plane cubic act on its differential by the product of
+the two multipliers, by the residue description of that differential,
+and the line action is unramified.  Thus
+$A(\mathbb K)^{\wedge3}=A[\lambda]^{g_*}$, with $g_*$ here acting
+on all six coordinates.  To see that the displayed points generate
+this group by evaluation of differences, reduction is faithful on
+the three-primary group.  In this comparison the entire reduced
+difference lies in the inertia-fixed subgroup, killed by $\lambda$,
+since the differences are rational over $\mathbb K$.
+
+First keep $u_*/s_*$ fixed and translate $\bar b_0$ by $y$.  The
+normalized divisions identify this difference with $y$ on the five
+root coordinates and zero on the line coordinate, as in
+Proposition~\ref{geometry:labels}.  Indeed the two evaluations are
+related by the change of a division point by this deck element, since
+the special curve is a pullback.  Next vary the ratio at the same
+point.  At an ordinary cusp with vertex 2 surviving, the coalescing
+vertex coordinates of a line intersection have opposite-leading
+simple poles, and the surviving coordinate is bounded.  To see this,
+subtract the coalescing columns in the vertex matrix and divide the
+difference by the transverse parameter.  The resulting matrix
+is invertible at the cusp by the ordinary cusp form.  Undoing
+this operation gives the two poles except on the line
+spanned by the limiting vertices, which meets the section only at
+the cusp.  The cusp avoids the 27 lines by our open choice.
+After multiplication of the two pole coordinates by $u_*,s_*$,
+of order two on the normalized parameter where the original
+transverse parameter has order three, the surviving coordinate
+therefore disappears in the limit.  The ratio of the remaining
+coordinates is $-u_*/s_*$.  The three resulting flexes differ by
+the three elements of the nonzero order-three subgroup on the
+Jacobian fixed by the rotations.  The undivided line evaluation
+thus detects a nonzero change in the line coordinate.  These two
+kinds of differences span $A[\lambda]^{g_*}$.  Since the points
+give differences in $J_{C_t}(\mathbb K)$ and evaluation factors
+through $Q$, this proves the proposition.
+\end{proof}
+
+\section{Specializing the final slice}\label{specialization:finalcurve}
+
+Write $\mathcal P$ for the projective system of $a\mathcal H$ through
+$p$, and $\mathcal P^0$ for its smooth transverse locus.  In the
+notation of Section~\ref{sec:prym}, $b_0$ is the point $p$ on each
+slice.  We explain first what can be prescribed at large places of
+good reduction after fixing $a$, then how to control the remaining
+places.
+
+\subsection{Ordinary specializations}
+
+On $\mathcal P^0$ take the finite \'etale data of the branch letters,
+$T=J_D[3]$, and their relative extension including the mark.  Let
+$L=\F_3[\Omega]$, and let $N_{\rm aff}$ be the functions on the letters
+obtained by pulling back affine functions of the labels.  By
+Proposition~\ref{geometry:relative}, the geometric linear and
+permutation image and the relative translation kernel are respectively
+\[
+ \operatorname{Sp}(T)\times\prod_{\text{labels}} S_n,\qquad
+ \Hom(L/N_{\rm aff},T).
+\]
+The marked extension is that of the relative thirds of the divisors
+$x-p$ for $x\in\Omega$.  The divisions on $N_{\rm aff}$ have their
+prescribed arithmetic lifts.  Since $N_{\rm aff}$ lies in the
+augmentation kernel, we can vary the action on the lifts to $W$ by
+all maps $U/F\to T$ and still vary independently by any element of $T$
+on the third for one degree-one letter.  These are statements about
+the image before specializing, with constant-field action fixed.
+
+\begin{lemma}\label{specialization:frob}
+Outside a fixed finite set, any element of the finite arithmetic
+image in the actual arithmetic Frobenius coset on the constants is
+realized up to conjugacy by reduction of a local member of
+$\mathcal P^0$.  One may impose the full arithmetic image on the
+global specialization by finitely many local prescriptions.  The
+assertions allow any additional fixed finite extension of the constants
+with its actual intersections.
+\end{lemma}
+
+\begin{proof}
+Take a connected Galois cover recording the joint data.  Spread the
+cover, its geometric components and the action over the integers
+outside a finite set, so the components have geometrically integral
+reductions.  On a geometric component compose residue Frobenius with
+the inverse deck transformation of the specified element.  This
+preserves the component by the coset condition.  It gives descent to
+a geometrically integral variety over the residue field, since one
+may descend along a finite extension of degree divisible by the order
+of the element and splitting the constants.  A rational point of this
+form gives the desired Frobenius on projection.
+
+Such points exist for sufficiently large residue fields by the
+\href{https://kskedlaya.org/weil-cohom/Weil-cohom-10.html}{Lang--Weil
+bound, in the form of Kedlaya, Theorem 8.1.3}.  For uniformity one
+can work on an affine open of the base and take an equivariant affine
+embedding of the finite cover above it by including all translates
+of its coordinates.  The descent then uses a linear change of
+coordinates over the algebraic closure.  The dimensions and degrees
+of the projective closures and their boundaries are bounded,
+uniformly for the fixed covers.  The boundary contributes only a
+lower-order term.  A residue parameter lifts to an open local
+condition since the parameter scheme is smooth.
+
+For each conjugacy class in the joint group choose a different large
+place with the required projection to the constants by Chebotarev,
+and impose its class by this argument.  A subgroup meeting every
+class must be the whole group since otherwise its coset action would
+be transitive of degree greater than one with every element fixing
+a point, contradicting the average fixed-point count of one.
+\end{proof}
+
+\begin{lemma}\label{specialization:ordinary}
+At any sufficiently large good place with a fixed affine label under
+Frobenius $g$, one can simultaneously arrange a smooth transverse
+reduction, a fixed letter at the chosen origin with $\tau(g)=0$
+for a choice of its lift, and
+\[
+                W_i^g\longrightarrow F_i^g
+                  \quad\text{onto by }r,\qquad i=0,1 .
+\]
+Consequently any ramified cubic twist there has both defects zero,
+local index one and a degree-one class of norm $[p]$.
+If $\chi(g)=-1$ and the action on the labels is a nonidentity
+involution, the two ranks $r_i$ of Lemma~\ref{prym:width} may
+independently assume every value from zero through $u_i-12$.
+\end{lemma}
+
+\begin{proof}
+Use coordinates centred at the fixed label.  Lift the action on the
+labels to one preserving an index within each block.  On $W$ the map
+$r$ is the first moment of branch coefficients.  Indeed $r=sj$ and a difference
+of two letters maps under $s$ to the difference of their evaluations
+by Proposition~\ref{geometry:labels}.  Subtract the origin letter from
+a fixed letter over each of a basis of fixed labels.  If $\chi(g)=-1$,
+also take a basis of vectors $y$ with $gy=-y$.  The difference of two
+letters of equal index above $y,-y$ has moment $2y$, and is invariant
+in grade one.  These vectors suffice even when the full action is not
+semisimple.
+
+By the relative translation kernel one can make the connecting map
+zero on these vectors in the corresponding grade.  Explicitly choose
+a vector space splitting lifting the canonical affine subspace and
+write the Frobenius action in blocks.  The off-diagonal block vanishes
+on $F$ and can be set arbitrarily on a complement.  Choosing it zero
+also on the span of the moment witnesses gives the surjections.
+The independent translation on the degree-one lift gives $\tau(g)=0$.
+All this is realized by Lemma~\ref{specialization:frob}.
+The origin letter gives a rational ramification point, and its chosen
+third relative to $p$ is rational since the division data are
+unramified.  Subtract the pullback of the third to get the stated
+norm.  For a twist with valuation prime to three the inertia-fixed
+three-primary torsion of $A_i$ is $F_i$, by the primitive CM action.
+Thus the surjections on $W_i^g$ give both defect assertions.
+
+In the involution case take on $T$ an anti-symplectic involution with
+two Lagrangian eigenspaces.  Both eigenspaces of $U$ have dimensions
+growing at least linearly in $a$, since at least one pair of blocks
+is exchanged and the origin block is fixed pointwise.  Each sign loses
+at most twelve dimensions from the subspace $F$ and the selected
+witnesses, whereas the two target coinvariant spaces each have
+dimension $g(D)$, growing quadratically.  The free off-diagonal block
+can have arbitrary prescribed ranks in the asserted ranges by mapping
+each eigenspace into the same-sign part of $T$.  These choices
+are independent of the degree-one lift.
+\end{proof}
+
+\subsection{A prescribed simple collision}
+
+\begin{lemma}\label{specialization:tangent}
+Choose a sufficiently large good place with $\chi(g)=-1$ and an
+involutory action on the affine labels.  There is a local prescription
+giving the collision of Lemma~\ref{prym:collision}, with an involution
+on the remaining letters and a separate fixed simple letter.
+One may require $T^g=T_1^g=0$.  Both connecting ranks on the
+transposition invariants vanish, and both defects for a ramified
+twist vanish.  The local index and degree-one norm conditions hold
+for all twists.
+\end{lemma}
+
+\begin{proof}
+The affine action has a fixed label, by averaging.  In its branch
+curve $R_*$ vary a point $y$ and impose a smooth simple tangency
+there, with no other collisions.  This parameter space is an open
+in a projective bundle over $R_*$.  It is geometrically integral,
+defined over the field of the label, and has a good reduction over
+the specified residue field after the fixed exclusions.
+
+We verify the geometric monodromy needed to apply the proof of
+Lemma~\ref{specialization:frob} here.  Fix $y$ general over $\C$.
+In addition to blowing up the mark, blow up $y$ and then the point
+of its first exceptional in the tangent direction, subtracting the
+two total exceptional classes once each.  In coordinates with
+$R_*=\{z=0\}$ and parameter $u$ on $R_*$ a member starts as
+\[
+                  b z+c u^2+d uz+e' z^2+\cdots .
+\]
+The first exceptional has strict transform $E_1$ of square $-2$
+and system degree zero.  The second exceptional has degree one.
+For large $a$ the resolved system is base-point-free, contracts $E_1$
+and separates first jets elsewhere.  Indeed in the chart $z=u^2v$
+one divides by $u^2$ and obtains $1,v,u$ among the independent
+leading functions.  This covers the second exceptional away from
+$E_1$.  Elsewhere the assertions follow by the separated jets on
+the original surface, including at the ordinary marked blowup.
+On $E_1$ the restriction is given by $b$.
+
+The divisorial discriminant of singular resolved curves consists of
+the ordinary conormal component and the hyperplane $b=0$.  Away from
+the exceptional set prescribing a singularity imposes three independent
+conditions.  Incidence gives one irreducible component with generic
+member having a single ordinary node, by higher and simultaneous
+jet separation.  The exceptional curves of positive degree give
+no further divisors, by first-jet separation and their dimension.
+For a general member of $b=0$ we have $c\ne0$ and two distinct
+tangents, neither the imposed one.  Its resolved curve consists of
+$E_1$ and a smooth connected residual curve meeting it simply at
+two points.  Indeed the system with a double point at $y$, resolved
+by the first blowup with subtraction twice, is very ample for high
+$a$ by relative ampleness.  Bertini applies there, and the residual
+misses the next centre.  The same argument at a varying ordinary node
+also gives irreducible generic one-node members.
+
+Choose a general pencil.  The total surface after the simple base
+blowups is smooth, in particular at the two nodes just described
+because the pencil varies $b$ to first order.  Its first homology
+modulo three is zero by that of $Y$.  The vanishing cycles span
+$H_1(D,\F_3)$ since the thimbles over paths to the critical values kill
+these cycles in passing from the fibre to the total space, and give
+all the relations on first homology.  More explicitly, over a disc
+containing the critical values one attaches a two-handle for each
+node to a thickened fibre, by the complex Morse local model.  Equal
+critical values can be separated by a small differentiable perturbation
+in disjoint Milnor neighborhoods.  Gluing the remaining smooth
+disc family contributes no further relation on fibre homology,
+since the boundary monodromy is the identity up to isotopy and a
+base-point section kills the boundary circle.  The two cycles at
+the exceptional fibre are homologous up to sign, by the annulus on
+the rational component between the two necks.  Its meridian acts
+by the square of a transvection, hence generates the transvection
+modulo three.
+
+For clarity, the directions of the nontrivial transvections with
+their translates form a connected graph under nonorthogonality.
+Meridians around the ordinary conormal are conjugate, as are those
+around the exceptional hyperplane.  These meridians generate the image
+since the ambient parameter space is projective space, by filling
+loops with discs transverse to smooth points of the discriminant.
+Removing further loci of smooth curves does not change this image,
+by path perturbation.  Each transvection preserves every graph
+component because a direction it moves and its image both pair
+nontrivially with its own.  Thus each orbit is in
+one component.  If the exceptional orbit were separate, the ordinary
+generators would fix its representative, and a single exceptional
+meridian together with the normal subgroup of ordinary meridians
+would generate the image.  Indeed the complement of the exceptional
+hyperplane is affine space, so even the ordinary meridians normally
+generate on this complement.  The exceptional orbit would then be
+a single line orthogonal to all the spanning directions, impossible.
+
+Lemma~\ref{geometry:transvections} now gives all of $\operatorname{Sp}(T)$.
+
+For the remaining letters in any one block the one- and two-point
+incidences over its branch away from $y$ are opens of projective
+bundles, giving double transitivity.  A further simple tangency in
+just this block gives a transposition trivial on $T$ and supported
+on this block.  These descriptions follow by the same simultaneous
+jet separation.  Conjugating gives the independent full symmetric
+groups, on $n-2$ letters in the collision block and $n$ in each other
+block.
+
+We can therefore choose arithmetic Frobenius on the remaining
+letters to preserve an index in every block, using matching indices
+on exchanged blocks.  On each symplectic plane take the matrix
+$\left(\begin{smallmatrix}0&1\\1&1\end{smallmatrix}\right)$.
+It has multiplier $-1$ and neither sign as eigenvalue.  This choice
+is compatible with the actual constant coset by the two geometric
+images just proved.  The finite-field descent argument of
+Lemma~\ref{specialization:frob} on the tangency incidence supplies
+the residual parameter.  Lift to valuation exactly one on the
+tangency discriminant.  The local equation is, over the strict
+henselian completion, $z^3=x^2-\pi_v$ after absorbing a unit cube
+and choosing the uniformizer.  Indeed the quadratic contact gives
+a completed square in a parameter of the smooth base curve and
+the variation of the constant term is transverse.
+
+The coinvariants of $T_i$ vanish, so the connecting maps on the
+transposition invariants are zero.  The first-moment witnesses of
+Lemma~\ref{specialization:ordinary} can use exclusively the remaining
+letters.  Taking transposition invariants is exact since two is
+invertible.  Thus for the ramified twist the same surjections to
+$F_i^g$ follow by Lemma~\ref{prym:collision}.  A separate simple
+letter lifts rationally by Hensel, and multiplication by three
+is onto on $J_D(\mathbb K)$ by good reduction and $T^g=0$.
+Subtracting a pullback as before gives the required degree-one
+norm class.  The unit twist at this place will also have zero
+defects by the next lemma.
+\end{proof}
+
+\subsection{Unit twists at good ambient places}
+
+The following criterion also handles finitely many auxiliary places
+where the reduction of a high-degree slice may have more complicated
+singularities.  A unit twist means that the multiplier relative to
+the good ambient cover has valuation zero modulo three.  In residue
+characteristic greater than three this amounts to an unramified
+change of the cover.
+
+\begin{lemma}\label{specialization:regular}
+Assume that the fixed ambient data, including the maps and the
+label identifications on the branch curves, have good reduction
+in residue characteristic greater than three.  Take a unit twist.
+Suppose the projective flat models of $D,C_t$ given by the slice
+and its inverse curve have regular total spaces and geometrically
+integral special fibres.  Allow arbitrary singular points on the base
+fibre away from the branch, with the cover \'etale above them.  On the
+branch allow simple transverse intersections and possibly one ordinary
+double contact at a smooth point of the base fibre.  Assume that each
+label still occurs at a transverse point.  Then the following hold.
+\begin{enumerate}[label=(\roman*)]
+\item Both defects vanish in both grades.
+\item The curve $C_t$ has local index one and a degree-one divisor
+class of norm $[p]$.
+\item For all four arrows of \eqref{prym:square} the local Kummer
+subgroup is the unramified subgroup.  In particular each local
+logarithmic cokernel-minus-kernel ratio is zero.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Write $D_s,C_s$ for the special fibres and $\wt D_s,\wt C_s$ for their
+normalizations.  The normalized cover remains a ramified cyclic cover
+of degree three geometrically.  Work first over the algebraic closure
+of the residue field.  We claim that
+\[
+  (\Psi_*,\Nm): J_{\wt C_s}\longrightarrow
+                     A_s\times J_{\wt D_s}
+\]
+is onto with kernel having geometric component group prime to three.
+
+Indeed pullback on $H^1(-,\F_3)$ from $\wt D_s$ is injective since a nonzero
+\'etale cubic character killed by pullback would factor the ramified
+cover through an \'etale cover of the same degree.  If joint pullback
+on $H^1$ had nonzero kernel, this kernel would have a nonzero
+deck-fixed element, since the deck group has order three.  Its
+component on $A_s$ would be nonzero and invariant.  Translate the
+evaluation at one ramification point to zero.  The linear deck action
+on $A_s$ is now a primitive CM unit $\sigma$ or its inverse.  Its
+invariant characters on $H^1$ are exactly those obtained from the
+$\lambda$-cover, since on the Tate lattice the difference from the identity
+is a unit times $\lambda$.  At a fixed point $z\in A_s[\lambda]$
+the deck transformation shifts a lift under $\lambda$ by
+$(\sigma-1)\lambda^{-1}z$, with the quotient here denoting a CM
+unit, and likewise for the inverse generator.  The resulting fibre
+weights of a nonzero character cannot be constant on our ramification
+points since their images run through the entire kernel.  In contrast,
+a pullback from $\wt D_s$ has the lift acting trivially on every fixed
+fibre.  Changing the equivariant lift on an $\F_3$-torsor changes all
+weights by one constant, since the base is connected.  This contradicts
+equality of the two classes up to sign.  The asserted joint map
+therefore induces a surjection on the integral three-adic Tate modules
+by duality and Nakayama, which proves the claim.  The norm alone has
+connected kernel by injectivity of pullback on Jacobians, proved as
+in the smooth case.
+
+Pass to the generalized Jacobians of $C_s,D_s$.  Their affine kernels
+over the Jacobians of the normalizations are products over singular
+points of local unit groups of the normalization modulo local units
+of the curve, computed modulo the conductor.  Above each base
+singularity the three geometric completed local rings are copies
+of the one below.  Norm is the product of the three gluing classes,
+with connected kernel.  The possible extra cusp upstairs has
+additive gluing group mapping to zero.  Thus norm still has connected
+kernel, and the joint map retains the asserted surjectivity and
+prime-to-three component bound.  To check compatibility, move divisors to the smooth locus.  Specializations of
+degree-zero sums there evaluate by the reductions of their images
+and push forward by the usual divisor norm.  Such sums generate the
+generalized Jacobian, by moving away from the finite bad set with
+a high-degree line bundle.  This identifies the specialization of
+the generic evaluation with the indicated map.
+
+By \href{https://www.math.stonybrook.edu/~kamenova/homepage_files/Bosch_Raynaud_Neron_Model_tc.pdf\#page=271}{Bosch,
+L\"utkebohmert and Raynaud, \emph{N\'eron Models}, \S9.5,
+Theorem 1}, the relative degree-zero Picard schemes of these regular
+curves are the N\'eron models of their Jacobians.  Here geometric
+integrality of the fibres is essential.  Norm is smooth since the
+integral maps of smooth groups satisfy $\Nm\pi^*=[3]$ and three is
+invertible.  Lang's theorem on the connected groups over the
+residue field $\kappa$ gives all pairs $(a_s,0)$ for
+$a_s\in A_s(\kappa)[3^\infty]$ in the image on residue points.
+Indeed the only remaining obstruction lies in cohomology of a group
+of components of order prime to three.  Lift in the smooth norm
+kernel by Hensel's lemma.  The reduction kernel of $A$ is pro-residue
+characteristic, so $r$ is surjective on pro-three completions.
+This proves (i), also for the unramified quadratic grade by applying
+the same proof to the twisted maps or transferring from the quadratic
+extension.
+
+Smooth special points over extensions of each sufficiently large
+degree exist by the curve bound on the normalization with finitely
+many points removed.  Lifting and tracing down from two consecutive
+unramified degrees gives a degree-one divisor on $C_t$.  Its norm
+may be corrected by any prescribed degree-zero difference, since
+the special norm is onto with connected kernel and is smooth over
+the local ring.  This proves (ii).
+
+For (iii) write $\mathcal I$ for inertia.  Reduction identifies
+the inertia-fixed three-primary torsion of each Jacobian with the
+geometric three-primary torsion of its generalized special Jacobian.
+In fact over the strict henselization each special torsion point
+lifts uniquely with the same order, by smooth lifting and invertibility
+of multiplication by that order on the reduction kernel.  Since
+the special norm kernel is connected, we conclude that
+$P[3^\infty]^{\mathcal I}$ is divisible.  Here the geometric points
+of a connected smooth commutative algebraic group over the residue
+field have surjective multiplication by three, because its differential
+is invertible and its image is an open subgroup.
+
+We give the dual argument since the polarization $j$ itself may
+have a large kernel.  Let $\mathcal I'$ be the kernel of the tame
+pro-three quotient $\mathcal I\to\Z_3(1)$.  Its image on the Tate
+lattice of $P$ is finite of order prime to three, by reduction modulo
+three and the pro-three congruence kernel.  Averaging splits off the
+fixed lattice, and similarly for $Q$, with the two fixed lattices
+in perfect duality since the cyclotomic action is unramified.
+If a generator of the remaining procyclic quotient acts by $S$ on the
+first fixed lattice, it acts by $S^{-{\rm t}}$ on the dual.  The
+nonzero elementary divisors of $S-1$ and $S^{-{\rm t}}-1$ are equal.
+The kernel on the lattice tensored with $\Q_3/\Z_3$ is divisible
+exactly when all these divisors are units, by diagonal reduction over
+$\Z_3$.  Averaging commutes with passage to this tensor product.
+The assertion for $P$ therefore implies divisibility of
+$Q[3^\infty]^{\mathcal I}$ as well, for either grade.
+
+Each of the four isogenies is now onto on these divisible invariants,
+since it has a complementary map with composite $[3]$.  Taking
+Frobenius invariants in this short exact sequence identifies the
+cokernel on rational three-primary torsion with the coinvariants
+of the inertia-fixed kernel.  Indeed Frobenius minus one is onto
+on the invariant divisible source because its kernel is contained
+in the finite local three-primary torsion.  Thus the matrix on a
+divisible group of finite corank has full rational rank.
+The local cokernel on all points is the same, since local points
+have an open pro-residue-characteristic subgroup.  In the Kummer
+sequence this identification is exactly inflation of the unramified
+classes.  The order of these coinvariants equals the order of the
+rational kernel, proving (iii).
+\end{proof}
+
+\subsection{Neutral local choices uniform in the last degree}
+
+The size bounds in Lemma~\ref{specialization:frob} can be very
+large functions of $a$.  To keep the old defect bound independent
+of $a$ we need additional local parameters at intermediate places.
+
+\begin{lemma}\label{specialization:uniform}
+Choose a sufficiently positive fixed multiple $\mathcal H_0=b\mathcal H$.
+There is a finite set of places depending on the fixed data and this
+multiple, independent of $d$, outside which for every sufficiently
+large $d$ one may impose an open local condition in the system
+of $d\mathcal H_0$ through $p$ satisfying
+Lemma~\ref{specialization:regular} for every unit twist.
+\end{lemma}
+
+\begin{proof}
+Choose three sections $a_0,b_0',c_0$ of $\mathcal H_0$ over $k$ giving
+a finite map
+$[a_0:b_0':c_0]:Y\to\Pj^2$, with $a_0(p)=c_0(p)=0$ and
+$b_0'(p)\ne0$.  Require the three axis divisors smooth and pairwise
+transverse, their pairwise intersections off the branch, and their
+intersections with each branch curve transverse.  Require the
+critical divisor of the map smooth, avoiding the pairwise intersections
+and transverse to the axes.
+
+Here are details on these fixed choices.  Use independent first
+derivatives at $p$ for the two vanishing sections.  Elsewhere a common
+base point, an axis singularity, or nontransversality at an axis pair
+imposes at least three conditions at a specified surface point.
+Failure of a simple intersection with a branch imposes two on a
+specified curve, and meeting two axes on a branch likewise imposes
+two.  After removing base points the map is finite by ampleness.
+Its differential has rank zero in codimension four in the first jets.
+At rank one use a first target function which is a local coordinate.
+The determinant and its two derivatives impose three independent
+conditions in the second jets.  For transversality along a smooth
+axis use its local equation as first coordinate.  Incidence on the
+axis, vanishing determinant and vanishing derivative along the axis
+again impose three.  At a transverse pair of axes the map is
+\'etale.  These jet conditions are available by the fixed positivity,
+so the required choices hold on a nonempty open.  Spread these
+choices and the intersection bounds out once.
+
+Over an allowed residue field $\kappa$ consider the section
+\begin{equation}\label{specialization:neutral}
+                       a_0^d-\alpha (b_0')^{d-1}c_0,
+                           \qquad \alpha\in\kappa^\times .
+\end{equation}
+For $d\ge3$ its divisor is smooth at $a_0=c_0=0$, including $p$.
+At $a_0=b_0'=0$ the equation in \'etale coordinates is
+$x^d=\alpha y^{d-1}$.  It is geometrically reduced and unibranch in
+every characteristic since after absorbing the scalar over the algebraic
+closure the complete ring embeds as the subring generated topologically
+by $t^{d-1},t^d$ in the power series ring, by coprimality.  The
+remaining axis pairs are disjoint from the divisor.
+
+Off the axes a singularity requires a point of the critical divisor
+where the restriction of the logarithmic differential
+\[
+             d\,\frac{da_0}{a_0}
+        -(d-1)\frac{db_0'}{b_0'}-\frac{dc_0}{c_0}
+\]
+to that divisor vanishes.  Indeed the differential of the defining
+ratio on the target torus is nowhere zero.  Here $d$ as a coefficient
+is the integer degree, and the differential of a section is computed
+in any common local frame, whose contribution cancels.  For failure
+of transverse intersection with a branch the same vanishing is
+necessary on that branch curve.  On every geometric component of
+these fixed curves the differential has residue $-1$ at a zero of
+$c_0$, since this zero is simple and off the other axes.  Such a
+zero exists by ampleness.  It has only simple poles at most, so
+the number of zeros away from the axes on a component $R_*$ is
+bounded by
+$2g(R_*)-2+3(\mathcal H_0\cdot R_*)$, independently of $d$.
+Excluding the corresponding values of $\alpha$ works outside a
+fixed finite set of small fields.  The resulting divisor is
+geometrically connected by ampleness, generically reduced, and
+geometrically unibranch everywhere, hence geometrically integral.
+The inverse curve is \'etale over its singularities and integral
+by genuine ramification on the normalization.
+
+We explain the lift, since regularity of the total space simplifies
+the local calculation even when the special singularities are wild.
+Lift \eqref{specialization:neutral} through the mark using the fixed
+sections.  At every point of $a_0=b_0'=0$ adjust the section by a
+uniformizer times a section vanishing at $p$ to make its coefficient
+of the uniformizer in the local cotangent space nonzero.  Equivalently,
+lift the pair intersection by \'etaleness and require valuation one
+at its lift.  The pair intersection is finite \'etale of fixed
+degree $(\mathcal H_0)^2$ after the fixed exclusions.  The adjustments
+are possible simultaneously and uniformly in the prime by relative
+Serre vanishing for the ideal of this fixed finite subscheme together
+with $p$, giving surjectivity of evaluation over the local ring for
+all large $d$.  Thus the total divisor is regular there, and the
+inverse divisor is regular by \'etaleness.  Elsewhere both are smooth
+over the local ring by the residue conditions.  The required
+conditions persist on a local open set, and one may intersect with
+the dense smooth transverse locus in characteristic zero.
+\end{proof}
+
+\subsection{The squarefree specialization}
+
+\begin{proposition}\label{specialization:sieve}
+Assume the integer $abc$ conjecture in Poonen's squarefree-value
+theorem.  The following choices are possible in the indicated order.
+\begin{enumerate}[label=(\roman*)]
+\item Fix the marked surface data, a sufficiently large $m$, the
+fixed multiple of Lemma~\ref{specialization:uniform}, and a finite
+old set containing its exceptions, the two mixing places, all
+archimedean places, those over two and three, and all bad places of
+the fixed data.  Choose $c_{\rm old}$ as in
+Proposition~\ref{specialization:old}.
+\item Fix an arbitrarily large allowed $a$ with
+$e=v_3(N)\ge 2(c_{\rm old}+2)$ and local open conditions at the old
+places as above, including Proposition~\ref{specialization:mixing}.
+One may fix the indicated finite local data on these neighborhoods.
+There is now a further finite set of protected primes, determined
+before the new twist supports.
+\item Choose two twists with disjoint finite new supports outside
+the protected and old sets.  Require the necessary fixed-label
+condition at their support primes and the involution and sign
+conditions for one designated collision if used.  One may now
+prescribe the ordinary actions and connecting ranks of
+Lemma~\ref{specialization:ordinary} and the one collision of
+Lemma~\ref{specialization:tangent}.
+\item There is a single global $D$ with full arithmetic image on
+the stated relative data, satisfying these local conditions.
+At every remaining non-old place all unit twists have both
+defects zero, local index one, a degree-one class of norm $[p]$,
+and zero local logarithmic ratios for the four arrows.
+These unit conclusions also hold at a support prime for the
+other, unramified twist.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+The valuation condition is possible by \eqref{specialization:scalar}.
+Increase $a$ before fixing it to accommodate the interpolation,
+finite-field Bertini, uniform lifting, rank and monodromy requirements.
+We describe the additional finite exclusions, which may depend on
+this $a$.  The final approximation must be compatible with arbitrarily
+many new primes beyond these exclusions.
+
+Let $\Delta$ be the \emph{reduced} union of the discriminant for
+singular members in $\mathcal P$ and the discriminants of tangency to
+the individual branch curves.  Take every geometric component only
+once.  This union is defined over $k$.  Apart from a closed subset
+of codimension at least two, the singular discriminant parametrizes
+geometrically integral curves with a single ordinary node off the
+branch and mark, transverse elsewhere.  Each branch discriminant
+parametrizes smooth curves with one double contact there and simple
+intersections elsewhere.  Indeed at a variable surface point
+singularity imposes three independent conditions, leaving codimension
+one.  Nondegeneracy of its quadratic term is open and achieved by
+jets.  Bertini on blowing up the assigned double point and mark
+gives the asserted geometric integrality, since a fixed exceptional
+subtraction with positive degree on both exceptionals is ample after
+adding a high pullback.  At the mark singularity imposes two further
+conditions in the marked system.  At a variable point of a branch
+tangency imposes two conditions with one parameter, and higher
+contact imposes at least three.  Jet separation at two points excludes
+simultaneous defects in codimension one.  A node on a specified curve
+or a contact at a specified point likewise costs an extra condition.
+
+At each retained simple degeneration the discriminant is smooth with
+a local equation given up to a unit by the smoothing parameter.
+For a node one solves the critical point equations using the
+invertible Hessian and varies the constant coefficient there.
+For a double contact one does the same on the branch, in one
+variable.  Thus after removing a closed subset $Z_{\rm bad}$ of
+codimension at least two we have these descriptions, including
+geometric integrality and surviving simple letters in every block.
+All the facts spread out after finitely many exclusions, using
+openness on the flat families and properness of the point incidences.
+In particular, valuation one on a retained discriminant gives a
+regular total model.  In the nodal case the inverse model is \'etale
+above the node.  In the tangent case it has equation
+$z^3=x^2-\pi_v$ up to units over the strict henselian completion,
+so again has regular total space.  Inverse fibres are geometrically
+integral by genuine ramification.  These are exactly cases covered
+by Lemma~\ref{specialization:regular} for unit twists.
+
+Take coordinates over $k$ on the affine cone of the marked system.
+Include its vertex in the excluded cone over $Z_{\rm bad}$.  Choose
+two homogeneous polynomials $h_1,h_2$ vanishing on this cone, with
+no geometric factor in common with each other or with $\Delta$.
+This is possible successively by prime avoidance, since the excluded
+cone has codimension at least two and $k$ is infinite.  One can use
+forms of a common sufficiently large degree at each choice to avoid
+the finitely many proper subspaces.  Take their squarefree parts,
+spread out the containments, and write
+\[
+                         f=\Delta h_1h_2
+\]
+using a reduced homogeneous equation for $\Delta$.  At an
+unprotected prime a value of valuation at most one avoids the
+excluded cone altogether, since both additional cuts vanish there.
+This also ensures a nonzero reduction of the parameter vector.
+
+Take an integral basis $(e_j)$ of $k/\Q$ and substitute
+$z_i=\sum_j e_j X_{ij}$ for the coordinates.  Form the rational
+integer polynomial
+\[
+                     f_{\Q}(X)=\Nm_{k/\Q}\bigl(f(z)\bigr)
+\]
+after clearing a fixed denominator.  Over $\ol{\Q}$ a linear
+change puts the conjugate factors in disjoint sets of variables
+since the embeddings matrix of the basis is invertible by separability.
+Thus $f_{\Q}$ is squarefree over $\Q$.  Make a unimodular integral
+coordinate change so that its last variable occurs in every
+irreducible factor.  Indeed a primitive integral direction avoiding
+the finitely many proper linear spaces of identically zero directional
+derivative extends to a unimodular basis.
+
+Protect the rational primes of denominators, content and spreading
+exceptions, the primes at most $\deg f_{\Q}$, all below the old
+set, and all exceptions and size bounds for the finite covers used
+in Lemmas~\ref{specialization:frob} and~\ref{specialization:tangent}.
+Choose and protect also the finitely many good places forcing full
+arithmetic image.  These steps precede the choice of the two supports.
+Then add the rational primes below all the prescribed fresh local
+conditions.  Call the resulting set of rational primes $\mathcal S$.
+At every completion above $\mathcal S$ with no specific requirement
+use Lemma~\ref{specialization:uniform}.  All the residue Frobenius
+prescriptions use the actual fixed coset.  In particular the two
+twists use the same kernel data at a given place, by
+Lemma~\ref{prym:modules}.  No separate choices for them at the
+same place are needed.
+
+In each of these open local sets choose an integral representative
+after projective scaling, perturbing inside the open to avoid
+$f=0$ in characteristic zero.  An integral basis identifies the
+product of all integral coordinate spaces above a rational prime
+with the corresponding $\Z_p$-space, also at ramified primes.
+Thus for each prime in $\mathcal S$ a whole congruence neighborhood
+gives the required parameters and a fixed finite valuation of
+$f_{\Q}$.  By the Chinese remainder theorem choose an integral
+progression $X_0+M X$ inside these neighborhoods, with $M$ supported
+on $\mathcal S$ and exponents strictly greater than the corresponding
+valuations.  Then
+\[
+      G(X)=\frac{f_{\Q}(X_0+M X)}
+           {\prod_{p'\in\mathcal S}(p')^{v_{p'}(f_{\Q}(X_0))}}
+\]
+is integral and is a nonzero constant modulo each prime of
+$\mathcal S$.  It is still squarefree over $\Q$ with the last variable
+in every irreducible factor.  At primes outside $\mathcal S$ it has
+a nonzero value modulo the prime by the degree bound.
+
+Apply \href{https://math.mit.edu/~poonen/papers/sqfree.pdf\#page=3}{Poonen,
+\emph{Squarefree values of multivariable polynomials}, Theorem 3.2}.
+The product of local factors is positive.  Each is positive as just
+shown, and the excluded proportion is $O((p')^{-2})$ at large
+primes $p'$.  In fact smooth zeros modulo $p'$ have relative lifting probability
+$1/p'$ to zeros modulo $(p')^2$, and the singular locus is of
+codimension at least two with uniformly bounded degree by
+squarefreeness and spreading.  The iterated box density in that
+theorem therefore supplies a squarefree value.  No real approximation
+is needed.  Away from $\mathcal S$ we obtain
+\[
+        \sum_{v\mid p'}[\kappa(v):\F_{p'}]\,v(f(z))\le 1 .
+\]
+Thus every remaining place has good reduction or exactly one of
+the regular simple degenerations.  Lemma~\ref{specialization:regular}
+and the chosen local prescriptions prove all the conclusions.
+\end{proof}

@@ -1,0 +1,10 @@
+e=2. 9: 81 residues, 6 unit cubes, 9 Kummer classes, dimension 2.
+e=2. 1/9: 81 residues, 6 unit cubes, 9 Kummer classes, dimension 2.
+e=2. 6/9: 81 residues, 6 unit cubes, 9 Kummer classes, dimension 2.
+e=2. 54: 81 residues, 6 unit cubes, 3 Kummer classes, dimension 1.
+e=3. pi: 729 residues, 18 unit cubes, 27 Kummer classes, dimension 3.
+e=3. 6*pi: 729 residues, 18 unit cubes, 27 Kummer classes, dimension 3.
+e=3. 6/pi: 729 residues, 18 unit cubes, 9 Kummer classes, dimension 2.
+e=3. 1: 729 residues, 18 unit cubes, 9 Kummer classes, dimension 2.
+e=3. 6: 729 residues, 18 unit cubes, 9 Kummer classes, dimension 2.
+W. 2: 52488 units, 72 unit cubes, 135 pairs of units all in the 9 Kummer classes, dimension 2.

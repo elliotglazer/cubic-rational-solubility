@@ -1,0 +1,6 @@
+models 1354 point checks 249593 degree-seven quotients 202
+motion coefficients 162
+850c423e87027a6accdf6fcb4201a239a5d79b2a2ffc1a1e7f2c0e6633d83ac7 neighbors.md
+720e071989a9176ea1f764277de7abbfab18275eac81e4bacae419867ccbcc25 neighbors.tex
+4d2274fd2193349b54f5340b43763a48a64d6a445f22741b9a2947a91842bbb0 neighbors_checks.py
+PASS

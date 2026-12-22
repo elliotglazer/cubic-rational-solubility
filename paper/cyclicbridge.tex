@@ -1,0 +1,609 @@
+\section{From the cyclic equation to a marked elliptic product}\label{sec:cyclicbridge}
+
+Let $k$ be a number field. In this section a cyclic surface is a smooth
+cubic surface
+\[
+                X:\quad G(x)+bT^3=0,\qquad b\in k^\times ,
+\]
+where $x$ has three coordinates. There is no restriction on the
+$j$-invariant of the plane cubic $\Gamma=(G=0)$. We give a sufficient
+condition for a rational point using two simultaneous cubic twists.
+Its second input is a class on a threefold isogenous to a product of
+elliptic curves. The distinction between the two integral lattices
+of index three will matter.
+
+\subsection{The graph line and the two torsors}
+
+Choose a $k$-line in the plane parametrized by $x=x_0(Y,Z)$ for an
+injective linear map $x_0$. Suppose $g=G\circ x_0$ is separable.
+Consider
+\[
+    C_t:\ t g(Y,Z)+bT^3=0,\qquad
+    W_t:\ G(x)=t g(Y,Z),\qquad t\in k^\times .
+\]
+Both are smooth since their forms in disjoint sets of variables are
+smooth. Write $S_t$ for the Fano surface of $W_t$ and put
+$J_t=\operatorname{Alb}(S_t)$, $\mathcal P_t=\operatorname{Alb}^1(S_t)$.
+These objects in the present section refer to the auxiliary threefold
+$W_t$. In particular $W_1$ contains the graph line $L_0$ of $x_0$,
+giving a point $p\in\mathcal P_1(k)$.
+
+\begin{lemma}\label{cyclicbridge:point}
+If $C_t(k)$ and $\mathcal P_t(k)$ are nonempty for the same $t$, then
+$X(k)$ is nonempty.
+\end{lemma}
+\begin{proof}
+A point of $C_t$ with $T=0$ already gives a point of $\Gamma$.
+Otherwise scale it to $(y,z,1)$. The substitution $(Y,Z)=(yT,zT)$
+identifies a hyperplane section of $W_t$ with $X$. After translating
+$\mathcal P_t$ by its rational point, pull the difference theta
+divisor on $J_t$ back to $S_t$. As in Lemma~\ref{fano:point}, its
+self-intersection gives a zero-cycle of degree $\Theta^5/3!=20$ over
+$k$. Thus $W_t$ contains a line over some extension of degree prime
+to three. Intersect with the indicated hyperplane, or take a point
+on the line if it is contained in that hyperplane. The descent theorem
+used in Lemma~\ref{fano:point} gives the result.
+\end{proof}
+
+Fix a primitive cube root $\zeta$. Use $\sigma:x\mapsto\zeta x$ on
+$W_1$ and $\rho:T\mapsto\zeta T$ on $C_1$, also on the associated
+Albanese torsors and abelian varieties. Put $E=\operatorname{Jac}(C_1)$.
+Here our local convention is $\lambda=\rho-\rho^2$ on $E$ and
+$\lambda=\sigma-\sigma^2$ on
+\[
+                            B=(\sigma-1)J_1 .
+\]
+We write $\OO=\Z[\rho]$ for the Eisenstein integers. The automorphism
+$\rho$ has three fixed points on the genus-one curve, the binary
+flexes $T=0$. Thus it gives complex multiplication on $E$. The sign
+$\chi$ denotes the action on $\zeta$, so $\lambda$ maps an abelian
+variety with this multiplication to its $\chi$-twist.
+The identifications from parameter $t$ to parameter $1$ over
+$\sqrt[3]t$ scale $x$ and $T$ respectively by $t^{-1/3}$. Thus both
+twists use the same cocycle. With $\zeta^{c_t(s)}=s(\sqrt[3]t)/\sqrt[3]t$,
+the twisted actions on geometric points are $\sigma^{c_t(s)}s$ and
+$\rho^{c_t(s)}s$ respectively.
+
+\subsection{The frame and the marked points}\label{cyclicbridge:frame}
+
+Assume given a $k$-stable subgroup of order three in
+$\operatorname{Jac}(\Gamma)[3]$. Over $\ol k$ translation by a generator
+acts projectively on the plane because it preserves the complete
+degree-three linear system. Its eigenvalues are distinct, since a
+pointwise fixed line would meet $\Gamma$. Its eigenpoints also lie
+off $\Gamma$. Label the eigen-coordinates by $i\in\Z/3$ in cyclic
+order. In suitable scalings they are linear forms $X_i$ with
+\begin{equation}\label{cyclicbridge:hesse}
+  \frac{G}{b}=
+  \frac{X_0^3+X_1^3+X_2^3-3\delta X_0X_1X_2}{1-\delta^3} .
+\end{equation}
+Indeed all three pure cubes have nonzero coefficients, so the form
+is invariant under $\operatorname{diag}(1,\zeta,\zeta^2)$ and the only
+other possible monomial is the product. First normalize the three
+coefficients to one. Smoothness gives $\delta^3\ne1$, so a common
+rescaling then gives \eqref{cyclicbridge:hesse}.
+
+For $\ell\in\Z/3$ write $m_{i\ell}$ for the line
+\[
+         X_{i+1}+\zeta^\ell X_{i+2}+\delta\zeta^{2\ell}X_i=0 .
+\]
+Substitution shows $G/b=X_i^3$ on $m_{i\ell}$. These are the nine
+flex tangents, with flexes $Q_{i\ell}$ at $X_i=0$. The 27 lines of
+$X$ are therefore
+\[
+             L_{i\ell v}:\quad x\in m_{i\ell},\quad X_i+\zeta^v T=0
+                         \qquad (v\in\Z/3).
+\]
+The frame is permuted by $G_k$. In fact, for $s\in G_k$,
+\[
+                sX_i=\zeta^{d_i} X_{p_s(i)},\qquad
+                p_s(i)=a i+b_s,\qquad a=\operatorname{sgn}(p_s).
+\]
+Here $s$ acts on linear forms. It permutes their spans by construction
+and the cube normalization follows by restricting $G/b$ to the
+corresponding flex tangents. Thus $s\delta=\zeta^{-\sum d_i}\delta$
+and
+\begin{equation}\label{cyclicbridge:lineaction}
+        s L_{i\ell v}
+          =L_{p_s(i),\,a\chi(s)\ell+a(d_{i+2}-d_{i+1}),\,
+                        \chi(s)v-d_i}.
+\end{equation}
+
+Fix a binary flex $O$ of $C_1$. The plane section of $X$ over
+$x=x_0(Y,Z)$ is $C_1$. Let $f_{i\ell}\in E$ be its intersection with
+$L_{i\ell0}$ minus $O$. Write
+\[
+                     D_i=f_{i1}-\rho f_{i0} .
+\]
+We may take the initial line general enough to avoid the projections
+of all pairwise intersections of the 27 lines. The evaluation at
+$L_{i\ell v}$ is $\rho^{-v}f_{i\ell}$. Since $O$ is a flex, each
+tritangent triple gives three evaluations with sum zero. In particular
+\begin{equation}\label{cyclicbridge:tri}
+ \sum_\ell f_{i\ell}=0,\qquad
+       \rho^v f_{iu}+\rho^{-u}f_{i+1,v}+f_{i+2,-u-v}=0 .
+\end{equation}
+For the second triple use last indices $(-v,u,0)$. The first two
+lines meet at $X_i=-\zeta^{-v}T$, $X_{i+1}=-\zeta^uT$,
+$X_{i+2}=(1+\delta\zeta^{u-v})T$. The other two incidences follow
+by cyclically changing the starting index and shifting all three
+last indices by a common constant. Three pairwise intersecting
+surface lines are coplanar, using the tangent plane if concurrent.
+
+Taking $(u,v)=(0,0),(0,1)$ gives
+$D_{i+1}=\rho f_{i+2,0}-f_{i+2,2}$. Consequently
+\begin{equation}\label{cyclicbridge:diff}
+             D_i-D_{i-1}=-\lambda f_{i0}.
+\end{equation}
+For $h=\pm1$ one obtains by \eqref{cyclicbridge:tri} and
+\eqref{cyclicbridge:diff}
+\[
+ f_{i,\ell+h}-\rho^h f_{i\ell}=h\rho^{-\ell}D_i,\qquad
+ f_{i,\ell-h}-\rho^h f_{i\ell}=-h\rho^\ell D_{i-1}.
+\]
+The contributions from $sO-O$ cancel in $sD_i$ since $\rho$ fixes
+both flexes. Applying \eqref{cyclicbridge:lineaction} and the last two
+identities gives
+\begin{equation}\label{cyclicbridge:Daction}
+ sD_i=\chi(s)a\,\rho^{m_i(s)}D_{\pi_s(i)},\qquad
+ m_i(s)=d_i+d_{i+1}-d_{i+2},\qquad
+ \pi_s(i)=p_s(i)+(a-1)/2 .
+\end{equation}
+The index $\pi_s$ acts on the pair $\{i,i+1\}$, which can also be
+labelled by its omitted index.
+
+Define $\mathcal T$ to be the form of $E^3$ with action
+\[
+                (s\cdot y)_{\pi_s(i)}=a\rho^{-m_i(s)}s(y_i).
+\]
+The action law follows directly from the law on the $X_i$ since
+$m_i$ is the sum on a pair minus the entry on its omitted index.
+It preserves the lattice
+\begin{equation}\label{cyclicbridge:lattice}
+          \mathcal N=\{(w_i)\in\OO^3:\ \textstyle\sum w_i=0
+                       \pmod{\lambda}\}.
+\end{equation}
+More precisely, use this signed permutation and rotation on
+$\mathcal N\otimes_{\OO} E$ with the usual semilinear action on
+the coefficients and on $E$. The tensor product means a product
+of three copies of $E$ in any Eisenstein basis. Denote this descended
+abelian variety by $N$ and write $\iota:N\to\mathcal T$ for the
+degree-three isogeny induced by inclusion. Thus
+$D=(D_i)\in\mathcal T^\chi(k)$. For both $N$ and $\mathcal T$ the
+subscript $t$ will indicate the common twist by $\rho^{c_t}$.
+
+\begin{proposition}[Two simultaneous twists]\label{cyclicbridge:target}
+Assume the sign $\epsilon$ on the three binary roots is nontrivial
+on the subgroup fixing $\zeta$ and all the $X_i$.
+There is a unique $\wt D\in N^\chi(k)$ with
+$\iota^\chi\wt D=D$. Put
+\[
+              x_*=\partial_{\lambda:N\to N^\chi}\wt D
+                       \in H^1(k,N[\lambda]).
+\]
+If some $t\in k^\times$ satisfies
+\[
+             C_t(k)\ne\varnothing,\qquad
+             x_*\in\partial_{\lambda:N_t\to N_t^\chi}N_t^\chi(k),
+\]
+then $X(k)\ne\varnothing$. Here $N_t[\lambda]$ is identified with
+$N[\lambda]$ since $\rho$ acts trivially on that kernel.
+\end{proposition}
+
+We prove the proposition by realizing $N$ as an actual abelian
+subvariety of $J_1$ and identifying the obstruction on its translate
+through $p$. In particular the other factor of $J_1$ need not have
+a prescribed rank.
+
+\subsection{The nine cones}
+
+On the hyperplane of $W_1$ specified by $x\in m_{i\ell}$, put
+$h_i=-X_i$. The section is the cone
+\[
+                       g(Y,Z)+b h_i^3=0
+\]
+with vertex $Q_{i\ell}$ at $Y=Z=0$. The ruling lines, obtained by
+fixing $[Y:Z:h_i]$, give a copy of $C_1$ in $S_1$. Denote the induced
+embedding on Albanese varieties by $j_{i\ell}:E\to J_1$.
+Indeed the Albanese map of the Fano surface is an embedding, so
+the elliptic curve maps isomorphically to a translate of its image.
+In the other direction intersect a general line of $W_1$ with the
+hyperplane and take $[Y:Z:h_i]-O$. A rational map from a smooth
+variety to an abelian variety extends to a morphism. Thus we get
+$r_{i\ell}:S_1\to E$. Use the same symbol for its affine extension
+to $\mathcal P_1$ and for the corresponding linear part $J_1\to E$.
+All these maps intertwine $\sigma$ and $\rho$. In particular the
+$j_{i\ell}$ land in $B$.
+
+For a general line of $W_1$ we may write $x=x_1(Y,Z)$, so
+$G\circ x_1=g$. Indeed the graph condition is open and holds
+at $L_0$. The values of $r_{i\ell}$ are then exactly the evaluations
+$f_{i\ell}$ for this new section of $X$. Hence all the identities
+\eqref{cyclicbridge:tri}--\eqref{cyclicbridge:Daction} hold on
+$\mathcal P_1$, with $f_{i\ell}$ replaced by $r_{i\ell}$ and $D_i$ by
+\[
+                   \mathcal D_i=r_{i1}-\rho r_{i0}.
+\]
+In the Galois identity the right side is evaluated at the conjugate
+point. These identities hold first on the dense open of general lines
+and then on the torsor by its universal property. Write
+$\mathcal D=(\mathcal D_i)$, so $\mathcal D(p)=D$.
+On the linear parts let $R_i=\mathcal D_i/\lambda$ in
+$\Hom(J_1,E)\otimes\Q$, and $R=(R_i)$.
+
+\begin{lemma}\label{cyclicbridge:columns}
+For the standard vectors $e_i$ of $\OO^3$ one has
+\[
+                  Rj_{i\ell}=\rho^\ell e_i-\rho^{-\ell}e_{i-1}.
+\]
+These nine columns span $\mathcal N$ over $\OO$.
+\end{lemma}
+\begin{proof}
+For $\ell'\ne\ell$ we have $r_{i\ell'}j_{i\ell}=1$ on linear
+parts. In fact the two flex tangents meet off the branch cubic,
+and the coordinate $h_i$ used for the ruling parameter is the same
+on both. Intersecting a general ruling with the other cone hyperplane
+therefore recovers its parameter. By the first relation of
+\eqref{cyclicbridge:tri} the diagonal composition is $-2$.
+Likewise $r_{i+1,0}j_{i\ell}=\rho^\ell$. At the meeting point of
+the projected tangents one has $h_{i+1}=\zeta^\ell h_i$ because
+$L_{i,\ell,0}$ meets $L_{i+1,0,\ell}$. Thus the $i$th entry of
+$\mathcal D j_{i\ell}$ is respectively $1+2\rho,-2-\rho,1-\rho$
+for $\ell=0,1,2$. These equal $\lambda\rho^\ell$. The remaining
+entries follow from \eqref{cyclicbridge:diff}. The columns include
+all consecutive differences, and subtracting $\rho^{-1}$ times
+the column for $\ell=0$ from the one for $\ell=1$ gives
+$\lambda e_i$. This proves generation.
+\end{proof}
+
+\paragraph{The projective tangent space.}
+We recall the consequence of
+\href{https://mathweb.ucsd.edu/~eizadi/207A-2016/ClemensGriffiths.pdf}{Clemens--Griffiths,
+\emph{The intermediate Jacobian of the cubic threefold}, Theorem 12.37}
+that we use twice. For a smooth cubic threefold the projectivized
+tangent planes to the Albanese image of its Fano surface are the
+original lines, in a single identification of the projective tangent
+space of the Albanese with the ambient $\Pj^4$. This identification
+intertwines projective automorphisms. Indeed the two projective
+actions send each line to the same line. A projectivity preserving
+each such line individually fixes a general point of the threefold,
+hence is the identity. To see this, lines through a smooth point
+are given in the plane of tangent directions by a quadric and a
+cubic. These always meet. The incidence variety over the Fano
+surface is smooth of dimension three, so over a general point the
+intersection is finite and reduced by generic smoothness, hence has
+six points.
+
+For a cone family the fixed projectivized tangent direction of
+$j_{i\ell}E$ therefore corresponds to the common vertex $Q_{i\ell}$
+of its ruling lines. In particular the $x$-eigenspace of the
+projective action of $\sigma$ has, on the actual tangent space of
+$J_1$, the primitive eigenvalue on $T_0E$ of $\rho$. The eigenvalue
+is $\zeta$ by the local parameter $T$ at $O$. Since the projective
+action scales $x$ by $\zeta$ relative to $(Y,Z)$, the remaining
+eigenvalue is one. Thus $\dim B=3$.
+
+\begin{lemma}\label{cyclicbridge:metric}
+The restriction of the principal theta divisor of $J_1$ to each
+$j_{i\ell}E$ has degree two.
+\end{lemma}
+\begin{proof}
+The cone vertex admits a projective involution. In coordinates
+with vertex $(1:0:\cdots:0)$ and tangent hyperplane $w_1=0$ the
+equation has shape
+\[
+        w_0^2 w_1+w_0 q(w_1,\ldots,w_4)+r(w_1,\ldots,w_4)=0 .
+\]
+The cone condition gives $w_1\mid q$, so completing the square
+gives the reflection in the new first coordinate. This involution
+preserves every ruling line individually. It acts by $+1$ on
+$j_{i\ell}E$. In the projective tangent space its isolated fixed
+point is the vertex, which, as just proved, is the direction of
+this elliptic curve. Hence the involution acts by $-1$ on the
+polarized orthogonal complement.
+
+The kernel of the restricted polarization is the intersection with
+this complement. Indeed the dual map of an inclusion of an abelian
+subvariety has connected kernel. The intersection is killed by two
+by the involution. Thus the degree of the restricted divisor divides
+two. Degree one would split off a principally polarized direct factor
+by its polarized adjoint, contradicting irreducibility of the theta
+divisor, the image of the Fano difference map.
+\end{proof}
+
+\begin{lemma}\label{cyclicbridge:integral}
+There is a $k$-isomorphism $j:N\to B$ intertwining $\rho,\sigma$
+and satisfying $\mathcal D j=\lambda\iota$ on linear parts.
+\end{lemma}
+\begin{proof}
+By the dimension just proved and Lemma~\ref{cyclicbridge:columns},
+$R|_B$ is an isomorphism up to isogeny. Thus every relation among
+the nine columns is a relation among the $j_{i\ell}$, since the
+group of homomorphisms is torsion free. Their generation of
+$\mathcal N$ gives an actual isogeny $j:N\to B$ geometrically with
+$Rj=\iota$ rationally, hence $\mathcal D j=\lambda\iota$ integrally.
+It is defined over $k$ by uniqueness, since
+\eqref{cyclicbridge:Daction} makes $R$ rationally a $k$-map into
+$\mathcal T$. Equivariance for $\rho,\sigma$ holds on each column.
+
+In the coordinates of the columns write the pulled back polarization
+as a rational Hermitian form relative to the product polarization
+on $E^3$. By Lemma~\ref{cyclicbridge:metric} each column has squared
+length two. The three phases for each adjacent pair force the
+off-diagonal entry to vanish, since the three real parts of its
+multiples by the cube roots of unity agree. The three sums of
+adjacent diagonal entries are all two. Thus the matrix is the
+identity. The pullback of the polarization is consequently the
+pullback by $\iota$ of the product polarization, of degree nine
+as an isogeny. If $\deg j>1$, it equals three and $B$ is principally
+polarized by restriction. This again contradicts irreducibility of
+theta.
+\end{proof}
+
+\subsection{The displacement of the graph line}
+
+\begin{proof}[Proof of Proposition~\ref{cyclicbridge:target}]
+Put $\Delta=\sigma p-p$. There is a geometric point of $\mathcal P_1$
+fixed by $\sigma$, obtained by joining a point of $\Gamma$ to a
+binary root. Subtracting it from $p$ before applying $\sigma-1$
+shows $\Delta\in B$. In particular $p+B$ is a stable translate.
+
+Identify $B$ with $N$ by Lemma~\ref{cyclicbridge:integral}. On $B$
+put $u=(\sigma-1)/\lambda=-\sigma^2$, a unit. We have
+\[
+                     \Delta^\sharp=u^{-1}\Delta\in N^\chi(k).
+\]
+Indeed $s\Delta=\Delta$ for $\chi(s)=1$, and for $\chi(s)=-1$
+it is $(1+\sigma)\Delta=-\sigma^2\Delta$. Applying $\mathcal D$
+at $p,\sigma p$ gives
+\[
+           \lambda\iota\Delta=\mathcal D(\sigma p)-\mathcal D(p)
+                             =(\rho-1)D .
+\]
+Hence $\iota^\chi\Delta^\sharp-D\in\mathcal T^\chi[\lambda](k)$.
+But the three binary flexes form an affine line under $E[\lambda]$,
+on which the linear action has character $\epsilon$. An element
+as in the hypothesis acting negatively on this line acts as $-1$
+on each of $\mathcal T^\chi[\lambda]$ and $N^\chi[\lambda]$, since
+it fixes the frame and $\zeta$. Thus the difference is zero. As
+$\ker\iota\subset N[\lambda]$, this proves both existence and
+uniqueness of the lift $\wt D=\Delta^\sharp$.
+
+Choose a geometric $Q\in B$ with $\lambda Q=\wt D$. Then $p-Q$
+is fixed by $\sigma$. At this point the Galois cocycle of the
+translate $p+B$ is $-(sQ-Q)$, valued in $N[\lambda]$. Its value
+is unchanged on twisting, since $s(p-Q)$ is also fixed by $\sigma$.
+Consequently the $N_t$-torsor in $\mathcal P_t$ obtained by
+twisting $p+B$ has class the image of $-x_*$ in $H^1(k,N_t)$.
+The second condition of the proposition makes this class zero.
+Apply Lemma~\ref{cyclicbridge:point} with the first condition.
+\end{proof}
+
+\subsection{Recognition from a definite summand}\label{cyclicbridge:recognition}
+
+We return to the original cubic threefold $Y_1:\ F(x)=z^3$ attached
+to an arbitrary smooth cubic surface $X$. Its Albanese fivefold of
+lines is again denoted by $J$. In this subsection let $\sigma$ be
+the original deck operator, $\OO=\Z[\sigma]$, and take either
+generator $\lambda=\pm(\sigma-\sigma^2)$ of its ramified prime.
+
+\begin{proposition}\label{cyclicbridge:definite}
+Suppose the line image contains a Sylow three-subgroup $P$ of
+$W(E_6)$. Let $A\subset J_{\ol k}$ be an abelian subvariety of
+dimension three stable by the deck action and by the inverse image
+of $P$ in $G_{k(\zeta)}$. Suppose $\sigma$ acts with a single
+character on $T_0 A$. Then over a field of degree prime to three
+the surface has cyclic form and a stable subgroup of order three
+on the Jacobian of its branch curve. If $\zeta\notin k$ the field
+may be taken not to contain $\zeta$.
+\end{proposition}
+
+\begin{proof}
+We first identify the integral polarization on $A$. This step is
+needed because a polarized automorphism up to isogeny would not
+suffice for the geometric argument.
+
+\paragraph{The residual action.}
+By Lemma~\ref{fano:residual} and the pairing comparison there,
+$J[\lambda]$ is the orthogonal line module $M=R/3\Lambda$, with
+$R$ the root lattice and $\Lambda$ its dual. The action of $W(E_6)$
+on this module is faithful. With the positive root norm, two distinct
+roots have difference of square at most eight, whereas a nonzero
+vector of $3\Lambda$ has square at least twelve. Indeed $R$ is even
+and a generator of $\Lambda/R$ has square $4/3$ by projection of a
+line, so either nontrivial coset has all squares congruent to $4/3$
+modulo $2\Z$. The roots span $R$.
+
+The order of $P$ is $81$ since $|W(E_6)|=51840$, and its image
+is still obtained on the positive cyclotomic subgroup. We include
+the model of the action to make the residual calculation explicit.
+Up to scaling the form write
+\[
+ M=\F_3 h\oplus U\oplus\F_3 z,\quad (h,z)=1,\quad
+ (h,h)=(z,z)=0,\quad U=\F_3^3
+\]
+with the dot product on $U$ orthogonal to the hyperbolic pair.
+This follows by diagonalization over $\F_3$. In this model we may
+take $P$ generated by the three-cycle on $U$ and the rotations
+\[
+     h\longmapsto h+v-\tfrac12(v,v)z,\quad
+     w\longmapsto w-(w,v)z\ (w\in U),\quad z\longmapsto z,\qquad v\in U.
+\]
+Indeed there are $27+1+12=40$ isotropic lines by counting
+according to whether the $h$ coordinate and then the $U$ component
+vanish. A three-group fixes one of them. Taking it as $\F_3 z$,
+the group fixes $z$ and acts on $z^\perp/\F_3 z$ through signed
+permutations, since the only norm-one vectors in $U$ are the six
+signed coordinate vectors. The kernel consists of the displayed
+rotations. Order $81$ forces the full preimage of a three-cycle,
+after a signed change of basis.
+
+Let $u=(1,1,1)\in U$. The only three-dimensional stable subspace
+is
+\[
+                         u^\perp_U\oplus\F_3 z .
+\]
+An element with nonzero $h$ coordinate gives $z$ by applying twice
+the difference from the identity of a rotation of nonzero norm,
+and then gives all of $U$. A nonzero middle projection in
+$U+\F_3 z$ also forces $z$. Finally, the permutation module of a
+three-cycle is a single Jordan block. Thus $A[\lambda]$ is this
+subspace, the restricted form has rank one, and the projective
+image on it is nonabelian of order $27$. The rotations induce all
+additions of a linear form on $u^\perp_U$ times $z$, and the
+three-cycle acts nontrivially on those additions.
+
+\paragraph{The finite isometry group.}
+Choose an elliptic curve $E_*$ of $j$-invariant zero over $k(\zeta)$
+with $\OO$-action matching the specified tangent character. Put
+\[
+                        L=\Hom_{\OO}(E_*,A)
+\]
+over the algebraic closure. Evaluation identifies $L\otimes_{\OO}E_*$
+with $A$, where $L$ is free of rank three.
+ Indeed in a complex
+uniformization the period lattice is free over the principal
+ideal domain $\OO$. An $\OO$-basis is complex linearly independent
+because the tangent action uses a single embedding and the entire
+period lattice spans over the reals. This gives the asserted product
+description over $\C$, hence over $\ol k$ by rigidity of
+homomorphisms of abelian varieties.
+
+The restriction of the principal polarization gives a positive
+definite integral Hermitian form on $L$. Its reduction modulo
+$\lambda$ has rank one. In fact the pairing on $A[\lambda]$ is
+computed using lifts inside $A[3]$. It is therefore obtained from
+the product elliptic pairing by applying the Hermitian polarization
+matrix on one side. The elliptic pairing is nonzero. This identifies
+the two ranks, without assuming nondegeneracy after restriction.
+
+The indicated Galois subgroup acts through a finite group of
+$\OO$-linear isometries of $L$. Its reduction acts projectively as
+on $A[\lambda]$, since $E_*[\lambda]$ contributes only a scalar.
+Take a Sylow three-subgroup $H$ of the finite isometry image. Its
+projective reduction is the nonabelian group of order $27$ above.
+The representation of $H$ on $L$ is absolutely irreducible,
+since otherwise it is a sum of characters by the degrees of
+irreducible representations of three-groups. Its nontrivial
+center is scalar, so $|H|\ge81$.
+
+Choose a noncentral element central modulo the center. Together
+with the center it generates a normal abelian subgroup. Its
+simultaneous eigenspaces are transitively and nontrivially permuted,
+hence are three lines. The permutation kernel $D_0$ is diagonal
+of order at least $27$. If some eigencharacter had order $3^r$ for
+$r\ge2$, its orbit over $\Q(\zeta)$ would have size $3^{r-1}$.
+This forces $r=2$ and all three characters conjugate. They would
+have the same kernel, giving $|D_0|\le9$ by faithfulness.
+Consequently $D_0=\mu_3^3$ in this basis, with eigenlines defined
+over $\Q(\zeta)$. Adjust a lift of the three-cycle by a diagonal
+element so its cube is one. A rational eigenvector over $\Q(\zeta)$
+and its two translates then give a basis with pure permutation
+action of that lift.
+
+\paragraph{The integral lattice.}
+The projection ideals of $L$ on the three axes coincide. A common
+rescaling makes them $\OO$. Independent rotations then give
+\[
+                    \lambda\OO^3\subset L\subset\OO^3 .
+\]
+The form is $cI$ for $c\in\Q_{>0}$ by the diagonal action and the
+permutation. The image of $L$ in $\F_3^3$ is a nonzero invariant
+subspace of the single Jordan block. The full space would give
+rank zero or three for the reduced form. For the constant line,
+pairing $(1,1,1)$ with $\lambda e_1$ forces $c\lambda$ integral.
+Since $c$ is rational its $\lambda$-order is even, so $c$ is
+integral at three. Then the reduced form is zero, also impossible.
+Thus
+\[
+                L=\{v\in\OO^3:\ \textstyle\sum v_i=0\bmod\lambda\}.
+\]
+Pairing $e_1-e_2$ with $e_2-e_3$ and using rank one shows
+$c$ is integral and a unit at three.
+
+In fact $c=1$. At any prime other than three the lattice is the
+full product. At a prime dividing $c$ the discriminant group of
+the restricted alternating polarization would therefore need six
+generators. The orthogonal complement has only rank four over the
+local integers. These two discriminant groups agree, since the
+lattice of $A$ in integral homology is primitive and the full
+polarized lattice is unimodular. More explicitly, projection
+onto the dual of either primitive summand is surjective by
+unimodularity, and either discriminant group is the quotient of
+the full lattice by the sum of the two summands.
+
+The Hermitian dual is now
+$L^\sharp=\OO^3+\lambda^{-1}\OO(1,1,1)$. It is also the dual
+for the alternating polarization, using the principal elliptic
+polarization to pass from Hermitian to alternating forms. Indeed
+integrality of the alternating pairings with all $\OO$ multiples
+of a vector is equivalent to integrality of its Hermitian pairing.
+In particular $\lambda L^\sharp\subset L$.
+Let $\tau$ act on the rational orthogonal decomposition by $\sigma$
+on $A$ and by the identity on its complement. This preserves the
+full integral lattice, since its difference from the identity sends
+the projection into $L^\sharp$ on the first factor back into $L$.
+The same holds for its inverse. Thus $\tau$ is an actual polarized
+automorphism of $J$ commuting with $\sigma$.
+
+\paragraph{Recovering the surface.}
+The projective tangent cone of theta at its unique singular point
+is the cubic threefold, by
+\href{https://perso.imj-prg.fr/wp-content/uploads/debarre-pub/AV.pdf}{Debarre,
+Corollary 28}. This is the identification respecting the original
+deck action. Indeed the projectivized tangent planes from the Fano
+surface lie in that cone at zero by differentiating the difference
+map along the diagonal. They sweep out the original threefold by
+the tangent bundle theorem recalled above, so zero is singular and
+the cone is this very threefold. Since a polarized automorphism
+preserves theta up to translation, $\tau$ preserves the projective
+cone. Its three-dimensional primitive eigenspace $T_0 A$ belongs
+to the four-dimensional eigenspace of $\sigma$ corresponding to
+the hyperplane of $X$. Hence on that hyperplane $\tau$ acts
+projectively with eigenvalue multiplicities three and one.
+An invariant smooth cubic surface for a matrix of type
+$(\zeta,\zeta,\zeta,1)$ has equation a ternary cubic plus a pure
+cube. Indeed a nontrivial weight for its equation would force a
+common factor in every monomial. Both summands must be nonzero
+by smoothness. This proves geometric cyclicity.
+
+\paragraph{Descent and the frame.}
+A cyclic center is a point off $X$ whose first polar has rank one.
+These are precisely the centers of the decompositions just found,
+since one can split off the kernel of that polar. The defining
+linear forms of the polars at two distinct centers are independent
+by injectivity of the first polar map for a smooth cubic. Applying
+the symmetric trilinear polarization to both centers shows that
+each such form vanishes on the other center.
+Thus two centers
+split off two cubes simultaneously. The remaining smooth binary
+cubic diagonalizes geometrically by projectivity of triples on a
+line. In this case there are exactly four centers, as seen by
+taking polars in the diagonal equation.
+
+Work in the joint finite Galois image on the lines, cyclotomic sign,
+centers, and the flexes and Jacobian three-torsion for each center.
+A Sylow three-subgroup projects to a subgroup of order $81$ on
+the lines. It fixes a unique center. Indeed if there are four, a
+subgroup fixing them all acts on the lines in the Fermat frame
+only by independent cubic rotations up to common scaling, of order
+at most $27$ since the sign is positive. Thus the Sylow subgroup
+acts by a three-cycle on the four centers.
+
+For the fixed center the line action induces an action on the nine
+flexes by projection. Its kernel on the lines has order at most
+three. To see this choose a Sylow-stable subgroup of order three
+on the branch Jacobian, which exists by counting the four choices.
+Use \eqref{cyclicbridge:lineaction} for this frame. Fixing all flexes
+forces the permutation to be trivial and all $d_i$ equal. Hence the
+action on the flexes has order at least $27$, and cannot consist of
+translations alone. The induced three-group on the Jacobian
+three-torsion therefore fixes a unique line.
+
+The normalizer of the Sylow subgroup preserves its unique fixed
+center and this unique line. Its index is prime to three, and it
+surjects onto the cyclotomic sign by conjugacy of Sylow subgroups
+within the positive-sign subgroup. Its fixed field works. A rational
+center gives the stated equation over that field by the polar
+splitting.
+\end{proof}

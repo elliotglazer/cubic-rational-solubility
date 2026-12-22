@@ -1,0 +1,4 @@
+p=17 enumerated=83521 screened=69632 identities=0
+p=23 enumerated=279841 screened=244904 identities=0
+p=29 enumerated=707281 screened=636608 identities=0
+p=41 enumerated=2825761 screened=2624000 identities=0

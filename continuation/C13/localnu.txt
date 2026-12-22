@@ -1,0 +1,10 @@
+close 3 sign 1 (0, 0, 2, 1, 0, 0) H rank 9 base rank 2 D rank 1
+close 3 sign 1 (0, 0, 1, 2, 0, 0) H rank 9 base rank 2 D rank 1
+close 3 sign -1 (0, 0, 2, 1, 0, 0) H rank 9 base rank 2 D rank 1
+close 3 sign -1 (0, 0, 1, 2, 0, 0) H rank 9 base rank 2 D rank 1
+close 6 sign 1 (0, 0, 2, 1, 0, 0) H rank 9 base rank 2 D rank 1
+close 6 sign 1 (0, 0, 1, 2, 0, 0) H rank 9 base rank 2 D rank 1
+six-label distinct residues 2
+non-rational active coefficients over third quadratic 2
+surviving common shift 0
+four-residue actual over H 9 over Q3 2 pure planes

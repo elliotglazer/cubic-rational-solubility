@@ -1,0 +1,276 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\kk}{\bar k}
+\newcommand{\FF}{\mathbf F_3}
+\newcommand{\Tr}{\operatorname{Tr}}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\Large\bfseries Three-isogenies on plane pencils of cubic surfaces\par}
+\medskip
+Supplement to \emph{A conditional solubility criterion for cubic norm--trace surfaces}\\
+Working manuscript \enspace $\cdot$ \enspace 22 December 2026
+\end{center}
+
+Let \(k\) be a number field, \(X/k\) a smooth cubic surface and
+\(\ell\) a \(k\)-line meeting \(X\) in three distinct geometric points.
+Let \(E/k(s)\) be the Jacobian of the generic section by planes through
+\(\ell\). By a trihedral line we mean a line meeting X in three
+distinct Eckardt points. We allow the kernel of a three-isogeny
+to become defined after extension of the constant field.
+
+\begin{theorem}\label{main}
+The group \(E(\kk(s))\) has a point of order three if and only if
+\(\ell\) is trihedral.
+
+Suppose more generally that \(E_{\kk(s)}\) admits a three-isogeny
+and \(X(k)=\varnothing\). Then either \(\ell\) is trihedral or the
+pencil has constant \(j=0\) and its singular members are exactly
+six cuspidal cubics. In the latter case either X is geometrically
+cyclic or over k it has the equation
+\begin{equation}\label{normal}
+ dX_1^3+d^{-1}Y^3+T^3-3TX_1Y
+       +(Y-S)\big(B_0(S,T)+9TX_1\big)=0,
+\end{equation}
+where \(d\in k^\times\setminus k^{\times3}\),
+\(B_0\) is a binary quadratic with \(B_0(1,0)\ne0\), and
+\(\ell\) is \(S=T=0\). In particular this last surface has
+the rational tritangent plane \(Y=S\).
+\end{theorem}
+
+Thus, for a pencil with nonconstant \(j\), existence of a
+three-isogeny over \(\kk(s)\) brings the surface within the scope
+of Section~12 of the main manuscript or gives a point unconditionally.
+The theorem is geometric apart from degree-prime-to-three descent.
+It does not give a sufficiency result for \eqref{normal}.
+
+\section*{The constant kernel}
+
+Blow up the three base points over \(\kk\), obtaining
+\(f:Z\to\PP^1\). Each member is smooth at those points, since
+the base line is transverse. Its fibre on Z is the strict transform.
+No plane section contains a double line. Otherwise, writing its
+equation as \(l^2m+uQ=0\) with plane \(u=0\), a zero of the
+quadratic Q on \(l=u=0\) would be singular on X. Thus all fibres
+are reduced. The fibre class F is \(-K_Z\). Choose one exceptional
+section O as origin, so the generic fibre identifies with E.
+
+Suppose R is a nonzero section of order three. Put
+\[
+                   D=R-O-(1+R\cdot O)F .
+\]
+Sections have square \(-1\) by adjunction. Therefore D is
+orthogonal to O and F, with \(D^2=-2-2R\cdot O\). Since
+\(3(R-O)\) is principal on the generic fibre, \(3D\) is linearly
+equivalent to an integral vertical divisor. In each fibre replace
+the component meeting O by F minus the others. The coefficient of
+F in the resulting expression is zero by intersection with O.
+
+In a two-component fibre the unused component has square
+\(-2\), since a line and a conic meet with intersection number two.
+A contribution to D from it would have coefficient \(-1/2\) if R
+met this component, impossible by integrality after multiplication
+by three. In a three-component fibre the two unused lines have
+matrix
+\[
+                   \begin{pmatrix}-2&1\\1&-2\end{pmatrix}.
+\]
+The contribution to \(D^2\) is zero or \(-2/3\) by inversion of
+this matrix. Here a section meets a single component once, since
+its total intersection with the reduced fibre is one. Thus there
+are at least three three-component fibres. Each of the three base
+points on X then belongs to at least three distinct lines of X,
+one in each of these planes. A line occurring twice would be
+\(\ell\) itself, which is impossible. All three points are Eckardt.
+
+Conversely the tangent section at an Eckardt point is the union
+of three lines through that point. Its restriction to the generic
+plane through \(\ell\) is the tangent line of the section, cutting
+out three times the point. The three base points are therefore
+flexes on the generic member and their differences give the
+asserted torsion.
+
+\section*{A sign varying with the parameter}
+
+We give a direct calculation to keep track of ramification.
+As in Section~12 of the main manuscript, over \(\kk\) choose
+coordinates \(x,y\) on \(\ell\) normalizing the restriction to
+\(x^3+y^3\). Lift the coordinates uniquely off \(\ell\) by
+eliminating the terms in \(x^2,y^2\) times complementary forms.
+Use k-rational complementary coordinates \(S,T\). The equation is
+\begin{equation}\label{ternary}
+            x^3+y^3+3txy+A x+B y+C=0 ,
+\end{equation}
+with \(t,A,B,C\) binary forms in \(S,T\) of degrees \(1,2,2,3\).
+The Hessian of the restricted binary cubic distinguishes the
+unordered pair of coordinate directions. Hence Galois permutes
+\(x,y\) up to cube-root factors.
+
+For a fixed pencil parameter \((S:T)\), in the affine chart
+off \(\ell\) put \(\xi=x+y,\ z=x\). Equation~\eqref{ternary}
+becomes \(L z^2+Qz+M=0\), where
+\[
+ L=3(\xi-t),\quad Q=-3\xi^2+3t\xi+A-B,\quad
+ M=\xi^3+B\xi+C .
+\]
+Projection from the base point \((1:-1)\) gives a double cover
+\(w^2=q(\xi)=Q^2-4LM\). Its quartic coefficients in descending
+order are
+\[
+ (a,b,c,d_1,e)=
+ \big(-3,-6t,9t^2-6(A+B),6t(A+B)-12C,(A-B)^2+12tC\big).
+\]
+Write
+\[
+ I=12ae-3bd_1+c^2,\quad
+ J=72ace+9bcd_1-27ad_1^2-27b^2e-2c^3 .
+\]
+By the
+\href{https://www.dpmms.cam.ac.uk/~taf1000/papers/bq-ctp.pdf}{binary
+quartic formulas of Fisher, Section 2}, the Jacobian has short model
+\[
+              v^2=u^3+Uu+V,\qquad U=-27I,\qquad V=-27J .
+\]
+Here I and J have degrees four and six on the parameter line.
+Expansion gives
+\begin{align*}
+ I&=144AB-648tC+81t^4,\\
+ J&=1728(A^3+B^3)+11664(ABt^2+C^2)-29160Ct^3-1458t^6.
+\end{align*}
+Thus their divisors of zeros are Galois stable, when the corresponding
+form is nonzero. Indeed interchanging \(x,y\) fixes both, and
+multiplying them by \(\alpha,\beta\in\mu_3\) multiplies I by
+\((\alpha\beta)^{-1}\) and fixes J.
+
+A parameter where \(I=J=0\) has a unique singular point in its
+section. In fact the quartic has a triple or quadruple root.
+To see this, a repeated root exists by the discriminant formula
+\(4I^3-J^2\), and moving it to infinity gives \(a=b=0\), so
+\(I=c^2=0\) in those coordinates. A smooth plane cubic could
+not have this quartic, since its projection has genus one.
+If a reduced plane cubic has more than one singular point, it is
+either a nonconcurrent triangle or a line meeting a smooth conic
+transversely. In the first case the projection quartic from a
+smooth point is a product of squares of distinct linear forms.
+The same holds in the second case when projecting from the conic.
+Indeed the equation then factors as
+\((z+l)(Lz+m)\) with \(l,m\) of degrees one and two, and the
+quartic is \((m-lL)^2\). When projecting from the line, the quartic
+is the square of that line times the two distinct tangent directions
+from the point to the conic. Transversality keeps both directions
+different from the line. None of these has a triple root.
+
+Consequently, if \(X(k)=\varnothing\), every Galois orbit in the
+common zero set has size divisible by three. Otherwise the unique
+singular point gives a point of degree prime to three, contradicting
+\href{https://arxiv.org/abs/2609.15930}{Alexeev--Schreieder,
+Theorem 1.2}.
+
+Choose a generator \((u,v)\) of the kernel over a separable closure
+of \(\kk(s)\). Its sign character fixes \(u\in\kk(s)\). Locally at
+each parameter, using an integral chart for the binary forms, the
+order-three equation gives
+\begin{equation}\label{division}
+       3u^4+6Uu^2+12Vu-U^2=0,\qquad
+                  (3u^2+U)^2=12uv^2 .
+\end{equation}
+In particular u is integral. If u is a unit, the second identity
+gives even order for \(v^2\). If u vanishes, then U vanishes,
+and \(v^2\) is a unit unless V vanishes too. Ramification can
+therefore occur only at common zeros.
+
+Assume the sign is nontrivial. It ramifies somewhere, since the
+projective line over \(\kk\) has no connected nontrivial unramified
+double cover. If V vanishes identically, the first equation of
+\eqref{division} makes U a constant times a square. Its nonzero
+quartic would have at most two distinct zeros, all common zeros,
+which is impossible. If at some common zero V has order at least
+two, its entire orbit has this property. Since V has degree six,
+there must be three distinct zeros of order two and no others.
+At each one u vanishes. Order one for U is impossible in
+\eqref{division}, as the term \(-U^2\) alone would have order two.
+Then u has order at least two, as otherwise \(12Vu\) alone would
+have order three. It follows that \(v^2\) has order two and the
+sign is unramified everywhere, again impossible.
+
+Thus every common zero has V of order one. There \(v^2\) also has
+order one, so the number of common zeros is positive and even.
+It is a multiple of three and at most six. There must be six and
+the quartic I must vanish identically, giving \(j=0\).
+Each of the six members is cuspidal. Indeed at a triple root
+\(\xi_0\) of q we can translate it to zero, making \(c,d_1,e\)
+zero on that member. Since J has a simple zero, the formula for J
+implies \(b\ne0\) and that \(q(\xi_0)\) has a simple zero in the
+parameter. In particular the root has multiplicity exactly three.
+At this root L cannot vanish. Otherwise \(Q=0\) and differentiating
+q in \(\xi\) forces \(M=0\) as well, contrary to the simple
+parameter zero. Completing the square with L invertible then gives
+an ordinary cusp. At any other parameter the quartic is separable,
+so its section is a smooth cubic.
+
+\section*{The remaining equation}
+
+If \(t=0\) identically, the equation \(I=0\) gives \(AB=0\).
+One of \(x^3,y^3\) splits off, making X geometrically cyclic.
+Otherwise \(t\mid AB\), so after exchanging the coordinates assume
+\(t\mid A\). If \(t\mid B\) also, then \(t\mid C\) by the formula
+for I. The point \(x=y=t=0\) is rational, as the span of x and y
+and the direction of t are Galois stable. Hence \(t\nmid B\).
+In particular Galois cannot interchange x and y.
+
+As in the main manuscript, normalize \(t=2T\) over k by scaling
+x and y by the same constant and the equation by its cube.
+More explicitly, before scaling write \(t=2aT\) with T rational
+and \(a^3\in k^\times\), then use \(x/a,y/a\) and divide by \(a^3\).
+The new x and y are individually stable up to mutually inverse
+cube-root factors. Write \(x=\alpha X_1,\ y=\alpha^{-1}Y\) with
+\(X_1,Y\) defined over k and \(\alpha^3=d\in k^\times\). The absence
+of a k-point on \(\ell\) gives \(d\notin k^{\times3}\).
+Write \(A=-9\alpha^{-1}TS,\ B=\alpha B_0\) with S a k-linear
+form and \(B_0\) defined over k. If S were proportional to T then
+\(T\mid C\), again giving the rational point \(x=y=T=0\).
+Thus S and T are independent and \(B_0(1,0)\ne0\). The equation
+\(I=0\) now says \(C=T^3-SB_0\). Substitution gives
+\eqref{normal}, with the tritangent section at \(Y=S\) given by
+the three linear factors of
+\(x^3+y^3+T^3-3Txy\).
+\hfill\(\square\)
+
+\section*{An example beyond the trihedral case}
+
+Take \(k=\mathbf Q,\ d=3,\ B_0=S^2+ST\) in \eqref{normal}.
+The surface is smooth and has no geometric Eckardt point.
+For a short reproducible certificate take the integral cubic
+\[
+       F=9X_1^3+Y^3+3T^3-9TX_1Y
+                  +3(Y-S)(S^2+ST+9TX_1).
+\]
+In degree five, over \(\mathbf F_{101}\), the ideal of the four
+first partial derivatives has rank \(56=\binom83\). So does the
+ideal generated by F and the three-rowed minors of its full
+Hessian. The accompanying file \texttt{quartic\_checks.py}
+performs both row reductions. The same full ranks hold over
+\(\mathbf Q\), ruling out a common projective zero over its
+algebraic closure in each case. At an Eckardt point the second
+polar vanishes on the tangent hyperplane, forcing Hessian rank
+at most two.
+
+The given line has three distinct base points. Substituting
+\(x=\sqrt[3]3\,X_1,\ y=Y/\sqrt[3]3\) gives \(I=0\), so the
+kernel with \(u=0\) on the short model gives a three-isogeny
+over \(\kk(s)\). This surface has no point over \(\mathbf Q_3\).
+For a primitive integral representative of such a point one
+would have \(3\mid Y\). Dividing F by three and reducing gives
+\(T^3-S^3-S^2T=0\) modulo three, forcing \(S=T=0\) there since
+\(t^3-t-1\) has no root. After division of F by nine one then
+gets \(3\mid X_1\) as well. This verifies the occurrence of the
+last geometric case, without giving an everywhere locally soluble
+counterexample.
+
+\end{document}

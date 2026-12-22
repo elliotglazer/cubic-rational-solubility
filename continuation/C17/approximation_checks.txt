@@ -1,0 +1,3 @@
+norm identities 1168
+all smooth reduced targets at primes 5 to 103 2518
+3-adic order -2 normalized maps modulo nine 162

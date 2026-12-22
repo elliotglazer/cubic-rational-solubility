@@ -1,0 +1,7 @@
+chord identity and monicity at 2
+chord identity and monicity at 3
+chord identity and monicity at 5
+doubling sign factorization verified
+60 primitive triples, valuations and 12 sign checks verified
+3 divides l False required signs [1, 1, -1, 1, -1]
+3 divides l True required signs [-1, -1, -1, -1, -1]

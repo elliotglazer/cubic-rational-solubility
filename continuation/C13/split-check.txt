@@ -1,0 +1,2 @@
+297 518 85189
+Counter({'compact r=0': 15552, 'excluded triple': 1088, 'compact all cubes': 552, 'compact r=4': 536, 'compact r=1': 256, 'excluded derivative': 216, 'triple zero': 40, 'compact r=3': 36, 'triple rank one': 1})

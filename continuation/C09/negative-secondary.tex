@@ -1,0 +1,295 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,amssymb,mathtools}
+\newcommand{\F}{\mathbf F}
+\DeclareMathOperator{\inv}{inv}
+\DeclareMathOperator{\cor}{cor}
+\theoremstyle{definition}
+\newtheorem{lemma}{Lemma}
+\allowdisplaybreaks
+\emergencystretch=2em
+\begin{document}
+\begin{center}
+{\bfseries The secondary elliptic test in the negative profile}\\[4pt]
+The case of vanishing cyclotomic digits at ramified \(d\)
+\end{center}
+
+Use the notation of \texttt{wild.tex}, \texttt{identity.tex}
+and \texttt{C22/three-prime.tex}. The preliminary scalar
+\(\tau\) is the negative profile, so \(\tau=-d\) at the
+places with nonzero \(d\) in the original data. Assume
+\(d=0\) above three, every tame ramification of \(d\)
+is split, and \(\mu=0\) there. At nonzero unramified \(d\)
+use unramified conditions. At trivial \(d\) the two
+elliptic curves agree in the chosen Tate coordinates.
+We work on the positive group, using the usual signs for
+descent and summing invariants over the positive field
+divided by two. Assume throughout the three-prime and
+ordered changes retain the prescribed first spaces
+\[
+     E_1^-=E_2^-=\langle\tau,d\rangle,\qquad
+     E_1^+=E_2^+=\langle\theta,x\rangle .
+\]
+Here the elliptics have scalar digits \(\tau,\tau-d\).
+Assume the restricted interpolation gives \(s=0\) and
+literal local continuation with \(A_1=0\), as in
+\texttt{C16/additive.md} Section 10.1. These yield the
+global Selmer two-layer classes
+\[
+      D_2=(d,u)=B^\dagger X_2,\qquad
+      Y_2=(-\theta,a),\quad a=d\theta-\xi_y,
+\]
+on the first and second elliptic respectively, with
+\(\partial u=-\tau\cup d,\ \partial a=(\tau-d)\cup\theta\).
+In particular \(b_2(\theta,x)=0\) for the primary pairing.
+
+\section{The comparison}
+A second two-layer lift on the second elliptic is
+\[
+                    Q_2=(d,u-d^2/2).
+\]
+Its lower differential is \(-(\tau-d)\cup d\).
+At nonzero ramified \(d\), the lower of \(d\) from the
+first torsion on the negative reference is
+\(-\mu+d^2\). The lower on the second elliptic from its
+positive torsion is \(\mu-d^2\). Subtracting \(d^2/2\)
+from the former gives the latter since \(\mu=0\) here
+and the computation is in \(\F_3\). Any discrepancy with
+the actual \(u\) is a local additive first Kummer, common
+to both curves. At nonzero unramified \(d\) both inputs
+are unramified. At \(d=0\) the assertion is immediate.
+Thus \(Q_2\) is Selmer.
+
+Choose absolute third continuations, unramified outside
+the old recording set, with letters
+\[
+                D_3:\ r,\qquad Q_3:\ r-ud+H .
+\]
+They exist by scalar degree-two injection using the
+local Kummer continuations. Their difference satisfies
+\begin{equation}\label{neg:prim}
+  \partial H=-u\cup d-\tau\cup(d^2/2)
+                  -(d\cup d^2+d^2\cup d)/2 .
+\end{equation}
+To verify this, the scalar second digits are
+\(\mu+\tau^2/2\) and \(\mu+(\tau-d)^2/2\).
+The carry from the top digit \(d\) is the same on both.
+Subtracting their third-letter equations gives
+\[
+ d\cup u+(\tau-d)\cup(d^2/2)+(\tau d-d^2/2)\cup d .
+\]
+Use \(\partial(ud)=-u\cup d-d\cup u-
+                     (\tau d)\cup d-\tau\cup d^2\)
+to get \eqref{neg:prim}.
+
+At each old place choose actual local third letters
+\(L_v,K_v\) on \(D_2,Q_2\), respectively. Define
+\begin{equation}\label{neg:value}
+       \mathcal B(x)=\sum_v\inv_v
+              \big((L_v-K_v-ud+H)\cup x\big).
+\end{equation}
+The cochain paired with \(x\) is closed locally. The sum
+is independent of all local choices and the global
+absolute continuations, by local Kummer orthogonality on
+each elliptic and reciprocity. With global minus local
+orientation this is the secondary comparison of \(Q_2\)
+against \(x\), minus the corresponding absolute expression
+on \(D_2\). Before the ordered norm the latter expression
+uses the specified lift \(D_2\) and the actual \(x\).
+No primary radical assumption on \(x\) for the first
+elliptic is involved. After the ordered norm \(D_2\)
+has a genuine continuation and \eqref{neg:value} is
+exactly the secondary value of \(Q_2\) against \(x\).
+
+\section{The simultaneous choice}
+
+\begin{lemma}
+An additive identity change on \(x\) can arrange both
+\(b_1(\theta,x)\ne0\) and \(\mathcal B(x)\ne0\).
+The choice uses the same three primes as the ordinary
+identity change and preserves \(D_2,Y_2\) in the old
+frames. If other changes are needed for the surface,
+make them first and retain their scalar coordinates
+literally during this last change. This requires \(x\)
+to be independent of the other retained additive
+coordinates modulo \(\theta\).
+\end{lemma}
+\begin{proof}
+Use \(\Phi(x)=1,\ \Phi(\theta)=0\) and old additive
+source \(x\) in \texttt{identity.tex} Section 2. Thus
+the continuation \(x'\) has its old localizations and
+fresh residues \(0,1,0\) at the new sites. Write
+\(F_i,I_i\) for arithmetic Frobenius and oriented
+inertia there. The tensor columns are
+\(U=(\psi,P,q,l)\), so \(\tau'=\tau+\psi\) and
+\[
+  v=u'-u=\psi d-P,\quad
+  \partial P=-d\cup\psi,\quad
+  a'-a=q-\psi\theta.
+\]
+The three tensor targets make \(u'=a'=0\) on the
+new sites. At old sites a common tensor coboundary
+with leading coefficient \(c\) gives
+\[
+           \psi=0,\quad P=cd,\quad q=c\theta,
+                       \quad u'=u-cd,\quad a'=a+c\theta .
+\]
+These are the same scalar frame on the two elliptic
+lifts. In particular no extra local change in the
+\(h\) coordinate was used.
+
+For the primary entry take a fixed primitive
+\(\partial R=-d\cup\theta\), available by the scalar
+injection since \([d\cup\theta]=0\) everywhere locally.
+The first elliptic absolute lower for \(\theta\) is
+\(-a+R\), and after the change it is \(-a'+R\).
+The old local terms of its primary comparison with
+\(x\) do not change. At the new sites \(\theta=a'=0\);
+the only new invariant is, up to the common tame
+orientation, \(R(F_2)\). This reading is free by
+adjusting \(F_2\) by a commutator of elements dual
+to \(d,\theta\), compensating by its inverse at site
+three. Both readings are on the elementary old
+line kernel, since \(R\) restricts to a character
+there. The commutator preserves the ordinary old
+readings and the difference
+\(\Delta=\xi_b-\xi_{b^*}\), since
+\(\partial\Delta=-L\cup d+\theta\cup\theta\)
+for \(s=0\) and the element dual to \(\theta\)
+kills \(L,d\). Make this choice before selecting
+the column symbols. It fixes the primary entry as
+required.
+
+For the secondary entry include one extra moment
+in those very columns. On the positive group let
+\[
+          (s_0,s_1,s_2)\longmapsto
+        (s_0,s_1+d_gs_0,s_2+d_gs_1+d_g^2s_0/2)
+\]
+be the action, using signs odd, additive, odd.
+In the fiber product over the first two entries
+with the original tensor, corestrict each upstairs
+column against \((r_{\rm ten},(1,0,0))\). This gives
+\((\psi,P,n)\) with
+\[
+                     \partial n=-d\cup P-(d^2/2)\cup\psi .
+\]
+At the old sites the full fiber product is a
+coboundary by the literal zero sum of the upstairs
+representatives. Hence \(n=c d^2/2+b d\) there with
+the same \(c\) as before. Use
+\begin{equation}\label{neg:change}
+                   H'=H+vd-\psi d^2/2+n.
+\end{equation}
+Indeed \(\partial v=-\psi\cup d\), and expanding the
+pointwise products gives
+\(\partial(H'-H)=-v\cup d-\psi\cup(d^2/2)\), the
+difference of \eqref{neg:prim} for the two scalars.
+Thus the last two terms of the cochain in
+\eqref{neg:value} change by \(-\psi d^2/2+n\).
+On the old sites use the norm-one frame with linear
+and quadratic digits \(-c,c^2/2\). The changes of the
+local letters are
+\[
+      L'_v-L_v=-cu+c^2d/2,\qquad
+      K'_v-K_v=-c(u-d^2/2)+c^2d/2 .
+\]
+The net change of the cochain in \eqref{neg:value}
+is \(b d\), pairing trivially with \(x\) on the common
+local conditions. At the fresh sites use zero third
+letters, since \(u'=d=0\). There \(H\) is unramified
+with fixed old reading, and \(n\) has zero inertia
+coefficient by the columns. The new contribution,
+up to the same tame orientation, is
+\[
+                         H(F_2)+n(F_2).
+\]
+
+As in \texttt{secondary.tex} Section 2, the last
+entry is freely assignable. On an edge \(i,j\) fix
+the sign \(\varepsilon\), set \(\theta_g=0\), and
+increase all three mutual symbols for
+\(d_g=0,1,-1\) by one. Their signed totals and
+first moments vanish; the mixed moment vanishes as
+well. The variations in \(n(F_i),n(F_j)\) are
+\((\varepsilon,1)\) by the reverse reciprocity rule.
+Both signs are available, so the desired reading
+can be prescribed without altering any preceding
+condition. Include the extra self-reading in the
+finite colors before applying the transversal
+argument. The same nonzero choice of \(\Phi\)
+works throughout.
+
+If previous primary pairs of retained surface
+coordinates must be preserved, include the literal
+retained directions in the enlarged line field as
+in \texttt{secondary.tex} Section 3, with auxiliary
+unramified class-group places. For such a pair,
+the primitive of the metric cup of its two rows
+is a character on the enlarged kernel. Its three
+readings sum to zero. The primary change is therefore
+zero by the closed comparison of \texttt{identity.tex}
+Section 3. This requires the retained odd directions
+to be independent of \(\tau\) modulo \(d,L\), apart
+from torsion rows discarded from the pairing.
+The elementary \(d,\theta\) adjustments and the
+second moments above are unaffected.
+\end{proof}
+
+\section{Passage to the ordered primes}
+The ordered scalar construction of \texttt{wild.tex}
+Section 10 retains the two additive elliptic
+readings \(\theta,x\) literally. They vanish at its
+three fresh sites. The odd spaces retain precisely
+their original localizations on the recording set,
+including the moving two torsions. To check the
+primary entry \(b_1(\theta,x)\), include an old
+primitive \(\partial\kappa=\theta\cup x\) in the
+Frobenius data. It exists by local isotropy and
+scalar degree-two injection. The lower change over
+\(\theta\) has differential \(-\psi\cup\theta\);
+after pairing with \(x\) subtract
+\(\psi\cup\kappa\) to get a closed cochain.
+The local comparison is a coboundary in the old
+frames. On the odd Frobenius \(\delta\) and the
+two splittings the reading of \(\kappa\) is zero,
+since it is additive on the line kernel. This proves
+preservation of the first primary entry. The second
+is zero by the retained lift \(Y_2\).
+
+For the secondary comparison, the differential of
+the change \(K=H'-H\) is the opposite of the one
+in \texttt{C22/inactive.md} Section 2. Writing
+\(C=(\psi,P)\), we have
+\[
+               \partial K=C\cup(d^2,d).
+\]
+Use a primitive \(\partial V=(d^2,d)\cup x\)
+in the two-dimensional dual module. The local
+obstruction is zero at trivial \(d\), and at
+nonzero \(d\) is detected by the last coordinate
+\([d\cup x]\), which vanishes by the two common
+conditions. Include \(V\) in the old finite data,
+where on the positive subgroup killing \(d\)
+it is a character. The closed cochain is
+\[
+                            K\cup x+C\cup V .
+\]
+On old positive groups write \(C=\partial(c,b)\).
+The local value is that of
+\((K-cd^2-bd)\cup x\). On the three new groups
+\(x=0,\ C=(\psi,0)\), and the first coordinate
+of \(V\) vanishes on the odd Frobenius and the
+splittings by its additive sign. The local frame
+computation of \eqref{neg:value} changes its tested
+cochain on the old groups by
+\(K-c d^2/2-vd=K-cd^2\) since \(v=-cd\).
+The difference \(b d\) is harmless by local
+isotropy. Thus \(\mathcal B(x)\) is preserved
+by reciprocity. This argument uses the ordered
+two-layer transport and the zero second coordinate
+at the new sites, with the additional dual test
+of \texttt{C16/equal.md} already imposed. Its
+conclusion applies once that ordered transport
+has been achieved.
+\end{document}

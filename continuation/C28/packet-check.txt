@@ -1,0 +1,3 @@
+Exact lattice and form tests 1440
+Alternating blocks with modified and unmodified pairs 648
+Class-two transfer tests 162

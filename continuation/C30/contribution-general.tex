@@ -1,0 +1,83 @@
+\subsection{Arbitrary linear coefficient and the pure cubic case}
+\label{sec:zerolinear}
+
+The coincidence geometry and the comparison at two roots extend to
+every depressed cubic pair with distinct constant terms. This includes
+the case in which the linear coefficient vanishes. Write
+\[
+ \frac Hp=s^3+ls+B,\qquad \frac Gp=s^3+ls+C,\qquad
+ m=B-C=1/p\ne0.
+\]
+The third cubic and the orientation sign are now
+\[
+ \frac Jp=s^3+ls-\frac{4l^3+27BC}{27m},\qquad
+ \epsilon=\frac{3\lambda m\Delta(u)}{\Delta(t)\Delta(r)}.
+\]
+As before \(J=H+\operatorname{disc}(H)/(27p^2)\).
+Assume H and G separable. Then so is J by
+\(\Delta(u)^2=-\Delta(t)^2\Delta(r)^2/(27m^2)\).
+
+\begin{lemma}\label{lem:generalcoincidence}
+Lemma~\ref{lem:linesections} holds with \(l\) in the denominators
+\(3t_j^2+l,\ 3r_j^2+l\) and with the above orientation sign.
+Under the same hypotheses on the cubic fields, the conclusions of
+Propositions~\ref{prop:coincidenceplane} and
+\ref{prop:coincidencelift}, Lemma~\ref{lem:coincidenceold} and
+Corollary~\ref{cor:coincidencescale} hold with these substitutions.
+For the plane irreducibility conclusion it suffices that the cyclic
+character \(k\) remain nonzero over the common closure of H and J.
+\end{lemma}
+
+\begin{proof}
+For \(l\ne0\), put \(s=v s'\) with \(v=m/l\).
+The new monic coefficients are
+\(l/v^2,\ B/v^3,\ C/v^3\), with \(l/v^2=m/v^3\).
+This restores the normalization of Lemma~\ref{lem:linesections}.
+Each ordered root is divided by \(v\), and both the line coordinates
+and \(\epsilon\) are unchanged. For \(l=0\), deform \(l\) formally
+while fixing \(B,C\). Every ordered root lifts uniquely over
+\(\overline{\mathbf Q}[[l]]\) by separability. On the generic
+parameter fibre, over \(\overline{\mathbf Q}(s)[[l]]\), all line
+denominators remain units and the elliptic curves have good reduction.
+The equality of the sections over the fraction field specializes to
+the desired equality at \(l=0\).
+All the ensuing descent, contraction and lift calculations use only
+these identities, separability and the distinct constant terms.
+In the plane calculation, any element fixing the common closure
+with nonzero \(k\)-value translates the three components of every
+fixed triangle. This gives one orbit of nine lines.
+\end{proof}
+
+For completeness, in the root comparison at \(l=0\) take
+\(t_i=\zeta^{-i}U\) and \(r_i=\zeta^i V\), where
+\(U^3=-B,\ V^3=-C\). These are opposite choices of orientation,
+allowed by reindexing either triple. Both \(U,V\) are nonzero
+by separability. For the comparison between \(t_1,t_2\), put
+\[
+ x_i=\frac{t_1-r_i}{t_2-r_i},\qquad
+ W_i^3=x_i,\quad \prod_i W_i=1,\qquad L=W_1/W_2.
+\]
+Let \(\sigma\) fix \(\zeta,U\), and write
+\(\sigma V=\zeta^b V,\ \sigma W_i=\zeta^{e_i}W_{i+b}\).
+The difference of weighted phase exponents is
+\(p^\Delta_\sigma=\sum_i i e_i\). Since \(\prod W_i=1\),
+\[
+ \frac{\sigma L}{L}
+   =\zeta^{p^\Delta_\sigma}
+       \begin{cases}1&b=0,\\ x_2&b=1,\\ x_1^{-1}&b=2.\end{cases}
+\]
+The last factor is exactly \(\sigma f/f\) with
+\(f=UV/(V-U)\). For example, when \(b=1\) the quotient is
+\(\zeta(V-U)/(\zeta V-U)=x_2\).
+Direct division gives
+\[
+ L^3=\frac{V^3-U^3}{(V-U)^3},
+ \qquad
+ \frac{f^3}{L^3}=\frac{U^3V^3}{V^3-U^3}=\frac{BC}{m}.
+\]
+Thus \(p^\Delta\) is the Kummer exponent of \(L^3/f^3\),
+the inverse of the indicated J-radicand. This is the required
+comparison, including the case when the G-roots are permuted.
+Interchanging the two polynomials gives the other comparison.
+In particular no nonvanishing assumption on the common linear
+coefficient is necessary for these arguments.

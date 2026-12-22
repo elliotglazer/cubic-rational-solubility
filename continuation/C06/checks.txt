@@ -1,0 +1,36 @@
+Scalar and cup-compatible readings 675 with h cup w nonzero 108
+probe coefficient matrices [(0, 0, 0, 0), (1, 0, 0, 1), (2, 0, 0, 2)] joint excluded-test kernel {(0, 0)}
+invertible full alternating completions 144
+surviving w directions 0 preterminal 7 6 terminal 2 1
+surviving w directions 1 preterminal 7 8 terminal 2 3
+surviving w directions 2 preterminal 9 10 terminal 4 5
+dependent probe pairs checked 144
+all 6 dependent cases and both sign schedules passed
+u=U local nonzero pressure choices 36 admissible additional rows {((0, 1),): 12, ((0, 2),): 24}
+81 classes and 2 unit cubes
+local plane sizes {9}
+U (3, 0) scalar pressure choices 44 examples [((0, (2, 0)), (0, (2, 0))), ((0, (2, 0)), (0, (4, 0))), ((0, (2, 3)), (0, (2, 0))), ((0, (2, 3)), (0, (4, 0)))]
+U (4, 0) scalar pressure choices 18 examples [((0, (4, 0)), (0, (2, 0))), ((0, (4, 0)), (0, (2, 3))), ((0, (4, 0)), (0, (2, 6))), ((0, (4, 0)), (0, (4, 0)))]
+U (1, 1) scalar pressure choices 30 examples [((0, (1, 1)), (0, (1, 1))), ((0, (1, 1)), (0, (1, 7))), ((0, (1, 1)), (0, (1, 4))), ((0, (1, 1)), (0, (2, 7)))]
+wild unit cubes 18
+wild pressure tests passed, U = (1, 0, 0, 0, 1, 0) admissible labels 286
+wild pressure tests passed, U = (1, 0, 0, 0, 2, 0) admissible labels 286
+deep U test 1 4 6 3
+deep U test 1 16 6 3
+deep U test 2 4 6 3
+deep U test 2 16 6 3
+F27 image size 18 all 26 nonzero residue directions passed
+CM valuation 3 deep labels admitted 1
+CM valuation 9 deep labels admitted 1
+CM unit pressure tests passed
+Ordinary ranks 4, 5, 6, 5 verified for all 1458 exceptional rows.
+Diagonal H, R lines and translated H evaluation checked.
+All 27 linear residue rows and product identity at p=103.
+All 27 linear residue rows and product identity at p=151.
+All 27 linear residue rows and product identity at p=211.
+All 27 linear residue rows and product identity at p=307.
+All 27 linear residue rows and product identity at p=499.
+M split diagonal and all 81 differential identities verified.
+N model changes and tangent equation verified on 2058 samples.
+O scalar exclusion at Q3(zeta) verified on 2160 eligible tuples.
+O general scalar exclusion at Q3(zeta) verified on 16092 eligible tuples, 0 survivors.

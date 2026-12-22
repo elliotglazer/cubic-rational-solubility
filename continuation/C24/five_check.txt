@@ -1,0 +1,27 @@
+Trivial final coordinate, nonsplit orbits {'xy': 252, 'y': 42, 'x': 42, 'Q': 7}
+Cyclic final coordinate, nonsplit orbits {'xyz': 72, 'xy': 36, 'yz': 12, 'y': 6, 'z': 2, 'x': 6, 'xz': 12, 'Q': 1}
+f 1 unit (1, 0, 0) 9 classes
+f 1 unit (2, 0, 0) 3 classes
+f 1 unit (4, 0, 0) 3 classes
+f 1 unit (1, 0, 2) 27 classes
+f 2 unit (1, 0, 0) 27 classes
+f 2 unit (2, 0, 0) 9 classes
+f 2 unit (4, 0, 0) 27 classes
+negative rF,ct 0 0 filler counts 19 25 100 inert 0 6 2
+negative rF,ct 1 0 filler counts 21 25 98 inert 0 4 0
+negative rF,ct 2 0 filler counts 22 24 98 inert 0 2 1
+nonunit rF,ct 0 0 filler counts 22 26 96 inert 0 3 0
+nonunit rF,ct 1 0 filler counts 23 25 96 inert 0 1 1
+V8-1 rF,ct 0 0 filler counts 23 24 97 inert 0 1 2
+V8-1 rF,ct 0 6 filler counts 26 21 97 inert 5 0 0
+V8-5 rF,ct 0 0 filler counts 17 26 101 inert 0 5 2
+V8-5 rF,ct 0 6 filler counts 21 24 99 inert 1 0 1
+D2 rF,ct 0 0 filler counts 4 19 61 inert 0 10 0
+D2 rF,ct 1 0 filler counts 5 18 61 inert 0 8 1
+D4 rF,ct 0 0 filler counts 14 11 59 inert 1 0 2
+D4 rF,ct 1 0 filler counts 15 10 59 inert 3 0 1
+D1-equal or inactive rF,ct 0 0 filler counts 12 15 57 inert 0 2 2
+D1-equal or inactive rF,ct 1 0 filler counts 14 15 55 inert 0 0 0
+D1-active rF,ct 0 0 filler counts 15 14 55 inert 0 0 1
+D1-active rF,ct 1 0 filler counts 16 13 55 inert 2 0 0
+17 wild schedules checked, plus valuation-one margins.

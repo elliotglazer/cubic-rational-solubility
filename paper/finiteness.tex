@@ -1,0 +1,196 @@
+\section{A finiteness bound and the role of geometric twists}\label{sec:gfinite}
+
+Use the notation of Section~\ref{sec:partition}. Let $X/\mathbf Q$ be a smooth
+cubic surface, $J$ the principally polarized cyclic intermediate Jacobian, $W$
+the deck-simple factor carrying the minority direction, $C$ its connected polarized
+complement, $m=\dim W\in\{2,3\}$ and $r=5-m$. Let $N$ be the exponent of $C\cap
+W$.
+
+\begin{proposition}\label{gfinite:large}
+Assume the geometric endomorphism rings of abelian fivefolds
+over $\Q$ lie in finitely many isomorphism classes of rings.
+Assume weak Bombieri--Lang for surfaces over number fields.
+There is a constant $N_*(m)$ such that the geometric isomorphism classes of all
+these $X$ with $N>N_*(m)$ form a finite set. \end{proposition}
+
+This statement gives no useful numerical value of $N_*(m)$ and does not assert
+that the range is nonempty. The point is to reduce any improvement of the threshold
+to a geometric question on curves, independently of the arithmetic sizes of the
+coefficients.
+
+For $m=3$ and totally isotropic residual $C$-plane the result gives finiteness
+up to solubility equivalence as well. See Lemma~\ref{gfinite:twists} below.
+
+\subsection{The discriminant}
+
+The two factors have no geometric homomorphisms in either direction, even without
+the deck condition. For otherwise $W$ would contain a nonzero isotypic part of
+the equianharmonic elliptic curve $E_0$. This part is invariant by the deck transformation
+and would be all of $W$ by deck simplicity. On $E_0^m$ up to isogeny the deck matrix
+over $\mathbf Q(\zeta)$ has a proper eigenspace since its tangent signature is
+mixed. That again contradicts deck simplicity.
+
+Let $R=\operatorname{End}_{\overline{\mathbf Q}}J$, and let $e$ be the projector
+onto $C$ in $R\otimes\mathbf Q$. It is central by the preceding observation. The
+order of $e$ modulo $R$ is exactly $N$, by factoring the map $(x,y)\mapsto nx$
+on $C\times W$ through the quotient by the antidiagonal $C\cap W$. Then $R[e]=R+eR$
+is an order, of index over $R$ divisible by $N$. Its regular trace discriminant
+is integral and nonzero, so
+\[
+                        N^2\mid |\operatorname{disc}R|.
+\]
+There are only finitely many values of this discriminant by
+the first hypothesis. The hypothesis is the part of the
+\href{https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/main/further/statements/AbelianVarietyEndomorphismRings.lean}
+{uniform endomorphism-ring statement} of Alp\"oge and collaborators
+concerning the geometric group at $g=5,d=1$. We use the
+statement as a hypothesis. We have not checked its proof.
+
+The kernel of the induced polarization on $C$ equals $C\cap W$ since the restriction
+of the ambient principal polarization to the dual of $C$ has connected kernel.
+Thus the determinant of the homogeneous Eisenstein pairing on $C$ is bounded by
+$N^r$, by counting torsion. There are only finitely many possible such polarized
+$C$ with deck action. Indeed the underlying positive-definite integral trace lattice
+has bounded determinant, and each such lattice has a finite automorphism group,
+leaving finitely many possible Eisenstein actions. The trace pairing together with
+the action recovers the Hermitian pairing.
+
+\subsection{Dimension and a bounded cover}
+
+For each of those fixed geometric data the locus in the coarse moduli space of
+smooth cubic surfaces has closure of dimension at most $m-1$. Here are details
+to avoid relying on an assertion about a countable union of analytic loci.
+
+Work first on the cover by marked cubics. A marking can be specified by six ordered
+disjoint exceptional lines. Contracting these and taking the first four of the
+six points as a projective frame gives a model by configurations of six points
+in the plane. This is a cover of degree at most $51840$, even allowing isomorphic
+markings at special points. There is a family of representatives over its function
+field and locally on an open cover, using a choice of basis for the anticanonical
+linear system. A change of the cubic equation up to scalar has no effect on the
+geometric data. On this cover use the relative polarized Hom scheme to impose an
+embedding of a fixed polarized $C$ commuting with the deck action and pulling back
+the given polarization. This is finite type, for example by bounding the Hilbert
+polynomial of its graph using polarizations on the two factors. The condition of
+trivial kernel is constructible. Hence the image is constructible. It contains
+all the required points, even if extra elliptic factors at some special points
+are allowed.
+
+On any smooth chart of the incidence space, mark integral homology locally. The
+polarized rational splitting is fixed, the $C$ summand constant, and the polarized
+weight-one period on $W$ determined by the minority line in one of the two deck
+eigenspaces of dimension $m$. The other Hodge piece is determined by orthogonality.
+Thus the image dimension is at most $m-1$. Equivalently the local period map factors
+through an open set in $\mathbf P^{m-1}$. The dimension bound descends to the underlying
+cubic classes by the polarized Torelli theorem for cyclic threefolds with deck
+action. One can also use the projectivized tangent cone to the theta divisor and
+its fixed hyperplane. These arguments apply to each irreducible image component.
+
+Take an irreducible component $Z$ of the Zariski closure of the given rational
+moduli points at fixed $m,C$ and fixed $N$. It is defined over a number field and
+has a dense set of points rational over that field. The geometric generic fibre
+still has that exact value of $m$. Indeed, an extra embedding from an equianharmonic
+elliptic curve at the generic point would spread after a finite extension and force
+extra factors on a nonempty open, contrary to density. 
+In particular the fixed polarized $C$ is the full homogeneous factor generically.
+The generic kernel has exponent $N$.
+
+If $Z$ has positive dimension, a smooth projective model cannot be of general type,
+by weak Bombieri--Lang (the only part needed of the \href{https://github.com/openai/math/blob/main/lean/docs/383.md}{Vojta
+/ strong Bombieri--Lang work}, see also \href{https://math.mit.edu/~drew/vojta/}{verification
+status}). For curves Faltings alone suffices. Over $\mathbf C$ this smooth model
+is swept by curves whose normalizations have gonality at most two. In dimension
+one this is immediate. For surfaces use the classification. Rational and ruled
+surfaces and elliptic surfaces are clear. Enriques and bielliptic surfaces admit
+genus-one fibrations. For K3 surfaces use the moving family of curves of geometric
+genus one from \href{https://arxiv.org/abs/2007.01735}{Chen--Gounelas, Curves of
+maximal moduli on K3 surfaces}. An abelian surface is isogenous to a principally
+polarized one and is therefore covered by translates of images of elliptic curves
+or genus-two curves, using the product or Jacobian classification in dimension
+two. This last case can be kept out of genus-one-only arguments by treating the
+surface itself separately.
+
+Choose a curve $B$ in such a covering family passing through a very general point.
+The point may be chosen generic over $\overline{\mathbf Q}$ for $Z$, and therefore
+has the asserted exact decomposition. The same holds at the geometric generic point
+of the curve. To see this for an extra homogeneous factor, one may take a smooth
+local family near the chosen point and extend a hypothetical morphism after finite
+base extension by the extension property of abelian schemes over a nonsingular
+curve. Independence persists by constancy of the induced polarization pairings.
+We use the normalization of $B$.
+
+Choose a representative cubic over a field extension of $\mathbf C(B)$ of degree
+at most $51840$ as above. The factors descend over that field by their intrinsic
+descriptions. The geometric $E_0^r$ isomorphism of $C$ is rational over a further
+extension of degree at most $|\mathrm{GL}_{2r}(\mathbf F_3)|$. Indeed the action
+on the rank $2r$ lattice $\operatorname{Hom}(E_0,C)$ has finite image and reduction
+mod three is injective on this image by torsion-freeness of the first principal
+congruence subgroup at three (or the binomial theorem). Hence over a curve $B'$
+of gonality at most
+\[
+                       G=2\cdot51840\cdot|\mathrm{GL}_{2r}(\mathbf F_3)|
+\]
+the entire intersection $C\cap W$ is rational, being a subgroup of constant torsion.
+
+The geometric constant part of $W$ is zero. In fact the maximal constant part up
+to isogeny after finite extension is deck-stable. If proper and nonzero, its connected
+polarized complement either has all its tangent directions of majority type, making
+that complement constant too, or carries the minority direction, in which case
+the constant part is itself homogeneous of majority type. Here homogeneous factors
+with deck action are isogenous to powers of $E_0$ by the scalar tangent action
+and the free Eisenstein period lattice. Both options contradict maximality. If
+all of $W$ is constant then $J$ is also constant up to isomorphism over an algebraic
+closure, since its finite gluing, polarization and deck action are constant there.
+Torelli then makes the original map from $B$ constant, again a contradiction.
+
+In particular the trace of $W$ over $\mathbf C(B')/\mathbf C$ is zero. Apply \href{https://arxiv.org/pdf/2603.23396}{Looper--Yap,
+Theorem 1.1} to a rational point of order $N$. Thus $N$ is bounded by the maximum
+of their geometric torsion bounds for dimension $m$ and gonality $1,\ldots,G$,
+a possible $N_*(m)$. This proves the claim, since the discriminant argument left
+only finitely many data.
+
+\subsection{Geometric twists in the isotropic case}
+
+\begin{lemma}\label{gfinite:twists}
+Assume $m=3$ and the reduction of the Hermitian form on $C$ modulo $\lambda=\zeta-\zeta^2$
+is zero. The order of $\operatorname{Aut}_{\overline{\mathbf Q}}X$ is prime to
+three. On this stratum rational solubility over
+$\Q$ is constant within each geometric isomorphism class.
+\end{lemma}
+\begin{proof}
+An element of order three would lift to a matrix $A$ with $A^3=1$ on four homogeneous
+coordinates. Since the embedding is anticanonical it satisfies $F(Ax)=cF(x)$. If
+$c=\zeta^{\pm1}$, each eigenspace $V_\alpha$ lies on the cubic and at its points
+the only possibly nonzero derivatives are in the $V_{c\alpha}$ directions. They
+are quadrics with no common projective zero on $V_\alpha$ by smoothness. Hence
+$\dim V_{c\alpha}\ge\dim V_\alpha$ for every $\alpha$. This would make four divisible
+by three.
+
+Thus $c=1$. Extend the matrix to the cyclic threefold by fixing the extra coordinate.
+Its action on $W$ is a scalar deck power since it has order dividing three in the
+field of deck endomorphisms of Lemma~\ref{partition:minority}. Divide by that deck
+power, obtaining an action $B$ on $C$ with $B^3=1$ fixing the whole discriminant
+$C\cap W$ pointwise. For the local Eisenstein lattice $L$ of $C$ one has $(B-1)L^\#\subset
+L$.
+
+If the least elementary length of the Hermitian form at $\lambda$ is at least two
+then $B\equiv1\bmod3$ and $B=1$. Otherwise the least length is one and both lengths
+equal one, since $\mathcal H/\lambda\bmod\lambda$ is alternating of rank two. Here
+$B\equiv1\bmod\lambda$. The integral operator $(B-1)/\lambda$ has eigenvalues among
+the three distinct residues of $(\zeta^i-1)/\lambda$, $i=0,1,2$. Thus if $B$ is
+not scalar the two eigenlines split the integral lattice orthogonally. This contradicts
+the alternating nondegenerate reduction.
+ A nontrivial scalar would force the entire discriminant killed by $\lambda$, also impossible since $\det\mathcal H/3\equiv-1\bmod 3$ is a positive integer. Thus $B=1$. The adjusted action is trivial on $J$, hence on the cubic surface by Torelli or the projectivized tangent cone. That contradicts order three.
+
+For two geometrically isomorphic such surfaces over $\mathbf Q$, the geometric
+isomorphisms form a finite set of size prime to three. At least one of them is
+consequently defined over an extension of degree prime to three. By the cubic-surface
+descent theorem of Alexeev--Schreieder their rational solubilities agree.
+\end{proof}
+
+A finite collection of geometric isomorphism classes therefore admits a decision
+procedure in the nonuniform sense, using finitely many representative equations,
+their answer bits and the effective geometric isomorphism test by polynomial equations.
+This applies on the indicated promise class even without an effective value of
+$N_*$. Determining the actual exceptional list or reducing the complementary range
+requires further work.

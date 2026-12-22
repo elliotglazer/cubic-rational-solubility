@@ -1,0 +1,99 @@
+# C16 — A terminal pairing after a genuine elliptic norm
+
+This is a conditional argument for the additive mixed reflection, with the sign and lattice hypotheses of C16 `result.md`. It uses the first-space targets of C24 and the **odd** norm switch of C09 `terminal.md`. Assume those hypotheses and the finite three-primary Sha hypotheses on the terminal field and twist. In particular the norm-prime existence and the first lifts are separate inputs. In this note a superscript minus on a scalar system refers to its odd first kernel. The first kernel on the original $J$ has odd $h,z,b,b^*$ and additive $y$. The opposite is $J^\chi$.
+
+**Conclusion under the inputs below.** The original mark is a Kummer class on the terminal twist of the fivefold. No upper bound for the paired-chain length of C16 §4 on a preliminary twist enters the proof.
+
+## Inputs
+
+Use one old twist with scalar $\tau$ and a two-layer Selmer lift $X_2$. Put $s=p_1X_2$ as in C16 §1, and $D_2=B^\dagger X_2$. Require $s,\theta$ independent, and the projected lifting condition (6) of `oneprime.md`. Thus there is a global cochain $\widetilde X_3$ and local Kummer continuations $X_{3,w}$ whose images under $f$ have the same three entries $e_1,e_2,e$ through length three, up to the local cochain identifications. In particular these three entries of $f\widetilde X_3$ have zero cocycle error. There is no assumption of a global Selmer lift through length three. Write $D_{3,w}=B^\dagger X_{3,w}$ for the independent local prescriptions. The terminal norm produces the new scalar $\tau'=\tau+\psi$ and $X'_2$. The upper class is unchanged. The principal first spaces on the **terminal** twist are assumed to satisfy the following bounds, before gauging torsion:
+$$
+\begin{array}{c|c|c}
+   & \text{odd first space} & \text{additive primary radical}\\ \hline
+ E_1 &\langle d,\tau'\rangle&\langle s\rangle\\
+ E_2 &\langle\tau'-d\rangle&\langle s-\theta\rangle\\
+ F &\langle dt,\tau't,(\tau'+d)e\rangle&0.
+\end{array}
+$$
+Assume the first additive space of $F$ is zero, and the three displayed odd spaces and both displayed additive radicals consist of genuine Kummers. The latter follows from the targeted primary ranks and parities with the actual $d$ point as in C23 §6. This argument allows extra nonradical additive first classes on $E_2$. In particular the odd finite groups of $Y$ vanish. Indeed their first kernels vanish, and $\lambda$ kills the joined finite groups of $Y$ since all primary radicals are Kummer. The latter assertion follows by applying $G[\lambda]\cap\lambda G=0$ to the finite joined group.
+
+Use the frozen continuation at the three new sites. On old positive local groups take $\psi=0$, using common sign frames. The norm comparison uses the global lower difference
+$$
+ P=\psi d-(D'_2-D_2)_{\rm lower},\qquad
+ \partial P=-d\cup\psi.
+$$
+The old local frame with scalar shift $c_v$ has $P=c_vd$, so the old two-layer comparison is multiplication by $1-\lambda c_v$, up to lower Kummer corrections in $z$ and where indicated in $\theta y$. Use the genuine global continuation $D'_3$ of the ordered $d$ point with the old local prescriptions $D_{3,v}$ after that same scalar frame and division choices. This uses approximation of the ordered plane of local points through length three as in C09 `terminal.md` §8. A remaining multiple of $\tau$ in the third digit is allowed. At a site with $d=0$ where the frame is not determined by $P$, the conditions below permit the stated local corrections.
+
+The following is the extra local hypothesis. At old places with $d=0$, require
+$$
+                   s\cup v-\theta\cup q=0
+                   \qquad\text{locally in }H^2(k_v,\mathbf F_3)             \tag{1}
+$$
+for the projected tests below. In particular this holds at a split toric site of trivial scalar with unramified elliptics if $s=-\theta$ there, using the true local $e_2-e_1$ axis, and at unmarked $d=\theta=0$ sites with $s=0$. At good split scalar sites it holds by the common scalar graph. There is no condition at nonsplit places. C09 `wild.md` supplies a marked **nonsplit** place above three for the additional exclusion on $F$, so that a second marked split toric direction with nonzero $s+\theta$ is unnecessary for that purpose. This proof does not cover such a split mark without an independent verification of (1).
+
+## Opposite radical reduction
+
+Write $G_J,G_Y$ for the joined finite groups on the terminal twist. The maps $f,g$ induced by $\lambda$ in the two directions have $f^\dagger=-g$, $gf=-3$. The odd finite group of $Y$ is zero, so $\lambda^2$ kills the original sign of $J$. Thus to show that $\eta$ is Kummer it suffices to annihilate the opposite primary radical with the Sha class of $X'_2$. Indeed the perpendicular of that radical is $G_{J^\chi}[\lambda]+\lambda G_J^{\rm original}$, killed by $\lambda$, by the perfect duality calculation of C23 §5.
+
+Let $W$ be any opposite primary radical class and take a length-two lift $W_2$. The adjoints onto the two elliptics send its first $h$ entry into both additive primary radicals. These intersect trivially. The $b^*$ entry is zero since projection to the surface gives its multiple of $t$ in the zero additive radical. Thus the middle is $u b+r y$, with $r$ odd. Applying $f$ to $W_2$ and shortening once gives
+$$
+      a\in E_1^-,\qquad a-r\in E_2^-,
+       \qquad p\in E_1^-,\qquad p t+(a+r)e\in F^-,
+$$
+with the opposite sign on the $\beta_1$ component. This is the same first-neighbor calculation as in C16 §1. Hence $r\in\langle\tau',d\rangle$.
+
+There is an actual opposite Kummer with $y$ entry $\tau'$ up to a multiple of $d$. Apply $w$ to $D'_2$, add the differential of a lift of $y=e-e_2$ to cancel the first $dz$, and shorten. The middle of the result is $\tau' y-\theta b$: the extra $d(e_1+e_2+e)$ vanishes on $J$ modulo $\lambda$. Subtract this Kummer as necessary, and remove any remaining $dy$ by the coboundary of $h$. Thus one can suppose
+$$
+                              W=vz+ub
+$$
+with $v,u$ additive characters. Now $r=0$ forces $a=0$ because $a$ lies in both $\langle\tau'-d\rangle$ and $\langle\tau'+d\rangle$. We may kill the lower $b^*$ coefficient $p$ by subtracting $\lambda$ times original first classes with these coefficients $d$ and $\tau'$. They are $\eta$ and the shortening of $w S_2-w'S'_2+\partial b^*$ with true two-layer lifts of $s,s-\theta$, respectively. This is exactly the torsion term discussed at the end of C16 §4.
+
+Use $w,B$ as the lifts of $z,b$. The lower $y$ coefficient $q$ of this adjusted $W_2$ is an additive character since those two lifts are actual scalar axes and the lower $h,b^*$ entries vanish. Put
+$$
+                      m=v e_1+u\beta_1+q(e-e_2).
+$$
+This is a global first **cocycle** on the additive $Y$, with $gm=W$. It is not assumed Selmer there. Locally for some $a_v,p_v$ one has
+$$
+              m+a_v Q+p_v(t-\beta_1)\in K_Y^+(v).                      \tag{2}
+$$
+In fact lift $W_2$ locally through length three, apply $f$ and shorten twice. The numerator representing $W_2$ is $\lambda m$ modulo $\lambda^2 T_Y$ since the lower $h,b^*$ components were removed. The unknown last digit maps precisely to the span of $Q,t-\beta_1$. The same local cobounding point proves the shortened Kummer assertion.
+
+At the three fresh sites all scalar conditions are identical graphs. Subtracting coordinates in (2) shows that $v,q,u$ each satisfies that graph. For example $a_v-q,a_v+q$ give both $a_v,q$, and the remaining coordinates then give $v,u$. Thus these are old additive ray characters by the frozen lemma and vanish at all three fresh sites. At a split old toric site where $d=0$ the elliptics are unramified, so (2) gives $v+q=(v+a_v)-(a_v-q)$ unramified. This proves (1) when $s=-\theta$. Any local $\theta y$ shift made via the true $e_2-e_1$ axis has zero pairing with $m$ in the comparison below for this same reason.
+
+## The terminal third-digit comparison
+
+Write the third digits of a lift of the $e_1,e_2,e$ coordinates of $fX_2$ as $A_1,A_2,E$, and similarly with primes on the final scalar. Initially take the three entries of the global cochain $f\widetilde X_3$ given by `oneprime.md` §5. Finally choose a genuine global three-layer continuation $Y'_3$ of $fX'_2$. This is possible since the shortened additive $s,s-\theta$ are Kummers, the $\beta_1$ component is $-D'_2$, and the $dt$ first entry on $F$ is a Kummer with zero additive first space. Use $-D'_3$ for the $\beta_1$ continuation. Representatives can be matched by lifting coboundaries.
+
+Let $\Delta$ denote new minus old. The first $e_1,e_2,e$ entries are zero and their second entries are $s,s-\theta,s+\theta$. Therefore
+$$
+  \partial\Delta A_1=-\psi\cup s,\qquad
+  \partial(\Delta E-\Delta A_2)=\psi\cup\theta .
+$$
+Indeed on the $e$ component the second-digit coupling from $dt$ is independent of the scalar change since the first-digit off-diagonal is zero. Hence the cochain
+$$
+                 T=\Delta A_1\cup v+(\Delta E-\Delta A_2)\cup q
+$$
+has differential $-\psi\cup H$, where $H=s\cup v-\theta\cup q$.
+
+By (1) the restriction of $[H]$ to the positive field cut out further by $d$ is zero. At nonzero $d$ the local degree three kills the invariant, and at zero $d$ use (1) and the unramified cases. Brauer injection proves the assertion. The cyclic relative Brauer kernel over the positive field therefore gives $[H]=[d\cup h]$ for an odd global character $h$, taking the appropriate sign under the involution and using the degree-two restriction injection. Choose $\partial Z=H-d\cup h$. Then
+$$
+           \mathcal C=T-\psi\cup Z+(P-\psi d)\cup h                  \tag{3}
+$$
+is globally closed since $\partial(P-\psi d)=\psi\cup d$. Only a finite old list of such $v,q$ is needed and all primitives must be chosen **before** the norm primes. More explicitly, choose a finite list of all pairs over the earlier recording set satisfying (1), and then enlarge the old set by the supports of these characters and their primitives before invoking the norm. Reimpose unramified conditions at the additional good sites. Formula (2) forces the actual test entries to be unramified there by the same subtraction used at the fresh sites. They therefore still belong to the smaller list. This avoids a circular support requirement.
+
+Compare the Cassels–Tate value of $X'_2$ against $W$ by adjunction. It is up to a common sign the sum of the invariants of
+$$
+          \left\langle (Y'_3-fX'_{3,v})/\lambda^2\ \cup\ m\right\rangle ,
+                                                                       \tag{4}
+$$
+where $X'_{3,v}$ are any local Kummer lifts of $X'_2$. Indeed for a global cochain lift $\widetilde X'_3$, the differential of $(Y'_3-f\widetilde X'_3)/\lambda^2$ is the negative of the projected error. Pair with $m$ and use $f^\dagger=-g$ to obtain the required global primitive of that error against $W$. Subtracting the local lifts gives (4). This is the compact-support formula and does not require $m$ itself to be locally Kummer.
+
+At old places choose the local continuation obtained from the chosen old local $X_{3,v}$ by the scalar frame $1-\lambda c_v+O(\lambda^2)$, then add the indicated permitted local shifts. A lower $z$ correction via $w,w',\lambda F$ contributes zero through this precision after applying $f$, since the compositions are divisible by $\lambda^2$. The local $\theta y$ shift at $d=0$ pairs trivially as shown after (2). The $\beta_1$ component cancels by the chosen actual $D'_3$ comparison. A remaining multiple of $\tau$ pairs trivially with $u$ because (2) places $u-p_v$ in the additive $E_1$ condition and $p_v$ in the $t$ projection of the additive surface condition. The two odd torsion Kummers $\tau,\tau t$ annihilate those summands. This also removes any affine coboundary change $\lambda\partial w_v$ with $w_v$ on $b+b^*,y,z$. On the positive local group $f(w_v)$ reduces to a multiple of $R=t-\beta_1$, and its first matrix digit on $R$ is $\tau R$. The third-digit contribution of this coboundary therefore pairs by a multiple of $\tau\cup u$.
+
+At $d=0$ use the scalar frame selected by the ordered division in C09 §8. This choice is free in the local affine prescription since $P=0$. Alternatively put $k=(D_2)_{\rm lower}$ there. Then $fX_2/\lambda=(s,s-\theta,-k,k,s+\theta)$ is locally Kummer. Its pairing with (2) gives $k\cup u=H$ using the diagonal coefficients $1,1,1,-1,1$. Indeed the extra $Q,R$ pairings vanish separately. At split places this uses isotropy and at nonsplit places $H^2(k_v,\mathbf F_3)=0$. Thus any remaining frame discrepancy costs zero by (1), even on the $\beta_1$ coordinate considered alone. It follows that (4) is the invariant of
+$$
+                             T+c_v H .
+$$
+The coefficient is $-\theta$ on $q$ because $(s+\theta)-(s-\theta)=2\theta=-\theta$. This is precisely the local invariant of (3) since $\psi=0$ and $P=c_vd$.
+
+At each fresh site (4) vanishes since $m=0$ there. In (3) also $d=P=0$ by the ordered norm calculation. Take the two split norm Frobenii to be the old odd reference $\delta$ and identity as in C09, with the auxiliary site split in the old data. Then $Z$ evaluates to zero on both: on elements killing $s,\theta,d$ its restriction is additive under the involution, while $\delta$ is odd. Equivalently use the class-two quotient generated by the scalar characters and the primitive of the displayed bilinear expression. It has exponent three on the positive group, so adjoining it does not invalidate the elementary Artin test in C09. Thus the fresh values in (3) vanish as well. At all remaining places the cochains can be taken unramified. Reciprocity for (3) proves that (4) sums to zero. This kills every opposite radical test and proves the desired Kummer conclusion under the hypotheses.

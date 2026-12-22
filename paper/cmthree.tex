@@ -1,0 +1,501 @@
+\section{Irreducible definite threefolds}\label{sec:cmthree}
+
+Here we remove the full Sylow assumption from the recognition
+argument of Section~\ref{cyclicbridge:recognition}, replacing it by
+an irreducibility hypothesis on the definite factor itself.
+Absolute irreducibility and irreducibility over the ramified
+three-adic field have slightly different consequences.
+
+Let $J$ be the Albanese fivefold for $F(x)=z^3$. Suppose $A$ is a
+three-dimensional abelian subvariety of $J$
+stable under the deck action. Suppose that it is defined over
+$k(\zeta)$ and that on $T_0A$ the deck operator $\sigma$ acts
+through a single character. As in
+Proposition~\ref{cyclicbridge:definite}, take $E_*$ with this
+complex multiplication and put
+\[
+     \OO=\Z[\zeta],\quad \lambda=\zeta-\zeta^2,\quad
+     L=\Hom_{\OO}(E_*,A),\quad F_3'=\Q_3(\zeta).
+\]
+Thus $L$ identifies $A$ with $L\otimes_{\OO}E_*$ geometrically.
+The positive group $G_{k(\zeta)}$ acts on $L$ through a finite
+group of isometries for the positive definite Hermitian form of
+the restricted polarization. Take a Sylow three-subgroup $H$ of
+this finite group. On the Tate space of $A$ one has the additional
+scalar factor from $E_*$. It has no effect on invariant subspaces.
+
+\begin{proposition}\label{cmthree:recognition}
+Suppose $H$ acts irreducibly over $F_3'$. Then one of the following
+holds.
+\begin{enumerate}[label=(\roman*)]
+\item The action is absolutely irreducible. The restricted
+polarization is the Hermitian form $I_3$ on the Eisenstein lattice
+$\{v\in\OO^3:\sum_i v_i=0\bmod\lambda\}$ in a suitable basis of the
+rational space. In particular $X$ is geometrically cyclic.
+\item $H$ is cyclic of order nine. On the three-adic space of $A$,
+its span over $F_3'$ is $\Q_3(\zeta_9)$. There are separate
+self-dual lattices for that space and for its polarized orthogonal
+complement, stable under the preimage of $H$ in $G_{k(\zeta)}$.
+If the summands are stable under an additional negative action
+normalizing the finite group $H$ on $L$, these lattices can be
+taken stable under that action as well. A negative action of
+order two on the field span acts there by conjugation.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+In the nonabelian case the representation is absolutely irreducible,
+since otherwise all geometric constituents have dimension one.
+We have $|H|\le81$ by reduction at $2$. Indeed the congruence
+kernel is pro-two and $|\mathrm{GL}_3(\F_4)|$ has three-part
+$81$. Thus $|H|=27$ or $81$.
+
+\paragraph{A diagonal subgroup.}
+When $|H|=81$, the monomial argument of
+Proposition~\ref{cyclicbridge:definite} gives independent rotations
+and a three-cycle. For $|H|=27$ the center has order three,
+$H$ has class two, and its quotient by the center is elementary
+abelian. The cube map is thus a homomorphism to the center.
+Its kernel contains a subgroup $D_0$ of order nine containing
+the center. Indeed take the kernel itself when the cube map is
+nontrivial, otherwise take any noncentral element and the center.
+This subgroup is elementary abelian and normal. Its eigenspaces
+are defined over $\Q(\zeta)$ and they are transitively permuted
+by irreducibility. Since $D_0$ is not scalar there are three
+eigenlines. Its diagonal exponents form an invariant plane under
+the cyclic permutation, necessarily the augmentation plane.
+
+In either case choose a vector over $\Q(\zeta)$ on one eigenline
+and its two translates by a lift of the three-cycle. The cube of
+the lift acts by a third root of unity, so the resulting monomial
+matrix has unit entries on its permutation. The coordinate
+projection ideals of $L$ coincide. Normalize them all to $\OO$
+by a common scalar. The Hermitian form is $cI_3$ for a positive
+rational $c$ by the three distinct diagonal characters and their
+transitive permutation.
+
+\paragraph{Lattice restrictions.}
+The augmentation rotations give
+\[
+                        \lambda^2\OO^3\subset L\subset\OO^3 .
+\]
+For a fixed axis apply the product of two rotation differences,
+each nontrivial there and each trivial on a different one of the
+other axes. This isolates the given coordinate times a unit times
+$\lambda^2$.
+
+Put $U=\F_3^3$, $u=(1,1,1)$ and $U_0=u^\perp$ for the dot product.
+The reduction of $L$ in $U$ is $U$, $U_0$ or $\langle u\rangle$
+by the cyclic permutation. We will use that the rank of the
+Hermitian form on $L/\lambda L$ is at least one.
+Indeed this rank is the rank on $A[\lambda]$ of the ambient
+residual pairing, as in Proposition~\ref{cyclicbridge:definite}.
+A three-dimensional subspace of the nondegenerate five-dimensional
+module cannot be totally isotropic.
+
+If the reduction is all of $U$, then $L=\OO^3$ and $c$ is an
+integer prime to three by the rank condition. As in the discriminant
+argument in Proposition~\ref{cyclicbridge:definite}, no prime other
+than three divides $c$, as six generators would be needed at that
+prime while the orthogonal complement has rank four. Thus $c=1$,
+impossible by irreducibility of theta.
+
+If the reduction is $\langle u\rangle$, then $L$ contains the
+preimage of $\lambda U_0$ in $\lambda\OO^3$ modulo
+$\lambda^2\OO^3$, by applying rotation differences to a lift of $u$.
+Thus $[\OO^3:L]\le27$. For integral $c$ every pairing on $L$
+is zero modulo $\lambda$, a contradiction. Integrality of the
+polarization away from three and pairing $\lambda^2 e_1$ with an
+element of first coordinate one give $3c\in\Z$. Suppose $c$ has
+denominator three. The absolute determinant of the Hermitian form
+in a basis of $L$ is
+\[
+                           c^3[\OO^3:L].
+\]
+Since it is integral the index must equal $27$. As before there
+can be no prime divisor away from three in the numerator of $c$.
+The determinant is therefore one, again impossible.
+
+Thus the reduction is $U_0$. Products coordinate by coordinate
+of vectors of $U_0$ span $U$, by taking two differences whose
+supports meet on a single axis. Applying rotation differences to
+lifts gives $\lambda\OO^3\subset L$. Hence $L$ is exactly the
+sum-zero lattice of (i). Its form has $c=1$ by the same integrality,
+rank and discriminant arguments. The polarized automorphism and
+tangent-cone argument of Proposition~\ref{cyclicbridge:definite}
+now proves geometric cyclicity.
+
+\paragraph{The cyclic group.}
+For abelian $H$, the algebra it generates on an irreducible module
+over $F_3'$ is a field, so $H$ is cyclic by faithfulness. The
+degrees of the local cyclotomic extensions
+$[F_3'(\zeta_{3^s}):F_3']=3^{s-1}$ show that its order is nine.
+Write $D=\Q_3(\xi)$ with $\xi=\zeta_9$ and $\pi=\xi-1$. Identify
+the local space with a line over $D$. The local lattice
+$I=L\otimes_{\Z}\Z_3$ is a fractional ideal of
+$\Z_3[\xi]=\OO_D$, since a generator of $H$ acts by $\xi$ for
+a suitable identification. Invariance of the Hermitian form
+under $H$ gives its expression
+\[
+           \Tr_{D/F_3'}(\gamma x\ol y),\qquad
+                 \gamma\in (D^{+})^\times,\qquad
+                 D^+=D^{\xi\mapsto\xi^{-1}} .
+\]
+Indeed the adjoint on the field sends $\xi$ to its inverse,
+and the trace pairing represents any linear functional.
+The relative different is generated by $3\xi^2$, from the minimal
+polynomial $X^3-\xi^3$. Its $\pi$-order is six, while the order of
+$\gamma$ is even. Consequently $I^\sharp=\pi^{-d}I$ for an even
+$d\ge0$. Since $\lambda$ is a unit times $\pi^3$, the rank
+condition on $I/\lambda I$ implies $d<3$. Thus $d=0$ or $2$.
+
+The lattice $\pi^{-d/2}I$ is self-dual. The discriminant module
+$I^\sharp/I$ for $d=2$ is a length-two block under $\xi$ with
+unique stable line $\pi^{-1}I/I$. By unimodular gluing the
+discriminant module of the orthogonal complement is identified
+with this module with pairing negated.
+ Adjoin the corresponding
+line there to obtain a self-dual lattice as well. These constructions
+are stable under the stated actions. To see this directly on the
+discriminant, the elliptic scalar at three acts through its reduction
+modulo $\lambda$, so the distinction between a generator and a
+scalar multiple does not change its unique invariant line.
+An additional negative normalizing action is semilinear for $D$,
+preserves $I$ and the unique prime of $\OO_D$, and therefore
+preserves all the indicated lattices. An automorphism of $D$
+of order two extending the nontrivial automorphism of $F_3'$
+is necessarily conjugation, by the cyclic group
+$(\Z/9)^\times$.
+\end{proof}
+
+\subsection{An elliptic minority and three irreducible majority dimensions}
+\label{cmthree:minority}
+
+We work over $\Q$. In this subsection assume that the minority
+factor $W$ of Lemma~\ref{partition:minority} is elliptic. Denote the
+majority fourfold by $C$, put $K=\Q(\zeta)$, and use $E_*$ of the
+majority type over $K$. Its underlying curve can be taken to be
+$y^2=x^3+1$. Write $\Gamma_+$ for the finite image of $G_K$ on
+$\Hom_{\OO}(E_*,C)$ and take a Sylow three-subgroup $H$ of
+$\Gamma_+$.
+
+\begin{proposition}\label{cmthree:minorityresult}
+Assume that $X$ has points everywhere locally and that the action of $H$
+over $\Q_3(\zeta)$ has an irreducible constituent of dimension three.
+Then $X$ is geometrically cyclic or $X(\Q)$ is nonempty.
+\end{proposition}
+
+\begin{proof}
+The constituent is defined over $K$ as a coefficient field. Indeed
+the remaining line has character valued in $\mu_3$, and the kernel
+of the corresponding linear equations is defined over $K$ and has
+dimension one. Its orthogonal complement is the desired three-space.
+These rational subspaces define geometric abelian factors $E_+, A$
+of dimensions one and three respectively.
+
+We use the integral homology lattice $\mathcal L$ of $J$ with its
+unimodular Eisenstein Hermitian form, positive on $C$ and negative
+on $W$ as in the proof of \eqref{scalarell:norm}. For a factor $V$
+denote the intersection lattice by $L_V$ and write
+$D_V=L_V^\sharp/L_V$ for its discriminant module, with its pairing
+modulo $\OO$. For a primitive factor and its orthogonal complement,
+$\mathcal L$ modulo the sum of the two intersection lattices is
+the graph of an anti-isometry on discriminant modules. We use this
+also at individual primes. On the finite groups the description
+agrees with torsion by taking a lattice fraction modulo the lattice.
+Over $K$ the Tate actions on $C$ and $W$ are respectively
+\[
+            \psi\,\Gamma_+,\qquad \ol\psi\,\omega
+\]
+where $\psi$ is the CM character of $E_*$ at the prime being used
+and $\omega$ is a character in $\mu_6$. In fact $W$ is a twist of
+$E_*$ with the opposite CM action. The same description applies
+to the polarization kernels at that prime.
+
+Apply Proposition~\ref{cmthree:recognition} to $A$ over the fixed
+field of the preimage of $H$, using its image on the constituent.
+The absolutely irreducible case gives cyclicity. We can therefore
+suppose the image on the three-space has order nine. Write
+$D=\Q(\xi)$ for a primitive ninth root $\xi$ acting there and
+$\pi=\xi-1$. At three we have
+\[
+              L_A^\sharp=\pi^{-d} L_A,\qquad d=0\text{ or }2 .
+\]
+Here and below lattice equalities at a prime denote the localized
+lattices.
+
+\paragraph{The split lattice at three.}
+For $d=0$, $M=J[\lambda]$ splits as the orthogonal sum of
+$A[\lambda]$ and a nondegenerate two-space. Take the joint positive
+pro-three group mapping onto $H$. Its action on the two-space is
+trivial, since its orthogonal group has order prime to three.
+On $A[\lambda]$ a generator acts by a single Jordan block of
+length three, by reduction modulo $\pi^3$. The elliptic scalar
+is trivial on reduction. This gives a line group of order three
+with nonzero square of the difference from the identity, by
+faithfulness on $M$. The only order-three case left in
+Proposition~\ref{definitepair:sylow} after the contraction argument
+is $I$, where that square is zero. This proves the assertion for
+$d=0$.
+
+Suppose $d=2$. The discriminant at three is killed by $\lambda$.
+If there is no other discriminant prime for $A$, the polarized
+automorphism acting as $\sigma$ on $A$ and as the identity on
+its complement proves geometric cyclicity by the tangent-cone
+argument of Proposition~\ref{cyclicbridge:definite}.
+We show that an additional discriminant prime is impossible.
+
+\paragraph{An additional prime forces descent.}
+Suppose a rational prime $p\ne3$ divides the discriminant of $A$.
+At $p$ the lattice of $C$ splits integrally into $A$ and $E_+$.
+Indeed for $h\in H$ mapping to a generator on $A$, the polynomials
+$\Phi_9$ on $A$ and $X^3-1$ on $E_+$ are relatively prime at $p$.
+Thus the $p$-part of $D_A$ is a summand of that of $D_C$. The latter
+is identified with the $p$-part of $D_W$, cyclic locally over
+$\OO$ since $W$ is elliptic. On a nonzero residual component of
+$D_A$ the operator $h$ has a primitive ninth root as eigenvalue.
+A ninth root of this order must therefore occur in an Eisenstein
+residue field, so $p\equiv\pm1\bmod9$ and $p\ge17$.
+
+We claim that $\Gamma_+$ preserves all three geometric eigenlines
+of $h$ in $A$. Work first over the completion at the indicated
+prime of $K$. The $p$-torsion of the indicated component of $D_C$
+is a stable line in $C[p]$. Dividing out the common scalar $\psi$
+gives a stable line for $\Gamma_+$ with $h$-character of order
+nine. The order of $\Gamma_+$ is prime to $p$, since an element
+of order $p$ would require at least $(p-1)/2>4$ dimensions over
+$K$. Lift the character of this line by Teichm\"uller representatives
+and use its averaging projector on the lattice. The projector is
+nonzero on reduction, so a character line occurs also in
+characteristic zero. It is one of the three indicated eigenlines
+since the corresponding eigenvalue of $h$ is simple. These
+eigenlines are defined over $D$ and conjugate over $K$, so all
+are stable, proving the claim.
+
+Consequently $\Gamma_+$ is abelian and acts on $A$ by a finite
+character $\alpha$ in $D^\times$, necessarily valued in $\mu_{18}$.
+On $E_+$ its character $\alpha_+$ takes values in $\mu_6$.
+The two factors are also preserved by complex conjugation.
+Indeed this conjugation acts semilinearly on the coefficient
+space of $C$, normalizes the positive group, and preserves the
+unique character line defined over $K$. The semilinear action
+here can be seen either on homology or on the homomorphisms from
+$E_*$, with the additional scalar from the homology of $E_*$ in
+the former description.
+
+\paragraph{CM inertia.}
+Write $\nu$ for the exponent of $p$ in the selected component of
+$D_A$, so it has length $\nu$ over the local Eisenstein ring.
+That component exhausts $D_C$ there by cyclicity.
+The discriminant identification with $W$ gives
+\begin{equation}\label{cmthree:congruence}
+                 \alpha_p=(\ol\psi/\psi)\,\omega
+                       \pmod{p^\nu}.
+\end{equation}
+The index $p$ on $\alpha_p$ specifies the embedding of $D$ in the
+completion of $K$ for that component. Indeed $D/K$ splits at the
+chosen prime, and the decomposition into the three eigenlines is
+integral there. Only one can contribute to the cyclic module.
+
+For use in \eqref{cmthree:congruence}, on inertia at the chosen
+prime the order of $\ol\psi/\psi$ modulo $p^\nu$ is
+\[
+       p^{\nu-1}(p-1)\quad(p\equiv1\bmod3),\qquad
+       p^{\nu-1}(p+1)\quad(p\equiv-1\bmod3).
+\]
+Here are details for this local calculation. The curve $E_*$ has
+good reduction. In the split case the height is one, and in the
+inert case two. For example this follows from the coefficient of
+$x^{p-1}$ in $(x^3+1)^{(p-1)/2}$ by the Hasse invariant.
+For height one just the formal summand of the two CM lines
+has nontrivial inertia, the other summand being \'etale. For
+height two the whole group is formal. Compare
+\href{https://wstein.org/sage_summer/bsd_comp/Serre-properties_galoisiennes_des_points_dordre_fini_des_courbes_elliptiques.pdf\#page=16}{Serre,
+\emph{Propri\'et\'es galoisiennes des points d'ordre fini des
+courbes elliptiques}, Propositions 11 and 12} at the first layer.
+If $q=p^{\rm height}$ then a formal point of exact order $p^\nu$
+has parameter of valuation $1/(q^{\nu-1}(q-1))$. This follows
+inductively from the linear term $pT$ and the first unit term,
+in degree $q$, in the multiplication series, as the base is
+unramified. The denominator forces transitivity under inertia on
+all such points, by their number. Thus the formal CM character
+has full unit image, and in the inert case taking the conjugate
+ratio divides the order by $p^{\nu-1}(p-1)$, as asserted.
+
+The two finite characters in \eqref{cmthree:congruence} have
+exponents dividing $18$. It follows that $\nu=1$ and $p=17$ or
+$19$. In particular inertia at $p$ acts through a character of
+order nine on the three-part of $\alpha$, because the ratio
+has order $18$ and $\omega$ has order dividing six.
+At any other candidate prime $p'\ge17$ inertia has image
+of exponent dividing six under $\alpha$, by the same congruence
+at $p$ and good reduction of $E_*$ at $p'$.
+Here reduction on the roots of unity of order $18$ is injective.
+Thus there is only one additional rational prime. At this prime
+the determinant of the Hermitian lattice of $A$ has valuation one.
+Indeed the discriminant component has length one at each prime
+over $p$ by Hermitian symmetry.
+
+\paragraph{The two elliptic factors.}
+Put $B=A^\perp=E_++W$ up to isogeny. At $p$ take an element $s$
+of inertia with $\alpha(s)$ of order divisible by nine. On the
+three-adic component of $D_A$, its action up to a scalar is a
+single nontrivial unipotent block of length two, by reduction of
+$\alpha(s)$ on $\pi^{-2}L_A/L_A$. The scalar is a unit. The
+same must hold on the corresponding component of $D_B$.
+On $B$ the two three-adic characters at $s$ are
+$\alpha_+(s),\omega(s)$, since $E_*$ has good reduction at $p$.
+Their ratio must be a primitive cube root. Indeed their residual
+signs must agree by the repeated eigenvalue, and equality of
+the characters themselves would give scalar action on the
+discriminant. In particular $L_B$ splits at every prime away from $3,p$.
+Indeed good reduction of $E_*$ at $p$ makes the same two
+characters appear at $s$ on those Tate modules, with unit
+difference. At $p$ the splitting follows instead from the splitting $L_C=L_A\oplus L_{E_+}$ there
+and the absence of any $p$-part of $D_{E_+}$ by cyclicity.
+
+At three the difference of the two inertia eigenvalues has
+valuation exactly one in $\lambda$. Applying their difference
+operators shows
+$\lambda L_B\subset L_{E_+}\oplus L_W$. The quotient by the
+sum of the intersection lattices injects on projection into
+the fractions modulo either lattice, so it has order at most
+three. It cannot be trivial, since the intersection lattices
+would then have scalar inertia action on their respective
+discriminants, which are killed by $\lambda$.
+
+Let the norms of generators of $L_{E_+},L_W$ be $m_+,-m_-$,
+respectively. Their three-adic valuations are both positive
+by the nontrivial gluing. Their sum is two since the Hermitian
+determinant of $B$ has three-adic valuation one and the index
+is three. Away from three the only discriminant is that at $p$,
+on the minority factor. We obtain
+\[
+                             m_+=3,\qquad m_-=3p .
+\]
+Divide the two generators by $\lambda$ to give coordinates of
+norms $1,-p$. Changing the sign of one if necessary gives
+\[
+          L_B=\{(x,y)\in\OO^2:x\equiv y\bmod\lambda\}.
+\]
+The requirement that the three-part of $D_B$ be killed by
+$\lambda$ forces $p\equiv1\bmod3$. For instance $(1,p^{-1})/\lambda$
+belongs to the dual locally at three. Thus $p=19$.
+
+\paragraph{An integral square obstruction.}
+It remains important that the original field is $\Q$, so the
+action of actual complex conjugation must respect the same
+gluing at three and at $19$. We compute its constraint.
+
+Write $D^+$ for the real subfield of $D$. The global lattice
+$L_A$ is a fractional ideal of $\OO_D$, since $\xi$ acts
+integrally. The class number of $D$ is one. Indeed the
+discriminant has absolute value $3^9$, giving a Minkowski
+bound less than five, and the sole prime ideal of norm less
+than five lies over three and is generated by $\pi$. Thus we
+can take $L_A=\pi\OO_D$. Its Hermitian form is
+\[
+              \tfrac13\Tr_{D/K}(\gamma x\ol y)
+\]
+for a totally positive $\gamma$ in $D^+$. The form for
+$\gamma=1$ is unimodular on $\OO_D$, as can be seen in the
+basis $1,\xi,\xi^2$. Therefore
+$\Nm_{D^+/\Q}\gamma=19$, by the determinant $3\cdot19$
+on $\pi\OO_D$. The element $\gamma$ is a unit at three
+by $d=2$, and is integral elsewhere by integrality of the
+polarization. Put $t=\xi+\xi^{-1}$, with minimal polynomial
+$X^3-3X+1$. The three conjugates of $3-t$ have norm $19$
+and generate the three different primes above $19$. We may
+choose the primitive root so that $\gamma/(3-t)$ is a totally
+positive unit. Such units in $D^+$ are squares. Indeed the unit
+$t$ and its conjugates have the three distinct signatures with
+one negative entry, exhausting all sign patterns by products,
+and the unit group modulo squares has order eight by Dirichlet's
+unit theorem. Changing basis by a unit thus gives $\gamma=3-t$.
+
+On $L_A$ complex conjugation has the form $x\mapsto u\ol x$.
+It normalizes the subgroup of ninth roots in the finite image
+on $A$ and its conjugation on $D$ is an involution extending
+the nontrivial involution on $K$. Thus it induces the ordinary
+bar on $D$. The unit $u$ has $u\ol u=1$, so $u\in\mu_{18}$,
+and a change of basis by a root of unity reduces it to a sign
+$\epsilon_A$. Likewise on the two coordinates for $B$ the
+actions are conjugation times Eisenstein units. The residues of
+these units modulo $\lambda$ must agree to preserve $L_B$.
+Changes of basis by cube roots reduce both units to the same
+sign $\epsilon_B$, preserving the displayed lattice description.
+These conjugations act on integral homology, and hence on its
+fractions modulo the lattice.
+
+The line $\OO_D/\pi\OO_D$ in the three-primary part of $D_A$
+is the unique line invariant under the nontrivial Jordan action
+above. On $D_B$ the corresponding line is represented locally
+by $\OO^2/L_B$. Indeed both lines are invariant under the
+indicated inertia element. Complex conjugation acts on them
+by $\epsilon_A,\epsilon_B$ respectively. Equivariance of the
+gluing gives $\epsilon_A=\epsilon_B$.
+
+At $19$ use generators $1/\gamma$ and $(0,1/19)$ of the two
+local discriminants, which are free of rank one over
+$\OO/19\OO$. Their norms are respectively
+\[
+ \tfrac13\Tr_{D/K}\big(1/(3-t)\big)
+       =\frac{27-3}{3\cdot19}=\frac8{19},
+                    \qquad-\frac1{19}.
+\]
+The trace is the logarithmic derivative of the minimal polynomial
+of $t$ at three. An anti-isometry commuting with complex
+conjugation must send the first generator to $b$ times the second
+with $\ol b=b$, because the two signs agree. Hence $b\in\F_{19}$
+and $b^2=8$. This is impossible since $8$ is a nonsquare modulo
+$19$. This excludes the additional prime and proves the proposition.
+\end{proof}
+
+
+\subsection{Keeping the full cyclotomic group when the minority has dimension two}
+
+\begin{corollary}\label{cmthree:surface}
+Suppose $X$ is defined over $\Q$, the minority factor $W$ has
+dimension two, and the action of $H$ on the majority threefold
+$C$ is irreducible over $\Q_3(\zeta)$. Then either $X$ is
+geometrically cyclic or already over $K=\Q(\zeta)$ the rational
+three-adic image algebra is
+\[
+               \Q_3(\zeta_9)\times
+               \End_{\Q_3(\zeta)}(V_3 W).
+\]
+In the latter case there are stable self-dual lattices on both
+factors, including for the action over $\Q$, and the negative
+action on the field factor is conjugation.
+\end{corollary}
+
+\begin{proof}
+Use $C$ for $A$ in Proposition~\ref{cmthree:recognition}.
+Only the cyclic group of order nine needs consideration.
+Again the three-part of $D_C$ is killed by $\lambda$, so in
+the absence of any other discriminant prime the tangent-cone
+argument proves cyclicity.
+
+Suppose $p\ne3$ occurs. The same gluing argument gives a stable
+nonzero subspace of the residual three-space of $C$ at a prime
+above $p$. Its dimension is at most two since the complementary
+lattice on $W$ has rank two over the Eisenstein ring. Its
+restriction to the order-nine generator is a proper subspace
+in a representation with minimal polynomial $\Phi_9$ over $\Q$,
+and eigenvalues a triple of conjugate primitive ninth roots over
+$K$. Thus $p\equiv\pm1\bmod9$, since otherwise those three
+eigenvalues are conjugate over the Eisenstein residue field.
+Here $p\ge17$, so $p\nmid|\Gamma_+|$. Either this subspace or an
+invariant complement is a line. The character projector argument
+above then gives stability of all three eigenlines under
+$\Gamma_+$. Its image lies in $\mu_{18}$, and the algebra on
+$C$ is the indicated field already over $K$.
+
+Apply Lemma~\ref{partition:minority} over $K$ for the other
+factor. The product follows by simplicity and inequivalence.
+The order-nine group is normal in $\Gamma_+$, and complex
+conjugation preserves it. Hence Proposition~\ref{cmthree:recognition}
+supplies the stable lattices and the assertion on the negative
+action. In particular we have avoided a further extension over
+$K$ of even degree in using Lemma~\ref{partition:minority}.
+\end{proof}

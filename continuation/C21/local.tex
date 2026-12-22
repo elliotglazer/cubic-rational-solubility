@@ -1,0 +1,369 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage[margin=0.95in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={A local exclusion criterion for the moving Hesse sections}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\F}{\mathbf F}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\ur}{\mathrm{ur}}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\Large\bfseries A local exclusion criterion for the moving Hesse sections\par}
+\medskip
+Supplement to \emph{Moving Hesse sections of a family of cubic surfaces}\\
+Working note \enspace $\cdot$ \enspace 22 December 2026
+\end{center}
+\begin{abstract}
+For the one-parameter family in the companion manuscript we
+determine when a smooth local section can have points while its
+row class fails the local isogeny condition. There are precisely
+three congruence cases. A quadratic extension of the three-adic
+field suffices in all three. Outside them no finite extension of
+any completion suffices. This local assertion is unconditional.
+\end{abstract}
+\section{The criterion}
+Let \(h\in\Q^\times,\ H=h^3\), with \(H\ne1,1/8\).
+Write \(M=1-8H,\ D=9-8H\), and choose
+\(s=(5-8H+\sqrt{MD})/4\), so \(8Hs=(2s-1)(2-s)\).
+Use the conic of sections and isogeny of \emph{Moving Hesse
+sections of a family of cubic surfaces}, Sections 3 and 4,
+referred to below as [M]. Say a scalar class is \emph{admissible}
+if it belongs to the local primary isogeny Kummer subgroup.
+Thus the moving class w is admissible precisely when the
+section has a local point. After adjoining s and the cube roots
+of unity the row class \(\rho\) is \([2s-1]\). Brackets denote
+classes modulo cubes.
+
+\begin{theorem}
+There is a smooth moving section over a finite extension
+of the completion of \(\Q\) at a place p, with w admissible
+and \(\rho\) inadmissible, if and only if \(p=3\) and the
+parameter satisfies one of the conditions
+\[
+ v_3(h)=1,\qquad v_3(M)=2,\qquad
+ v_3(M)=3\ \text{and}\ M/27\equiv1\bmod3 .
+\]
+In each case a quadratic extension suffices, and the desired
+sections include a nonempty open set of local parameters.
+\end{theorem}
+
+The positive assertion is proved by the two local constructions
+in [M], Section 9. They work on the smooth open irrespective
+of whether the global surface was settled by an earlier direct
+construction. The real and complex places have no nontrivial
+scalar classes. We prove the converse below.
+
+For this purpose pass to a field containing both signs by an
+extension of degree prime to three. Restriction detects the
+vanishing of the resulting torsor by corestriction. Over any
+such field the scalar class \([r]\) is admissible exactly when
+\begin{equation}\label{eq:cover}
+             x^3+r^2 y^3+mr z_0^3=3rxyz_0,\qquad m=1-a
+\end{equation}
+has a point. This follows from the Hesse equation in [M],
+Section 4, on dividing by r. The subgroup contains \([m]\)
+by putting \(x=0\). Representatives of r may be changed by
+cubes, with a corresponding scaling of \(y,z_0\). Throughout,
+m in the equation retains its actual value. We can omit
+finitely many parameters by local constancy of both Kummer
+conditions on smooth sections, as in [M], Section 4.
+Conjugating \(s\) to \(1/s\) negates both classes and
+leaves a fixed.
+
+\section{Places away from three}
+Let p be finite and different from three, with v the normalized
+valuation over p. We first record three rules.
+\begin{enumerate}
+\item If \(v(a)>0\), the admissible subgroup is zero.
+For a noncube r, write \eqref{eq:cover} as
+\[
+ N(x+\sqrt[3]{r^2}\,y+\sqrt[3]r\,z_0)=ar z_0^3 .
+\]
+For r a noncube unit the left side is a unit on primitive triples
+by residue independence. For a ramified class use inversion
+and scaling to arrange \(v(r)=1\). The left side has valuation
+\(\min(3v(x),2+3v(y),1+3v(z_0))\), too small.
+\item If \(v(a)\le0\) is a multiple of three, all units
+are admissible. For \(v(a)=0,\ v(m)>0\) use the full condition
+in [M], Section 4. This also follows by lifting a smooth
+residue point on the nodal cubic \eqref{eq:cover}. At good
+reduction use the unramified condition. For \(v(a)<0\) scale
+\(z_0\) so the coefficient of \(z_0^3\) becomes a unit and
+the mixed coefficient has positive valuation. The reduction
+for unit r is a smooth diagonal cubic over a finite field,
+so a point lifts.
+\item If \(v(a)<0\) is not divisible by three, the admissible
+subgroup is \(\langle[m]\rangle\). Indeed no noncube unit
+r can occur. The first two terms of \eqref{eq:cover} have sum
+of valuation \(\min(3v(x),3v(y))\) by the residue test,
+the third has different valuation modulo three, and the
+minimum is strictly below \(v(xyz_0)\). As \([m]\) has
+nonzero valuation modulo three, the assertion follows.
+\end{enumerate}
+
+\subsection{Rescaling the triangle equation}
+Interchange \(s\) and \(1/s\) if needed. This negates both scalar
+classes and leaves a fixed. When s is small, \(2s-1\) is a cube.
+Thus we need only treat s a unit, and then for \(p=2\) the row
+is again a cube. Assume \(p>3\) and a nonzero row. If \(s\equiv1/2\)
+use \(1/s\equiv2\) instead. Then \(r_0=2s-1\) is a noncube unit
+and \(s\not\equiv1\). Moreover \(s\not\equiv-1\). Indeed
+\(H\equiv9/8\) would make 3 a cube in the residue field, hence
+also \(r_0\equiv-3\).
+
+Divide \(Y\) in [M], Section 4, by \(F/(s-1)\), where
+\(F=s^2+2s+4,\ G=4s^2+2s+1\), and denote the new variable by y.
+Put \(z=y^3\). Write
+\[
+\begin{gathered}
+ A=\frac{(2s-1)F}{4s^2(2-s)(s-1)},\quad
+ B=-\frac{(2s-1)(s-1)}{2s(2-s)G},\quad
+ c=\frac{G}{2s(s-1)},\\
+ t=\frac{(2s^2+3s+2)^2}{2s(s-1)^2}=\tau,\qquad
+ (z_i)_{i=1}^4=
+ \left(\frac{(s+1)(2s-1)}{2s(2-s)},
+ \frac{2s-1}{4(s+1)(2-s)},\frac1{s^2(2-s)},\frac{2s-1}{8s^3}\right).
+\end{gathered}
+\]
+The symbols \(A,B,t\) here are local to this section. Substitution
+in the triangle identities of [M], Section 4 gives
+\[
+ W=B\frac{A-z}{B-z},\quad w=[W],\qquad
+ a=\frac{t\prod_i(z-z_i)}{(y(z-A)+c(z-B))^3},\qquad
+ B\frac{A-z_i}{B-z_i}=z_{5-i}. \tag{2}
+\]
+Also \([z_3]=[z_4]=\rho\) and \(A/B=1-t\).
+
+\subsection{Unit values of the parameter}
+Suppose \(s\not\equiv2\). Here \(H=h^3\) is a unit, as are all \(z_i\).
+After inversion if needed we can take G a unit, since
+\(G-4F=-3(2s+5)\) and \(F(-5/2)=21/4\), with the sole
+possible common root at \(p=7,\ s\equiv1\), already excluded.
+The inversion keeps \(2s-1\) a unit. Hence B,c are units,
+and A,t are integral.
+
+Suppose first t is a unit. At \(v(y)<0\) we have \(v(a)=0\).
+At integral y, unless some \(z_i\equiv z\), the valuation of a
+is nonpositive and a multiple of three. Only \(z_1,z_2\) can
+match z. At either such match the identity
+\((B-z_i)(B-z_{5-i})=B(B-A)\) shows both factors are units.
+Hence \(W\equiv z_{5-i}\) is a noncube unit. The three elementary
+rules now give the assertion.
+
+If t has positive valuation then \(H\equiv1\), hence D is a cube
+unit. All four \(z_i\) are noncube units since their classes are
+\(-\rho\pm\sigma,\rho,\rho\), where \(\sigma=[D]\). Also \(A\equiv B\) is one of them
+modulo the maximal ideal by the same product identity. Thus W is
+a noncube unit at every y, and again the rules suffice.
+
+\subsection{Parameters of positive valuation}
+Suppose \(s\equiv2\), so \(n=v(h)>0\). Define
+\[
+ (\widehat y,\widehat z,\widehat A,\widehat B,\widehat z_i,\widehat c)
+     =(hy,Hz,HA,HB,Hz_i,ch).
+\]
+This scales \(W\) by a cube and preserves \(a\). Direct substitution gives
+\[
+ t\equiv64,\quad
+ \widehat A\equiv\widehat z_1\equiv 27/64,\quad
+ \widehat z_2\equiv\widehat z_3\equiv3/64,\quad
+ \widehat z_4=Hz_4,\quad \rho=[3].
+\]
+Here \(F\equiv12,\ G\equiv21\), so \(v(c)\ge0\),
+\(v(\widehat B)=-v(c)\), and \(c\widehat B\) is a unit,
+also at \(p=7\). We have
+\[
+ \frac{\widehat B}{\widehat B-\widehat z_1}\equiv\frac1{64},
+ \qquad v(\widehat A-\widehat z_1)=3n                       \tag{3}
+\]
+by (2) and \(\widehat A/\widehat B=1-t\). Indeed
+\(1-\widehat z_1/\widehat B\equiv t\).
+
+At \(v(\widehat y)<0\) the valuation of a is zero, since the
+first term of the denominator dominates and each numerator
+factor has valuation \(3v(\widehat y)\).
+At \(v(\widehat y)>0\) the last numerator factor has valuation
+\(3\min(v(\widehat y),n)\), since \(z_4\) is a noncube unit.
+The other factors are units and the denominator's inner
+expression has valuation at least \(\min(v(\widehat y),n)\).
+Thus \(v(a)\) is a nonpositive multiple of three.
+For \(\widehat y\) a unit only the first numerator factor
+can have positive valuation. Put
+\(\lambda=v(\widehat z-\widehat z_1)\). We need only treat
+\(\lambda>0\). Then \(\widehat B/(\widehat B-\widehat z)\)
+is a unit congruent to \(1/64\), so the second term of the
+denominator's inner expression has valuation exactly n.
+
+For \(\lambda>3n\), (3) gives \(v(a)=\lambda-3n>0\) and
+\([\widehat W]=[\widehat z_4]=\rho\ne0\). For \(\lambda=3n\),
+\(v(a)=0\). For \(0<\lambda<3n\) we have
+\(v(a)\le\lambda-3\min(\lambda,n)<0\). Only
+\(3\nmid\lambda\) needs consideration. The valuation of
+\(\widehat W\) is \(\lambda\), congruent to \(v(m)\) modulo
+three. Yet
+\[
+ \frac{\widehat W}{m}
+ \ \sim\
+ \frac{1/64}{64\,(24/64)^2(27/64)}
+ \ \sim\ 3
+\]
+modulo cubes. Indeed \(m\sim-a\), the denominator of a is
+a cube, \((\widehat z-\widehat A)/(\widehat z-\widehat z_1)\)
+reduces to one, and the other three numerator factors give the
+displayed differences. Consequently \([\widehat W]\) is not
+a multiple of \([m]\). The last elementary rule excludes w.
+This settles every prime away from three.
+
+\section{The three-adic calculation}
+Write \(v(3)=1\) on the arbitrary finite extension under
+consideration. Write \(O_{\ge b}\) for a quantity of valuation
+at least b, and \(\sim\) for equality modulo cubes. By the
+logarithm every \(1+O_{>3/2}\) is a cube. We may choose either
+embedding of the sign field as before.
+
+\subsection{Unit parameters and poles}
+
+Suppose first \(v(h)<0\). The two values of s have opposite
+orders \(\pm v(H)\), so take the small one. The row representative
+\(2s-1=-1+O_{\ge3}\) is a cube. For \(v(h)=0,\ h\equiv1\bmod3\)
+we have \(H\equiv1\bmod9\) and
+\[
+  2s-1\equiv\frac{-5\pm\sqrt{-7}}2
+       =\left(\frac{1\mp\sqrt{-7}}2\right)^3\bmod9 .
+\]
+Thus the row again vanishes. The other units h have
+\(H\equiv-1\bmod9\), hence \(v(M)\ge2\).
+Write \(\sigma_0=s-1\), with \(v(\sigma_0)=v(M)/2\).
+If \(v(M)>3\) then \(2s-1=1+2\sigma_0\) is a cube.
+It remains among these units to consider the case
+\(v(M)=3,\ M/27\equiv-1\bmod3\). Put
+\(\varpi=\sqrt{MD}/3\). The polynomial of
+\((\sqrt[3]{2s-1}-1)/\varpi\) reduces over \(\F_3\) to
+\[
+             X^3+X-2\sigma_0/\varpi^3 .
+\]
+It has a simple root since \(X^3+X\) acts by doubling. Hensel
+lifting again gives a trivial row.
+
+\subsection{Parameters divisible by nine}
+Assume \(n=v(h)\ge2\). Take \(\sqrt{MD}/3\equiv1\bmod3\), with d as in [M],
+Section 9. Return to the unscaled coordinate Y and the
+notation \(g,\tau,a_1,b_1,\gamma,\kappa,d_6\) of [M],
+Sections 2 and 3. Set \(c_*=a_1\kappa/b_1\).
+Then
+\[
+ \begin{gathered}
+   2s-1\sim3,\qquad g=63+O_{\ge6},\qquad b_1=1+O_{\ge4},\\
+   a_1=-49H(1+O_{\ge4})/9,\qquad c_*=833+O_{\ge4}.
+ \end{gathered}
+\]
+Indeed \(2s-1=3+O_{\ge5}\), \(a_1b_1=-HD/d^2\) with d equal
+to \((9/7)(1+O_{\ge4})\), and \(b_1\) tends to one by the
+choice of sign. The sextic formula gives
+\[
+ c_*=(1-a_1/b_1)(1-3\tau)+\gamma d\,\tau^2/b_1,\qquad
+ \gamma d=1/4+O_{\ge4},\qquad \tau=64+O_{\ge6}.
+\]
+The limiting value is \(1-192+64^2/4=833\).
+In this section put
+\[
+ B=-\frac{a_1Y^3}{b_1g},\qquad Z=\frac{a_1d_6(Y)}{b_1Y^3}.
+\]
+Using the expressions of [M], Section 9, gives
+\begin{align*}
+ Z&=c_*-gB+3g(B-g)/Y+3g^2(B+1)/Y^2+g^3/Y^3,\\
+ W&=\frac{a_1^2}{b_1^2g^2}\frac{B-g}{B+1},\qquad
+ m=\frac{(B-g)(B+1)Z}{(B-g+(g/Y)(B+1))^3}.
+\end{align*}
+Thus \(v(B)=3n-4+3v(Y)\), and
+\[
+ B\sim7/3,\qquad w=[W]=\left[\frac{B-g}{B(B+1)}\right],
+ \qquad \rho=[7/B]=[3].
+\]
+Assume w admissible. We exhibit admissibility of the row in
+three separate ranges.
+
+\paragraph{Large parameters.}
+Suppose \(v(Y)\le0\). If \(v(B-7)>3/4\), then \(w=2\rho\), since
+\[
+          B(B-g)+49(B+1)=(B-7)^2+(63-g)B
+\]
+has valuation \(>3/2\), and \(49(B+1)\) is a unit.
+Otherwise take \(\beta=-7(B+1)/(B-g)\), representing
+\(\rho-w\). In \eqref{eq:cover} put
+\[
+ r=\beta,\qquad x=\beta X,\qquad y=1,\qquad
+ z_0=1+\frac{g(B+1)}{Y(B-g)} .
+\]
+Thus \(mz_0^3=(B+1)Z/(B-g)^2\). The equation becomes
+\[
+ f(X)=-49(B+1)X^3+7(B-g)(1-3X)-Z-21g(B+1)X/Y=0.
+\]
+With \(g=63,\ Z=833-63B\) and \(1/Y=0\), it has the root one.
+In the actual equation
+\begin{align*}
+ f(1)&=(g-63)B+14g-49-c_*
+      -3g(B-g)/Y-3g^2(B+1)/Y^2\\
+     &\hspace{2em}{}-g^3/Y^3-21g(B+1)/Y,\\
+ f'(1)&=-21(8B+7-g)-21g(B+1)/Y.
+\end{align*}
+If \(v(B)<0\), divide by B. The derivative has valuation
+one and the error valuation at least three. For integral B
+with \(v(B-7)=0\) the same bounds hold as written. For
+\(0<v(B-7)\le3/4\) we have \(v(Y)=(4-3n)/3\le-2/3\).
+The derivative therefore has valuation at most \(7/4\) and
+the error valuation at least \(11/3>7/2\).
+In all cases Hensel lifting gives admissibility of \(\rho-w\).
+
+\paragraph{Intermediate parameters.}
+Suppose \(0<v(Y)<3/2\). Here \(v(B)>2\) and \(Z=833+O_{>3/2}\). Consequently
+\[
+ \frac{3m}{W}\sim (B+1)^2 Z\,3b_1^2g^2/a_1^2\sim17
+\]
+by \(833=49\cdot17\). The last quantity is a cube modulo
+nine and hence a cube. Thus \(\rho=w-[m]\) is admissible.
+
+\paragraph{Small parameters.}
+Suppose \(v(Y)\ge3/2\). Set \(z=Y/g\), with \(v(z)\ge-1/2,\ v(B)\ge13/2\), and put
+\[
+ C=-(1+B+z(B-g)),\qquad
+ m_*=mC^3=g(1-B/g)(1+B)\frac{a_1d_6(Y)}{b_1g^3}.
+\]
+Here C is a unit. The last factor on the right is
+\[
+ 1+3z-3gz^2+c_*z^3+(a_1/b_1)g^2 z^4(gz^2-3z-3).
+\]
+Hence
+\[
+ M_*=\frac{m_*}{9}
+   =7(1+3z-189z^2+833z^3)+O_{\ge4+3\min(0,v(z))}.
+\]
+Use \(r=3,\ z_0=C/3\) in \eqref{eq:cover}. The equation is
+\[
+                x^3+9y^3+M_*=3Cxy .
+\]
+Put \(e=z-1\) and take \(x=e\) for \(v(e)<2\), \(x=9\)
+otherwise. Write \(b=v(x)\in[-1/2,2]\) and
+\(D_x=(x^3+M_*)/3\). For \(x=e\) the main polynomial of
+\(D_x\) is
+\[
+            1512+4956e+5390e^2+1944e^3 ,
+\]
+with coefficient valuations \(3,1,0,5\).
+It follows that \(v(D_x/x)\ge r_1=\min(b,1)\). Indeed
+\(v(D_x)\ge\min(3,1+b,2b)\) for \(b\ge0\) and
+\(v(D_x)\ge2b\) for negative b, including the error.
+When \(v(e)\ge2\), changing x to nine preserves the lower
+bound three. On the ball \(v(y)\ge r_1\) the map
+\[
+                      y\longmapsto\frac{D_x+3y^3}{Cx}
+\]
+is a strict contraction since \(1+2r_1-b>0\). Its fixed
+point gives the row condition. This completes the proof.
+
+\end{document}

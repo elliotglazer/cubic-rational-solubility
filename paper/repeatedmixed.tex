@@ -1,0 +1,277 @@
+\section{A mixed surface and a repeated majority character}
+\label{sec:repeatedmixed}
+
+Here $m=2$ in Lemma~\ref{partition:minority} and the positive
+Sylow has character multiplicities $(2,1)$ on the pure threefold
+$C$. Suppose $X$ has points everywhere locally but no rational
+point. Thus $S=A$ by Proposition~\ref{repeatedthree:shape}.
+Write $W$ for the minority surface and put
+\[
+       K=T\cap V_3W,\qquad L=T\cap V_3C,\qquad
+       D_W=K/\lambda K,\quad D_C=L/\lambda L,
+\]
+including the same cyclotomic sign in both Tate spaces as in
+$T$. We use the notation $L_0,w,w',y,v,D_0$ and the normalized
+Hermitian form $H$ of Section~\ref{sec:repeatedthree}. In
+particular $D_W=D_C^\perp$ by saturation. Call the case
+$u\cdot v=0$ radical, since then $D_0$ is the radical of
+$D_C$. The full action on the lines, including the negative
+coset, will be denoted by $\Gamma$. The word positive refers
+to the group over $\Q(\zeta)$.
+
+\subsection{Descent from the positive Sylow}
+
+\begin{proposition}\label{repeatedmixed:group}
+The Sylow $A$ is normal in $\Gamma$, and $\Gamma$ preserves $Z$.
+Let $\delta$ be the sign of its action on $Z$. On $E=Z^\perp/Z$
+each element induces $\epsilon\tau$ for a single sign $\epsilon$
+and a permutation $\tau$ of the three coordinates. We have
+$\delta=\operatorname{sgn}\tau$.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item In the nonradical case $\epsilon=\chi\delta$ and
+the positive action on the repeated character space is scalar.
+\item In the radical case $\epsilon=\chi$. The positive action
+on the repeated character space is scalar if $\delta$ is
+trivial on the positive group. Otherwise all three majority
+axes are defined over $\Q$ and have pairwise distinct characters
+on the positive group.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+In the radical case $D_W=D_0$ is stable, and $A$ acts trivially
+on each graded piece of
+\[
+                      D_0\subset D_0^\perp\subset M.
+\]
+The kernel on the graded pieces is a three-group, so it is
+precisely $A$. Its differences on $D_C$ span $Z$, giving
+stability of $Z$.
+
+In the nonradical case normalize $v$ onto the third coordinate
+as in Corollary~\ref{repeatedthree:residues}. Then
+$D_W=Z+\langle e_1-e_2\rangle$ has radical $Z$, which is
+therefore stable. The induced action on $E$ is by signed
+permutations, since the vectors of dot square one have just one
+nonzero entry. It has to preserve the line of $e_1-e_2$,
+so its order is a power of two. The kernel of the action
+on the graded pieces of $Z\subset Z^\perp\subset M$ is again
+a normal three-group and must contain $A$.
+
+For both cases the orthogonal transformations trivial on
+these graded pieces are exactly the rotations $V$ of
+\eqref{definitepair:rotations}: their action is determined
+by the $E$-component of the transform of $h$, by orthogonality.
+For a signed permutation on $E$ there is a Weyl lift given by
+the permutation multiplied by its sign and by independent
+negative conjugations in the internal Eisenstein coordinates,
+as in Lemma~\ref{definitepair:model}. These act on $Z$ by the
+sign of the permutation, since negative conjugation fixes
+$\lambda_d e_i$. There is no other sign on $Z$ for the same
+action on $E$. Indeed changing both outer signs while fixing $E$
+would, after multiplication by the lift of $-1$ on $E$ fixing
+$Z$, give $-1$ on the graded pieces and hence, up to a rotation,
+$-1$ on $M$. This is excluded in the Weyl group.
+
+Conjugation of rotations acts on their parameters by the signed
+permutation multiplied by $\delta$. Since it preserves $A$,
+the three signs in the signed permutation must agree.
+In particular the conjugation action on $A$ is
+$x\mapsto\delta\epsilon\tau x$.
+
+For the finite majority action use the source
+$E_*:Y^2=X^3+16$ with its majority deck action. Its first
+kernel is rational. In the positive image on $T$ together with
+the Tate line of $E_*$, the inverse image of $A$ is pro-three,
+since the simultaneous reduction kernel is pro-three. This
+image determines the action on the Hom lattice by evaluation.
+Thus the positive Sylow in these data is normal also under
+the full action. Its two character spaces are preserved
+separately because their dimensions are different. This proves
+descent of both factors to $\Q$. Conjugation by a negative
+element inverts the character values by semilinearity, so that
+$\psi$ transforms by $\chi$.
+
+In the nonradical case $\psi(r_x)$ is proportional to $x_3$,
+and $\tau$ preserves the third position. In the radical case it
+is proportional to $x_2-x_1$ on $A$: a nonconstant vector of
+coordinate sum zero has three distinct entries. On this plane
+permutations act on the difference $x_2-x_1$ by their sign,
+as seen on a three-cycle and a transposition. Comparing with
+$\chi$ gives the asserted identities for $\epsilon$.
+
+On $D_0$ the two graded characters of the flag with first line
+$Z$ are $\delta,\epsilon$. The positive projective action on
+the repeated Hom space is finite of order prime to three since
+its Sylow acts by scalars. It embeds on reduction into the
+projective group, the kernel of projective reduction being
+pro-three. When the two residual signs agree, the reduced
+positive projective group is unipotent, so is trivial. When
+they disagree, the positive projective action has order two,
+as the diagonal ratio has order two and its kernel is unipotent
+on reduction. A lifting element with distinct residual signs
+has two eigenlines defined over $\Q(\zeta)$ as a coefficient
+field. Indeed its projective involution property gives opposite
+eigenvalues and either one squares to a unit of $\Z[\zeta]$.
+This unit has residue one, hence is in $\mu_3$ and is a square
+in the Eisenstein field. The two eigenspaces split the lattice
+at three since their eigenvalue difference is a unit. No
+negative element can exchange them: it normalizes the positive
+projective action and preserves the distinguished reduction
+$Z$. Thus both define elliptic images over $\Q$. Their
+characters are distinct from the singleton by restriction to
+the Sylow.
+\end{proof}
+
+In the last alternative of (ii) the self-dual lattice condition
+on the minority surface poses no additional difficulty.
+The full group on the graded pieces of $D_0\subset M$ refining
+the flag by the coordinate $Z$ and the orthogonal flag
+has only one-dimensional composition factors. More explicitly,
+in the radical case the full group acts on $D_0$
+through a triangular group with diagonal signs, whose kernel on
+the diagonal is a three-group. Its action on
+$D_0^\perp/D_0$ is also a sign, and the remaining graded action
+is dual to that on $D_0$. Thus $\Gamma/A$ is an elementary
+abelian two-group. The joint action on the Tate lattice and
+the cyclotomic sign has a normal pro-three subgroup with the
+same type of quotient. Any nonzero stable space modulo
+$\lambda$ has a stable line by taking invariants there and
+then a simultaneous sign eigenvector. This permits the
+successive enlargements in Lemma~\ref{properprecision:choices}.
+
+\subsection{A discriminant character in the nonradical case}
+
+Work in case (i), with $v$ on the third coordinate. Let
+$m'=H(w',w')$ for a primitive singleton generator, and write
+$n=v_3(m')$. Denote the character on this axis in the positive
+Tate space by $\rho'$, including the common elliptic scalar.
+
+\begin{proposition}\label{repeatedmixed:inertia}
+The discriminant module $K^\sharp/K$ is cyclic of
+$\lambda$-length $2n$ and has character $\rho'$ on the
+positive group. In particular if $9\mid m'$, at every prime of
+residue characteristic different from three the three-part of
+the inertia action on the lines is contained in $I$.
+If $n=1$, the rational Hermitian space on $W$ at three is
+anisotropic.
+\end{proposition}
+
+\begin{proof}
+As in Proposition~\ref{repeatedthree:four}, the pairing of
+$w$ with a lift of $u$ in $L_0$ has valuation one. Hence
+$L_0^\sharp=\lambda^{-1}L_0$. The determinant of $L$ is
+$\det(L_0)m'/3$ up to a unit norm. Its reduction has rank two,
+so the discriminant is cyclic of length $2n$. It is generated
+by the class of
+\[
+                         w'/m'+\xi,\qquad \xi\in L_0^\sharp ,
+\]
+where we choose $H(w,\xi)\equiv1\bmod\lambda$ (using either
+Hermitian convention). Such a choice exists since $w$ is
+primitive in $L_0$. It gives integral pairing with $y$, and the
+coefficient of $w$ in the basis formed by a basis of $L_0$
+starting at $w$ and the vector $y$ has valuation $-2n$.
+The difference from the scalar $\rho'$ on this generator
+belongs to $L_0$: on the repeated part the positive character
+differs from $\rho'$ by a multiple of $\lambda$, since the
+actions on the two reductions of $w$ and $w'$ agree on $Z$.
+Unimodular gluing transfers the assertion to $K$.
+
+In $K$ split off a unit norm vector, leaving the other
+basis vector of norm $3^n$ times a unit. In this order reversed
+their reductions span $Z$ and its complement in
+$D_W=Z+\langle e_1-e_2\rangle$, respectively. If an element
+$g$ in the positive pro-three Sylow rotates by $x\in A$ with
+$x_1\ne x_2$, its matrix has upper right entry a unit by
+\eqref{definitepair:rotations}. The lower left entry has
+valuation $2n$ by orthogonality of the columns. The upper
+left entry agrees with $\rho'(g)$ modulo $\lambda^{2n}$ by
+the discriminant calculation. Thus
+\[
+                 v_\lambda\det(g|_K-\rho'(g))=2n ,
+\]
+since the lower right entry agrees with $\rho'(g)$ modulo
+$\lambda$. For inertia away from three the two eigenvalues
+and $\rho'(g)$ must all be cube roots of unity, as in
+Proposition~\ref{scalarell:inertia}. The determinant can have
+finite valuation only two, which proves the inertia assertion
+for $n>1$: the only rotations in $A$ with $x_1=x_2$ are in $I$.
+Here one can conjugate the pro-three part of inertia into the
+chosen Sylow. The subgroup $I$ is normal in $\Gamma$ by the
+action on rotation parameters proved above.
+
+Finally if $n=1$, the residue of $m'/3$ is one by
+Corollary~\ref{repeatedthree:residues}. Thus $\det(L)/3$
+has residue $-1$. Gluing gives residue $1$ for
+$\det(K)/3$, since the determinant of $T$ is $-1$ up to
+a unit norm. The negative of $\det(K)$ is not a norm from
+$\Q_3(\zeta)$: after removal of the norm $3$ it reduces to
+$-1$. This proves anisotropy by diagonalizing the binary form.
+\end{proof}
+
+\begin{corollary}\label{repeatedmixed:away}
+In the nonradical case assume some rational prime $p\ne3$
+has a three-part of inertia on the lines not contained in $I$.
+Then the actual degree $m'$ of the singleton's polarizing line
+bundle is $3p^j$ for $j\ge0$, with $j$ even if
+$p\equiv2\bmod3$. In particular $m'/3$ is an Eisenstein norm.
+If this happens at two distinct rational primes then $m'=3$.
+If moreover a generator of the specified inertia three-part
+is trivial on the ratio character, the prime-to-three part of
+the determinant of the repeated binary lattice is also
+supported at $p$, which in this case must be inert in
+$\Q(\zeta)$.
+\end{corollary}
+
+\begin{proof}
+Take a pro-three inertia element $\tau$ mapping to a generator
+as in the assertion. By Proposition~\ref{repeatedmixed:inertia}
+we have $n=1$. On $W$ divide the action of $\tau$ by its scalar
+on the singleton. This unitary operator $R$ has both eigenvalues
+in $\mu_3\setminus\{1\}$ by the determinant calculation.
+It is semisimple: otherwise multiplying by a scalar gives a
+nontrivial unipotent isometry in a binary anisotropic space.
+Its nilpotent difference would have isotropic image, as is
+seen by expanding the norm under all integral powers.
+A scalar action is excluded by the upper right unit on
+reduction. Thus
+\[
+                            R^2+R+1=0 .
+\]
+
+The same equation holds on all Tate spaces away from $p$.
+Indeed the three-adic action on $W$ has finite inertia image.
+The pro-three part of inertia is procyclic away from three,
+and its chosen generator acts with finite order by what we
+have proved. The image outside this Sylow is finite since
+the three-adic matrix group has an open pro-three subgroup.
+Thus $W$ has potential good reduction by the
+N\'eron--Ogg--Shafarevich criterion. Over a finite Galois
+extension giving good reduction, inertia acts on the geometric
+special fibre by its descent automorphisms. The scalar removed
+above is the same deck power in every Tate space away from
+$p$: the finite character is common and the source curve
+$E_*$ has good reduction, by its model $y^2+y=x^3$.
+The equation holds on the special fibre itself by faithfulness
+of the three-adic Tate module, hence on every indicated Tate
+module by specialization.
+
+At a prime $\ell\ne3,p$ the pure lattice splits integrally
+between the two characters, since their difference on a
+separating element is a unit at $\ell$. If $\ell\mid m'$,
+its discriminant therefore contains a nonzero singleton
+summand. Under unimodular gluing this would give a nonzero
+fixed vector of $R$ in the $\ell$-primary discriminant of the
+minority lattice. The displayed equation forbids such a
+vector since three is a unit there. If the ratio is trivial
+on $\tau$ this excludes an $\ell$-primary discriminant on
+the repeated lattice as well. By
+Corollary~\ref{repeatedthree:residues} the positive integer
+$m'/3$ is one modulo three. In contrast, the positive
+determinant on the repeated lattice is $-1$ modulo three
+after removing a single factor of three, as in the proof of
+Proposition~\ref{repeatedthree:four}. These give the asserted
+restrictions and the norm condition, since split primes are
+Eisenstein norms.
+\end{proof}

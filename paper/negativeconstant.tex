@@ -1,0 +1,179 @@
+\section{The third scalar character of the Hesse pencil}
+\label{sec:negativeconstant}
+
+We calculate the remaining digit in the interface
+\ref{negative:interface}. Put
+\[
+ d_0=2m(m^2-1),\quad v=(m+1)/(m-1),\quad
+ h_0=(3m^2+1)/(3(m^2-1)),\quad M_0=-9(3m^2+1)/2.
+\]
+Here we use the letter $L$ for the character, reserving
+$\ell$ for a line on the cubic surface.
+
+\begin{lemma}\label{negativeconstant:character}
+Suppose the first digits are defined on the rational parameter line
+as in \ref{negative:interface}, with
+$d=\epsilon\kappa(d_0),\ \theta=\epsilon'\kappa(v)$ for signs
+$\epsilon,\epsilon'$. Suppose the odd character $L$ is unramified
+geometrically outside $0,\pm1,\infty,3m^2+1=0$, and at the Gauss
+valuations away from two and three. Then
+\[
+                           L=-\epsilon\kappa(h_0).
+\]
+\end{lemma}
+
+\begin{proof}
+By unique factorization and Kummer theory the radicand is a product
+of powers of $2,3,m,m-1,m+1,3m^2+1$ modulo cubes. At any inertia
+element $I$ away from three, normalize the action on $C$ by dividing
+by the actual scalar on $b$. Its reduction is the identity, and in
+the order $b,b^*,e$ its first digit is
+\[
+       \begin{pmatrix}
+          0&L_I&-\theta_I\\
+          0&0&0\\
+          0&-\theta_I&d_I
+       \end{pmatrix}.
+\]
+The eigenvalues are roots of unity by potential semistable reduction
+and the elliptic normalization. They are one modulo $\lambda$ even
+as algebraic numbers, so they are cube roots of unity. If $d_I\ne0$,
+exactly two are one, by the characteristic polynomial of the first
+digit. The operator is semisimple since the nondegenerate line $b$
+is fixed and its perpendicular has distinct eigenvalues. Subtracting
+one and dividing by $\lambda$ now gives a semisimple operator with
+two eigenvalues remaining distinct on reduction. Thus the displayed
+matrix is semisimple and
+\[
+                           L_I=\theta_I^2/d_I .
+\]
+The argument includes tame three-inertia over the dyadic field
+containing $\mu_3$.
+
+Specialize $m,m-1,m+1$ separately to valuation one at a large split
+prime. The formula gives exponents $0,\epsilon,\epsilon$, respectively.
+All specializations may avoid any fixed finite exceptional set.
+Next take $v_2(m)=-j$ for $j=1,2$. The valuations of $d_0,v$ are
+one and zero modulo three. For the exponent $B$ of $3m^2+1$ and
+the exponent $C_2$ of two we obtain
+$C_2-2j(\epsilon+B)=0$ for both $j$. Thus $C_2=0,\ B=-\epsilon$.
+It remains to exclude an additional constant multiple of $\kappa(3)$.
+
+\par\smallskip\noindent\textbf{A split prime.}\enspace
+Specialize at $97$, with $m$ sufficiently close to $5$.
+In the residue field take $\zeta=35$. We have
+\[
+ (M_0,h_0,d_0,v)=(46,28,46,50),\qquad
+ h_0^{32}=d_0^{32}=v^{32}=1,\qquad 3^{32}=35 .
+\]
+Use the untwisted threefold
+\[
+ x^3+y^3+3txy+G(z,t)=Y^3,\quad
+ G=7z^3+22z^2t+71zt^2+27t^3
+\]
+on reduction. The three roots of $G(z,1)+1$ are $21,67,89$.
+Both binary cubics are squarefree. The first elliptic character
+$\tau$ vanishes on Frobenius since the parameter $1/h_0$ is a cube
+there. All the lines split, and the original and neighboring residual
+representations are trivial. Take the following lines with $Y=0$,
+lifting by the finite \'etale scheme of lines on the surface:
+\[
+ \begin{array}{c|cc}
+       & x & y\\ \hline
+ \ell&35z+5t&72z+77t\\
+ \alpha\ell&61z+78t&27z+41t\\
+ B_0&72z+77t&35z+5t .
+ \end{array}
+\]
+Here $\alpha$ multiplies the first two coordinates by
+$\zeta,\zeta^{-1}$. Put $w=\operatorname{alb}(\ell-\alpha\ell)$.
+Then $w$ is in the first kernel,
+$z_{\rm bot}\cdot w=0$ and $b\cdot w\ne0$, writing $z_{\rm bot}$
+for the bottom vector. Indeed these contractions are independent
+of the starting line since the testing vectors are fixed by $\alpha$.
+The rotation permuting the three Eckardt vertices has nonzero
+$d$-coordinate, giving the two assertions by the marking formula
+in \ref{negative:interface}.
+
+Let $D_J,D_{J'}$ denote the first digits on the two lattices
+at Frobenius. Their bilinear forms agree on the common middle:
+for a lift in the intersection lattice apply
+$(\mathrm{Fr}-1)/\lambda$, which still lands in that intersection
+because both residual actions are trivial. Pairing with the lift
+therefore gives
+\[
+               D_J(w)\cdot w=L_{\mathrm{Fr}}\,(b\cdot w)^2 .
+\]
+We show the left hand side vanishes.
+
+\par\smallskip\noindent\textbf{Computing the pairing.}\enspace
+Use the conic pencil from $B_0$, with coordinates $B_x,B_y$ as in
+the table. Substitute $(x,y)=(B_x+uW,B_y+v'W)$.
+The coefficients of $W,W^2,W^3$ on the left are
+\[
+ \begin{split}
+ q&=3u(B_x^2+tB_y)+3v'(B_y^2+tB_x),\\
+ l&=3u^2B_x+3(v')^2B_y+3uv't,\qquad c=u^3+(v')^3.
+ \end{split}
+\]
+Write $q=A z^2+Dzt+C t^2,\ l=Zz+Tt$.
+The binary member vanishing at $z:t=r:1$ on $B_0$ is given by
+\[
+ (u,v')=(B_y(r,1)^2+B_x(r,1),-B_x(r,1)^2-B_y(r,1)).
+\]
+Completing the square gives the cyclic curve with
+\[
+ Y_1^3=H_B(r)=c-\frac{CZ^2-DZT+AT^2}{4AC-D^2}.
+\]
+The numerator after bringing to a common denominator has roots
+$3,21,36,40,53,62,67,68,85,89$ and the denominator has double
+roots $64,94$. These distinct branch positions verify the
+non-Eckardt condition of Lemma~\ref{prymparity:prym}.
+
+The following table gives the intersections for $\ell$, its partner
+in the residual conic, $\alpha\ell$ and its partner. The first
+and third come from intersecting the lines with $B_0$, the other two
+by using the second zero of the same binary $q$. The derivatives
+follow by substitution.
+\[
+ \begin{array}{c|rrrr}
+  j&1&2&3&4\\ \hline
+  r_j&40&21&53&89\\
+  H'_B(r_j)&10&87&32&32
+ \end{array}
+\]
+For $P_j$ the corresponding ramification points take
+$Z_0=P_1-P_2-P_3+P_4$. This divisor is anti-invariant and maps
+to $2w$ since each residual pair with $B_0$ forms a plane section.
+For $\epsilon_j=(1,-1,-1,1)_j$ the function
+$f=\prod_j(r-r_j)^{\epsilon_j}$ has divisor $3Z_0$ and
+\[
+               f[Z_0]=
+ \frac{\prod_{i\ne j}(r_i-r_j)^{\epsilon_i\epsilon_j}}
+      {\prod_j H'_B(r_j)}
+                   =22\pmod {97}.
+\]
+Here evaluation at common support uses the leading coefficient in
+a uniformizer, since $r-r_j$ has initial term $Y_1^3/H'_B(r_j)$.
+This agrees modulo cubes with moving the divisor away from the
+common support by Weil reciprocity. The orders of $f$ are divisible
+by three and signs are cubes. The computation takes place on good
+reduction and $22^{32}=1$, so the characteristic-zero evaluation
+is a cube.
+
+Recall that for $\operatorname{div} f=3Z$ on a Jacobian,
+evaluation modulo cubes on a rational class $P$ is its 3-Kummer
+paired with $Z$, up to the sign convention for the Weil pairing.
+Indeed choose a divisor $R$ representing a third of $P$ and
+$3R-P=\operatorname{div} u$ in disjoint position from $Z$.
+Then $f[R]/u[Z]$ cubes to $f[P]$ by reciprocity, and the Galois
+differences are the Weil formula using $gR-R$ and $Z$.
+Here $Z_0$ is killed by $\lambda$, so this is the first Kummer
+pairing as well, by functoriality for $3=-\lambda^2$.
+On the anti-part the incidence isogeny scales the principal form
+by two, a unit at three, and intertwines the deck action by
+Lemma~\ref{prymparity:prym}. Hence the self-pairing of $w$ is zero.
+The first Kummer of a rational first-kernel point on Frobenius is
+the first digit on that point, up to the fixed normalization.
+Thus $L_{\mathrm{Fr}}=0$ as required.
+\end{proof}

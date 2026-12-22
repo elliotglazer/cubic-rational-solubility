@@ -1,0 +1,9 @@
+Rows of the difference matrix
+1 0 2 1 1 2
+1 2 0 1 0 2
+0 1 0 0 1 0
+2 1 1 2 2 1
+0 0 2 1 1 2
+0 0 0 0 0 0
+K, E, F [(0, 0, 0, 0, 0, 1)] [(2, 1, 1)] [(0, 0, 1)]
+The pure middle row has deviation (0, 0, 1) outside the plane image.

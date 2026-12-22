@@ -1,0 +1,16 @@
+% Reading copy of the December 22 work in progress.
+% Allow three-digit sections in the contents. Leave all research inputs intact.
+\makeatletter
+\AddToHook{begindocument/end}{%
+  \pdfstringdefDisableCommands{\def\beta{beta}}%
+  \renewcommand*{\l@section}[2]{%
+    \ifnum\c@tocdepth>\z@
+      \addpenalty\@secpenalty
+      \addvspace{1em plus 1pt}%
+      {\bfseries\@dottedtocline{1}{0em}{2.4em}{#1}{#2}}%
+      \nobreak
+    \fi}%
+  \renewcommand*{\l@subsection}{\@dottedtocline{2}{1.5em}{3.3em}}%
+}
+\makeatother
+\input{extended.tex}

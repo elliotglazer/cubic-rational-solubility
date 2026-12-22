@@ -1,0 +1,307 @@
+\subsection{Reduction to three collinear Eckardt points}
+
+Here is a geometric consequence of the prime support in
+Corollary~\ref{repeatedmixed:away}. We use the actual
+polarizations over all primes. A change only at three
+would not suffice to produce the involutions.
+
+\begin{proposition}\label{repeatedmixed:hecke}
+Suppose $m'/3$ is an Eisenstein norm prime to three. In
+the radical case assume also that the positive action on
+the repeated space is scalar and $H(w,w)/3\equiv1\bmod3$.
+The hypotheses hold, in particular, in
+Corollary~\ref{repeatedmixed:away}.
+Over $\Q(\zeta)$ there is a
+smooth cubic surface $X'$ of the form
+\[
+              aX_1^3+bX_2^3+X_1X_2 l(X_3,X_4)+G(X_3,X_4)=0
+\]
+with $ab\ne0$ and three collinear geometric Eckardt points.
+Solubility of $X'$ over that field is equivalent to that
+of $X$ over $\Q$. The line actions are identified by a Weyl
+marking over $\Q(\zeta)$. In the radical case the order-three
+automorphism acting by opposite cube roots on the first two
+coordinates belongs, on lines, to the rotation group $A$.
+\end{proposition}
+
+\begin{proof}
+Work over $\Q(\zeta)$ and use $R=\Z[\zeta]$. At all primes
+the repeated and singleton spaces are scalar for Galois,
+separately. Indeed the finite action in
+Proposition~\ref{repeatedmixed:group} is on the same
+geometric Hom module at every prime. We first construct a
+new principally polarized abelian variety linked to $J$ by a
+deck-equivariant isogeny of degree prime to three, with
+multiplier the square of an integer prime to three.
+
+\paragraph{Two axes of norm three.}
+Let $D$ be the positive determinant of the geometric repeated
+binary lattice, and let $d$ be the squarefree product of
+the primes inert in $R$ having odd valuation in $D$.
+In the nonradical case we know $D/3\equiv -1\bmod 3$, so $d\equiv-1\bmod3$.
+There is a replacement lattice inside the same rational
+Hermitian plane with Gram matrix
+\[
+                 \begin{pmatrix}3&\lambda\\
+                         -\lambda&d+1\end{pmatrix},
+\]
+unchanged locally at three and with first generator reducing
+to $z$.
+
+Indeed $D/(3d)$ is a norm, by factorization in the Eisenstein
+integers. The original binary form represents three over the
+coefficient field by Meyer's theorem applied to its positive
+rational form in four variables minus $3x_5^2$. Diagonalizing
+at a vector of norm three therefore proves the rational
+isometry. At three we can choose this vector above $z$:
+changing a primitive lift by $\lambda$ times a lattice vector
+changes its norm divided by three modulo three arbitrarily,
+since $H/\lambda$ on this lattice is perfect alternating on
+reduction. After reaching residue one, scale by a principal
+square root to obtain norm exactly three. Choose the second
+vector with cross pairing $\lambda$, possible by the same
+perfection. If their determinant is $3d_0$, rescale the
+orthogonal component of the second vector by the principal
+square root of $d/d_0$, which is one modulo three. This change
+is integral and preserves the lattice since the component has
+denominator at most $\lambda$. This proves the desired local
+identification. Approximate it by a rational isometry while
+retaining the open lattice and residue conditions. For this
+single-place approximation the Cayley transform suffices:
+after a fixed rational isometry we are in a unitary group,
+and one can move off the excluded eigenvalue by arbitrarily
+small central norm-one scalars before approximating the
+skew-adjoint coordinates.
+
+In the radical case write $a=v_3(D)\ge2$ since the
+entire repeated form is divisible by three. Indeed the cross
+pairing of $w$ with the lift of $u$ is divisible by $\lambda^2$
+by orthogonality to $w'$ and the condition $u\cdot v=0$.
+Now take the replacement binary lattice
+\[
+                            \operatorname{diag}(3,3^{a-1}d).
+\]
+Its determinant has the required norm class. Locally at three
+scale $w$ to norm three by a principal square root. In the
+form divided by three it has unit norm, so it splits off
+integrally. The second diagonal entry differs from the one
+displayed by a unit square, as any rational three-adic unit
+norm reduces to one. The same rational approximation as before
+gives the desired replacement.
+
+On the singleton divide the generator by an Eisenstein integer
+of norm $m'/3$. The resulting vector also has norm three and
+still generates the same lattice at three, and we may change
+its sign to give the same reduction $z$. Denote the two
+norm-three vectors by $s,s'$. At three we keep the entire
+original lattice and all its gluing.
+
+\paragraph{Matching at the other primes.}
+At a prime $p\ne3$ the old pure lattice is the orthogonal sum
+of its two character lattices. The discriminant of the minority
+lattice splits correspondingly by unimodular gluing. If an
+isotropic subgroup is chosen in one of these finite discriminant
+summands, enlarge the minority lattice by its inverse image.
+Its new discriminant on this part is the perpendicular
+subgroup modulo the given subgroup. All subgroups used
+here are $R$-submodules, hence stable by scalar action.
+
+At a split prime we can remove the entire old discriminant by
+taking one of the two split parts, its own annihilator.
+At an inert prime the singleton summand has even length and is
+removed by its subgroup of half length. On the repeated part
+diagonalize the old Hermitian lattice over the unramified
+quadratic ring. To do this one can first find a norm of minimum
+valuation among all pairings, since a nonzero reduced Hermitian
+form has a nonzero diagonal value by surjectivity of finite-field
+trace, also at two. Split off that vector and continue.
+In a cyclic discriminant summand of length $a$ take the
+$p^{\lceil a/2\rceil}$-multiple, leaving one residue dimension
+for odd $a$ and zero otherwise. Two residue dimensions cancel
+by an isotropic line by surjectivity of the finite-field norm.
+Thus exactly one residue dimension remains at $p\mid d$, and
+none at other inert primes. These match the discriminants of
+the replacement binary lattice and singleton. On a surviving
+residue line an anti-isometry exists by the same norm
+surjectivity and is Galois-equivariant by the common scalar
+character. Gluing along it gives the required self-dual
+lattice. In this description the Hermitian pairings on
+torsion are obtained from the polarization using the inverse
+different, a unit at $p\ne3$, with a common Tate generator
+on the scalar part.
+
+Only finitely many lattices have changed. Realize them by an
+isogeny: take $n$ prime to three so that each original lattice
+lies in $n^{-1}$ times the new one and the latter is contained
+in $n^{-2}$ times the original. The resulting finite subgroup
+of $J[n^2]$ is Galois- and deck-stable and maximal isotropic
+by self-duality. The quotient $J'$ has a principal polarization
+pulling back to $n^2$ times the original. Identifying rational
+spaces by the isogeny divided by $n$ realizes the asserted new
+lattices with their forms.
+
+\paragraph{Recovering the threefold.}
+The new pure lattice has determinant $3d$ in the nonradical case and
+$3^a d$ in the radical case. Indeed at three
+the single gluing generator is $(s'-s)/\lambda$, and away
+from three the two character lattices are separate.
+It has no vector of norm one. In the direct sum every
+nonzero vector has norm at least three. For a vector outside
+the direct sum the singleton component has norm at least
+one and the repeated component is nonzero, by primitivity.
+Nor can a positive definite unimodular binary summand occur:
+in complex dimension two its real lattice has covolume
+$3/4$, so Minkowski's theorem on the open ball of radius
+$\sqrt2$ gives a vector of norm one.
+
+Consequently $J'$ is geometrically indecomposable as a
+principally polarized variety. Indeed the deck preserves each
+indecomposable factor since a permutation of three of them
+would give fixed vectors on homology. There is just one
+minority dimension, so a nontrivial factorization would
+give a principally polarized pure summand. This lies in
+the indicated pure threefold by maximality and isogeny,
+contradicting the preceding norm and determinant tests.
+
+By \href{https://www.math.colostate.edu/~achter/math/cubmod0912.pdf\#page=22}%
+{Achter, \emph{Arithmetic Torelli maps for cubic surfaces and
+threefolds}, Corollaries~5.8--5.9}, geometrically $J'$ is
+the intermediate Jacobian of a smooth cyclic cubic threefold.
+Recover the threefold by the projectivized tangent cone at the
+unique triple point of theta as in
+Proposition~\ref{cyclicbridge:definite}. Translation of theta
+does not affect this embedded cone in the projectivized tangent
+space at zero, so it descends. The fixed hyperplane and the
+complementary projective fixed point of the deck are rational
+and give the branch surface $X'$ and the cyclic equation over
+the field of construction.
+
+The geometric polarized isomorphism with the Fano Albanese
+inducing this projective identification is in fact defined
+over the working field. Any two such deck-equivariant
+isomorphisms differ by a polarized automorphism with scalar
+derivative. This automorphism preserves each elliptic image
+since it preserves its tangent line, and its restriction to
+a majority elliptic curve gives a sixth root of unity. It
+cannot have order three. Indeed such an element would agree
+with one deck power on the four majority differentials and
+with the opposite power on the minority differential. The
+identity component of the kernel of its difference from
+the former deck power would give four pure dimensions.
+So the ambiguity is at most a sign. On the first kernel
+the isometry of the two surface markings up to sign
+proved below identifies the two geometric Weyl groups.
+Both Galois actions are Weyl-valued, and the scalar $-1$
+is not in the Weyl group. Thus even that sign is trivial.
+The scalar on the
+right of the recovered cyclic equation is harmless, as we allow
+all scalar twists.
+
+\paragraph{Reflections.}
+Regard $s,s'$ as homomorphisms from a common geometric elliptic
+curve with the majority deck type. The three vectors
+\[
+                    q_j=(s'-\zeta^j s)/\lambda
+                          \qquad (j=0,1,2)
+\]
+are integral by the construction and have norm two.
+Consequently $1-q_jq_j^\dagger$ are polarized involutions
+commuting with the deck. Their projective actions on the
+branch hyperplane are reflections with isolated fixed
+points at the three distinct collinear tangent directions
+of the $q_j$.
+Each isolated point is an Eckardt point. In reflection
+coordinates the cubic must be even in the isolated coordinate,
+as an odd equation would have a linear factor. Thus the
+tangent plane section there is a cone on a binary cubic, with
+three distinct lines by smoothness of the surface (a repeated
+line would have constant tangent plane along it).
+The product of two of these reflections acts by opposite
+primitive cube roots on the directions of $s,s'$ and fixes
+their orthogonal complement pointwise. Those two axes are
+defined over the working field since the two Hom actions are
+separately scalar. The complementary two-plane in the branch
+hyperplane is defined there as well, by the same orthogonal
+decomposition into abelian subvarieties. The cubic is invariant
+under the product, giving exactly the displayed equation.
+Smoothness forces both cube coefficients to be nonzero.
+
+In the radical case the product of reflections just used
+acts on the entire Tate space by a map whose difference
+from the identity has image in the plane of $s,s'$.
+Its integral lattice reduces to $\langle z,\bar q_0\rangle$,
+where $\bar q_0$ modulo $Z$ lies in the coordinate-sum-zero
+plane and is nonconstant. Indeed, with compatible unit
+normalizations, replacing the lift $w$ by $s$ changes $v$
+only by a multiple of $u$ in $E$. The product fixes $z$ and
+is the identity on $Z^\perp/Z$: the latter is an orthogonal
+transformation of order dividing three whose difference from
+the identity has rank at most one. A nonzero rank-one
+difference for such a transformation is impossible, since a
+skew-adjoint nilpotent of rank one cannot exist (take the
+difference of the transformation and its inverse).
+It is therefore a rotation $r_x$, with $x$ on the indicated
+coordinate-sum-zero line by its action on $h$. This proves
+the additional assertion.
+
+\paragraph{Transferring solubility.}
+On first kernels the polarized isogeny gives an isometry of the
+two copies of $M$ by its multiplier and the uniform pairing
+normalization. Up to sign it is a Weyl marking. Indeed the
+orthogonal group in dimension five over $\F_3$ has order
+$2\cdot3^4(3^2-1)(3^4-1)=103680$, while the faithful Weyl
+image has order $51840$ and excludes $-1$, as in
+Section~\ref{sec:definitepair}. Thus the isometry transports
+the line cocycle class up to sign, as an initial line can be
+changed by a coboundary. The same holds on all scalar twists.
+Kummer membership is equivalent in both directions by the dual
+isogeny and the prime-to-three multiplier.
+
+A point on either surface gives a line on some scalar twist
+of its threefold after degree at most two. Indeed a null
+direction of the binary second fundamental form gives a
+line of triple contact or a line contained in the surface.
+In the former case the cubic restricts to a scalar times the
+cube of a linear parameter, giving the asserted lift.
+Thus the mark is Kummer for that twist, and transfer and
+Lemma~\ref{fano:point} give solubility on the other surface.
+Descend through the extensions of degree prime to three as
+in Section~\ref{definitepair:field}.
+\end{proof}
+
+
+\begin{corollary}\label{repeatedmixed:radicalhecke}
+Suppose we are in the radical case, with scalar positive
+action on the repeated part. Suppose at a rational prime
+$p\ne3$ some pro-three inertia element acts by a support-two
+rotation on the lines, and after dividing by the repeated
+character the minority action has the two distinct eigenvalues
+$1$ and the inverse of the nontrivial ratio character.
+Then the hypotheses of Proposition~\ref{repeatedmixed:hecke}
+hold.
+\end{corollary}
+
+\begin{proof}
+Write $R$ for this normalized inertia on the whole space.
+It has order three and each nontrivial eigenspace is a line.
+Denote by $\xi$ the singleton eigenvalue. Lift $h$ to
+$\widetilde h\in T$ and consider
+\[
+              t=(1+\xi^{-1}R+\xi^{-2}R^2)\widetilde h.
+\]
+Its reduction is $(R-1)^2h=-z$ since the rotation has
+support two. Thus $t$ is a primitive singleton generator.
+The expression in parentheses is three times the orthogonal
+projector. Hence
+\[
+            H(t,t)/3=H(\widetilde h,t)\equiv1\bmod\lambda
+\]
+by the pairing normalization $H(h,z)=-1$ on reduction.
+Consequently $m'/3\equiv1\bmod3$. The same holds for
+$H(w,w)/3$ by the norm of $y$, since $\bar y$ has dot
+square two. Finally after dividing by the singleton character,
+the minority action has the two nontrivial cube roots as
+eigenvalues. The argument with good reduction and
+discriminants in Corollary~\ref{repeatedmixed:away} now gives
+$m'=3p^j$ for $j\ge0$, with $j$ even at inert $p$.
+\end{proof}

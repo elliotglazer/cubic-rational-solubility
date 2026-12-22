@@ -1,0 +1,298 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\F}{\mathbf F}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Norm}{\operatorname{N}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\allowdisplaybreaks
+\emergencystretch=2em
+\begin{document}
+\begin{center}
+{\Large\bfseries A single totally real cubic extension\\[2pt]
+for the additive Hesse rank criterion}\\[5pt]
+22 December 2026
+\end{center}
+\begin{abstract}
+The three rank increases of the additive Hesse construction
+can be measured over the same cubic extension of totally real
+fields of degrees \(625\) and \(1875\).
+The varieties to test are two elliptic curves of invariant zero
+and one explicit genus-two Jacobian. In particular, for either
+terminal elliptic curve a failure of the required rank increase
+would force a positive Tate--Shafarevich corank at every prime.
+The genus-two condition remains a separate arithmetic input.
+\end{abstract}
+
+\section{The criterion}
+
+Use B, \emph{Fixed degrees for the two-curve parity criterion}
+(\texttt{bounded.tex}), its notation for the surface \(X/\Q\),
+and its source references. Throughout, \(X\) is smooth,
+everywhere locally soluble and in the rational additive Hesse
+family of B. We use the elementary reductions and the full
+scalar construction through the Selmer ranks of R. We take
+B's totally real choice of \(K\), of degree \(625\), with
+\(k/K\) its totally imaginary quadratic extension. We do
+not assume rank parity in any of these steps.
+
+Write \(R_p(A/P)\) and \(q_p(A/P)\) for the \(\Z_p\)-coranks
+of the \(p^\infty\)-Selmer group and of
+\(\Sha(A/P)[p^\infty]\), respectively. Thus
+\[
+              R_p(A/P)=\rk A(P)+q_p(A/P).
+\]
+For an extension \(L/P\) use \(\Delta_{L/P}\) for the
+difference of any one of these quantities, with the value
+over \(P\) subtracted from that over \(L\).
+
+We recall the curves in the construction. For
+\(D=2a(a^2+27)\), \(r_i=(1\pm a/3)^3\) in the order
+of the signs, and \(c=4r_2/(r_1-r_2)\), put
+\[
+\begin{split}
+ E(u)&\colon Y(Y+u)=X_0^3,\\
+ C_a&\colon v^2=u^3+(c-3u)^2,\\
+ F_u&=\operatorname{Jac}\left(u X_0^3=(z-r_1)(z-r_2)/z\right).
+\end{split}
+\]
+Jacobians use the smooth projective models.
+Let \(T\in k^\times\) be the one terminal scalar of B,
+\(\sigma\) the automorphism of \(k/K\), and put
+\[
+ Z=T\,\sigma T\in K^\times,\qquad
+ t^3=T/\sigma T,\qquad
+ R=K(t+t^{-1}).
+\]
+The field \(R\) does not depend on the choice of cube root
+up to \(K\)-isomorphism.
+
+\begin{theorem}\label{criterion}
+The field \(R\) is totally real and cubic over \(K\).
+It is disjoint over \(\Q\) from the line and sign field of
+\(X\). Its normal closure has derived length at most five
+and exponent dividing \(180\).
+Use the following table, retaining the last row only
+for B's mixed or valuation-two profiles.
+\[
+\begin{array}{c|c|c|c}
+  A/K & B_T/k & \Delta_{R/K}R_3(A)&
+              \text{known lower bound on }\Delta_{R/K}\rk(A)\\\hline
+ E(D^2/Z)& E(T/D)&1&0\\
+ F_{Z/D}& F_T&1&0\\
+ E(1/Z)& E(T)&2&1
+\end{array}
+\]
+For every row and every prime \(p\),
+\begin{equation}\label{transfer}
+ \Delta_{R/K}\rk(A)=\rk B_T(k),\quad
+ \Delta_{R/K}q_p(A)=q_p(B_T/k),\quad
+ \Delta_{R/K}R_p(A)=R_p(B_T/k).
+\end{equation}
+If the rank increases all exceed the indicated lower bounds
+on one terminal choice, then \(X(\Q)\ne\varnothing\).
+
+In either elliptic row, if the rank lower bound is exact,
+then for \emph{every} prime \(p\), including two,
+\[
+           q_p(B_T/k)=\Delta_{R/K}q_p(A)
+                        \quad\text{is odd and positive}.
+\]
+In the middle row the corresponding conclusion holds at three.
+\end{theorem}
+
+In particular, it suffices in each elliptic row to know
+finiteness of the \(p\)-primary Tate--Shafarevich group
+over \(R\) for any one prime, allowed to depend on the row
+and the field. For the middle row, evenness of the change
+in the three-primary corank suffices. Its geometric isogeny
+type is \(C_a^2\) by E1, and both elliptics have geometric
+type \(E(1)\). None of these conditions requires the auxiliary
+rational parameter \(b\) of B.
+
+\section{The common field}
+
+Use the two fresh rational primes in the terminal step,
+outside all fixed ramification as in B. At a selected
+degree-one place above one of them \(T\) has valuation
+one, and zero at all other places above the same rational
+prime. The place differs from its \(\sigma\)-conjugate,
+as an automorphism stabilizing it would act trivially
+on its completion \(\Q_p\). Thus \(T\) and \(\sigma T\)
+are independent modulo cubes, also after adjoining
+\(\zeta_3\). The same is true on replacing \(T\) by
+\(U=T/D\). These assertions use only the two indicated
+valuations. In particular \(t\) has degree three over
+\(k\).
+
+Extend \(\sigma\) to an involution of \(k(t)\) by
+\(\sigma t=t^{-1}\). It fixes \(t+t^{-1}\), which cannot
+belong to \(K\) since \(t\) would then have degree at
+most two over \(k\). Its fixed field is therefore \(R\).
+At every complex embedding of \(k\), the involution on
+\(k\) acts by complex conjugation. Hence \(T/\sigma T\)
+has absolute value one there and so does every root \(t\).
+It follows that \(R\) is totally real.
+
+For precision this is the field \(P_3^-\) of I5 with
+radical \(U=T/D\). Indeed with \(\alpha^3=U\),
+\((\alpha')^3=\sigma U\), use \(t=\alpha/\alpha'\).
+The sign involution in I5 fixes both chosen roots, and
+the exchange involution fixes their ratio plus its
+inverse. The remaining translation stabilizer is exactly
+the kernel of the difference character. This proves the
+identification. Consequently the disjointness in I5 and
+normal closure bounds in B apply directly. They can also
+be read from the two independent inertia translations
+and the conjugate radicals over the normal closure of \(k\)
+with \(\zeta_3\) adjoined.
+
+\section{The elliptic transfer}
+
+For \(U=T,T/D\), put \(h=1/(U\,\sigma U)\).
+Then \(t^3=U/\sigma U\) in both cases. We claim a
+\(K\)-isogeny
+\begin{equation}\label{ell}
+ \Res_{R/K}E(h)\ \sim_K\
+            E(h)\times\Res_{k/K} E(U).
+\end{equation}
+Here and below a curve defined over the smaller field
+is implicitly base changed when it occurs inside a
+restriction of scalars.
+
+Let \(P\) be the connected kernel of the trace from the
+left side to \(E(h)\). It is connected because the
+geometric trace is addition on three factors. The
+diagonal map splits off \(E(h)\) up to isogeny.
+Over \(k\) the extension is \(k(t)/k\). Set \(x=U/\sigma U\).
+As in S1 the two cube scalings give maps
+\[
+ E(hx)\longrightarrow P_k,\qquad E(h/x)\longrightarrow P_k .
+\]
+For the first, the map to \(E(h)\) over \(k(t)\) is
+\((X_0,Y)\mapsto (X_0/t^2,Y/x)\).
+For the second replace \(t,x\) by their inverses.
+The three conjugates sum to zero on each map, and
+the two columns give an isogeny onto \(P_k\), by
+the Fourier matrix calculation of S1. But
+\[
+          hx=1/(\sigma U)^2,\qquad h/x=1/U^2 .
+\]
+By cube scaling these curves are \(E(\sigma U)\) and
+\(E(U)\). Extending \(\sigma\) by \(t\mapsto t^{-1}\)
+interchanges the two maps, including the cube scalings
+by \(\sigma U\) and \(U\). Thus their sum descends to
+an isogeny \(\Res_{k/K}E(U)\to P\), proving
+\eqref{ell}.
+
+\section{The genus-two transfer}
+
+Write \(U=T/D\), \(x=U\,\sigma U=Z/D^2\).
+Then \(P_3^+\) of I5 is \(K(\sqrt[3]x)\), since
+\(\alpha\alpha'\) is fixed by exchange and its
+translation character is the sum. The two cubic
+fields \(P_3^+,R\) have compositum \(P_9\).
+Indeed the two translation stabilizers intersect
+trivially and the two involutions are common to both
+stabilizers. These are precisely the defining
+subgroups of I5.
+
+We recall the resulting identity for \(C=C_a\), with
+\(J(P)\) any of \(\rk C(P),q_p(C/P),R_p(C/P)\). Then
+\begin{equation}\label{identity}
+ J(k(\alpha))-J(k)
+ = J(R(\sqrt[3]x))-J(R)-J(K(\sqrt[3]x))+J(K).
+\end{equation}
+It holds in characteristic zero for every such invariant.
+Indeed pass to the common normal extension of I5 over
+\(K\), with translation group \(\F_3^2\) and commuting
+involutions acting by negation and exchange.
+Use rational points tensored with \(\Q\) or the rationalized
+dual of the indicated group over the normal extension.
+Dimensions of invariants compute \(J\) by restriction
+and corestriction. Extend coefficients to an algebraic
+closure. The left difference counts the dimension of the
+character space for one coordinate character \(e_1\),
+since negation exchanges the two nonzero multiples.
+The right side removes both character lines
+\(\langle e_1+e_2\rangle,\langle e_1-e_2\rangle\)
+by inclusion and exclusion in the invariants of the
+two involutions. The other four characters are a free
+transitive orbit, so their invariants have the same
+dimension as the \(e_1\) space. This proves
+\eqref{identity} including when \(p=2,3\).
+
+By E1, over \(k\) the left side of \eqref{identity}
+is the corresponding invariant of \(F_T\). Over either
+\(K\) or \(R\), E1 gives the analogous identification
+of the cubic difference with the invariant of
+\(F_{Dx}=F_{Z/D}\). Indeed the radical in that instance
+of E1 is \((Dx)/D=x\). The map of E1 is geometric and
+its formulas apply over both fields. This gives
+\eqref{transfer} for the middle row. Together with
+\eqref{ell}, isogeny invariance and Shapiro this proves
+all three identities. R3 supplies the numbers in the
+table, including the rank lower bound from R2.
+The sufficiency of the increases is exactly R4.
+
+\section{Every prime on the elliptic rows}
+
+For either \(A=E(h)\) in \eqref{ell}, both \(K\)
+and \(R\) are totally real of odd degree. Hence the
+hypotheses of Nekov\'a\v r's Theorem A(2) are satisfied
+for every prime \(p\), since \(A\) has complex
+multiplication over the algebraic closure. That theorem
+identifies the parity of \(R_p(A/P)\) with the analytic
+rank parity, independently of \(p\), for \(P=K,R\).
+The reference is J.~Nekov\'a\v r, \emph{Some consequences
+of a formula of Mazur and Rubin for arithmetic local
+constants}, Algebra \& Number Theory 7 (2013), 1101--1120,
+Theorem A, DOI \texttt{10.2140/ant.2013.7.1101}.
+By \eqref{transfer} it follows that
+\[
+ R_p(B_T/k)\equiv R_3(B_T/k)\pmod 2
+                       \qquad\text{for every prime }p .
+\]
+If the rank lower bound is exact, the two sides have
+parity opposite to the rank, proving the last assertion
+of Theorem~\ref{criterion}. No such invocation for
+\(F_{Z/D}\) is made. Its three-primary defect is
+one in the case of an exact lower bound by the table.
+\hfill\(\square\)
+
+\begin{corollary}
+A sufficient hypothesis is ordinary rank parity for
+elliptic curves of invariant zero and for genus-two
+Jacobians of the displayed form \(F_u\), over totally
+real fields of degree \(1875\) disjoint from the line
+and sign field and satisfying the normal closure bounds
+of Theorem~\ref{criterion}. Here parity means agreement
+with the \(3^\infty\)-Selmer corank modulo two.
+\end{corollary}
+
+\begin{proof}
+It remains to test the lower field \(K\). Take its
+compositum with a cyclic cubic field over \(\Q\) ramified
+at just one fresh prime congruent to one modulo three,
+as in B. The compositum is totally real, has the required
+degree and retains the disjointness and group bounds
+by ramification and the direct-product embedding.
+Each \(q_3\) changes by an even integer in this cyclic
+extension, since the nontrivial rational \(3\)-adic
+constituent of a cyclic group of order three is
+two-dimensional. Thus the hypothesis gives even
+\(q_3\) over both \(K\) and \(R\), and every row
+has zero defect by the table.
+\end{proof}
+\end{document}

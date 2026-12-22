@@ -1,0 +1,7 @@
+Associativity of 16 formal coordinates, including both third-layer carries.
+Contragredient tensor cocycle in section 13.
+New twisted Weil cup: 21 reduced monomials, differential zero.
+Reference twisted Weil cup: 22 reduced monomials, differential zero.
+Second global comparison: 42 reduced monomials, differential zero.
+Secondary transfer differential: 3 reduced monomials, differential zero.
+Tame local comparison for 6 choices, wild local comparison for both signs.

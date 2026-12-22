@@ -1,0 +1,2 @@
+cochain triples 2592 basis and 6000 arbitrary signed-frame values
+terminal triple and restricted associativity passed on 12 parameter sets

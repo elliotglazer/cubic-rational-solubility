@@ -1,0 +1,389 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\FF}{\mathbf F}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\AAf}{\mathbf A}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\rk}{\operatorname{rank}}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\Large\bfseries Rank growth from simultaneous plane sections\\[4pt]
+of cubic surfaces\par}
+\medskip
+Working note \enspace $\cdot$ \enspace 22 December 2026
+\end{center}
+
+\begin{abstract}
+The 27 lines of a cubic surface give points on each of its smooth
+plane sections. We prescribe several sections with the same
+Jacobian and show that the associated six-dimensional spaces of
+points add independently. For every elliptic curve over a number
+field this gives rank gain at least eighteen over
+extensions with the full Galois group of the lines, and at least three
+over each degree-27 field of definition of a line. A second
+construction allows two specified genus-one torsors to split
+simultaneously, and gives rank gain at least twelve.
+The three-section construction also gives an unconditional gain
+of at least twenty-four in the three-primary Selmer corank.
+A four-section family gives actual rank gain at least twenty-four
+under a sum-of-two-squares condition on a Weierstrass coefficient.
+\end{abstract}
+
+\section{The geometric representation and specialization}
+
+Let \(k\) be a number field and write \(W=W(E_6)\).
+For a smooth cubic surface \(X\subset\PP^3\) write \(L\) for the
+field splitting all 27 lines and \(D_\ell\) for the field defining a
+single line \(\ell\). Its hyperplane class is \(H=-K_X\).
+We use the classical description of the geometric Picard group
+as the blowup lattice of six points of the plane. The orthogonal
+lattice \(V=H^\perp\) is the root lattice \(E_6\), with the
+negative of the intersection pairing. The 27-line action embeds
+\(\Gal(L/k)\) in \(W\); for example see
+\href{https://www.math.uchicago.edu/~farb/papers/RD.pdf}{B.~Farb and
+J.~Wolfson, \emph{Resolvent degree, Hilbert's 13th problem and
+geometry}}, on the configuration of lines on a cubic surface.
+
+\begin{lemma}\label{lem:action}
+Suppose \(\Gal(L/k)=W\) and \(C_1,\ldots,C_r\) are smooth
+plane sections with Jacobians identified over \(k\) with the
+same elliptic curve \(E\). For one line \(\ell\) put
+\[
+             R_i=3(\ell\cap C_i)-\mathcal O_{C_i}(1)
+                          \quad\text{in } E(D_\ell).
+\]
+If these points are independent modulo torsion then
+\[
+       \rk E(L)-\rk E(k)\ge6r,\qquad
+       \rk E(D_{\ell'})-\rk E(k)\ge r
+                      \quad\text{for every line }\ell'.
+\]
+\end{lemma}
+
+\begin{proof}
+Restriction gives \(W\)-maps \(V_\QQ\to E(L)\otimes\QQ\) taking
+\(3\ell-H\) to \(R_i\). The reflection representation is irreducible
+with endomorphism algebra \(\QQ\). Indeed a nonzero submodule
+contains a root by applying a reflection difference, and the
+roots form a single orbit and span. An endomorphism preserves
+each root direction and acts by the same scalar on all.
+A nonzero kernel from \(V_\QQ^r\) would therefore contain a
+copy embedded by scalars, giving a nonzero rational relation on
+the \(R_i\). The resulting direct sum has no invariants and hence
+contributes \(6r\) dimensions independent of \(E(k)\).
+The last bound follows by conjugating the marked line.
+\end{proof}
+
+\begin{lemma}\label{lem:spec}
+Consider a family of smooth cubic surfaces over an open of a rational
+\(k\)-variety with geometric line monodromy \(W\) and sections as
+in Lemma~\ref{lem:action}. On the cover marking one line suppose
+that for some prime \(p\) with \(E(k)[p]=0\) the \(R_i\) are
+independent modulo \(p\) at the generic point over its function
+field. Then infinitely many mutually linearly disjoint \(W\)-fields
+arise by specialization and give the bounds of
+Lemma~\ref{lem:action}. Their compositum can be chosen disjoint
+from any prescribed finite extension of \(k\).
+\end{lemma}
+
+\begin{proof}
+The generic line splitting extension is regular, as the geometric
+group is already the largest possible group. Take the simultaneous
+Galois closure of this extension and the covers on the marked-line
+space dividing each nonzero combination modulo \(p\) by \(p\),
+together with the prescribed constant extension and \(k(E[p])\).
+Work off the branch loci. Hilbert irreducibility gives a rational
+specialization preserving the entire Galois group, by requiring
+irreducibility of a primitive element polynomial of the closure.
+The specialized line field is disjoint from the included constants
+by regularity of the original line extension, so \(E(L)[p]=0\).
+The stabilizer of the marked line retains its actions on the division
+fibres, none of which has a fixed point. Hence no nonzero combination
+modulo \(p\) is divisible by \(p\) in \(E(D_\ell)\).
+A primitive integral relation modulo torsion is impossible, since
+all torsion there is divisible by \(p\).
+Apply Lemma~\ref{lem:action}, adjoining the preceding line fields to
+the prescribed constant extension at every new specialization.
+\end{proof}
+
+In particular, if the marked-line function field is purely
+transcendental over the function field of
+\(C_1\times\cdots\times C_r\) with the intersection points given
+by the independent coordinates, the hypothesis holds for any
+prime \(p>3\) avoiding the order of \(E(k)_{\rm tors}\).
+Indeed after extending the constants and fixing all other variables
+generically, a division of a combination would give a rational
+map \(g:E\to E\) with \(p g(x)=3a x+b\) for some \(a\) prime
+to \(p\). Taking degrees gives \(p^2\deg g=9a^2\), impossible.
+
+\begin{lemma}\label{lem:reflection}
+A subgroup of \(W\) generated by reflections and acting
+transitively on the 27 lines equals \(W\).
+\end{lemma}
+
+\begin{proof}
+The roots defining the generating reflections and their conjugates
+form a simply laced root subsystem of rank at most six. Its Weyl
+group is the given subgroup. By the classification of simply laced root systems this order
+is divisible by \(27\) only for \(E_6\) and \(A_2^3\), since
+the orders for \(A_n,D_n\) are \((n+1)!\) and \(2^{n-1}n!\).
+A component of type \(E_6\) gives the entire group.
+In the second case project the vector \(\ell-H/3\) of squared
+length \(4/3\) onto the three mutually orthogonal components.
+Each projection belongs to the dual of the corresponding root
+lattice, whose minimum nonzero squared length is \(2/3\) by
+inverting the \(A_2\) Cartan matrix. At most two projections are
+nonzero, so the orbit has three-part of order at most nine.
+This contradicts transitivity.
+\end{proof}
+
+We apply the lemma over the complex numbers. In an affine parameter
+space the complement of the discriminant has fundamental group
+normally generated by small meridians about the irreducible
+hypersurface components. Indeed one can contract a loop in the
+affine space and make the bounding disk transverse to the smooth
+discriminant locus, avoiding subsets of complex codimension two.
+Meridians along a single component are conjugate.
+At a general point corresponding to a single ordinary node with
+transversal smoothing, Picard--Lefschetz gives the reflection in
+a root on \(H^2\), identified with the Picard lattice.
+See also \href{https://www.math.purdue.edu/~zhan4740/Thesis.pdf\#page=126}{Y.~Zhang,
+\emph{Topological Abel--Jacobi map for hypersurfaces in complex
+projective four-space}}, Example~4.6.6. The line classes generate
+this lattice, so the monodromy calculation applies to the line
+splitting extension.
+
+\section{Two prescribed curves}
+
+\begin{theorem}\label{thm:two}
+Let \(C,C'\) be smooth plane cubics over \(k\), each with Jacobian
+\(E\), whose intersections with a line in each plane are isomorphic
+as reduced degree-three \(k\)-schemes. There are infinitely many
+mutually linearly disjoint \(W\)-fields \(L\) as in
+Lemma~\ref{lem:spec} with rank gain at least twelve over \(L\)
+and at least two over each \(D_\ell\). Both curves acquire points
+over each \(D_\ell\).
+\end{theorem}
+
+\begin{proof}
+The isomorphism of the three points extends to the unique projectivity
+of the two lines respecting it, defined over \(k\) by uniqueness.
+Place the curves in planes \(z=0,w=0\) with this common line.
+Normalize their equations to agree there. All simultaneous cubic
+surfaces in the corresponding affine family have equations
+\[
+       F_0+zw(\alpha x+\beta y+\gamma z+\delta w)=0 ,
+\]
+where \(F_0\) is one extension. They are smooth along both sections.
+Off these planes use \(z=1,\ w=t\ne0\) and divide by \(w\).
+The equation becomes
+\[
+             \phi(x,y,t)+\alpha x+\beta y+\gamma+\delta t=0,
+ \qquad \phi=f(x,y)/t+O(1)\quad(t\to0),
+\]
+with \(f\) the affine equation on \(w=0\).
+At any candidate singular point the four coefficients are uniquely
+determined by the equation and its three derivatives. The Hessian
+of \(\phi\) is generically nonsingular. In its determinant the
+coefficient of \(t^{-5}\) is
+\[
+           \det\begin{pmatrix}
+                f_{xx}&f_{xy}&-f_x\\
+                f_{xy}&f_{yy}&-f_y\\
+                -f_x&-f_y&2f
+               \end{pmatrix},
+\]
+nonzero at any smooth affine nonflex on \(f=0\), by the
+second derivative along its tangent.
+Hence the singular locus in parameter space is an irreducible
+hypersurface. The parametrization by the singular point has generic
+rank three by differentiating the gradient equations. At a smooth
+point of its image the normal direction is \((x,y,1,t)\), by
+differentiating the original equation along the incidence variety.
+This recovers the singular point uniquely at a generic parameter,
+and the Hessian check gives an ordinary node. The parameter \(\gamma\)
+provides a transversal smoothing.
+
+A line in a general member misses the common line of the planes.
+Otherwise it passes through one of the three base points and lies
+in the fixed tangent plane there, since the perturbation vanishes
+to second order. This gives at most one dimension of possible
+directions. For each such direction not in a base plane,
+containing the line imposes two independent conditions on the
+linear perturbation by restriction to the line. A line in a base
+plane is impossible. Thus the exceptional incidence has dimension
+at most three.
+
+For any pair of points on the two curves off the common line,
+the joining line occurs for an affine two-space of parameters.
+Indeed \(F_0\) on it is divisible by \(zw\), leaving a linear
+form to cancel. The marked-line space is therefore rational
+over the product of the curves, with two free coordinates. This
+is geometrically integral, giving the transitive line action.
+The monodromy and specialization lemmas now prove the claim.
+\end{proof}
+
+The theorem applies to two copies of any elliptic curve over \(k\).
+It also applies to two nonzero genus-one torsors split by the same
+cubic field. Embed each by the orbit of a point over that field,
+a divisor of degree three, and use the lines cutting these orbits.
+In particular the construction simultaneously kills the two
+independent three-torsion classes occurring for the concrete curve
+in the note \emph{Hyperplane sections of cubic surfaces, paired
+classes and rank growth over the fields of the lines}. Indeed the
+first class splits over \(k(v)\), \(v^3-v+1=0\) for \(k=\QQ\).
+The second class does too, since the cyclic algebra defining it
+vanishes over the splitting field, the first class vanishes there,
+and restriction from \(k(v)\) to that field is injective on
+three-torsion.
+
+\section{Three copies when the invariant is nonzero}
+
+\begin{theorem}\label{thm:three}
+Let \(E/k\) be any elliptic curve with \(j(E)\ne0\).
+There are infinitely many mutually linearly disjoint \(W\)-fields
+\(L\) as in Lemma~\ref{lem:spec} for which
+\[
+        \rk E(L)-\rk E(k)\ge18,\qquad
+        \rk E(D_\ell)-\rk E(k)\ge3
+                         \quad\text{for every line }\ell .
+\]
+Here each \(D_\ell/k\) has degree 27 and Galois closure \(L\).
+\end{theorem}
+
+\begin{proof}
+Take \(E\colon Y^2=f(x)=x^3+a x+b\) with \(a\ne0\).
+Start with the three-parameter family
+\begin{equation}\label{eq:family}
+ x^3+a xz^2+bz^3-z(y^2+w^2)+yw(\mu z+\nu y+\rho w)=0 .
+\end{equation}
+The planes \(w=0\) and \(y=0\) each cut \(E\).
+For the third take \(w=t y\), with
+\[
+               t=-\nu/\rho,\qquad s^2=1-\mu t+t^2.
+\]
+Over the quadratic cover selecting \(s\) the section is \(E\) via
+\(Y=s y\) in the chart \(z=1\).
+This cover is rational with coordinates \(s,t,\rho\).
+
+\paragraph{The discriminant before taking the cover.}
+At \(z=0\) singularity requires \(x=0\) and a repeated root of
+\(yw(\nu y+\rho w)\). For exactly one of \(\nu,\rho\) zero the
+derivative in \(z\) is nonzero at the repeated root. Thus such
+singularities occur only in codimension at least two.
+Away from this plane put \(z=1\). A singular point has
+\(yw\ne0\), since both fixed sections are smooth. We must have
+\(3x^2+a=0\), giving two distinct choices for \(x\), with distinct
+nonzero critical values \(c=f(x)\).
+For fixed \(x\) the remaining equations solve as
+\[
+ \mu=\frac{y^2+w^2-3c}{yw},\quad
+ \nu=\frac{y^2-w^2+c}{y^2w},\quad
+ \rho=\frac{w^2-y^2+c}{yw^2}.
+\]
+The determinant of the Hessian in the \(y,w\) variables at
+this point is
+\[
+       \frac{3c^2-6c(y^2+w^2)-(y^2-w^2)^2}{y^2w^2} ,
+\]
+nonzero generically. The other diagonal block is \(6x\ne0\).
+Thus each image is an irreducible hypersurface, since the
+parametrization has rank two at a nondegenerate critical point.
+As in Theorem~\ref{thm:two}, the normal direction in parameter
+space is \((1,y,w)\). This recovers \(y,w\), then \(c\), so the two
+components are distinct and the general singularity on each is
+a unique ordinary node. Variation of \(\mu\) gives a transversal
+smoothing.
+
+\paragraph{Transitivity.}
+A line through the common axis \(y=w=0\) must lie in a plane of
+the pencil \(w=t y\), and passes through a point \(x=r z\) on
+that axis where \(f(r)=0\). In that plane a possible line is
+\(x=r z+u y\). The coefficient of \(yz^2\) gives
+\(u f'(r)=0\), so \(u=0\). This requires the simultaneous equations
+\(1-\mu t+t^2=0,\ t(\nu+\rho t)=0\), impossible generically.
+The omitted member \(y=0\) is smooth.
+Every other line is the join of two points on the first two
+sections. As before, containing the line imposes two independent
+linear conditions, since \(y,w\) already give coordinates along it.
+This gives a geometrically integral marked-line incidence with
+one free variable over \(E^2\). Hence the line action is transitive.
+Lemma~\ref{lem:reflection} gives the full geometric group \(W\)
+over the original parameters.
+
+The group stays full after selecting \(s\). Indeed the only possible
+quadratic subextension of the line field corresponds to the reflection
+sign, since the simple reflections are conjugate and generate \(W\).
+It ramifies along both of the discriminant components by the local
+reflection calculation. In contrast \(1-\mu t+t^2\) is a unit at
+their generic points. For instance, at \(y=w\ne0\) in the displayed
+parametrizations it equals \(4-3c/y^2\), generically nonzero.
+
+\paragraph{Three independent points.}
+Over the rational parameter cover the space marking a line is
+birational to \(E^3\). To verify this take three independent points
+\((x_i,Y_i)\) on \(E\). The first two specify the line joining
+\[
+                (x_1:1:Y_1:0),\qquad (x_2:1:0:Y_2)
+\]
+in coordinates \((x:z:y:w)\).
+The point on this line with \(z=1,\ x=x_3\) has
+\[
+          y=\frac{x_2-x_3}{x_2-x_1}Y_1,\qquad
+          w=\frac{x_3-x_1}{x_2-x_1}Y_2 .
+\]
+Consequently \(t=w/y,\ s=Y_3/y\), and
+\(\mu=(1+t^2-s^2)/t\).
+With these choices the cubic
+\(x^3+a xz^2+bz^3-z(y^2+w^2)+\mu zyw\)
+on the line already vanishes at all three points. It is a scalar
+multiple of \(yw(w-t y)\). The scalar is nonzero since at \(z=0\)
+one has \(x\ne0\) on this line by \(x_1\ne x_2\).
+Taking \(\rho\) to cancel it and \(\nu=-t\rho\) gives the inverse
+construction. Conversely the same equations recover the parameters
+from a general marked line. The denominators are nonzero generically
+because the first two intersection points are independent over the
+original parameter space, and a third intersection at \(z=0\)
+would force \(x=0\) there. This proves the birational assertion.
+
+The three section restrictions are now independent by
+Lemma~\ref{lem:spec}. A line stabilizer has index 27 and trivial
+core because the line action is faithful. This proves the assertions
+about the individual fields.
+\end{proof}
+
+\input{zeroplanes}
+
+\section{Composita}
+
+\begin{corollary}
+For the compositum of any \(m\) of the resulting fields the rank
+gain is at least \(18m\), or \(12m\) for the two-section
+construction. If instead one takes the compositum of one line
+field from each extension, the corresponding lower bounds are
+\(3m\) and \(2m\).
+\end{corollary}
+
+\begin{proof}
+In the Galois compositum each summand in
+Lemma~\ref{lem:action} has action from just one direct factor of
+the Galois group and has no invariants under that factor. The
+sums are therefore direct, as one sees by averaging over the
+individual factors. For the line fields retain the vectors fixed
+by the selected line stabilizers.
+\end{proof}
+
+\input{planeparity}
+\input{fourplanes}
+\end{document}

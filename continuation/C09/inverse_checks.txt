@@ -1,0 +1,7 @@
+Exhausted 3-by-3 and smaller square matrices, all exposed-row counts and 9 joint invertibility probabilities.
+Checked all conditioning multipliers and final incidence bounds with exact rational arithmetic.
+Checked the odd-degree permutation-character identity at all 36 group elements.
+Checked both reflection identities, inert-copy balance and 804 index compensations.
+rational 578be73e648308c04d0018138ebfbce8fe2b6d7bb687e598d4aa8b76fc33f305
+inverse 83614b9f8322f4380db30833544bc676d08a1d30de622c56287ab9127f59a484
+Both TeX logs and outputs checked.

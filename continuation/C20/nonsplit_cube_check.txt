@@ -1,0 +1,19 @@
+w 173 110 k,ell,lead,t 2 5 1 4
+tame q, s 7 4
+tame q, s 20353 15504
+97 R,s 57 5
+w 181 142 k,ell,lead,t 1 4 2 5
+tame q, s 13 pole
+tame q, s 26209 13729
+97 R,s 39 5
+w 4 29407 k,ell,lead,t 5 10 1 5
+tame q, s 11 pole
+tame q, s 61 36
+tame q, s 157 125
+tame q, s 30103 29801
+97 R,s 83 5
+p,r,Y,s,x,y,d 97 83 47 5 38 10 79
+traces 12 -24 -777
+Frobenius polynomial, descending (1, -12, 84, -173, 8148, -112908, 912673)
+irreducible mod 53
+no eigenvalue ratios of torsion, certified mod 53

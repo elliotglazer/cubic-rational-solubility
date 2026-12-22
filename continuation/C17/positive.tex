@@ -1,0 +1,115 @@
+\subsection{Unconditional positive examples in every admissible progression}
+
+The positive part of Theorem~\ref{thm:explicit} assumes two
+conjectures. We can obtain a lower bound without either one.
+
+\begin{theorem}\label{thm:positive}
+Fix a positive integer \(M\) and an integer \(a\) such that
+\(d\equiv a\bmod M\) admits some multiples of three.
+For every \(\epsilon>0\) there are
+\[
+                    \gg_{M,\epsilon} B^{2/3-\epsilon}
+\]
+distinct positive integers \(d\le B\) in this progression with
+\(V^3-V+d\) irreducible and \(X_d(\QQ)\ne\varnothing\).
+The count is unconditional. In particular the integral soluble
+parameters are dense in \(3\ZZ_3\times\prod_{q\ne3}\ZZ_q\).
+\end{theorem}
+
+\begin{proof}
+Put \(f(b)=b^3-b\) and
+\[
+             \Phi(b,m)=f(b)+16m^3-(3b+2)^2m .
+\]
+For \(d=\Phi(b,m)\), take
+\[
+                u=(v+1)(v+b),\qquad 3S=4m.
+\]
+Indeed \(\Tr u=3b+2\) and
+\(\nn_D u=d(d-f(b))\). This proves the equation of the surface.
+
+First we show that \(\Phi\) represents every admissible residue
+modulo \(M\). At two take \(b=1\). The map in \(m\) reduces to
+the identity and has odd derivative. At three put \(m=0\).
+The polynomial \(f\) represents every multiple of three by Hensel's
+lemma at \(b=0\).
+
+For \(q\ge5\), write \(X=4m\). The affine curve
+\[
+           4(b^3-b)+X^3-(3b+2)^2X=4d
+\]
+is absolutely irreducible over the residue field for every \(d\).
+A line component would have \(X=kb+l\), since the leading
+coefficient in \(X\) is one. The first three coefficients in \(b\)
+would require
+\[
+       k^3-9k+4=0,\qquad (k^2-3)l=4k,\qquad
+       3kl^2-12l-4k-4=0.
+\]
+The middle equality gives \(k^2\ne3\). Elimination of \(l\) in the
+last gives \(36k-(k+1)(k^2-3)^2=0\), reducing via the first
+to \((k+1)(k+3)=0\). Neither candidate works in characteristic
+at least five.
+
+A singular integral plane cubic has normalization of genus zero,
+hence \(q+1\) rational points there, with at most two points over
+its singularity. Removing also up to three points over infinity
+leaves a smooth affine point. In the smooth case the Hasse bound
+gives one for \(q\ge11\). At five and seven, respectively, the
+cubic \(k^3-9k+4\) has zero and one residue roots, so the same
+bound suffices. Smooth lifting and the Chinese remainder theorem
+now give a pair of residue classes for \(b,m\).
+
+Here is a collision estimate. In the box \(|b|,|m|\le L\) the
+number of ordered pairs of inputs with the same output is
+\(O_\eta(L^{2+\eta})\) for every \(\eta>0\). Let \(h\) be their
+difference and put \(x\) equal to their midpoint. Write \(\Phi_i\)
+for the homogeneous part of degree \(i\). The equation is
+\[
+ (\mathrm d\Phi_3)_x(h)+(\mathrm d\Phi_2)_x(h)+
+                   \Phi_1(h)+\Phi_3(h)/4=0 .
+\]
+This is a conic in \(2x\). Its quadratic part has determinant
+a nonzero polynomial in \(h\), as seen already at \(h=(1,0)\).
+The full determinant of the homogenized conic is nonzero as a
+polynomial as well, since its leading term is the quadratic
+determinant times \(\Phi_3(h)/4\), up to constant factors.
+Only \(O(L)\) differences lie on either exceptional locus, by
+counting roots in one variable at a time. For \(h\ne0\) the
+quadratic part is never identically zero, by the coefficients of
+\(b^2,bm,m^2\). Each exceptional nonzero difference thus gives
+\(O(L)\) solutions. The zero difference gives \(O(L^2)\).
+
+For any remaining \(h\), clearing constant denominators and
+completing squares gives an injective integral affine change to
+\[
+                       U^2-\Delta V^2=N
+\]
+with \(\Delta N\ne0\), and with \(|U|,|V|,|\Delta|,|N|\) bounded
+by fixed powers of \(2L\). For clarity, take the conic to be
+\(Ax^2+Bxy+Cy^2+Dx+Ey+F=0\), after a fixed shear if necessary
+to have \(A\ne0\). One of the directions \((1,0),(0,1),(1,1)\)
+suffices. With \(\Delta=B^2-4AC\) take
+\[
+ U=\Delta y+BD-2AE,\qquad V=2Ax+By+D,\qquad
+ N=(BD-2AE)^2-\Delta(D^2-4AF).
+\]
+Nonsingularity gives \(N\ne0\). For square \(\Delta\) the divisor
+bound suffices. Otherwise, in the quadratic field the principal
+ideal of \(U+V\sqrt\Delta\) divides \((N)\), so there are at most
+\(\tau(|N|)^4\) such ideals by factorization. Each contributes
+\(O(\log(2L))\) elements. For imaginary fields the units are
+bounded in number. In real fields both conjugate absolute values
+are polynomially bounded above and below, and absolute values of
+units greater than one are uniformly bounded away from one by
+integrality of the trace and norm. The divisor bound proves
+the claimed estimate uniformly in \(h\).
+
+Finally take \(L\) a sufficiently small fixed multiple of \(B^{1/3}\)
+and use \(L/2\le b\le L,\ 0<m<L/100\) in the prescribed residue
+classes. There are \(\gg_M L^2\) pairs and their values are
+positive and at most \(B\) for large \(B\). Cauchy--Schwarz and
+the collision estimate give \(\gg_{M,\eta} L^{2-\eta}\) distinct
+values. Only \(O(B^{1/3})\) are excluded by reducibility as in
+Corollary~\ref{cor:count}. This proves the assertion.
+\end{proof}

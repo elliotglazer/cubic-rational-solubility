@@ -1,0 +1,512 @@
+\section{The local matching problem at the third letter}
+\label{sec:middlelocal}
+
+We continue with the scalar hypotheses of
+Proposition~\ref{middleprobe:control}. We separate a linear
+matching problem, valid also at places above three, from the
+additional distribution problem for a cubic residue symbol.
+No equidistribution assertion is made in this section.
+
+\subsection{Matching a fixed plane letter}
+
+Use $A_P,B_P$ for the first groups after the terminal changes.
+We work first at a fixed twist. Write $Z$ for the next letters
+of the genuine elliptic lifts $(r,Y)$, so $dZ=C_Z$. In grade
+$B$ of the threefold prescribe the two lower letters and the
+plane part of the next one as
+\begin{equation}\label{middlelocal:prescribed}
+ \big(\lambda\delta_J+\lambda^2 m,\
+             Jr+\lambda JY+\lambda^2(J Z+U)\big).
+\end{equation}
+Here $\delta_J,U$ are the two cochains of the mark, with the
+sign of $U$ chosen so the plane equation is satisfied.
+This last identity is a hypothesis. It is the equation one
+obtains from the graph lattice by subtracting the bottom
+coordinate of the marked cocycle. The middle equation for $m$
+is $dm=C_e$ with $C_e=C_0+C$ as in \eqref{middleprobe:c} for
+$S=J$ and zero correction. All cochains are taken over a finite
+set $\Sigma'$ containing the original $\Sigma$ and the new
+twist support. Let $L_v$ be the first local $B$ condition
+and $L_v^\perp$ the $A$ condition using the dual coordinates.
+We write the pairing in these coordinates as the sum of the
+middle and plane pairings, with constant metric coefficients
+absorbed into the tests.
+
+We make the following local requirement at all old places,
+including $v\mid3$. The chosen lower elliptic and threefold
+data must come from a local length-three comparison. Precisely,
+there must be a local elliptic Kummer continuation $Z_v^0$ and
+a middle letter $m_v^0$ such that \eqref{middlelocal:prescribed}
+with $Z_v^0,m_v^0$ is locally Kummer. One sufficient input is
+a local Kummer lift of the mark whose image under the map from
+the graph lattice gives the specified two lower letters.
+A change of $Y$ by a common multiple $c r$ at a split place
+is harmless. Add $c\lambda$ times the lower lifts to the
+continuations, so the next letters change by $cY$ and
+$c\delta_J$ respectively. At a split place with trivial lines,
+$r=0$ and ramified scalar inertia as in the construction, one
+can also shift $Y$ by $\tau' d$. Divide the matching local
+first-kernel vectors on both sides as in
+\eqref{middleprobe:choice}. The plane contributions agree since
+the plane block of the action agrees with the scalar action
+through its first two digits. In this situation $U$ vanishes
+on the local group, and the same construction gives local
+comparisons at the new split primes. Indeed there the first
+letters vanish and the second letters lie on the scalar lines.
+
+The choice of $Z$ can be changed by an arbitrary matrix
+multiple of $r$, since the elliptic first classes are genuine.
+Changing the middle letter by a global odd cocycle is allowed.
+Let $D_v,D_v^\perp$ be the local additive and odd elliptic
+conditions.  Define the space of tests as the collections
+\begin{equation}\label{middlelocal:test}
+   (\mu_v,w_v)\in L_v^\perp,\qquad
+   \mu_v=\mu|_v,\qquad
+   \sum_{v\in\Sigma'}\operatorname{inv}_v(w_v\cup M r)=0
+                        \quad\text{for every matrix }M,
+\end{equation}
+where $\mu$ is a global additive character unramified off
+$\Sigma'$, and $w_v$ is an odd row.  We use contraction of
+the two plane coordinates when taking the cup.
+
+\begin{lemma}\label{middlelocal:PT}
+For each test there is a global odd row $b$ with
+$b|_v-w_vJ\in(D_v^\perp)^2$ at every place. It is unique
+modulo the two copies of $\tau'$. It can be taken unramified
+off the old set and zero at the new primes under the
+conditions of Lemma~\ref{frozen:split}. The same unramified
+and zero assertion holds for $\mu$.
+For a scalar primitive
+\begin{equation}\label{middlelocal:theta}
+                  d\Theta=\mu\cup C_e+b\cup C_Z ,
+\end{equation}
+the simultaneous global Selmer matching in
+\eqref{middlelocal:prescribed} is possible if and only if for
+every test
+\begin{equation}\label{middlelocal:criterion}
+ \sum_{v\in\Sigma'}\operatorname{inv}_v
+        (\Theta+\mu\cup m_v^0+b\cup Z_v^0)=0.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The last condition in \eqref{middlelocal:test} is exactly the
+Poitou--Tate test for globalizing the row modulo the local odd
+conditions since the opposite elliptic first group is
+$\langle\alpha,\beta\rangle$. Uniqueness uses its dual-grade
+group $\langle\tau'\rangle$. At the new places the conditions
+are direct sums and the two entries of $w_v$ lie on the odd
+scalar lines. Apply Lemma~\ref{frozen:split}, then subtract
+multiples of $\tau'$ to undo the continuations at $p$.
+The result vanishes at $o,p,q$ and is an old row. The
+additive assertion follows from the same lemma applied on
+the middle axis.
+
+Local solubility of $dm=C_e$ gives a global solution by
+degree-two injection. Subtract from the global trial its local
+comparisons. At the third letter the resulting discrepancy is
+\[
+                    (m-m_v^0,J(Z-Z_v^0)).
+\]
+A solution exists precisely when this discrepancy belongs to
+the sum of the local $L_v$, the global odd middle changes,
+and the global matrix changes on the plane. The annihilator
+of that sum is \eqref{middlelocal:test}, by local duality and
+Poitou--Tate for the unrestricted scalar groups unramified off
+$\Sigma'$. In this pairing we may use $b$ in place of $w_vJ$
+because $Z-Z_v^0$ is locally additive Kummer. The scalar
+$\Theta+\mu\cup m+b\cup Z$ is globally closed. Reciprocity
+now gives \eqref{middlelocal:criterion}.
+\end{proof}
+
+It is useful to distinguish what is gained from a solution.
+Assume the primary radical of $B_P$ is generated by torsion
+and the mark and that of $A_P$ is torsion.  Then the first
+marked class is genuine by Lemma~\ref{gen:radproof}, using its
+alternating-group argument. A specified length-two Selmer lift
+which continues to length three is genuine in this case.
+Indeed its image in the opposite Tate--Shafarevich group
+lies in $K_A\cap\lambda D_B=0$, in the notation of
+Section~\ref{sec:middleprobe}.  Subtracting a genuine
+length-three lift with that truncation leaves a first Selmer
+class of $B_P$ at the bottom. Its plane projection is a matrix
+multiple of $r$, using \eqref{middleprobe:configuration}
+and the torsion formula.  It can thus be absorbed in the
+genuine elliptic continuation. In particular the matching
+survives passage to genuine lifts, with the middle letter free.
+This argument does require the stated radical hypothesis.
+
+\subsection{Tests with zero odd row}
+
+Let $G_v=\pi_e(L_v\cap(*\oplus D_v^2))$ and set
+$D'_v=G_v^\perp$. Then $\mu_v\in D'_v$ if and only if
+$(\mu_v,w_v)\in L_v^\perp$ for some $w_v\in(D_v^\perp)^2$,
+by taking annihilators. These are precisely the tests with
+$b=0$. They include the torsion tests, whose middle components
+span $\langle\alpha,\beta\rangle$, since on the ordinary
+lattice division of a plane kernel point has first letters
+$(-r^t d,\tau' d)$, up to the fixed metric identification.
+For $b=0$ and $\mu$ in this span the sum
+\eqref{middlelocal:criterion} vanishes automatically. One
+can replace $w_v$ by the torsion representative since the
+difference annihilates $Z-Z_v^0$. The expression then gives
+the next obstruction against a genuine first class.
+
+Here is a sufficient condition allowing all other such tests,
+including ones overlapping the support of $r$.  In addition to
+the norm-plane assumptions of Section~\ref{sec:middleprobe},
+assume that the old ordered divisions for $\alpha$ agree with
+a single old length-two Selmer lift of $\alpha$.  For this
+condition use the original local orderings, before any cyclic
+permutations.  Then no such permutation at a private place is
+needed.
+
+\begin{lemma}\label{middlelocal:kernel}
+Subject to these assumptions the tests with $b=0$ can be made
+simultaneously zero by the two-prime choice. This preserves
+all lower letters and the other prescriptions in
+Proposition~\ref{middleprobe:control}, taking zero entries
+against the marked row there.
+\end{lemma}
+\begin{proof}
+Fix a test $\mu$ of this type. At a split old place the
+pairing of $(\mu,w_v)$ with the local division of each plane
+kernel point shows $\mu\cup r=0$ in local cohomology. The
+other term in that pairing uses $w_v$ against $\tau'$ and
+is zero by scalar annihilation. At a negative place additive
+$H^2$ is zero. We can therefore solve
+\[
+                 dL_*=\mu\cup r
+\]
+in additive cochains unramified off $\Sigma$.  Now consider the
+closed right side of
+\begin{equation}\label{middlelocal:V}
+            dV_*=\mu\cup\delta_J+L_*^t J\cup r .
+\end{equation}
+At each split old place where $r\ne0$, change $L_*$ locally
+by an additive column to kill the class of this right side.
+The cup against $Jr$ is surjective by local duality and is
+unchanged by adding local elliptic Kummers. At a split
+place with $r=0$ the class is already zero. Indeed the bottom
+of the local trial is $(\delta_J,JY_v)$ and is Kummer. Its
+plane term pairs trivially with $w_v$ by $Y_v\in(D_v^\perp)^2$
+and the split sign. The same argument on the sign field applies
+to the scalar Kummer assertion whenever needed. At a negative
+place there is no degree-two condition.
+
+The choices just described can be made globally by adjusting
+$L_*$ modulo the local additive Kummers. At private places
+allow the changes \eqref{middleprobe:choice}, and use the free
+pivot for the two global tests against $\tau$. At that pivot
+$r=0$, so this does not change the degree-two condition.
+Hence \eqref{middlelocal:V} is soluble globally.
+
+Use \eqref{middleprobe:theta} and its fixed companion. At an
+old place where $Y$ changes by $c r$ the change of the terms
+in \eqref{middlelocal:criterion} is the invariant of $c$ times
+the right side of \eqref{middlelocal:V}. Indeed the compatible
+local shift of $m_v^0$ is $c\delta_J$. Thus it vanishes, even
+for a test not locally pure. The shifts at the private places
+cancel by \eqref{middleprobe:choice}. All of these computations
+may be made over the sign field, where the comparisons are
+literal. At a nonsplit place use the same local isomorphism
+on the full trial and on the scalar. Changing the old scalar
+identification acts on both by a scalar unit congruent to one
+modulo $\lambda$, so the only additional first change is a
+common shift of this same kind.
+
+For the two new readings it suffices that the $\alpha$ entry
+of $L_*$ vanish. Indeed the $\alpha$ component of $Y$ on
+inertia vanishes at both oriented primes. On the local
+split group the Kummer function for this component is
+$w_1/w_2$ up to inversion, and both entries are units.
+Consequently the cup of $L_*^t J$ with $Y$ has zero invariant
+if the $\alpha$ entry of $L_*$ is zero. Under conjugation over
+$L$ the term $L_*^t J r(g)$ causing ambiguity of $V_*$ also
+vanishes. For the original pure tests of
+Section~\ref{sec:middleprobe}, continue to set both entries
+of $L_i$ zero.
+
+We give the abelian compatibility check for this use of the
+ordered divisions.  Write $L_\alpha$ for the first entry and
+$z=-L_\alpha-(\alpha\mu)$, so $dz=\alpha\cup\mu$.
+Let $X_j$ be the cubic Kummer cochains of the three local
+entries, with cube roots chosen to have product the prescribed
+root of the old norm. Let $\tau_0=\sum X_j$, the old norm
+character in Kummer units, and $U_v=\sum jX_j$. Then
+$dU_v=-\alpha\cup\tau_0$ by the permutation action.
+With a fixed choice of unit for the scalar descent the global
+length-two lift gives a cochain $U_0$ with this differential,
+differing from the second letter multiplied by that unit by
+the pointwise product $(\alpha\tau_0)$. On
+$\ker\chi\cap\ker\alpha$ its local class agrees with $U_v$.
+In the norm-plane model with $Q$ the chosen first division and
+$T=(0,t\sqrt D)$ the kernel point on $y^2=x^3+Dt^2$,
+$D\in-3k^{\times2}$, this follows directly from
+\[
+ \frac{w_1}{w_2}=\frac{x(Q-T)}{x(Q+T)}
+      =-\frac{y(Q)+t\sqrt D}{y(Q)-t\sqrt D}
+       \equiv y(Q)-t\sqrt D \pmod{\text{cubes}},
+\]
+using the addition formula and the descent function with
+divisor $3(T)-3(O)$.  Thus the difference after restriction
+to the sign field is a multiple of $\alpha$ and has zero
+cup invariant with $\mu$.
+
+Under Shapiro the restriction of $z$ to $G_L$ is represented
+by the three entries $z+j\mu$. Pairing with the $X_j$ and
+summing gives the local cocycle
+\[
+              \big(z+(\alpha\mu)\big)\cup\tau_0
+                                +\mu\cup U_v .
+\]
+Replacing $U_v$ by $U_0$ preserves the invariant and yields
+a global closed cochain unramified outside the old set.
+Reciprocity gives zero total. The auxiliary $o$ is split
+in these data, and the sign adjustment by a base scalar has
+zero transfer on the degree-two primitives. Thus all requested
+$\alpha$ entries have zero Artin total.
+
+Choose a basis of the tests modulo $\alpha,\beta$ beginning
+with the original $\mu_i$ and use positive $h$ dual to each
+basis element, zero on $r$. Commuting with $g_{e_\alpha}$
+allows the first $\alpha$ readings to be prescribed before
+choosing the second representative. For the additional basis
+elements one need not kill the $\beta$ readings. The lower
+operations for the $z_a$ or the $z_{ji}$ do not affect the
+$\alpha$ readings. Finally
+$[[g_{e_\alpha},g_\beta],h]$ varies $V_*$ by a nonzero
+unit for the chosen basis element alone, since
+$J_{\beta\alpha}-J_{\alpha\beta}\ne0$.  It preserves all
+degree-two data and all entries for the original pure tests
+when $h$ kills their $\mu_i$. This proves the assertion.
+\end{proof}
+
+\subsection{A supplementary incidence count}
+
+Here is a useful way to test how many of the preceding
+directions there are, including all contributions at three.
+Use the notation of Section~\ref{sec:jointgraph}, writing $N$
+for the dimension of the additive local sum $U$ and $r_0$
+for $\dim R$ to avoid confusion with the characters $r$.
+Let $D'=\bigoplus D'_v$ and $G=\bigoplus G_v$ on the recorded
+set. Suppose $R=\langle\alpha,\beta,\mu_1,\ldots,\mu_n\rangle
+\subset D'$, so $r_0=n+2$. Test classes with zero odd row have
+middle coefficients in $D'\cap H$. Thus one can ask that this
+intersection be exactly $R$. This supplementary requirement is
+optional when Lemma~\ref{middlelocal:kernel} applies.
+
+Let $\mathcal D$ be the image of $D'\cap C^\perp$ in
+$C^\perp/R=V\oplus W$ and let $j$ denote the dimension of its
+projection to $W$. Put
+\[
+         a=\dim\mathcal D-v
+          =\dim D'-d+1-r_0+\dim(C\cap G).
+\]
+A uniform graph $Q$ misses $\mathcal D$ away from zero exactly
+when a uniform linear map from a $j$-space to a $(j-a)$-space
+is injective. Indeed on that projection to $W$ subtract a
+fixed lift modulo $\mathcal D\cap V$ and then project the
+values to $V/(\mathcal D\cap V)$. For $a\le0$ this probability
+is
+\[
+                    \prod_{i=1}^j(1-3^{a-i}).
+\]
+This is at least $(2/3)(1-\sum_{i\ge2}3^{-i})=5/9$.
+In Proposition~\ref{jointgraph:copies} the probability of
+a nonzero extra solution in the threefold problem is at most
+$1/2+o(1)$, by dividing the expected number of nonzero
+solutions by two. So both requirements can be met as soon
+as $a\le0$ under that proposition's hypotheses.
+
+For a split place $D'_v$ is Lagrangian of dimension $d_v=\dim D_v$.
+Indeed reducing the threefold Lagrangian by the isotropic
+$0\oplus D_v^2$ gives a Lagrangian in the middle summand,
+identified with $G_v$ under the split identifications.
+A sign-negative line-trivial place away from three with
+ramified scalar twist contributes zero to $\dim D'-d$ as
+well, by the direct sum calculation.  For arbitrary local
+conditions, set
+\[
+  p_v=\dim\im(\pi_F L_v\longrightarrow U_v^2/D_v^2),
+        \qquad q_v=\dim(L_v\cap(0\oplus D_v^2)).
+\]
+Then $\dim G_v=\dim L_v-p_v-q_v$.  When
+$C=\langle\tau,\rho\rangle$, the torsion row gives
+$\tau+\rho\in G$.  At a private place the middle line of
+$\tau+\rho$ is the full projection and $\tau,\rho$ are
+locally independent, so $\dim(C\cap G)=1$.
+Using \eqref{jointgraph:excess} and $d_B=l-1-n$ gives
+\begin{equation}\label{middlelocal:exponent}
+                   a=\sum_v(p_v+q_v-2d_v)-l+2 .
+\end{equation}
+This formula uses the actual Kummer subspaces at three. It
+makes no assertion that the middle axis is a summand there.
+
+\subsection{A graph choice removing every odd row}
+
+There is a stronger choice in an important local configuration.
+It does not need the incidence count. Use the recorded space
+$U$ of dimension $N$, with $D\subset U$ of dimension $d$,
+and put $K_0=D^\perp$. The hypotheses are the two inclusions
+\begin{equation}\label{middlelocal:two}
+          F\otimes D\ \subset\ \pi_F L,\qquad
+            L\cap(0\oplus(F\otimes U))\ \subset\ 0\oplus(F\otimes D).
+\end{equation}
+At a split place either implies the other, by taking symplectic
+orthogonals. At a nonsplit place both are required. Write
+\[
+ E_0=L\cap(U^*\oplus0),\qquad G=\pi_e(L\cap(*\oplus(F\otimes D))),
+                 \qquad T=\pi_e L ,
+\]
+viewed as subspaces of $U^*$.
+Let $e_0=\dim E_0$, $g=\dim G/E_0$ and
+$p=\dim\pi_F L/(F\otimes D)$. The second inclusion in
+\eqref{middlelocal:two} gives $\dim T=e_0+g+p$, since
+the map from $\pi_F L/(F\otimes D)$ to $T/G$ is an isomorphism.
+Consequently
+\begin{equation}\label{middlelocal:dimension}
+       \dim L=e_0+2d+p,\qquad d_B=e_0+p-(N-d)+1 .
+\end{equation}
+
+\begin{proposition}\label{middlelocal:graph}
+Assume \eqref{middlelocal:two}.  Write $R_1=\langle\alpha,\beta\rangle$
+and use the two torsion formulas above and
+$(\tau+\rho,-r)\in L$ in compatible coordinates.
+Assume
+\begin{enumerate}
+\item $\dim\im(T\longrightarrow R_1^*)=2$,
+$\tau\notin T$ and $\tau+\rho\ne0$ modulo $E_0$,
+\item $d_B\le2$ is even and $n=2-d_B$ private pairs give
+$\mu_i$ annihilating $T$ and $\tau$, independent modulo $D$,
+\item there is a lift $\widehat G\subset G$ of $G/E_0$
+containing $\tau+\rho$ and disjoint from $K_0$.
+\end{enumerate}
+Then one can take the additive space $H$ of dimension $N-d+1$
+so that its scalar intersections are exactly $R_1$ and
+$\langle\tau\rangle$. Moreover
+\begin{align}
+ B_P&=\{(e_S,Sr):S\in M_2(\F_3)\}, \qquad e_S\in\widehat G,
+                    \notag\\
+ A_P&=T_A\oplus\langle(\mu_i,0):1\le i\le n\rangle,
+        \qquad H\cap E_0^\perp\ \subset\ G^\perp .
+                       \label{middlelocal:graphresult}
+\end{align}
+Every local matching test then has $b=0$.
+\end{proposition}
+
+\begin{proof}
+Put $R_*=R_1+\langle\mu_i\rangle$.  The space
+$C=\widehat G+\langle\tau\rangle$ lies in $R_*^\perp$
+because the plane torsion divisions pair trivially with
+$L$ and $\tau$ annihilates $D$.
+We seek a space $B=H^\perp\subset R_*^\perp$ containing $C$,
+of dimension $d-1$, such that
+\[
+                 B\cap T=\widehat G,\qquad
+                 B\cap K_0=\langle\tau\rangle .
+\]
+In $R_*^\perp/C$ we need only avoid the two subspaces obtained
+by projecting $T\cap R_*^\perp$ and $K_0\cap R_*^\perp$.
+Their dimensions before projection are $e_0+g+p-2$ and
+$N-d-n$, and their intersections with $C$ have dimensions
+$g$ and $1$. By \eqref{middlelocal:dimension} both projected
+subspaces have dimension $N-d-n-1$. Their common codimension
+is $d-1-\dim C$. Two subspaces of the same dimension admit a
+common complement. To see this, quotient by their intersection,
+take the graph of an isomorphism between the resulting disjoint
+subspaces and adjoin a complement of their sum. This gives $B$.
+
+Now $H\cap D$ has dimension two and contains $R_1$. Since
+$B\cap T=\widehat G$, a row of $B_P$ has middle projection
+in $G$. Subtract a row with the same projection and plane
+part in $F\otimes D$. The second inclusion in
+\eqref{middlelocal:two} puts the difference there too.
+Thus the plane row is $Sr$. Conversely the first inclusion
+lifts every such row, and we may uniquely translate its middle
+projection by $E_0$ into $\widehat G$. This gives dimension
+four. Consequently $\dim A_P=4-d_B=n+2$. The indicated
+classes are independent because the plane parts of the
+torsion classes involve the nonzero $\tau$ in the two
+independent coordinates. Finally $G=E_0+\widehat G$ implies
+the asserted inclusion of annihilators.
+For a matching test $\mu$ is orthogonal to $E_0$, hence to
+$G$.  This means that a local partner can be chosen in
+$(D^\perp)^2$. Any two partners differ by a pure plane
+class annihilating $\pi_F L$, and \eqref{middlelocal:two}
+puts that difference in $(D^\perp)^2$ as well.
+\end{proof}
+
+The lift condition has a simple source.  Add sufficiently many
+split places with trivial lines, nonzero unramified $\rho$ and
+ramified scalar character. On each such place $E_0=G=T$
+locally is the line of $\tau+\rho$, independent of the
+elliptic line. Such places do not change $G/E_0$ or $d_B$.
+Lift a basis of $G/E_0$ beginning with $\tau+\rho$. On the
+added places assign to the other lifts independent coordinate
+vectors in the middle lines, keeping one further place free
+so the all-ones vector from $\tau+\rho$ is independent of
+them. This makes the lift disjoint from $K_0$ and also gives
+$\tau\notin T$. Private pairs can use further such places.
+
+\begin{corollary}\label{middlelocal:three}
+Suppose in addition that the map $S\mapsto e_S$ has rank
+three, with kernel generated by $J$, and that the arithmetic
+inputs of Section~\ref{sec:middleprobe} hold for the scalar
+and pure test data, including the norm-plane and marked
+local hypotheses.  Use the stronger local comparison above
+and the old-global-ordering hypothesis of
+Lemma~\ref{middlelocal:kernel}. Then the matching problem
+\eqref{middlelocal:prescribed} is soluble with genuine
+continuations.
+\end{corollary}
+
+\begin{proof}
+The primary pairing on the $n$ pure tests can be made
+nonsingular as before. The $B$ torsion class has middle
+projection $\tau+\rho$, nonzero at $p$. Choose the two rows
+complementary to the mark and torsion with middle projections
+zero at $p$, by subtracting torsion. They vanish literally
+at the three new sites. Their two middle projections are
+independent odd characters and remain so on the positive
+group. Use a commutator of positive elements dual to them
+and zero on all the additive characters. Such elements are
+available since the two signs are disjoint on restriction
+to the positive group. Lemma~\ref{gen:change} makes the
+primary entry between the two rows nonzero since the
+middle coefficient is nonzero. Indeed the plane readings
+are zero on these elements and the middle determinant is
+a unit. All primitives used for prescribing the low letters,
+the additive primary entries and the $L_\alpha$ readings
+have differential a product of additive letters, so this
+does not disturb them. The mark remains in the radical by
+the local low-letter construction. We now have the two
+primary radicals required after Lemma~\ref{middlelocal:PT}.
+Apply Lemma~\ref{middlelocal:kernel} to finish.
+\end{proof}
+
+\paragraph{A split local configuration.}
+At a coupled place of Proposition~\ref{jointgraph:copies}
+the local $D$ is ramified and the equations have the form
+$y=-c'c/t$, $z=bx/t+h_0c'$. Hence the plane projection
+contains every ramified pair, and a pure plane row is ramified.
+With $r$ on inertia equal to $u\ne0$ the middle functional
+on $Sr$ modulo $E_0$ is a nonzero multiple of $u^t S u$ in
+the dual coordinates. Three different projective directions
+$u$ make these functionals independent on symmetric matrices,
+since a nonzero binary quadratic has at most two projective
+roots. They also give rank two on evaluating the middle
+projection $T$ against $R_1$, by the free unramified
+coordinate $c'$ at each such place.
+
+\paragraph{Scope of this criterion.}
+At a place above three one can use actual local Kummer matrices
+for \eqref{middlelocal:two}, without a ramification restriction.
+Dimension alone does not imply the inclusions. A defect in
+the first, for example, can give a test in
+\eqref{middlelocal:test} with $\mu=0$ and a nonzero odd row.
+If $r$ vanishes locally, every nonzero local functional on
+$(F\otimes D_v)/(F\otimes D_v\cap\pi_F L_v)$ is realized by
+such a test supported at the place. Adjusting the global graph
+alone cannot remove it.
+

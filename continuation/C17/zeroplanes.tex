@@ -1,0 +1,296 @@
+\section{Three copies at invariant zero}
+
+\begin{theorem}\label{thm:zero}
+The conclusions of Theorem~\ref{thm:three} also hold for every
+\(E/k\) of the form \(Y^2=X^3+T\) with \(T\ne0\).
+\end{theorem}
+
+\begin{proof}
+We use an affine pencil with three fixed cyclic plane cubics.
+Put \(G(x,z)=x^3+Bz^3\), where \(B\in k^\times\).
+The pencil is
+\begin{equation}\label{eq:zero-pencil}
+\begin{aligned}
+ F_\lambda={}&G(x,z)-p x y w
+      -z\big(q_1y^2-(q_1+q_2)yw+q_2w^2\big)\\
+      &+r_1y^3+(N-r_1-r_2)y^2w+r_2w^3+\lambda yw(y-w)=0 .
+\end{aligned}
+\end{equation}
+Impose \(p q_1q_2(q_1-q_2)\ne0\) and
+\begin{equation}\label{eq:zero-parameters}
+ Bq_i^3-\tfrac{27}4 B^2 r_i^2=T \quad(i=1,2),\qquad
+ p^3-\tfrac{27}4 N^2=B^4 T .
+\end{equation}
+The planes \(w=0,\ y=0,\ y=w\) cut smooth cubics
+\(C_1,C_2,C_3\). Off the common axis of the planes use respectively
+\((y,w)=(1,0),(0,1),(1,1)\). Their equations become
+\[
+     F_i(x,z)=G(x,z)-q_i z+r_i=0\quad(i=1,2),\qquad
+     F_3(x,z)=G(x,z)-p x+N=0 .
+\]
+
+All three have Jacobian \(E\). To verify the normalization, the
+Jacobian of \(W^3=h(U,V)\) for a squarefree binary cubic is
+\(Y^2=X^3+16\operatorname{disc}(h)\).
+Over the algebraic closure move a root to \([1:0]\) by a matrix
+of determinant one and write \(h(U,1)=aU^2+bU+c\).
+Now \(X=4aW,\ Y=4a(2aU+b)\) give the claimed model, since
+\(\operatorname{disc}(h)=a^2(b^2-4ac)\).
+The pullback of \(dX/(2Y)\) is \(dU/(6W^2)\), invariant under
+the determinant-one change of coordinates. Thus the induced
+Jacobian isomorphisms agree under conjugation, as homomorphisms
+of elliptic curves in characteristic zero are determined by
+their differentials. For \(C_1,C_2\) take \(W=x\) and for \(C_3\)
+take \(W=z\), dividing its equation by \(B\).
+The discriminants are respectively \(4Bq_i^3-27B^2r_i^2\)
+and \((4p^3-27N^2)/B^4\), all equal to \(4T\).
+Scaling \(X,Y\) by \(4,8\) gives the assertion.
+
+\paragraph{Open conditions on the coefficients.}
+At the three roots \(\alpha^3=-B\) require
+\begin{equation}\label{eq:zero-triple}
+              (q_1+q_2-p\alpha)^2-4q_1q_2\ne0 .
+\end{equation}
+We give further open conditions guaranteeing that all finite
+singular members have just one ordinary node with transversal
+smoothing. Any singularity must be off the three fixed smooth
+sections. Write \(y=1,\ w=t\), and put
+\[
+\begin{aligned}
+ D&=t(1-t),& P&=p t,& Q&=(1-t)(q_1-q_2t),\\
+ R&=r_1+(N-r_1-r_2)t+r_2t^3,& X&=P/3,& Z&=Q/(3B).
+\end{aligned}
+\]
+The equation becomes \(G-Px-Qz+R+\lambda D=0\).
+The equations of a singular point are therefore
+\[
+ x^2=X,\quad z^2=Z,\quad
+ \lambda=(2Px+2Qz-3R)/(3D),\quad Ux+Vz+W=0 ,
+\]
+where
+\[
+ U=3DP'-2D'P,\quad V=3DQ'-2D'Q,\quad W=3D'R-3DR'.
+\]
+Define
+\[
+ J=W^2+U^2 X-V^2 Z,\qquad K=J^2-4W^2U^2 X .
+\]
+Thus \(K\) is the product of \(Ux+Vz+W\) over the four choices
+of square roots. Require
+\[
+ \deg K=16,\qquad \gcd(K,DPQUVWK')=1 .
+\]
+Here sixteen is an upper bound by inspection of the degrees.
+At each root of \(K\) there is a unique solution, given by
+\(x=-J/(2WU),\ z=-(W+Ux)/V\).
+Finally require that the powers \(1,\lambda,\ldots,\lambda^{15}\)
+computed using these formulas span \(k[t]/(K)\).
+This ensures that the sixteen parameter values are distinct.
+
+The Hessian in \(x,z\) has nonzero diagonal entries \(6x,6Bz\)
+and zero off-diagonal entries. Along the local branch of
+\(x^2=X,\ z^2=Z\), the critical value of \(\lambda\) obtained from
+the surface equation has derivative
+\((Ux+Vz+W)/(3D^2)\). Its zero is simple by the product formula
+for \(K\). Thus the remaining second derivative after eliminating
+\(x,z\) is nonzero, proving nondegeneracy of the full Hessian.
+The coefficient \(D\ne0\) gives a transversal smoothing.
+
+These open conditions hold at \(B=T=1\) in characteristic 31
+for the residue classes
+\[
+          (q_1,r_1)=(6,23),\qquad(q_2,r_2)=(29,3),\qquad
+          (p,N)=(30,8).
+\]
+For reproducibility the coefficient vectors of \(K,\lambda\bmod K\),
+in ascending order, are
+\[
+\begin{split}
+ &(19,3,23,10,25,25,20,20,29,24,21,29,28,28,3,3,19),\\
+ &(9,26,18,0,12,7,12,10,3,26,8,7,5,28,11,4).
+\end{split}
+\]
+The determinant with rows the coefficient vectors of the powers
+is \(25\bmod31\). Polynomial division gives the stated coprimality
+and the coprimality of the left side of \eqref{eq:zero-triple}
+with \(\alpha^3+1\). The accompanying
+\texttt{pencil\_certificate.py} verifies these operations.
+
+\paragraph{Choosing coefficients over the ground field.}
+The three affine coefficient curves in \eqref{eq:zero-parameters}
+are smooth and geometrically integral for \(BT\ne0\).
+Consequently the residue example lifts at \(B=T=1\) in
+characteristic zero. For any fixed \(T\), over the algebraic
+closure take \(h^6=T\) and multiply \(q_i,p\) by \(h^2\)
+and \(r_i,N\) by \(h^3\), keeping \(B=1\).
+This corresponds to scaling \(y,w\) together, with a rescaling
+of the pencil parameter, and preserves all the open conditions.
+The projection of the product family to \(B\in\mathbf G_m\)
+is smooth, hence open. For fixed \(T\) all but finitely many
+\(B\) thus have a nonempty open set of good coefficients in their
+geometric fibre.
+
+For \(A\ne0\) put
+\[
+ E_A\colon Y^2=X^3+A,\qquad
+ Z_A\colon P^3-\tfrac{27}4 R^2=A .
+\]
+The coefficient fibre consists of two copies of \(Z_{B^2T}\)
+with \((P,R)=(Bq_i,B^2r_i)\) and one of \(Z_{B^4T}\).
+A nonconstant rational map \(E_A\to Z_A\) is given by
+\[
+ P=\frac{X^3+4A}{3X^2},\qquad
+ R=\frac{2Y(X^3-8A)}{27X^3}.
+\]
+It suffices to find infinitely many \(B\in k^\times\) making
+both \(E_{B^2T}\) and \(E_{B^4T}\) have positive rank.
+For a free parameter \(h\in k^\times\) write
+\[
+\begin{aligned}
+ z&=\frac{756h^6T-1}{18h^3(108h^6T+1)},&
+ u&=-z/3-1/(27h^3),\\
+ v&=-h^3(3z^2+T)-u,&
+ M&=h^2(z^2-T).
+\end{aligned}
+\]
+Direct substitution gives \(uv+T=h^3(z^3+3zT)\). Combining
+this with \(u+v=-h^3(3z^2+T)\) gives
+\[
+        (u^2-T)(v^2-T)=(uv+T)^2-T(u+v)^2=M^3 .
+\]
+Put \(B=u^2-T\), omitting poles and zeros.
+Then \((B,Bu)\in E_{B^2T}(k)\) and
+\((BM,B^2v)\in E_{B^4T}(k)\).
+After adjoining a cube root of \(B\) these points map to \(E\)
+with ordinates \(u,v\), respectively. Both ordinates are
+nonconstant, as seen at zero for \(u\) and infinity for \(v\).
+By Northcott's theorem the fixed curve \(E\) has only finitely
+many torsion points of degree at most three over \(k\).
+Thus away from finitely many \(h\) both displayed points have
+infinite order. This produces infinitely many \(B\) with
+Zariski-dense \(k\)-points on the product of coefficient curves.
+We can now fix a good choice of coefficients in \(k\).
+
+\paragraph{The curve parametrizing a marked line.}
+Work over the algebraic closure. A line meeting the common axis
+passes through \((x:z)=(\alpha:1)\) there and lies in some
+plane \(w=t y\), since \(y=0\) contains no line.
+Writing it as \(x=\alpha z+c y\), the coefficient of \(yz^2\)
+forces \(c=0\). We then need \(p t\alpha+Q(t)=0\) and
+\(R(t)+\lambda D(t)=0\). These allow only finitely many values
+of \(\lambda\), since the fixed sections are smooth and \(q_2\ne0\).
+
+Every other line is uniquely of the form
+\[
+             (x,z)=y v_1+w v_2,\qquad v_i=(x_i,z_i).
+\]
+It belongs to a unique finite member of the pencil precisely if
+\[
+        F_1(v_1)=F_2(v_2)=F_3(v_1+v_2)=0 .
+\]
+Indeed the restriction before adding the parameter term then
+vanishes at \(w=0,\ y=0,\ y=w\), so is a scalar multiple of
+\(yw(y-w)\).
+On \(C_1\times C_2\) form the divisor \(\Gamma\) by
+bihomogenizing to bidegree \((2,2)\) the equation
+\begin{equation}\label{eq:zero-correspondence}
+\begin{aligned}
+ 0={}&3x_1x_2(x_1+x_2)+3Bz_1z_2(z_1+z_2)\\
+    &-p(x_1+x_2)+q_1z_1+q_2z_2+N-r_1-r_2 .
+\end{aligned}
+\end{equation}
+This is the third equation after subtracting the first two.
+
+The affine part of \(\Gamma\) is smooth. Otherwise the three
+nonzero gradients of \(F_i\) at \(v_1,v_2,v_1+v_2\) are
+parallel, by differentiating the third equation along each
+curve. Thus some linear combination of \(F_{\lambda,x}\) and
+\(F_{\lambda,z}\) on the line vanishes at three points and so
+vanishes identically. Differentiating along the line expresses
+\(F_{\lambda,y},F_{\lambda,w}\) as linear combinations of the
+other two derivatives. All four derivatives are therefore
+multiples of one quadratic on the line. Two different zeros
+would yield two singular points. At a double zero the tangent
+direction along the line lies in the kernel of the local Hessian,
+also impossible by the nodal calculation.
+
+At a single infinity with \(x_1/z_1=\alpha\) the equation
+restricts to \(3\alpha^2(x_2-\alpha z_2)=0\).
+It is transverse in the second curve since \(q_2\ne0\).
+The other single infinity case is identical with indices exchanged.
+In particular there are no boundary components.
+When both points are at infinity with distinct roots
+\(\alpha,\beta\), the linear part in \(u=1/z_1,\ v=1/z_2\)
+is \(3(\alpha\beta^2+B)u+3(\alpha^2\beta+B)v\), nonzero.
+For the same root \(\alpha\) use
+\[
+ \frac{x_i}{z_i}=\alpha+\frac{q_i}{3\alpha^2 z_i^2}
+                         +O(z_i^{-3}) .
+\]
+The initial form of \eqref{eq:zero-correspondence} after
+multiplication by \(u^2v^2\) is
+\[
+        (u+v)\big(q_1u^2+(q_1+q_2-p\alpha)uv+q_2v^2\big).
+\]
+It is squarefree by \eqref{eq:zero-triple} and \(p\alpha\ne0\).
+
+Blow up these three ordinary triple points. The strict transform
+\(\widetilde\Gamma\) is smooth and has self-intersection
+\(2\cdot6^2-3\cdot3^2=45\), as a conic cuts degree six on each
+cubic. It meets each exceptional curve in degree three and
+each strict transform of a fibre in degree at least three.
+For any other integral curve with projection degrees \(a,b>0\),
+each multiplicity at a blown-up point is at most \(\min(a,b)\)
+by intersection with the two fibres. Its strict transform
+therefore meets \(\widetilde\Gamma\) in degree at least
+\(6(a+b)-9\min(a,b)>0\). Nakai--Moishezon gives ampleness.
+Hence \(\widetilde\Gamma\) is connected by the Hodge index theorem,
+since disjoint components would have positive self-intersections.
+It is thus geometrically irreducible.
+
+We have proved transitivity on the lines of the generic member.
+The finite singular members are all nodal with transversal
+smoothing, so the monodromy is generated by reflections.
+Lemma~\ref{lem:reflection} gives the full group \(W\).
+
+\paragraph{Independence of the three maps.}
+Let \(f_i:\widetilde\Gamma\to C_i\) be the three intersection
+maps, given by \(v_1,v_2,v_3=v_1+v_2\) on the affine part.
+The image in each pair of curves is a divisor of bidegree
+\((2,2)\) in the plane coordinates, with the map to its image
+birational. For the first pair this was proved above. For either
+other pair solve \(v_j=v_3-v_i\) with \(\{i,j\}=\{1,2\}\),
+and expand \(F_j(v_3-v_i)\) subtracting the pure cubic terms by
+the two known equations. The mixed cubic terms are
+\[
+     -3x_3x_i(x_3-x_i)-3Bz_3z_i(z_3-z_i).
+\]
+As before, at any single infinity the restriction is a nonzero
+multiple of the other point's \(x-\alpha z\), so there is no
+boundary component. The affine equations describe the same
+smooth incidence under the linear change of variables.
+
+Each map thus has degree six. Moreover the divisor class of each
+pairwise correspondence is a sum of pullbacks from the two
+factors. On degree-zero divisor classes this gives
+\[
+  f_{j,*}f_i^*=
+  \begin{cases}
+        [6] & i=j,\\
+        0 & i\ne j .
+  \end{cases}
+\]
+Indeed for \(i\ne j\) its restrictions to the fibres over any
+two general points of \(C_i\) are linearly equivalent on \(C_j\).
+
+For any prime \(l>3\), a division by \(l\) of a combination
+\(\sum a_i R_i\) over the marked-line function field would
+give a morphism \(g:\widetilde\Gamma\to E\) after extending
+constants. On Jacobians compose the induced identity
+\([l]g_*=\sum_i[3a_i]f_{i,*}\) with \(f_j^*\), using the
+chosen identifications with \(E\).
+The result is an endomorphism divisible by \(l\) and equal to
+multiplication by \(18a_j\). Comparing degrees gives \(l\mid a_j\)
+for every \(j\). Choosing \(l\) also prime to
+\(\#E(k)_{\rm tors}\), Lemma~\ref{lem:spec} now proves the theorem.
+\end{proof}

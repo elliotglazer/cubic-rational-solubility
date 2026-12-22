@@ -1,0 +1,14 @@
+-57 64 H=254
+nonzero triples up to sign 65936114 exact evaluations 66065400 zeros 0
+-24 73 H=254
+nonzero triples up to sign 65936114 exact evaluations 65936114 zeros 0
+-72 163 H=254
+nonzero triples up to sign 65936114 exact evaluations 66065400 zeros 0
+-192 73 H=254
+nonzero triples up to sign 65936114 exact evaluations 66065400 zeros 0
+-513 325 H=254
+nonzero triples up to sign 65936114 exact evaluations 66065400 zeros 0
+-171 919 H=254
+nonzero triples up to sign 65936114 exact evaluations 66065400 zeros 0
+8 279 H=254
+nonzero triples up to sign 65936114 exact evaluations 65936114 zeros 0

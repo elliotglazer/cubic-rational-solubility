@@ -1,0 +1,8 @@
+  Wild elliptic dimensions: 15 14 13
+  Checked 1206 index and dimension assignments
+  Split wild negative (5) has 9 allowed r values
+  Split wild positive (5) has 9 allowed r values
+  Commutator readings on v, k2: 0 1
+  Rank-four completions for all 26 nonzero theta rows
+  Gaps (0, 0, 0) p5, lower, upper, net bound: (0.17682333949207782, 0.17049808390883192, 0.1781950841857355, 0.07865705759099847)
+  Gaps (0, 3, 4) p5, lower, upper, net bound: (0.5475944087038175, 0.5412691531205716, 0.5489661533974751, 0.2640425921968683)

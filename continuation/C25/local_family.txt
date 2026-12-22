@@ -1,0 +1,6 @@
+conductor 3170887 root 1970660
+163 (134, 57, 20, 7) b,gamma and lower block (2, 0, 0, 2, 0)
+H,J0,G coefficients 21 28 130 roots [[], [73, 110, 143], []]
+229 (20, 5, 173, 80) b,gamma and lower block (0, 1, 1, 0, 0)
+H,J0,G coefficients 167 25 29 roots [[34, 211, 213], [], [61, 75, 93]]
+verified 3170887 1970660 2435501 963621 1165044

@@ -1,0 +1,169 @@
+\section{Applying the local conditions}
+
+\begin{corollary}\label{cor:varyplane}
+Suppose \(X\) has local points at the places above two and three.
+Then the local conditions of Theorem~\ref{thm:semidihedral}
+hold on nonempty open sets of planes at these places, compatible
+with prescribed nonempty local opens on \(X\).
+Over \(\QQ\) with \(X\) everywhere locally soluble, one may
+additionally require everywhere local solubility of the section
+on \(\gg_X B^4\) planes of height at most \(B\).
+\end{corollary}
+
+\begin{proof}
+In each prescribed open choose a point \(P\) off the lines and
+the Hessian of \(X\). Such points exist by smoothness and local
+density. The Hessian does not contain \(X\), for instance
+because the tangent planes along a geometric line vary by a
+separable degree-two map to the pencil through it. At a general
+point of the line the residual conic cuts the line transversally
+there, giving a nondegenerate tangent quadratic. In coordinates
+with \(P=(1:0:0:0)\) and tangent plane \(x_3=0\), expansion
+of the Hessian determinant on its first row and column shows
+that its vanishing is exactly degeneracy of that tangent quadratic.
+Off the lines and Hessian, the tangent section is therefore
+an irreducible nodal cubic. A reducible section singular at \(P\)
+would contain a line through \(P\).
+
+Take a general pencil through the tangent plane among planes
+containing \(P\). Its general member is smooth by Bertini and
+transversality at \(P\). The \(j\)-invariant has a pole at the
+tangent plane. To see this over the algebraic closure, write the
+nodal curve as \(Y^2Z=X^2(X+Z)\). Its smooth flex \((0:1:0)\)
+is a transverse intersection with its Hessian and so lifts over
+the completed pencil parameter ring. The Weierstrass model at
+this flex has discriminant vanishing on the special fibre and
+\(c_4\) nonzero there, proving the pole. Hence a nearby smooth
+plane through \(P\) has \(v(j)<0\). A ball around this plane
+retains the condition and a point in the specified open by the
+implicit function theorem.
+
+For the final assertion use the elementary sieve of
+Lemma~3 of the companion note \emph{Hyperplane sections of cubic
+surfaces, paired classes and rank growth over the fields of the
+lines}, with these two balls among its initial conditions.
+We recall the argument. At all but finitely many primes the
+surface has good reduction. Avoid its 45 geometric tritangent
+planes on reduction. A smooth section then has a smooth residue
+point by the Hasse bound, an integral singular one by normalization,
+and a reducible one by a rational line component off the residual
+conic. A repeated line is impossible by variation of tangent
+planes along the line. Hensel lifting gives the local point.
+At the finitely many exceptional and small primes take balls
+of transverse sections through chosen local points.
+
+In primitive integral coefficient coordinates the exclusions
+outside the initial primes consist of at most 45 lines through
+zero in affine four-space. A fixed real box of nonempty interior
+inside the unit cube, dilated by \(B\), therefore retains positive
+limiting proportion by the Chinese remainder theorem and
+\(\sum_p p^{-3}<\infty\) for primes up to \(B\).
+For primes larger than \(B\) choose two coprime integral forms
+vanishing on the excluded lines, for example products of conjugate
+linear forms with no common factors. After a fixed unimodular
+coordinate change the first has a nonzero constant leading
+coefficient in the last variable. The resultant in this variable
+is nonzero. Only \(O(B^2)\) triples annul it, and each other
+triple gives \(O(1)\) prime factors larger than \(B\) by its
+polynomial size, each leaving \(O(1)\) last coordinates by the
+first form. Thus this range and the singular characteristic-zero
+sections cost \(O(B^3)\) vectors. Primitivity at the initial
+primes was imposed in the congruences, and elsewhere follows
+from avoidance of zero. Identifying opposite signs completes
+the count.
+\end{proof}
+
+\begin{corollary}\label{cor:fixed}
+Fix any smooth plane cubic \(C/k\) with Jacobian \(E\).
+There are mutually linearly disjoint \(W(E_6)\)-extensions
+\(L_i/k\), each splitting the lines of a smooth cubic surface
+with section \(C\), meeting the local conditions of
+Theorem~\ref{thm:semidihedral}. In particular \(C\) has a point
+over each of the 27 individual line fields of every surface.
+For \(F_m=L_1\cdots L_m\),
+\[
+    \rk E(F_m)\ge\rk E(k)+6m,\qquad
+    s_3(F_m)\ge s_3(k)+12m .
+\]
+The compositum may be made linearly disjoint from any prescribed
+finite extension of \(k\). If all \(D_{L_i}\) vanish, the rank
+bound becomes \(\rk E(k)+12m\). This applies to every elliptic
+curve over every number field by taking its usual plane embedding.
+No local solubility hypothesis on \(C\) is needed.
+\end{corollary}
+
+\begin{proof}
+Write \(f=0\) for the equation in the fixed plane \(w=0\) and
+vary the surface \(f+wQ=0\) over the affine ten-space of quadratic
+forms. We explain the geometric group and local specializations.
+
+Marking a smooth surface means ordering six pairwise skew lines.
+The marking cover is finite \'etale since the normal bundle
+of each line is \(\mathcal O(-1)\). The 72 sets of six skew
+lines give 51,840 markings with simply transitive action of
+\(W(E_6)\). We check geometric integrality of the marking cover
+in this fixed-section family. Over an algebraic closure, contract
+the six lines to get a plane embedding of the abstract curve
+\(C\) with degree-three class \(D\) and six marked points
+\(P_i\) on it. The anticanonical formula gives
+\[
+                    3D-\sum_{i=1}^6 P_i=H_0,\qquad
+                    H_0=\mathcal O_C(1).
+\]
+Conversely choose \(D,P_1,\ldots,P_5\) in
+\(\Pic^3(C)\times C^5\). The equation determines a unique
+sixth point as a degree-one class. Generically the points are
+distinct, no three sum to \(D\), and no conic contains all six.
+Indeed each coincidence or three-point sum is a proper equation,
+and the conic condition would give \(D=H_0\).
+Blow up these six points in the embedding by \(D\).
+The smooth degree-three del Pezzo surface thus obtained has an
+anticanonical embedding restricting to the given \(H_0\) on \(C\).
+The coordinate choices compatible with that embedding of \(C\)
+are three shears and a nonzero normal scalar. These constructions
+are inverse: a marking-preserving automorphism fixing \(C\)
+pointwise would descend to a plane automorphism fixing the embedded
+cubic pointwise, hence be trivial. Equivalently the tuples with
+the indicated general-position conditions and coordinate choices
+parametrize every marking geometrically. The marking space is
+therefore geometrically integral, so the generic line splitting
+extension is regular with group \(W(E_6)\).
+
+At each \(v\mid6\) we require a local set of six pairwise skew
+lines stable as an unordered set. We spell out why this is
+possible even without a local point on \(C\).
+Translate \(H_0\) by a point of \(E(k_v)\) acting on the
+torsor \(C\), to obtain an actual line bundle \(D\) of degree
+three different from \(H_0\). This is possible because \(E(k_v)\)
+is infinite and translation acts on degree-three classes
+through multiplication by three. The complete system
+\(|3D-H_0|\) is a projective five-space over \(k_v\).
+A general rational member is a reduced divisor of six geometric
+points in general position for the plane embedding by \(D\),
+by the preceding description. Blowing up this divisor gives
+the required local surface. Its line group lies in the
+\(S_6\) permuting the exceptional curves. This condition persists
+on a nonempty local open since the scheme of unordered sets of
+six skew lines is \'etale. Each element of this \(S_6\) fixes a
+nonzero vector of \(V\), for example \(h-H\), whereas \(g\)
+has no such vector. Thus the local group avoids every conjugate
+of \(R\).
+
+Apply Hilbert irreducibility with these local prescriptions to
+the compositum of the generic line extension and the requested
+finite constant extension, enlarged to be Galois.
+Regularity gives the full direct product group. Specializing
+off the exceptional loci with this whole group proves disjointness,
+and adjoining previous line fields to the constants at each
+stage gives the sequence. Each line meets the fixed plane in
+a point of \(C\) over its own field.
+
+Finally \(E(L_i)\otimes\QQ_3\) maps injectively to
+\(E(F_m)\otimes\QQ_3\), and \(M_{L_i}\) maps injectively to
+\(M_{F_m}\) by restriction and corestriction. In either target
+the noninvariant contributions from the \(i\)-th field are
+trivial under all other direct factors of \(\Gal(F_m/k)\).
+They add independently of each other and of the classes from
+\(k\), as seen by averaging over each factor in turn.
+Apply Theorem~\ref{thm:semidihedral} to obtain both bounds.
+\end{proof}

@@ -1,0 +1,1 @@
+Passed 3930 normalized three-torsion tests and 3690 Fermat/phase tests.

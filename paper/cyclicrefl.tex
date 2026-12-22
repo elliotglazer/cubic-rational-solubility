@@ -1,0 +1,689 @@
+\section{The reflected three-cycle on the Hesse axes}\label{sec:cyclicrefl}
+
+We treat the case where the axes permute transitively and a
+transposition acts on $\mu_3$ by inversion. The two Euler differences
+for the elliptic curve and the triple then change in opposite
+directions at the simplest auxiliary primes. We retain a small
+space on one opposite grade and use its Cassels--Tate pairing.
+In particular the argument allows the constant copy of the flex
+class to survive on that grade.
+
+\begin{proposition}\label{cyclicrefl:main}
+In the notation of Section~\ref{sec:cyclicbridge}, suppose the
+permutation image of the three axes is $S_3$ and its sign $a$ equals
+$\chi$. Assume that $X$ is everywhere locally soluble, as in
+Proposition~\ref{cyclicinit:marking}, and assume finiteness of the $3$-primary Tate--Shafarevich groups used below.
+Write $U$ for the rotations in the kernel of the permutation action.
+If $U$ contains the augmentation plane, or if a lift of a three-cycle
+has order nine on the frame, the two requirements of
+Proposition~\ref{cyclicbridge:target} can be achieved simultaneously.
+In the remaining cases the Hesse frame can be changed over the
+same field to one with split axes and pairwise distinct rotation
+characters. This last reduction preserves the Brauer--Manin hypothesis
+on the original surface.
+\end{proposition}
+
+In the assertion about order nine we mean the action on the three
+linear forms with their phases. Throughout the section we allow the
+preliminary extensions of degree prime to three in the initial
+preparation. We first give the details for $U$ containing the
+augmentation plane.
+
+\subsection{The two flags and the available evaluations}
+
+Write $V=\F_3^3$ with the permutation action, $\mathbf1=(1,1,1)$,
+$I=\F_3\mathbf1$, $V_0=\ker(\sum:V\to\F_3)$,
+$\omega=\epsilon\chi$, and $V_\gamma=V\otimes\gamma$ for a sign
+$\gamma$. With the common cubic twist understood, let
+\[
+\begin{array}{c|cccc}
+    & A & B & C & D\\ \hline
+ \text{source of }\lambda & E & E^\chi & \mathcal T & \mathcal T^\chi\\
+ \text{kernel} & \epsilon &\omega & V_\omega & V_\epsilon
+\end{array}
+\]
+denote the four isogeny Selmer groups, respectively. Here $C,D$ are
+groups, distinct in notation from the plane curve $C_t$ and the
+marked point of Section~\ref{sec:cyclicbridge}.
+The pairs $(A,B)$ and $(C,D)$ are dual Selmer structures, using
+the principal polarization on the companion and the descended
+product polarization on the triple. Put
+\[
+             F=N[\lambda],\qquad \theta=x_*,
+       \qquad \beta=\iota_*\theta,\qquad \ell:F\longrightarrow\epsilon .
+\]
+The map $\ell$ is the projection to $V_0/I$ with its sign, normalized
+by $\ell_*\theta=c$. Thus $\ell$ is the map $\pi$ of
+Lemma~\ref{cyclicinit:filtration}. Here
+$c\in A$ is the binary flex class. The class $\beta\in C$ is
+in the augmentation plane and maps to $c$ on its middle quotient.
+We take compatible cocycle representatives on the linear kernel.
+
+Let $G_0$ be the kernel of the signs, permutations and rotations in
+the absolute Galois group, and $G_1=\ker(\theta|_{G_0})$. We record
+the evaluation arguments explicitly since the survival of $c$ on
+two different triples matters. On $U$ the change from the exponents
+of the frame to those of $\mathcal T$ is
+\[
+                 d\longmapsto -d-\Big(\sum d_i\Big)\mathbf1 .
+\]
+It preserves the augmentation plane and acts there by $-1$.
+The translations $\theta(G_0)$ surject onto $V_0$ by the nonzero
+class $c|_{G_0}$ and a three-cycle. In the lattice
+\eqref{cyclicbridge:lattice}, the differences of rotations acting on
+$F$ give the dot products of the rotation vectors with the
+augmentation vectors up to a unit, in the bottom line $\ker(\iota|_F)$. Since
+the dot product on $V_0$ is nonzero, $\theta(G_0)=F$ and its
+coinvariants by the rotations are the augmentation plane, with the
+sign $\omega$.
+
+The independent binary involution in the finite linear image acts by
+$-1$ on all coefficient modules here, including $F$ and its ordinary
+dual $F^*$. Thus first cohomology of the linear image vanishes on
+these modules, by inflation and restriction for this central involution.
+A class vanishing on $G_1$ restricts on $G_0$ to an equivariant
+linear function of $\theta$. In particular
+\begin{enumerate}[label=(\roman*)]
+\item the only such scalar classes are $\langle c\rangle$ for
+$\epsilon$ and zero for $\omega$,
+\item on either triple every such class has zero sum. In fact the
+linear function factors through the rotation coinvariants, killed
+by $(p-1)^2$ for a three-cycle $p$. The kernel of $(p-1)^2$ on
+a triple is $V_0$.
+\end{enumerate}
+All cohomological equalities asserted here follow from restriction
+to $G_0$ by the same vanishing. In particular any independent scalar
+classes modulo the indicated exceptions have independent restrictions
+to $G_1$. Their evaluations on a lift of a fixed Frobenius can be
+assigned arbitrarily by varying the lift by $G_1$.
+
+Here is a useful strengthening for $C$. If $r$ classes have linearly
+independent sums in $H^1(k,\omega)$, their joint image on $G_1$
+is all of $V^r$. Indeed it surjects to $V^r/(p-1)V^r$ by the scalar
+assertion. It is $p$-stable by conjugation. The quotient by the image
+would equal its own multiple by the nilpotent $p-1$, so is zero.
+This also proves the assertion after projection onto any prescribed
+unramified quotient of the coefficient space at a new place.
+
+Use the flag $I\subset V_0\subset V$ with the relevant sign on
+each triple. Write $H_C,Y_C,Z_C$ for the three scalar Selmer groups
+in ascending order, and use the same convention on $D$. The local
+condition at a step is the image on its quotient of the inverse
+image of the full local condition on that step. By local duality,
+since the dot product interchanges the two flags in reverse order,
+\[
+               H_C^\perp=Z_D,\qquad Y_C^\perp=Y_D,\qquad
+               Z_C^\perp=H_D .
+\]
+Here orthogonals mean dual local conditions. For example the middle
+one follows by pulling back to the plane, projecting modulo the line
+and applying exactness in local cohomology. More explicitly, if an
+image in $H^1(V/I)$ comes both from a class on $V$ satisfying the dual
+condition and from a class on $V_0/I$, the former class lifts to
+$H^1(V_0)$ by its zero projection to $H^1(V/V_0)$. A discrepancy
+in $H^1(V_0/I)$ is a boundary from $H^0(V/V_0)$ and can be removed
+by the corresponding boundary in $H^1(V_0)$. The signs are understood. The signs in the middle
+are $\epsilon,\omega$ on $C,D$, respectively. Globally there are
+no invariants in any of the three graded modules. Thus the part
+$C_{\rm aug}$ of zero sum lifts uniquely to the augmentation
+plane, maps to $Y_C$, and has kernel $H_C$. Its quotient in $C$
+embeds in $Z_C$. The corresponding statements hold for $D$. We
+only use these bounds and the actual marked classes.
+
+\subsection{Local conditions at the new primes}
+
+We protect the old places of Proposition~\ref{cyclicinit:marking}
+throughout.
+In particular $\chi$ splits there. Write $\kappa$ for dimension
+minus dual dimension. Initially
+\[
+       \kappa_A=\kappa_C=\kappa_{Y_C}=0,\qquad
+                      \kappa_{H_C}=\kappa_{H_D}.
+\]
+Indeed the two sets of conditions agree at the old places after
+identifying the $\chi$-twist locally. Elsewhere they are unramified,
+including on the flags. For the latter assertion an unramified
+condition pulls back to the unramified condition by restriction to
+inertia, and projects onto it by right exactness of Frobenius
+coinvariants. The equalities now follow from the Euler formula as in
+Lemma~\ref{cyclicinit:euler}.
+
+Choose an order two lift $x_0$ of the permutation interchanging the
+first and third entries, on the Hesse frame with $\chi=-1$. Such
+a lift exists since the rotation kernel is a $3$-group. Write
+$w=(1,0,-1)$, $d_0=(1,0,1)$ and let $r_w$ denote rotation by
+$w$ in the triple coordinates. We use the following changes. Each
+new place is a good place away from three, with the old twist
+unramified. Impose valuation $1$ or $-1$ modulo three on its
+increment and a cube at all protected and previously used places.
+In the table $0$ means the strict structure, $*$ means the full
+structure and $U$ means unchanged unramified. The entries are
+the new conditions.
+\begin{equation}\label{cyclicrefl:moves}
+\begin{array}{c|cc|c|cc|rr}
+  &\chi&\epsilon &\text{frame}&(H,Y,Z)_C&(H,Y,Z)_D&
+             \Delta\kappa_A&\Delta\kappa_C\\ \hline
+ Q  & + & + &r_w     &(0,U,*)&(0,U,*)&0&0\\
+ N_0& - & - &x_0     &(0,*,0)&(*,0,*)&1&-1\\
+ P_0& - & + &x_0     &(*,0,*)&(0,*,0)&-1&1\\
+ P' & - & + &r_w x_0 &(U,U,*)&(0,U,U)&-1&1\\
+ N' & - & - &r_w x_0 &(0,U,U)&(U,U,*)&1&-1
+\end{array}
+\end{equation}
+In all five rows require $\theta$ literally zero on Frobenius.
+We can obtain this by changing any lift by $G_0$, using
+$\theta(G_0)=F$. We can still vary the lift by $G_1$.
+
+For the ray prescription an extra prime split on $\chi$, negative
+on $\epsilon$ and trivial on permutations suffices. Indeed the
+projection of the kernel of the signs and permutation onto any
+elementary abelian exponent three ray quotient is surjective. Otherwise
+the group of the signs and permutation, $S_3\times\{\pm1\}$, would
+have a nontrivial abelian quotient of exponent three. Thus we may
+choose the extra prime by Chebotarev to cancel the required ray class
+in that quotient. Arbitrary rotations at this prime are harmless.
+The cohomology in degree one vanishes on all the modules used here,
+as the action on them is unipotent times $-1$ and $\chi=+1$.
+For the ray modulus use powers at the protected finite places
+forcing elements congruent to one to be local cubes. A principal
+ideal representative after multiplication by an ideal cube then
+gives the required increment. Valuations divisible by three at
+other good places preserve the unramified conditions. We may
+thus vary the sign of the valuation at the designated prime
+without changing any other local condition.
+
+Here are details of \eqref{cyclicrefl:moves}. Use the local graph
+formula of Lemma~\ref{cyclictrace:local}, with coordinates the unramified
+and tame inertia values in that order. The old conditions have
+zero inertia. At $Q$ the new conditions on both triples have
+the form
+\[
+             m\longmapsto (d\,m+e\,w\cdot_{\rm cw}m,m),
+                \qquad e\ne0 ,
+\]
+where $\cdot_{\rm cw}$ is coordinatewise multiplication. A vector
+on the constant line must therefore vanish, while on the plane
+the inertia must be constant by orthogonality to $w$. Its middle
+unramified image is arbitrary. The two sums on the full triple
+are independent. The companion and the triple have the same
+local dimensions as before.
+
+At $N_0,N'$ put $S=\{(u,v,u)\}$ and $R=\langle w\rangle$. The
+ambient cohomology is $S\oplus R$ on $C$ and $R\oplus S$ on $D$,
+by the two eigenspaces of the signed transposition. This can be
+computed after unramified quadratic restriction, since two is a
+unit at three. The new conditions at $N_0$ have unramified
+component zero. At $N'$ the two graphs are
+\begin{equation}\label{cyclicrefl:graphs}
+  m w\longmapsto(s m d_0,m w),\qquad
+     (u,v,u)\longmapsto(s' u w,(u,v,u)),
+               \qquad s,s'\ne0 .
+\end{equation}
+Both slopes change sign on changing the valuation from $1$ to
+$-1$. Indeed the square of the finite semilinear action has
+rotation zero at $N_0$ and $2w$ at $N'$, since
+$x_0 r_w x_0^{-1}=r_w$. The first digit of the common scalar
+action disappears on squaring a semilinear element acting through
+the negative cyclotomic sign. Equivalently the scalar times its
+conjugate has no linear term in $\lambda$ modulo $\lambda^2$.
+On the quadratic extension divide the Frobenius increment by
+the inertia increment, which is a unit times the chosen valuation
+times $\lambda$. Coordinatewise multiplication by $w$ gives
+\eqref{cyclicrefl:graphs}. Any common scalar multiple of the
+inertia input drops out when projecting onto the other eigenspace.
+At $P_0,P'$ interchange $C,D$.
+
+For instance at $N'$ nonzero inertia on $C$ gives a nonzero
+unramified sum, so the plane condition is strict. On $D$, constant
+inertia has a nonzero middle discrepancy unless the inertia vanishes,
+while the sum of the inertia in $S$ is arbitrary. These computations
+give the scalar rows. The full dimensions on $C$ change from two
+to one at $N_0,N'$ and from one to two at $P_0,P'$. On the
+companion the changes are opposite. At $\chi=-1$ a scalar
+unramified space is already full for a positive coefficient sign,
+and zero for a negative sign.
+
+\subsection{Reducing the groups to two alternatives}
+
+At any stage $c,\theta,\beta$ remain in the appropriate Selmer
+groups, since their restrictions at the new support are zero.
+Let $d=\dim(H_D\cap\langle c\rangle)\in\{0,1\}$, which stays
+constant. The following two alternatives suffice.
+\begin{equation}\label{cyclicrefl:dims}
+\begin{array}{c|cccc|c}
+ d &\dim A&\dim B&\dim C&\dim D& D_{\rm aug}\\ \hline
+ 0&1&4&3&0&0\\
+ 1&1&0&1&2&\langle\mathbf1c\rangle
+\end{array}
+\qquad C_{\rm aug}=\langle\beta\rangle .
+\end{equation}
+
+First make enough $Q$ changes to bring the common bottom Euler
+difference to $h\le -10$. Each decreases it by one and leaves
+the two full and the middle differences unchanged. Next make $n$
+changes of type $N_0$, with $n$ sufficiently large, to kill
+\[
+                   B,\ H_C,\ Y_D,\ Z_C .
+\]
+All four have sign $\omega$, and their new conditions are strict.
+If any group is still nonzero, a nonzero class can be detected
+by its value on a lift since its restriction to $G_1$ is nonzero.
+This decreases the chosen dimension and none of the others can
+increase. By the Euler differences we now have
+\[
+  (\dim A,\dim H_D,\dim Y_C,\dim Z_D)=(n,n+h,n,n-h).
+\]
+Make $n-1$ changes of type $P_0$. Just before each change, for
+$j$ descending from $n$ to $2$, the dimensions in the same order
+are
+\[
+                        j,\quad \max(d,j+h),\quad j,\quad j-h.
+\]
+Require the evaluation to be nonzero on each group which is nonzero
+modulo its possible line of scalar exceptions. Indeed the four groups
+all have sign $\epsilon$. If $H_D$ is still above its minimum,
+the total excluded fraction of the Frobenius lifts is at most
+$1/3+2\cdot 3^{-10}+3^{-20}$, since $j\ge 11$. Otherwise the
+bound is $2/3+3^{-11}$. The estimates use a union bound, requiring
+no independence between different groups. Detection decreases
+a dimension by one, and its dual stays fixed by the Euler formula.
+Only $Z_C$ can grow, after $H_D$ has reached its minimum. Thus
+\[
+ A=Y_C=\langle c\rangle,\qquad B=H_C=Y_D=0,\qquad
+                    H_D\subseteq\langle c\rangle,\quad \dim H_D=d.
+\]
+Four changes of type $P'$ now give
+\begin{equation}\label{cyclicrefl:mid}
+  \begin{gathered}
+  \dim A=1,\quad\dim B=4,\quad\dim C-\dim D=3,\\
+  C_{\rm aug}=\langle\beta\rangle,\quad
+  D_{\rm aug}\subseteq\langle\mathbf1c\rangle,\quad \dim D_{\rm aug}=d .
+  \end{gathered}
+\end{equation}
+Indeed $A$ can only shrink and retains $c$. The bottom condition
+of $D$ can only shrink, that of $C$ is unchanged, and so are the
+middle conditions. The marked classes attain the two resulting
+bounds.
+
+As long as $\dim D>d$, make a $Q$ change. In this case $C$
+has at least three independent traces, by \eqref{cyclicrefl:mid}.
+Require the old evaluations of three corresponding classes to
+span the full triple, and require nonzero evaluations on $D$ and
+$B$. The triple evaluations are jointly arbitrary on varying the
+lift by $G_1$. A class of $D$ outside its augmentation has
+nonzero restriction to $G_1$. Thus a bound on the fraction excluded
+is
+\[
+       1-(1-3^{-1})(1-3^{-2})(1-3^{-3})+3^{-1}+3^{-4}<1 .
+\]
+Global reciprocity applied to any new $D$ class against the old
+$C$ classes forces its inertia to vanish. Indeed all local terms
+elsewhere vanish and the unramified subspace annihilates exactly
+the opposite unramified subspace. The new graph then forces the
+whole localization to vanish. Thus $D$ decreases, and similarly
+$B$ detects enough to keep $A$ fixed. The full Euler differences,
+the lower bounds from the marked classes and the scalar conditions
+preserve \eqref{cyclicrefl:mid}. Iterating gives $\dim D=d$.
+
+For $d=0$ this proves the first line of \eqref{cyclicrefl:dims}.
+Suppose $d=1$, so the dimensions in order are now $(1,4,4,1)$.
+Make two $N_0$ changes imposing surjective old $C$ evaluations
+onto $S$ and nonzero $B$ evaluation. Indeed there are at least two
+independent traces just before each change, so the successful
+fraction for $C$ is at least $(1-3^{-1})(1-3^{-2})$ and failure
+on $B$ costs at most $3^{-3}$. As above reciprocity forces $D$
+and $A$ to stay fixed. We end with dimensions $(1,2,2,1)$ and
+$C_{\rm aug}=\langle\beta\rangle$.
+
+Choose an $N'$ prime where $B$ evaluates nontrivially and the
+old $C$ evaluations span a line in $S$ different from
+$\langle d_0\rangle$. There is one free trace, and the excluded
+fraction is at most $3^{-1}+3^{-2}$. Relax the $C$ condition at
+this prime. In the localization of the relaxed global Selmer group,
+the subspace of zero inertia is precisely the old unramified line.
+Consequently for specified inertia $w$ there is at most one possible
+unramified value modulo that line. In \eqref{cyclicrefl:graphs}
+the two choices $s d_0$ differ modulo the line. Choose the valuation
+excluding this inertia. The relaxation did not depend on the choice
+of valuation, since any auxiliary compensating place has zero
+cohomology. Thus only $\beta$ remains on $C$. Again the $B$
+evaluation keeps $A$ fixed and the dimensions become $(1,1,1,1)$.
+
+Make a last $N'$ change with nonzero evaluation on $B$. The old
+$C,D$ evaluations are both zero because $\theta$ is zero here.
+This time relax $D$. Its relaxed localization has no nonzero
+unramified vector, so for inertia $\mathbf1$ there is at most
+one possible unramified value. The two choices $s'w$ in
+\eqref{cyclicrefl:graphs} differ. Choose the valuation excluding
+constant nonzero inertia. This gives $\dim D\le2$, since the
+inertia image has dimension at most one and the part of zero
+inertia is the old line. Since $\kappa_C=-1$ and $\beta$ persists,
+equality holds. Hence the second line of \eqref{cyclicrefl:dims}
+holds, with
+\begin{equation}\label{cyclicrefl:last}
+                  D=\langle\mathbf1c,y\rangle,\qquad
+                  \tau=\sum y_i\in H^1(k,\epsilon).
+\end{equation}
+At this last prime the inertia of $y$ is a nonconstant vector in
+$S$, and thus $\tau$ has nonzero inertia.
+
+\subsection{Separating the two pairing prescriptions}
+
+We use Lemmas~\ref{cyclictrace:comparison} and \ref{cyclictrace:row}.
+The first prescription is that the Cassels--Tate row of $\theta$
+against all $z\in\Sel_\lambda(N^\vee)$ be zero. The coefficients
+of this latter group are the ordinary dual $F^*$. In the Eisenstein
+coordinates the dual lattice is
+\[
+           \mathcal N^\vee=\OO^3+\lambda^{-1}\OO\mathbf1 .
+\]
+The product polarization on $\mathcal T$ gives the perfect evaluation
+between the reductions of the two lattices, with the common
+residual sign $\omega$. In particular the reduction of
+$\mathcal N^\vee$ has a bottom plane $V/I$ and a further generator
+represented by $\lambda^{-1}\mathbf1$.
+
+For clarity, the movement of the first prescription uses primes
+with $\chi=+1$, $\epsilon=-1$, trivial rotations and permutation,
+and an order two lift multiplied by commutators of $l,l'\in G_0$
+in the finite quotient of Lemma~\ref{cyclictrace:comparison}. This leaves
+the Selmer groups fixed. Up to a fixed nonzero multiplier it moves
+the row by
+\begin{equation}\label{cyclicrefl:comm}
+           \langle\theta(l),z(l')\rangle
+                   -\langle\theta(l'),z(l)\rangle .
+\end{equation}
+The annihilator consists of classes $z=L\theta$ for symmetric
+equivariant linear $L:F\to F^*$. Indeed a zero expression implies
+$z|_{G_1}=0$ by surjectivity of $\theta|_{G_0}$, then gives symmetry
+of the resulting linear map on $F$, and the independent binary
+sign excludes any additional inflation. The row is already zero
+on these classes by Lemma~\ref{cyclictrace:row}. Its hypotheses hold
+because $\theta$ started globally Kummer and was locally zero at
+all new support places. Hence the first prescription by itself
+is possible.
+
+If $d=0$, first impose this zero row. By functoriality for $\iota$,
+the row of $\beta$ on $C$ is zero too. We next use both entries
+of each commutator in $G_1$, preserving the zero row. We may
+prescribe any alternating pairing on $B$, since the evaluations
+of a basis there are jointly arbitrary on $G_1$ and the elementary
+wedges span. Make it nondegenerate. To change the pairing on
+$C/\langle\beta\rangle$ without affecting $B$, take $l\in G_1$
+with prescribed traces on the two independent classes modulo
+$\beta$. Replace $l$ by the product of its three conjugates under
+the first three powers of a lift of $p$ with both signs positive.
+This kills every scalar reading on $B$ and replaces each triple
+reading by its sum times $\mathbf1$. Pair with $l'\in G_1$ with
+independent trace readings. The dot product with a constant triple
+is the constant times the sum. Thus the alternating change on the
+two-dimensional quotient is nonzero, and we may make its pairing
+nondegenerate. The operations can be combined by linearity in
+Lemma~\ref{cyclictrace:comparison}.
+
+Suppose now $d=1$. We claim that at the last $N'$ prime $v$,
+with $\tau$ as in \eqref{cyclicrefl:last},
+\begin{equation}\label{cyclicrefl:witness}
+             (\ell^\vee\tau)_v\notin
+                   \mathcal L_{\lambda,v}(N^\vee),\qquad
+             \ell^\vee:\epsilon\longrightarrow F^* ,
+\end{equation}
+where $\mathcal L$ denotes the local Kummer condition. It suffices
+to prove failure over the unramified quadratic extension. On this
+extension the image of $\ell^\vee$ is the line represented by
+$w$ in the bottom plane, since it vanishes on the kernel of
+$\iota$ and on the constants in the augmentation plane. The image
+of Frobenius minus one on $F^*$ is this same line. Indeed the
+quadratic Frobenius has rotation $2w$, which fixes the bottom
+plane modulo $\lambda$ and adds a nonzero multiple of $w$ to
+$\lambda^{-1}\mathbf1$. The restricted class has nonzero inertia
+in this line and zero Frobenius value in the coinvariants.
+
+On the other hand Kummer inertia $w$ has nonzero Frobenius value
+in the coinvariants. To check the formula even with this unipotent
+residual action, choose the integral lift $\wt w=(1,0,-1)$
+in the dual lattice. On the new twist the inertia generator acts
+by $\rho^r$ with $3\nmid r$. A Kummer division point with this
+inertia reading is represented, on the rational Tate module modulo
+the lattice, by
+\[
+                     \frac{\wt w}{\lambda(\rho^r-1)} .
+\]
+Its multiple by $\lambda$ is fixed because the residual class of
+$w$ is Frobenius invariant. As the residue characteristic is not
+three, it suffices to compute the local quotient on three-primary
+torsion. All other lifts with the same reading change the Frobenius
+value only by the image of Frobenius minus one. Dividing the
+Frobenius increment of $\wt w$ by $\rho^r-1$ gives in the
+bottom plane a nonzero multiple of $w\cdot_{\rm cw}w=d_0$ up
+to a multiple of $w$. This is nonzero in the coinvariants by its
+nonzero sum. The discrepancy proves \eqref{cyclicrefl:witness}.
+
+The variation of the $D$ pairing between $\mathbf1 c$ and $y$
+is the antisymmetrization of
+\[
+         c(l)\tau(l')=\langle\theta(l),\ell^\vee\tau(l')\rangle
+\]
+up to a nonzero scalar. If it were a linear combination of the
+variations of the first prescription, we would have
+\[
+                   z-\ell^\vee\tau=L\theta
+\]
+in cohomology for some $z\in S(N^\vee)$ and symmetric
+equivariant $L$, absorbing the scalar into $z$. Indeed the
+argument following \eqref{cyclicrefl:comm} applies to the difference,
+without any local condition. But $\theta_v=0$ while $z_v$ is
+Kummer, contradicting \eqref{cyclicrefl:witness}. Thus the two
+prescriptions are independent and we can impose the zero row and
+a nondegenerate pairing on $D$ simultaneously.
+
+\subsection{Passage to the dual lattice}
+
+In the rest of the section $\Sha$ denotes the three-primary
+part. We use the perfect Cassels--Tate duality on the finite groups
+in question and alternation on the principally polarized groups
+at the odd prime three, as in Lemma~\ref{cyclictrace:finite}. See also
+\href{https://math.mit.edu/~poonen/papers/sha.pdf}{Poonen and
+Stoll, \emph{The Cassels--Tate pairing on polarized abelian
+varieties}}. For an isogeny between principally polarized groups
+let $m,m'$ be the dimensions of the two kernels on $\Sha$ for
+adjoint arrows when the kernels are killed by three. Then
+$m\equiv m'\pmod2$, by perfect duality and the square orders.
+A nondegenerate pairing on a subspace of a Selmer group makes that
+subspace inject into the corresponding kernel on $\Sha$.
+
+For the companion the opposite kernel has dimension four or
+zero by the pairing on $B$ or its vanishing as a space. Thus the
+primary kernel has dimension zero since $\dim A=1$. This proves
+$c$ Kummer, giving a point on the companion curve.
+
+For $d=0$ the opposite kernel on the triple is zero and the
+primary kernel has dimension two by the nonzero pairing and parity.
+For $d=1$ the primary kernel is zero and the opposite kernel has
+dimension two by the pairing on $D$. In either case the image
+from the side with zero kernel is perpendicular to the other
+kernel, on which the pairing is nondegenerate. Hence the composite
+$-3$ is injective on the side with zero kernel. Its group must
+vanish. In particular
+\[
+\begin{array}{ll}
+ d=0:&\Sha(\mathcal T^\chi)=0,\\
+ d=1:&\Sha(\mathcal T)=0,\quad
+       \Sha(\mathcal T^\chi)=\Sha(\mathcal T^\chi)[\lambda]
+                              =\langle\mathbf1 c,y\rangle ,
+\end{array}
+\]
+using the same notation for classes and their images.
+
+Write $b:\mathcal T^\chi\to N$ for multiplication by $\lambda$
+into $\mathcal N$. The factorization
+\[
+       N^\vee \xrightarrow{b^\vee}\mathcal T^\chi
+                   \xrightarrow{(\iota^\chi)^\vee}(N^\vee)^\chi
+\]
+is $\lambda$ up to sign. In the first case this kills $\Sha(N^\vee)$.
+In the second case $b$ kills the augmentation plane of
+$\mathcal T^\chi[\lambda]$ by \eqref{cyclicbridge:lattice}. In
+particular it kills $\mathbf1 c$. By duality the image of the
+first arrow on $\Sha$ is perpendicular to $\mathbf1 c$, hence
+is contained in its span by nondegeneracy and dimension two.
+The second arrow kills that line, since its residual kernel is
+the constant line by the dual lattice description. Thus again
+$\lambda\Sha(N^\vee)=0$. The zero row imposed on $\theta$ now
+pairs trivially against all of $\Sha(N^\vee)$, since its
+$\lambda$-kernel is the image of $S(N^\vee)$. Perfect duality
+proves that $\theta$ is Kummer. This finishes the proof for
+$U\supseteq V_0$ by Proposition~\ref{cyclicbridge:target}.
+
+\subsection{The order nine lift}
+
+For the remaining cases let $K=k(\mu_3)$. The rotation subgroup
+over the axes is stable under $p$, a single Jordan block of length
+three. The only proper subgroups smaller than $V_0$ are $I$ and
+zero. Lift $p$ with rotation vector $d$. Its cube is the constant
+rotation with value $\sum d_i$. If this sum is nonzero, $I$ is
+present and the frame image over $K$ is cyclic of order nine.
+
+In this case the finite monomial action on $\mathcal T$ over
+$K$ has a generator $u$ with $u^3=\rho^s I_3$, $s=\pm1$, since
+the change of exponent coordinates preserves nonvanishing of the
+sum. View $u$ as an endomorphism over the algebraic closure.
+It is invariant over $K$, where the common elliptic action commutes
+with all its entries. On endomorphisms of $\mathcal T$ a lift of
+the negative sign takes $u$ to $u^{-1}$. In fact conjugation on
+the cyclic image has square one, and inverts the cube. The only
+such automorphism of a cyclic group of order nine is inversion.
+This argument uses the semilinear action on the entries, including
+conjugation of $\rho$. The extra common permutation sign does not
+affect the conjugation action. Thus
+\[
+            \Pi=u-u^{-1}:\mathcal T^\chi\longrightarrow\mathcal T
+\]
+and its opposite are defined over $k$, and are adjoint up to sign
+by unitarity. They commute with each common scalar twist. In the
+Eisenstein matrices
+\[
+                \Pi^3=s\lambda-3\Pi=\lambda(s+\lambda\Pi).
+\]
+The determinant of $\Pi$ is
+$\prod_{v^3=\rho^s}(v-v^{-1})=\rho^s-\rho^{-s}$. Accordingly
+$\deg\Pi=3$, and comparison of $\deg\Pi^3=\deg\lambda=27$ proves
+that $s+\lambda\Pi$ is an automorphism.
+
+Since $u$ reduces to $p$ modulo $\lambda$, the image of $\Pi$
+on the lattice lies in $\mathcal N$. Both indices are three, so
+we have an isomorphism $j:\mathcal T^\chi\to N$ with
+$\iota j=\Pi$. This follows in an Eisenstein basis, and descends
+by the equality with $\Pi$ and the injectivity of postcomposition
+by $\iota$ on homomorphisms. Identify $\theta$ via $j$ with a
+class on $\mathcal T^\chi[\lambda]=V_\epsilon$. Then
+\begin{equation}\label{cyclicrefl:trace}
+                  \Pi^2\theta=\pm\mathbf1 c .
+\end{equation}
+Indeed $\Pi\theta=\beta$, and the successive differences of this
+triple are $c$ up to a common sign on $G_0$, by
+Lemma~\ref{cyclicinit:filtration}. Applying $p-p^{-1}$ gives the
+claimed identity, which holds globally by the independent binary
+sign. In particular $\Pi^2=1+p+p^2$ on this residual triple and
+$\theta$ surjects on the sum quotient on $G_0$. Its image is the
+whole triple by stability under $p$.
+
+Use the two primary isogenies
+\[
+                  E\xrightarrow{\lambda}E^\chi,\qquad
+           \mathcal T^\chi\xrightarrow{\Pi}\mathcal T .
+\]
+Both kernels have sign $\epsilon$ and both opposite kernels have
+sign $\omega$. For the second pair this follows since $\Pi$
+divides $\lambda$ and the kernel of $p-p^{-1}$ is the constant
+line. Both primary groups contain $c$, the second by
+\eqref{cyclicrefl:trace} and the initial Kummer condition on $\theta$.
+Indeed projecting a $\lambda$-Kummer class by $\Pi^2$ gives a
+$\Pi$-Kummer class since the factor $s+\lambda\Pi$ is a unit.
+At all old places $\chi$ splits, so the two primary Euler
+differences start at zero by Lemma~\ref{cyclicinit:euler} and
+the same local self-duality for $\Pi$.
+
+Use only new primes negative on $\chi$, with either sign of
+$\epsilon$, choosing $\theta$ zero on Frobenius as before. The old
+frame action there is a reflection, because the negative coset
+inverts the cyclic group and contains an involution. For the new
+twist the inertia invariants on three-primary torsion of the
+triple are exactly the full $\lambda$-kernel, since $\rho^r-1$
+is an associate of $\lambda$ for $3\nmid r$. It matters here that
+the isogeny is $\Pi$ while the twist uses $\rho$. If
+$\epsilon=-1$, the two Frobenius fixed spaces on these inertia
+invariants, in source and target order, have dimensions one and
+two. The first maps injectively into the second by $\Pi$. For
+$\epsilon=+1$ the dimensions are two and one and the kernel has
+dimension one. These counts use the signed transposition and are
+unchanged by scalar rotation. Taking the local quotient on the
+three-primary torsion therefore gives dimension one for
+$\epsilon=-1$ and zero for $\epsilon=+1$. These are respectively
+the full and strict conditions on the one-dimensional local
+cohomology, replacing zero and full unramified conditions.
+The same changes apply to the first primary isogeny by
+Lemma~\ref{cyclictrace:local}. Both Euler differences change by
+$+1$ or both by $-1$.
+
+The restrictions to $G_1$ of independent scalar classes are still
+independent modulo $\langle c\rangle$ on $\epsilon$, with no
+exception on $\omega$. Indeed $\theta(G_0)=V_\epsilon$ has
+as its only simple quotient the trace, and
+\eqref{cyclicrefl:trace} identifies its character and class.
+Use enough changes with $\epsilon=-1$ to kill both opposite
+groups. We can detect a nonzero class at each step until this
+holds, and neither group increases. Both primary groups then
+have the same dimension $n\ge1$. Make $n-1$ changes with
+$\epsilon=+1$, detecting each primary group modulo $c$. Failure
+on either costs at most a third of the available lifts. Each
+primary group drops by one and the opposites stay zero. Both
+primary groups are now precisely $\langle c\rangle$.
+
+The two groups in each pair of principally polarized varieties have
+square orders on $\Sha$. One kernel is zero and the other has
+order at most three, hence both are zero by the parity argument
+above. The composites or their third powers act by $-3$ up to
+automorphism, by $\lambda^2=-3$ and the formula for $\Pi^3$.
+Thus all four $\Sha$ groups vanish. In particular this applies to
+$N\simeq\mathcal T^\chi$. The class $\theta$ remained locally
+Kummer everywhere since its restriction at each new support was
+zero. This proves both requirements of Proposition~\ref{cyclicbridge:target}.
+
+\subsection{Changing a pure three-cycle to diagonal action}
+
+Finally suppose $\sum d_i=0$ and $U\subseteq I$. Since
+$(p-1)V=V_0$, change the frame by cube roots of unity to make
+the lift pure, $pX_i=X_{i+1}$, with indices in $\F_3$. Put
+\[
+                      Y_j=\sum_{i=0}^2\zeta^{ij}X_i .
+\]
+Every positive element acts diagonally on these three forms, being
+a power of the three-cycle times a common rotation. For a negative
+element write $sX_i=\zeta^{d_i}X_{b-i}$. Since $sps^{-1}$ is a
+common rotation times $p^{-1}$, the differences $d_{i+1}-d_i$
+are constant, say $c_0$. Conjugation of $\zeta$ gives
+\[
+                  sY_j=\zeta^{d_0+b(c_0-j)}Y_{j-c_0}.
+\]
+But $s^2$ is positive so fixes each new axis, forcing $c_0=0$.
+All the new axes are split. The sums of the old phase vectors
+are zero for every element, so $\delta$ in the normalized Hesse
+form is fixed. Set
+\[
+              X'_j=\frac{Y_j}{1-\delta},\qquad
+                    \delta'=-\frac{2+\delta}{1-\delta}.
+\]
+The identities
+\[
+ \sum Y_j^3=3\sum X_i^3+18\prod X_i,\qquad
+ \prod Y_j=\sum X_i^3-3\prod X_i,\qquad
+ 1-(\delta')^3=\frac{9(1-\delta^3)}{(1-\delta)^4}
+\]
+show that the normalized cubic is unchanged. The rotations over
+$K$ in the new frame are generated by $(0,-1,1)$ and the old
+common rotations, if present. The three characters are pairwise
+distinct, as are the three new triple exponents by the omitted
+index formula. The underlying surface and adelic family have not
+changed. This proves the last reduction and completes the proof
+of Proposition~\ref{cyclicrefl:main}.

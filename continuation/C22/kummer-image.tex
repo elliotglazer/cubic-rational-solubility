@@ -1,0 +1,129 @@
+% Proposed addition after the proof of packet:main.
+\begin{corollary}[Image of the marked cocycle on the torsion kernel]
+\label{packet:fullmarkedimage}
+Assume the hypotheses and the construction of
+Theorem~\ref{packet:main} in the nonzero marked case. For its final
+twist put
+\[
+ K_N=k(A_{1-N}[\lambda^N]),\qquad
+ K_\infty=L\,k(A_1[3^\infty]),\qquad A_1=J_t^\chi,
+\]
+with the indices on $A$ taken modulo two. Write $\Gamma_N$
+and $\Gamma_\infty$ for the corresponding absolute Galois groups.
+There is a compatible family of Selmer lifts of $\eta$ on this
+twist. Every such family, viewed as a cocycle $X$ with values in
+$T=T_3(A_1)$, satisfies
+\[
+ X(\Gamma_\infty)=\lambda T,\qquad
+ X_N(\Gamma_N)=\lambda T/\lambda^N T\quad(N\ge1).
+\]
+If $\Sha(J_t/k)[3^\infty]$ is finite, take any $P\in A_1(k)$
+whose $\lambda_0$-Kummer class is $\eta$. For a point $Q_N$
+with $\lambda^N Q_N=P$, using the alternating isogenies as above,
+\[
+ \Gal(K_N(Q_N)/K_N)
+       \simeq \lambda T/\lambda^N T,\qquad
+ [K_N(Q_N):K_N]=3^{5(N-1)} \quad (N\ge1).
+\]
+The degree is unchanged after base extension to $K_\infty$.
+Among the good finite places of $k$ splitting completely in $K_N$,
+the relative density at which $P$ is locally divisible by
+$\lambda^N$ is $3^{-5(N-1)}$.
+\end{corollary}
+
+\begin{proof}
+The persistence of the line and the actual torsion columns give
+lifts of $\eta$ to each finite length on the final twist.
+Use a fixed finite ramification set containing the places above
+three and those of bad reduction for the final twist. At all
+other good finite places the Kummer classes are unramified,
+as are their representatives. The sets of representatives
+through each length reducing to the chosen residual cocycle are
+finite and nonempty. Projection and the finite branching tree
+argument give a compatible family.
+
+We check its second digit on $\Gamma_\infty$ carefully, since the
+twist used for the last variation is different from the one used
+for the long marked lift. In fact take any Selmer lift through
+length $d=\ell+5$ of the residual class $\eta$ on the final twist.
+Represent it in the presentation of Lemma~\ref{packet:kernel}.
+Coboundaries and the actual torsion columns are zero on
+$\Gamma_\infty$, since the full Tate action is trivial there.
+Omit them as in Section~\ref{packet:hermitian}.
+
+Use the fixed congruence coordinates at zero. The lower variables
+are zero even modulo $\lambda^2$. Indeed the cross entries for
+$P,Q$ are divisible by $\lambda^p$ and the inverse loses at most
+$b+1$ orders. Their coefficients are divisible by
+$\lambda^{\min(p,d)-b-1}$. After their elimination the cross
+entries between $L_{\rm lo}$ and $H$ are divisible by
+$\lambda^\ell$, and the inverse on $L_{\rm lo}$ loses at most
+$\ell-7$ orders. Thus its coefficients are divisible by
+$\lambda^7$. These conclusions follow directly from the block
+equations modulo $\lambda^d$. The changes of the unit-pivot
+corrections from zero are divisible by $\lambda^p$, since the
+raw matrices agree through grade $p-1$. Their values at zero
+are included in the chosen first lifts.
+
+For the remaining high variables $y$, the second use of
+\eqref{packet:radical} in the proof of
+Theorem~\ref{packet:main} gives
+\[
+              D_w y/\lambda \equiv c\eta \pmod{\lambda}.
+\]
+This states more than the residual bound on $y$. Every weight-zero
+coordinate of $y$ is divisible by $\lambda^2$, and every weight-one
+coordinate other than the marked one is divisible by $\lambda$.
+The latter columns have residual representatives inflated from
+$G$, so their contributions on $\Gamma_\infty$ also vanish modulo
+$\lambda^2$. The marked coefficient has $c=1$ since the specified
+residual class is $\eta$ modulo torsion.
+
+At zero the marked column has the prescribed first correction by
+Section~\ref{packet:gap}. Its explicit affine continuation has
+the same readings at the old designated inertias since the added
+balanced sources are literally zero there. In particular on the
+final twist $R(\delta_i)=\sigma$ and
+$\delta_i\delta_j^{-1}\in\Gamma_\infty$. The calculation above
+therefore yields
+\[
+ X(\delta_i\delta_j^{-1})=
+        \lambda(w_j-w_i)\pmod{\lambda^2 T}.
+\]
+The restriction of $X$ to $\Gamma_\infty$ is additive and lands
+in $\lambda T$ because $\eta$ is inflated from $G$. Its image is
+compact, hence a $\Z_3$-submodule. Conjugation by any $\delta_i$
+acts on it by $\sigma$, so it is an $\OO$-submodule. The displayed
+readings span $\lambda T/\lambda^2 T$ and Nakayama's lemma proves
+the assertion.
+
+To pass to finite torsion fields, let $\mathcal W\subset M$ be the
+set of line centres. Its translation stabilizer
+\[
+                 \{u\in M:u+\mathcal W=\mathcal W\}
+\]
+is a vector subspace stable under the full Weyl group. Indeed
+that group permutes the centres by its affine action, and its
+linear part conjugates the translations accordingly.
+By the irreducibility in Lemma~\ref{fano:residual} and
+$0<|\mathcal W|\le27<|M|$ this subspace is zero.
+Consequently $\eta$ is zero on the kernel of the residual
+linear action. In particular $X_N(\Gamma_N)$ lies in
+$\lambda T/\lambda^N T$, since $T/\lambda^N T$ is
+$A_{1-N}[\lambda^N]$. It contains the projection of
+$X(\Gamma_\infty)$, giving equality.
+
+Under the stated finiteness assumption the Kummer point exists
+by Theorem~\ref{packet:main}. Compatible divisions of this same
+point give a family as above. All translations of $Q_N$ by
+$\lambda^N$-torsion are defined over $K_N(Q_N)$. The Galois
+groups over $K_N$ and $K_\infty$ are given by the corresponding
+restricted Kummer images, so both degrees follow from
+$\operatorname{rank}_{\OO} T=5$. The field $K_N(Q_N)$ is
+Galois over $k$, since the isogeny and $P$ are defined over $k$
+and the field contains every preimage. Away from ramification
+and at places split in $K_N$, Frobenius acts by translation
+on the preimages. A preimage is locally rational exactly when
+this translation vanishes. The density assertion now follows
+from Chebotarev for the two finite Galois extensions.
+\end{proof}

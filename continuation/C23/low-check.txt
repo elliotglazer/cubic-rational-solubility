@@ -1,0 +1,4 @@
+Nonunit scalar classes tested: 729
+Quadratic trace-zero direction comparisons: 486
+Critical-value identities: 116
+Ramification exclusions checked for both break profiles.

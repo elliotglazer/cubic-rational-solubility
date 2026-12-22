@@ -1,0 +1,414 @@
+\section{The exchanged degree 54}
+\label{sec:picard18}
+
+\begin{theorem}\label{picard18:main}
+The genus and area conclusions of Theorem~\ref{picardmetric:large}
+also hold under the hypotheses of Section~\ref{sec:picardmetric}
+when $M=54$, $A=18$.
+\end{theorem}
+
+The large-ball estimate would involve overlaps at this level.
+We use additional geodesic tubes to cut off a point correction
+in selected directions. For a second group of points we bound
+the part of a ball's area left after removing a few angular caps.
+All areas here include the division by $2\pi$.
+
+\subsection{Tubes and point corrections}
+
+An ordinary mirror means one with primitive normal of norm two.
+At any negative unit vector $v$ we have
+\begin{equation}\label{picard18:split}
+       K=O v\perp O b\perp O c,\qquad
+             H=\operatorname{diag}(-1,18,54).
+\end{equation}
+In fact for general $A$ the positive complement divided by $A$
+is integral of determinant three and its residual unit class
+is $+1$. At three take the orthogonal basis
+$(w_1-w_2)/\lambda,w_1+w_2$ on the homogeneous part, with
+norms $2A,2M$. The anti-isometry of discriminants sends the
+first vector divided by $A$ to a class represented by $x/A$
+in the dual of the complement, with $H(x)/A\equiv-2\bmod3$.
+This gives the assertion since the residual rank is one.
+A shortest vector of norm $m$ in the divided lattice completes
+to a basis with squared pairing at most $m^2/3$, by reduction
+in the Eisenstein lattice of covering radius $1/\sqrt3$.
+Thus $3\ge2m^2/3$, and norm two is excluded by residue.
+Splitting off the unit gives \eqref{picard18:split}. In
+particular the auxiliary geodesic $G=c^\perp$ through $v$ is
+intrinsic since $O b$ is the unique shortest line in the
+complement.
+
+Use all such auxiliary geodesics, all ordinary mirrors, and
+the centers in Lemma~\ref{picardmetric:toric} with the following
+parameters:
+\[
+  p=2.07,\qquad q=.95,\qquad P=5.001,\qquad D_0=6.30.
+\]
+The first two parameters are the tube masses for ordinary mirrors
+and auxiliary geodesics respectively. Write
+$R_M=\operatorname{arcosh}(1+p)$, $R_G=\operatorname{arcosh}(1+q)$
+and $R=\operatorname{arcosh}(1+P)$. Use the horoballs of
+Lemma~\ref{picardmetric:cusp} with parameter $D_0$. At an
+orthogonal crossing use the two constraints on the corresponding
+normal moments in \eqref{picardmetric:potential} together.
+At each unit center impose $s+t\ge P$ in addition to $s\ge q$,
+using the first coordinate normal to $G$. At a high center on an
+ordinary mirror impose $s+4t\ge P$ in addition to $s\ge p$, now
+using the first coordinate normal to that mirror. High centers
+off ordinary mirrors are deferred.
+
+These modifications give at least $P$ per unit center hit.
+At high centers on a mirror they give at least
+$(P+3p)/4>2$ for order three. For order six, the orders
+of the normal and tangential coordinates in the lifted disk are
+$(1,4)$ or $(5,2)$ modulo six. Indeed the cube reflects the
+normal while the square acts by a primitive scalar rotation.
+The masses are then at least $P$ and $5p$ respectively by
+minimizing the linear form of the two orders on the allowed
+moments. A coordinate vanishing identically only improves the
+estimate. The mass $p$ at the other ordinary mirror intersections
+exceeds one.
+
+Here are details of the supports of the modifications. Use squared
+ball coordinates $x,y$ as in \eqref{picardmetric:potential}.
+After imposing $s\ge B_0$, adding $t\ge B_1$ has effect only when
+the projection on the first geodesic is within distance
+\[
+             R(B_0,B_1)=
+                 \operatorname{arcosh}(1+2B_1/(2+B_0))
+\]
+of the crossing. Indeed the optimum in $t$ before the addition is
+$(2+s)y/(1-y)$ and orthogonal projection retains the second
+coordinate. Each of two separate constraints can only increase
+both moments, so their interaction is confined to the overlap of
+the original tubes. Similarly the support of the additional point
+correction is inside the radius-$R$ ball, and within projected
+distance along the incident geodesic
+\[
+                   R_U=R(q,P-q),\qquad R_H=R(p,(P-p)/4)
+\]
+at unit and high centers respectively. At a high center we also
+have the support bound
+\begin{equation}\label{picard18:narrow}
+                         2(x+4y)\le P(1-x-y)
+\end{equation}
+by the unrestricted optimum. The projected distances are measured
+from the center.
+
+\subsection{Separation checks}
+
+We justify compatibility of these prescriptions before applying
+the curvature estimate. Throughout we use
+Lemma~\ref{picardmetric:distances}. The numerical comparisons in
+this section involve only exponentials of inverse hyperbolic
+functions and hence can be checked with square roots.
+
+\paragraph{Tubes and horoballs.}
+Distinct ordinary mirror normals have squared pairing $4\bmod18$
+greater than four. The values $22,40,58$ are excluded by inert
+primes. This gives distance at least
+$2\operatorname{arcosh}\sqrt{19}>R_M+R$. For auxiliary geodesics
+write the second normal in the first frame as $(54i,3j,k)$ by
+divisibility. Then
+$N(k)=1+54N(i)-3N(j)$, the squared normalized pairing.
+The value one for distinct geodesics would make
+$\operatorname{diag}(-1,18)$ isotropic, impossible at two.
+The value four would give $N(j)=18N(i)-1$, impossible modulo
+three. Thus the pairing gives at least seven, sufficient for
+separation. For an ordinary and an auxiliary geodesic the squared
+normalized pairing is either zero or at least 27, also sufficient.
+
+Pairs of distinct isotropics give squared pairing at least
+$9\cdot18$. Hence horoballs are disjoint. Pairings with an
+ordinary mirror normal or a negative unit have squared modulus
+divisible by 18 and thus at least 36, since 18 is not a norm.
+No auxiliary geodesic contains the isotropic line in its closure,
+and the corresponding pairing is divisible by 54. Thus use
+\[
+ D_0 e^{R_M}<36\sqrt3,\quad D_0 e^{R_G}<108\sqrt3,\quad
+ D_0 e^R<72\sqrt3
+\]
+to separate the horoballs from these tubes and unit balls.
+For a high center $h$ on an ordinary mirror of normal $m$,
+the number $L=|H(f,h)|^2/54$ for a primitive isotropic $f$ is
+a positive multiple of 18. If $L=18$, the positive complement
+gives $18\le|H(f,m)|^2/2\le L$, forcing $f$ into the span of
+$h,m$. The coefficient of $h$ would lie in $\lambda^{-1}O$
+of squared modulus $1/3$, while that of $m$ is integral at
+$\lambda$. This contradicts primitivity of $h$. Hence the high
+balls used so far also miss the horoballs.
+
+\paragraph{Centers with their tubes.}
+For distinct units the squared half-distance cosine is
+$1+18n$ for an integer $n\ge1$. For $n\ge2$ this exceeds
+$(1+P)^2$. For $n=1$ the units share $G$, since the third
+coordinate vanishes and the positive line in the first two
+coordinates complementary to the second unit has norm 18.
+Use $R_U<\operatorname{arcosh}\sqrt{19}$. A nonincident
+auxiliary tube misses a unit ball since the squared half-distance
+sine is at least 54. For a unit and an ordinary mirror the squared
+pairing is $-2\bmod18$, either 16 or at least 52 since 34 is
+not a norm. In the latter case use
+$2\operatorname{arsinh}\sqrt{26}>R+R_M$. In the former the
+mirror normal has zero third coordinate, so the mirror is
+orthogonal to $G$. Along $G$ we have
+\[
+             R_U+R(q,p)<2\operatorname{arsinh}\sqrt8 .
+\]
+Thus the extra unit correction misses the entire region where
+the ordinary mirror constraint changes the auxiliary potential.
+
+Two high centers have squared half-distance cosine at least 37.
+For opposite assigned axes this follows immediately from
+Lemma~\ref{picardmetric:distances}. For the same axis
+\eqref{picardmetric:lift} gives
+$h'=\sigma h+(54/\lambda)x$ with $\sigma\in O$, $x\in K$,
+by subtracting lifts and using the inverse of the coefficient
+modulo $54/\lambda$. The orthogonal projection of $K$ to
+$h^\perp$ has integral pairings congruent to the original ones
+modulo 18, again by \eqref{picardmetric:lift}. Hence nonzero
+projected vectors have norm at least two since one is excluded
+modulo three. Projecting $h'$ gives the bound $1+18\cdot2$.
+Thus the high balls are disjoint. At a high center on an
+ordinary mirror the correction misses every other ordinary
+mirror tube by the mirror separation above.
+
+In a unit frame \eqref{picard18:split} any high center has
+coordinates
+\begin{equation}\label{picard18:frame}
+      h=(18\lambda a,\lambda b_0,c_0),\qquad
+      N(b_0)+N(c_0)=18N(a)-1 .
+\end{equation}
+Both norms on the left are one modulo three. For a high center
+on an ordinary mirror the squared half-distance sine to $G$
+is $N(c_0)$. If the two geodesics are not orthogonal their
+separation suffices. If orthogonal, projection along the ordinary
+mirror gives the required disjointness by
+\[
+                R_H+R(p,q)<2\operatorname{arsinh}1 .
+\]
+The two strict margins in the projected inequalities for the
+ordinary and auxiliary tubes are respectively greater than
+$.006$ and $.005$.
+
+\paragraph{A unit center and a high center on an ordinary mirror.}
+Their squared half-distance cosine is $18N(a)$ in
+\eqref{picard18:frame}, so only $N(a)=1$ remains. With $v$ the
+unit and $m$ the mirror normal, $|H(v,m)|^2\le2(18-1)=34$ by
+$m\perp h$, so it is 16. The normal has coordinates $(e,e',0)$
+with $N(e)=16$, $N(e')=1$. Orthogonality forces $N(b_0)=16$,
+$N(c_0)=1$. In orthonormal coordinates at the crossing, negative
+coordinate followed by the normals to the ordinary and auxiliary
+geodesics, the normalized center vectors can therefore be taken as
+\[
+                         (3,\sqrt8,0),\qquad(\sqrt2,0,1)
+\]
+by adjusting phases. Write $x,y$ for absolute values of the two
+ball coordinates now, and $L_0=1-x^2-y^2$. By the bound $R_H$
+on the projection along the ordinary mirror the support of the
+high correction has
+$y\ge\tanh((2\operatorname{arsinh}1-R_H)/2)>.4372$.
+If both point corrections were active then
+\[
+    (3-\sqrt8 x)^2\le 3.5005 L_0,\qquad
+    x^2+4(1-\sqrt2y)^2\le 2.5005 L_0 .
+\]
+These follow from the full unit ball and
+\eqref{picard18:narrow}, using the positive directions
+$(0,1,0),(1,0,\sqrt2)$ at the high center. Add half the second
+inequality to the first and minimize the difference in $x$.
+The remaining quadratic is increasing for $y\ge .4372$ and at
+$.4372$ already exceeds $.015$, a contradiction.
+
+The toric modifications are therefore compatible. In particular
+at a crossing of two tubes the corrections adjoining a point on top
+of one tube do not meet the additional change made by the other
+tube. Thus the local joint suprema from
+\eqref{picardmetric:potential} agree on overlaps when added as
+differences to the original potential. The modified curvature
+gives all the required contributions except at high centers off
+ordinary mirrors.
+
+\subsection{The high centers off ordinary mirrors}
+
+These centers have order-three penalty. Use test balls of radius
+$R_*=\operatorname{arcosh}(3.25)$, mutually disjoint and disjoint
+from the already used high balls by the bound 37. They miss every
+ordinary mirror tube by
+$R_*+R_M<2\operatorname{arsinh}3$, since the squared half-distance
+sine is a positive multiple of nine. They miss cusp neighborhoods
+by $D_0 e^{R_*}<36\sqrt3$.
+
+In \eqref{picard18:frame} the value $N(c_0)=1$ is impossible
+here. Otherwise $(\bar b_0,\bar a,0)$ is a norm-two vector
+perpendicular to $h$. If there is no auxiliary geodesic with
+$N(c_0)=4$, shrink the test radius to
+$\operatorname{arcosh}(3.001)$. The smaller ball misses all
+previous supports since
+\[
+   2\operatorname{arsinh}\sqrt7>R_*+R_G,\qquad
+   R+\operatorname{arcosh}(3.001)<2\operatorname{arcosh}\sqrt{18}.
+\]
+It gives mass at least $2.001$ by Lemma~\ref{picardmetric:toric}.
+
+Otherwise the full test ball can meet only auxiliary tubes at
+squared half-distance sine four and unit balls at squared
+half-distance cosine 18. There are at most three of the former
+and twelve of the latter. We include the finite count.
+In the frame of one such auxiliary tube we can arrange
+\[
+                    a=1,\quad b_0=4+\zeta,\quad c_0=2 .
+\]
+To see transitivity, in the first two coordinates
+$N(b_0)=18N(a)-5$.
+The orthogonal pair $(18a,b_0),(\bar b_0,\bar a)$ has norms
+$-90,5$ and determinant five. Both vectors are primitive since
+five is inert and $b_0$ is a unit at two and three. Their lattice
+has index ideal five. The original lattice in its division by five
+corresponds over $\F_{25}$ to a line $(1,\sigma)$ by primitivity,
+with $N(\sigma)=18\bmod 5$ by integrality. The six units map
+bijectively to the norm-one group there, so adjusting the second
+vector by a unit matches this line to that for any other such
+pair. This extends the isometry to the full binary lattice. The
+last coordinate can be adjusted by an independent unit.
+
+For $W(n)=\{j\in O:N(j)\le n\}$ the following loops count
+possible unit vectors and auxiliary normals up to units.
+For direct enumeration of $j=s+t\zeta$ one uses
+$N(j)=s^2-st+t^2$ with
+$|s|,|t|\le\lceil 2\sqrt{n/3}\rceil$.
+\begin{verbatim}
+U = 0
+for j in W(72), k in W(24):
+    e = 1 + conjugate(b0)*j + lambda*conjugate(c0)*k
+    if N(e) == 1 + 18*N(j) + 54*N(k): U += 1
+G = 0
+for i in W(5), j in W(90), k in W(271):
+    if 1 + 54*N(i) != 3*N(j) + N(k): continue
+    if H((54*i,3*j,k),h) == 108: G += 1
+assert U == 12 and G == 3
+\end{verbatim}
+For the first loop scale the unit vector to have pairing
+$18\lambda$ with $h$, giving the displayed expression for $e$.
+The absolute value of its pairing with the frame's unit center is
+at most $18+17=35$ by projection at $h$, giving the bounds.
+For the second loop the normal has divisibility 54 and we can
+set the pairing to 108 since its quotient by 54 has norm four.
+Its squared pairing with the frame's unit center, divided by 54,
+is at most $(2\sqrt{18}+\sqrt{5\cdot17})^2$, again by projection.
+Thus $54N(i)$ is at most this number, giving the other bounds
+by the norm identity.
+
+\subsection{A shell estimate}
+
+\begin{lemma}\label{picard18:shell}
+In a ball centered at zero write $x=|\mathbf z|^2$ and
+$q_0=2x/(1-x)$. Suppose that inside each regular shell $q_0=t$,
+$0<t<T$, we have a nonnegative plurisubharmonic function $\phi_t$
+with boundary values at most the measurable fraction of area
+retained on that shell, between zero and one. For example on
+removing caps with costs $0\le c_i\le1$ one can take the
+retained fraction $\max(0,1-\sum c_i)$, summing over caps
+containing each point. Assume the functions are bounded
+and piecewise continuous in the shell parameter, and for boundary
+limits allow finitely many exceptional directions of zero shell
+measure where bounded approximation is possible. Then the
+original normalized area in the retained part is at least
+\[
+                     \int_0^T\phi_t(0)\,dt
+\]
+per center hit, counted with multiplicity. Work on the source
+with compact closed sublevel preimages.
+\end{lemma}
+
+\begin{proof}
+The pulled-back curvature off the center is
+\[
+       q_0\,dd^c\log x+dq_0\wedge d^c\log x .
+\]
+Both terms are nonnegative. Green's identity on $q_0<t$ gives
+\[
+ \int_{q_0=t}\phi_t d^c\log x
+                \ge \int_{q_0<t}\phi_t dd^c\log x .
+\]
+Indeed the additional term integrates $dd^c\phi_t$ against
+$\log((t/(t+2))/x)\ge0$. This follows first on smaller regular
+sublevels with the corresponding boundary constant, then by
+passage to the limit at the given regular shell, on which the
+level curves vary smoothly. One may use smooth subharmonic
+approximation on compact sublevels, or Green's formula with
+measures. It suffices to keep the atoms of $dd^c\log x$ at the
+center on the right. Since $d^c\log x$ gives a positive boundary
+measure, the left hand side is bounded by the retained boundary
+integral. Integrating in $t$ proves the assertion by the second
+curvature term.
+\end{proof}
+
+Use this lemma with $T=2.25$ at the remaining high centers.
+The balls are embedded at torsion-free level by disjointness
+from their translates and finiteness of the stabilizer. Their
+closed sublevel preimages are compact since translation ends run
+into the disjoint cusp neighborhoods. Let $r=|\mathbf z|$ on
+a shell. With $Y$ a complex unit projection of $\mathbf z/r$
+in a suitable direction, a cap removed by an auxiliary tube or
+unit ball respectively has form
+\[
+ |rY-a_0|^2<k^2(1-r^2),\qquad
+ (a_0^2,k^2)=\left(\frac45,\frac{.95}{10}\right),
+              \quad\left(\frac{18}{17},\frac{7.001}{34}\right).
+\]
+These follow by using normalized vectors $(2,\sqrt5,0)$ and
+$(\sqrt{18},\sqrt{17},0)$ for the normal and unit respectively
+in frames centered at $h$. In the range used, any nonempty cap
+cuts the boundary of the $Y$-disk. Write $\beta$ for the half-angle
+of its intercepted arc and $\nu$ for the harmonic measure of this
+arc on the cutting circle in the disk. With $l=k\sqrt{1-r^2}$,
+\[
+ \cos\beta=\frac{a_0^2+r^2-l^2}{2a_0r},\qquad
+ \cos((1-\nu)\pi)=\frac{a_0^2-r^2-l^2}{2rl}.
+\]
+These formulas follow from the cosine rule and inscribed angles,
+or by the disk Poisson kernel. Inside the cap the harmonic measure
+$\Omega(Y)$ is at least $\nu$. Take $\beta=0,\nu=1,\Omega=0$
+for an empty cap. On the ball inside this shell use
+\[
+                 \phi_t=\max\big(0,1-\sum \Omega(Y)/\nu\big)
+\]
+with the fixed shell radius in the projections. This is
+plurisubharmonic and satisfies the boundary condition. For partial costs one simply replaces
+$\sum \Omega(Y)/\nu$ by $\sum c_i\Omega_i(Y_i)/\nu_i$ in the
+test, since each term on its own cap gives the full required
+deduction. The
+possible exceptional directions $|Y|=1$ have shell measure zero
+since those complex lines are rational geodesics and the curve
+is not contained in one. Equivalently approach the boundary with
+$(1-\epsilon)Y$ in each Poisson integral and take bounded limits.
+
+For clarity the following upper bounds on $1000\beta/(\pi\nu)$
+use successive right endpoints in $t$, first for the tube, then
+for the unit ball. Both ratios are increasing where nonzero by
+the displayed cosines and are zero through $t=1.55$.
+\[
+\begin{array}{c|rr@{\qquad}c|rr}
+ 1.60&14&0&1.95&53&0\\
+ 1.65&24&0&2.00&56&0\\
+ 1.70&31&0&2.05&59&12\\
+ 1.75&37&0&2.10&61&19\\
+ 1.80&42&0&2.15&64&25\\
+ 1.85&46&0&2.20&66&29\\
+ 1.90&50&0&2.25&68&32
+\end{array}
+\]
+For example bracket square roots to $10^{-12}$ and use
+$3.1415926535<\pi<3.1415926536$. Bounds for the angles in
+$[0,1]$ can be obtained by bisection with the degree-fourteen
+cosine expansion and error at most $1/16!$. Since
+$\Omega(0)=\beta/\pi$, the lemma gives a charge at least
+\[
+           2.25-.05\sum_t (3b_t+12c_t)/1000>2.07
+\]
+with $b_t,c_t$ the two entries at endpoint $t$. These areas
+are disjoint and lie where the previous modifications vanish.
+They therefore count in addition to all the atoms already
+obtained. This settles the last order-three ends.
+Lemma~\ref{picardmetric:area} proves Theorem~\ref{picard18:main}.

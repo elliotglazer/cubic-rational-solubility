@@ -1,0 +1,101 @@
+\subsection{Twists with a repeated positive character}
+
+We give a finiteness statement for arithmetic forms, to be used
+when only finitely many geometric classes survive a moduli
+argument. It is important to restrict the arithmetic forms
+in the assertion, since the geometric automorphism group
+can have order divisible by three.
+
+\begin{proposition}\label{repeatedforms:finite}
+Fix a geometric class of smooth cubic surfaces admitting a
+$\Q$-model. Suppose $m=2$ in Lemma~\ref{partition:minority}
+and the surface is not geometrically cyclic. Among its
+$\Q$-models for which a positive Sylow acts on the pure
+Eisenstein space by a sum of characters with a repetition,
+there are only finitely many classes up to isomorphism over an
+extension of $\Q$ of degree prime to three. In particular there
+are only finitely many tests of rational solubility, in the
+nonuniform sense, for all these forms.
+\end{proposition}
+
+\begin{proof}
+Fix a model $X_0:F_0=0$ and the associated cyclic threefold
+$F_0=z_0^3$. Choose a finite Galois field $L/\Q$ containing
+$E=\Q(\zeta)$, defining every linear automorphism of $F_0$
+preserving the polynomial exactly, and trivializing the action on
+the geometric module $\Hom_E^0(E_*,C_0)$ of the majority type.
+Here the group of polynomial automorphisms is finite, being
+a finite central extension of the projective automorphism
+group. It acts through the lifts fixing the extra coordinate
+$z_0$. The module is the rationalization of the geometric
+deck-equivariant Hom lattice, with $E_*$ carrying the majority
+action. Write $P$ for a fixed pro-three Sylow of $G_\Q$ and
+$P_L=P\cap G_L$.
+
+For another model $X:F=0$ choose an invertible geometric
+matrix $f$ with $F\circ f=F_0$, using a scalar to normalize
+any projective isomorphism. The matrices
+\[
+                         a_g=f^{-1}g(f)
+\]
+form a cocycle in the indicated finite group. On $P_L$ this
+is a homomorphism and, by the choice of $L$, the action of
+$a_g$ on the majority Hom space identifies with the action
+of $g$ on the corresponding space for $X$. In particular for
+$g\in P_L$ the three eigenvalues there have the form
+$(a,a,b)$. They are cube roots of unity because the positive
+Sylow acts by characters over $E$, or equivalently for this
+purpose over $\Q_3(\zeta)$, neither of which contains a
+primitive ninth root. The two-dimensional minority space
+has a scalar deck power as the action of $a_g$. Indeed this is
+a three-power torsion element of the field of degree at most
+two over $E$ in Lemma~\ref{partition:minority}, again excluding
+primitive ninth roots. Thus $a_g$ induces an automorphism of
+the Albanese of order dividing three.
+
+We recall the determinant constraint on this automorphism.
+For the defining polynomial $\Phi$ of the cyclic threefold,
+a matrix $A$ with $\Phi\circ A=\Phi$ acts on the five
+Griffiths residues of pole order two by pullback of linear
+forms times $\det A$. This follows immediately from the
+numerators $l\,\Omega$, where $l$ is linear and $\Omega$ is
+the contraction of the five-variable volume form by the
+Euler field, and the degree-one part of the Jacobian ideal
+is zero. See the residue description in
+\href{https://www.cambridge.org/core/journals/nagoya-mathematical-journal/article/orbifold-aspects-of-certain-occult-period-maps/BF1D5CD32249A87BE8624A363737CA3A}%
+{\emph{Orbifold aspects of certain occult period maps}},
+\S5. Under Abel--Jacobi these are the cotangent pullbacks
+on the Albanese. Thus the projectivized tangent action is
+the given projective action and the determinant is
+$(\det A)^6$. In particular for $A=\operatorname{diag}(a_g,1)$
+the cube of $A$ is scalar and hence the identity by the last
+entry. The tangent determinant is one.
+
+Compose now with the inverse of the deck power on the
+minority space. This also has tangent determinant one by
+the same formula. The adjusted action is the identity on
+that space and has majority eigenvalues $(a',a',b')$ with
+$(a')^2b'=1$. Hence $a'=b'$. If they are nontrivial, the
+projective action on the branch surface has eigenspace
+dimensions three and one. Its linear representative preserving
+the cubic has cube one. In eigen-coordinates the cubic
+therefore has the form of a ternary cubic plus a nonzero
+multiple of the cube of the remaining coordinate, contrary
+to the noncyclic assumption. Thus the adjusted action is
+trivial. In particular $a_g$ is projectively trivial on
+the original surface for every $g\in P_L$.
+
+It follows that the restriction to $P$ of the projective
+cocycle takes only finitely many possibilities, since it
+factors through the fixed finite quotient $P/P_L$. Two forms
+giving the same restriction are isomorphic over an extension
+of degree prime to three. Indeed the resulting projective
+isomorphism is fixed by $P$, so its field of definition
+has degree prime to three by passage to a finite Galois
+quotient. This gives the claimed finiteness. Such isomorphism
+preserves solubility by prime-to-three descent for cubic
+surfaces. For the last assertion choose finitely many
+representatives with their answer bits and search for an
+isomorphism over extensions of degree prime to three.
+This search terminates on the indicated class.
+\end{proof}

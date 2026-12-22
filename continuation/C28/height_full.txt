@@ -1,0 +1,4 @@
+H 1000000000000 j 5 unit True counts Counter({2: 52900, 'enumerated': 52056, 'two': 672, 3: 422, 'inert': 46, 'PQ': 8, 'minus': 8}) survivors 0
+[]
+H 1000000000000 j 5 unit False counts Counter({'enumerated': 29355, 'inert': 6579, 1: 584, 'PQ': 11, 2: 11, 'minus': 3}) survivors 0
+[]

@@ -1,0 +1,6 @@
+E0(F7) order 9, twice Frobenius [(-1, -3), (-1, 3)]
+coherent root changes 729
+affine fixed-centre counts [243, 0, 0, 0, 0, 0, 0, 0, 0]
+rank-one residual maps 64 of rank two
+wild scalar tables 81 classes, ramified h cases 3 surviving coefficients per h 4
+wild scalar tables 729 classes, ramified h cases 3 surviving coefficients per h 2

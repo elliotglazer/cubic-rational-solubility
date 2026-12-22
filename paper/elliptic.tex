@@ -1,0 +1,198 @@
+\section{Controlling the fixed abelian factor}\label{sec:elliptic}
+
+An ordinary rank-one argument for a plane cubic is insufficient here. The restriction of divisors from the surface supplies a fixed six-dimensional factor of the Prym. A fortunate property of the largest line group is that after an extension of degree prime to three, a nearby integral lattice is the sum of two induced elliptic lattices. We first arrange very small isogeny Selmer groups on these two lattices and on the elliptic companion. Later we will still have to recover a prescribed point on the original lattice.
+
+\subsection{A choice of base field}\label{elliptic:field}
+Use the negative of intersection for the positive form on the root lattice $R_X=H_X^\perp$ inside the geometric Picard group, where $H_X=-K_X$. Write $\Lambda=R_X^\vee$. Distinguish the internal Eisenstein generator $\zeta_d$ from the external CM generator on the elliptic curve. Set
+\[
+ \lambda_d=\zeta_d-\zeta_d^2,\quad
+ \OO_d=\Z_3[\zeta_d],\quad \mathbf u=(1,1,1)^t .
+\]
+An $A_2^3$ marking gives, at three,
+\begin{equation}\label{elliptic:R}
+ R_X=\OO_d^3+\lambda_d^{-1}\Z_3\mathbf u,\qquad
+ \Lambda=\{\lambda_d^{-1}z:z\in\OO_d^3,\ \textstyle\sum z_i\equiv0\bmod\lambda_d\}.
+\end{equation}
+Indeed use the trace of the standard Hermitian pairing on three copies of the Eisenstein integers. In each summand take simple roots $1,\zeta_d$. The extra vector $\lambda_d^{-1}\mathbf u$ has norm two, pairs trivially with each $1$ and pairs by $-1$ with each $\zeta_d$. This gives the extended $E_6$ diagram, and removing one outer vertex gives $E_6$. The dual follows by pairing with the extra vector.
+
+Rotations of the three internal coordinates generate a group $(\Z/3)^3$. Adjoin the cyclic permutation $p$ and the simultaneous negative conjugation $\iota$. Each transformation lies in the Weyl group. The rotations and permutation have odd order, and $\iota$ is a product of three root reflections. Here we use that the full isometry group of $E_6$ has quotient of order two by its Weyl group, from the diagram. The order-three part of $|W(E_6)|=51840$ is $81$, already attained by the rotations and $p$.
+
+Suppose the line action over the original field is full and the cyclotomic sign is nontrivial. Pass to the field fixed, in the joint line and cyclotomic extension, by the above group with $\chi=1$ on the order-$81$ subgroup and $\chi(\iota)=-1$. If the sign depends on the lines, it is determinant, since the simple reflections are conjugate and generate. Otherwise the joint group is the direct product. The indicated subgroup exists in either case, and the extension has degree prime to three. Let $L$ denote the cyclic cubic field corresponding to the permutation quotient over the current field. We use the same letter after disjoint extensions. Over $L$ each rotation character belongs to $H^1(L,\mu_3)$ since $\iota$ acts by inversion. The three characters are the conjugates of a single class $a$ and are independent.
+
+
+\subsection{The neighbour}\label{elliptic:neighbor}
+Let $E=E_{t_0}$ be the Jacobian of the marked section
+\[
+ t_0 x^3+g(y,z)=0 .
+\]
+We use that the binary cubic is separable with root sign $\epsilon$ independent of the cyclotomic and line fields. Its three flexes at $x=0$ form a torsor under $E[\lambda]\simeq\F_3(\epsilon)$, with class denoted $c$. Indeed the order-three homothety of the $x$-coordinate fixes these three points, and permutation sign gives its action on the line of differences. The given plane cubic represents the image of $c$ in $H^1(k,E)$, since the same flex trivializes both torsors. All these descriptions apply to its cubic twists by changing $t_0$. In particular a twist has a point precisely when $c$ belongs to the global Kummer image for $\lambda:E_t\to E_t^\chi$.
+
+Write $\OO=\Z_3[\zeta]$ for the external ring with $\lambda=\zeta-\zeta^2$. In the notation of the geometric construction, the coefficient lattice for $A=B^\chi$ relative to $E$ is the $\chi$ twist of
+\[
+ \mathcal M=R_X+\lambda\Lambda\ \subset\
+ R_X\otimes_{\Z_3}\Q_3(\zeta).
+\]
+The sum denotes $\Z_3$-span, stable under $\OO$. The form of $R_X$ gives a perfect Hermitian pairing here. Indeed $3\Lambda\subset R_X$, the added index over the $\OO$-extension of $R_X$ is three, and the root form has determinant three. Its reduction is a nondegenerate symmetric form on
+\[
+ F=A[\lambda]=\F_3(\epsilon)\oplus\epsilon\chi\mathcal R,\qquad
+ \mathcal R=R_X/3\Lambda.
+\]
+The splitting comes from $\lambda\Lambda/\lambda R_X$ and $R_X/3\Lambda$ since $\lambda\mathcal M=3\Lambda+\lambda R_X$. These summands are orthogonal. Use the generator $\lambda\ell$ for the first, where $\ell=\lambda_d^{-1}(1,-1,0)^t$, and for the second use the ordered basis
+\begin{equation}\label{elliptic:residual}
+ h=\lambda_d^{-1}\mathbf u,\quad e_1,e_2,e_3,\quad
+ z=\lambda_d e_1=\lambda_d e_2=\lambda_d e_3 .
+\end{equation}
+Write $l$ for projection to the $h$ coordinate. Up to a nonzero scalar it is pairing with $z$. In these coordinates write the marked class $\theta=(c,b)$ and put $\gamma=l b$. Common nonzero scalar changes in the coordinate of $c$ or $\gamma$ will not affect any of the tests.
+
+To decompose the rational coefficient space use
+\[
+ r+\lambda q\longmapsto (r+\lambda q,\bar r+\lambda\bar q)
+\]
+where the bar conjugates internal coordinates only, then identify $\zeta_d$ with $\zeta$. The simultaneous negative conjugation, after the extra $\chi$ twist, acts by external semilinearity separately on both triples. The roots of unity acting by rotations on one triple are inverse to those on the other. Consequently the standard lattice $\OO^3\oplus\OO^3$ on this side belongs to
+\[
+ \mathcal T=\operatorname{Res}_{L/k}\big(E_{+a}\times E_{-a}\big),
+\]
+where $\pm a$ indicates additive notation for opposite cubic twists. Indeed the stabilizer of a coordinate is $G_L$ and it acts there by just the indicated cubic twist. The half-sum and half-difference of the image of $\mathcal M$ run independently over
+\begin{equation}\label{elliptic:two}
+ \OO^3,\qquad \lambda^{-1}\OO\mathbf u+
+ \{w\in\OO^3:\textstyle\sum w_i\equiv0\bmod\lambda\}.
+\end{equation}
+To verify this write $r=r_1+\lambda_d r_2+e\lambda_d^{-1}\mathbf u$, $q=q_1+\lambda_d^{-1}q_2$ with $r_i,q_i$ integral triples over $\Z_3$, $e\in\Z_3$ and $\sum (q_2)_i=0\bmod3$. The two groups in \eqref{elliptic:two} follow immediately. In particular there are isogenies locally at three
+\[
+ A_i\xrightarrow{\lambda}\mathcal T_{i+1}\xrightarrow{\lambda} A_i
+\]
+whose composite is $-3$. The notation allows clearing denominators prime to three on the global isogenies. These maps are induced by the indicated matrices of CM homomorphisms on the split factors. The lattice inclusions give integrality at three, equivalently the maps with any three-power denominators cleared kill the corresponding division groups and hence factor through the required multiplications.
+
+The map from $F$ to $\mathcal T_1[\lambda]$ sends $\theta$ to the two constant triples $\pm\gamma$, by multiplying the two internal pole terms by $\lambda$. At $t_0$ the marked point makes $\theta$ globally Kummer, so $\gamma|_L$ is globally Kummer on each $E^\chi_{\pm a}$ by the commutative square of the uniformizer arrows.
+
+
+\subsection{Separating the old Kummer lines}\label{elliptic:gamma}
+We record the exact local data needed. At each of two finite places of residue characteristic greater than three, $\chi$ and $\epsilon$ are split, and the line field is unramified. A marking near the specified cusp makes $c$ ramified, the five-coordinate part $b$ unramified, and $E$ good after undoing a ramified cubic twist. Take line Frobenius $p$ at the first place, a pure rotation with entries $(0,1,-1)$ at the second. All other places impose only the ordinary local solubility of the marked plane cubic. The construction of the two markings and of the field supporting them is separate.
+
+Write $I_v,S_v$ for a tame generator and an arithmetic Frobenius at the first place. On the length-two CM module of $E$, their scalars are $1+\lambda z_I,1+\lambda z_S$ with $z_I\ne0$. Rational primary torsion is in the uniformizer kernel by inertia. The local Kummer line thus has slope $z_S/z_I$, where the coordinates are inertia and Frobenius in that order. This same line applies to the dual after the local cyclotomic identification. To compute the corresponding constraint on $F$, let $\lambda\ell\,i+r$ represent the target kernel point whose boundary is $\theta_v$. Here $r\in R_X$, the trace of $r$ in $\mathcal R$ is fixed by $p$, and the class on the inertia generator has first coordinate $z_I i$. For the Frobenius coboundary, $(p-1)r\in3\Lambda$ contributes only to the first summand after division by $\lambda$. In contrast, $(p-1)\lambda\ell\,i$ contributes $(p-1)\ell\,i$ in the root summand after division. Consequently
+\begin{equation}\label{elliptic:slope}
+ \gamma(S_v)=\frac{z_S}{z_I}\gamma(I_v)+
+ z_I^{-1}l((p-1)\ell)c(I_v).
+\end{equation}
+The top and first coordinates are unchanged by residual coboundaries here. Since $(p-1)(1,-1,0)^t$ is a nonzero constant vector modulo three, $l((p-1)\ell)\ne0$. Thus $\gamma$ is a nonzero unramified class locally and it misses the opposite Kummer line on $E$. In particular $c\cup\gamma\ne0$ locally.
+
+At the second place $L$ is split. At its three places above this prime the Frobenius scalars in the same calculation on either triple have upper coefficients $z_S$ shifted by three distinct multiples of a fixed nonzero scalar. The inertia coefficients remain the same. So the restriction of $c$, nonzero and ramified, misses the opposite condition for each of the two elliptic curves over $L$ at some place of $L$.
+
+Finally take a quadratic extension in which the old bad completions all contain $\zeta$. At places already containing $\zeta$ require split quadratic algebra. At the others prescribe the cyclotomic algebra. Include the archimedean places, all places over two and three, and the places below all bad reduction or ramification of the initial elliptic, marking and line data. Require new ramification at an odd unramified place of the finite compositum to retain disjointness. Weak approximation supplies this extension. We continue to use $k,L$ for the resulting fields. The old tests remain valid.
+
+
+\subsection{The simultaneous target}\label{elliptic:targets}
+
+For each of the three curves
+\[
+ E/k,\qquad E_{+a}^{\chi}/L,\qquad E_{-a}^{\chi}/L
+\]
+twist by a common cubic class from $k$. At every stage write $\mathcal A,\mathcal B$ for the primary $\lambda$-Selmer group of the first curve and the Selmer group of its dual isogeny. Use $\mathcal C_\pm,\mathcal D_\pm$ in the same order on the other two. Thus the coefficient signs are respectively $\epsilon,\epsilon\chi$ and $\epsilon\chi,\epsilon$, with restriction to $L$ understood. We continue to write $E_t$ for the changed companion, so an added twist is measured relative to $t_0$; either reciprocal convention for its Kummer character works throughout.
+
+\begin{proposition}\label{elliptic:base}
+Under the marking assumptions above and Hypothesis~\ref{prym:finite}, one may make the common twist, locally trivial at any specified finite set containing the old bad places, so that
+\begin{equation}\label{elliptic:goal}
+ \mathcal A=\langle c\rangle,\quad \mathcal B=0,\qquad
+ \mathcal C_+=\mathcal C_-=\langle\gamma|_L\rangle,\qquad
+ \mathcal D_+=\mathcal D_-=0 .
+\end{equation}
+Every new ramified prime is good for the initial data and one may choose Frobenius there with $\theta(s)=0$. The prime types are as in Table~\ref{elliptic:types}, with the number of type $\mathrm P$ arbitrarily large, one fewer of type $\mathrm N$ and exactly two of type $\mathrm N_0$.
+
+The companion has a point. Each of the three elliptic curves has rank one over its indicated field and trivial primary Tate--Shafarevich group, as does its quadratic mate. Consequently $\rank A_i(k)=2$ and $3\Sha(A_i)=0$. These conclusions and \eqref{elliptic:goal} persist under further cubic twists locally trivial at all protected places, supported modulo cubes at good places with $\epsilon=-1,\ \chi=1$.
+\end{proposition}
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lccccc}
+\toprule
+Type&$\chi$&$\epsilon$&in $L$&
+$\Delta\kappa_E$&$\Delta\kappa_\pm$\\
+\midrule
+$\mathrm P$&$-1$&$+1$&split&$-1$&$+3$\\
+$\mathrm N$&$-1$&$-1$&split&$+1$&$-3$\\
+$\mathrm N_0$&$-1$&$-1$&inert&$+1$&$-1$\\
+$\mathrm Q$&$+1$&$+1$&split&$0$&$0$\\
+\bottomrule
+\end{tabular}
+\caption{Changes in primary minus dual Selmer dimension on ramifying the common twist.}\label{elliptic:types}
+\end{table}
+
+We prove this proposition in several steps. By the Greenberg--Wiles formula the three differences $\kappa$ are initially zero. The global invariant terms vanish by the independence of signs. At a good unramified place away from three the local contribution is zero. At the old places, splitting the cyclotomic character identifies the two dual calculations locally. Thus subtracting the two formulas gives $2\kappa=0$. Equivalently the contributions at primes over three are half the local degree and they cancel the contributions $-1$ at complex places.
+
+At a new prime the original conditions are unramified. After ramification the inertia invariants on the primary torsion are precisely the uniformizer kernel. Dividing a rational target torsion point shows that the new condition injects by restriction to inertia, and has dimension that of the invariant target uniformizer kernel. Indeed the first-order coefficient of the scalar twist is nonzero on a tame generator. This gives the table by \eqref{prym:PT}. At $\mathrm P$ the condition on $\mathcal A,\mathcal D_\pm$ drops to zero. At $\mathrm N,\mathrm N_0$ the condition on $\mathcal B,\mathcal C_\pm$ drops to zero. At $\mathrm Q$ the new local lines are transverse to the old ones. For a triple over the split prime their slopes, in inertia and Frobenius coordinates, are
+\begin{equation}\label{elliptic:Q}
+ h_i=h_0\pm e_0 a_i,\qquad e_0\ne0,
+\end{equation}
+with the sign matching the curve and the $a_i$ the local values on the three rotation characters. This is again the scalar calculation modulo $\lambda^2$. The denominator, the nonzero inertia coefficient, and the contribution of the common twist to the numerator are shared by the three places.
+
+
+\subsection{Frobenius prescriptions}\label{elliptic:frob}
+At a prime split in $L$, let $p$ act on the cohomology over $L$ using a lift fixing both quadratic fields. For a sign trivial at the specified Frobenius the evaluations on a class $w$ at the three places can be taken, in a suitable order, as
+\begin{equation}\label{elliptic:triple}
+ (f(w),f(pw),f(p^2w))
+\end{equation}
+for any one linear functional on the finite space spanned by the classes being tested and their conjugates. The sign is either $\epsilon$ or $\epsilon\chi$. We can require literal vanishing on $c,\gamma$ and $b$ at our chosen lifts, subject only to the resulting linear requirements on $c,\gamma$ in the tests. At a prime of type $\mathrm Q$ we may in addition prescribe all three $a_i$. At split primes we may take trivial class in the exponent-three quotient of the ray class group over $k$ for any fixed modulus. For the two inert primes take inverse classes with inverse nontrivial permutation images, enlarging the ray field to contain $L$.
+
+Here is the verification. On the common kernel of the two signs over $L$, classes of the two indicated types and of the rotation type $\chi$ are additive characters. Restriction through the quadratic fields is injective by prime-to-three degree. The three types are distinct eigenspaces and the ray characters from $k$ have trivial type. Evaluation on any chosen bases is therefore onto. For Frobenius outside $G_L$ use just the classes $c,\gamma$ from $k$ and the indicated ray and permutation data. One can adjust either cocycle value even on a sign-negative coset by multiplication by an element of the common kernel. Prescribe zero rotation at the two inert primes in the chosen semidirect product if desired.
+
+Let $H$ be the kernel over $L$ of the two signs and the rotations. Restriction of the two auxiliary sign spaces stays injective there, because no nonzero character of either type factors through the rotation group. The image $b(H)$ contains a vector with nonzero $h$ coordinate since $\gamma\ne0$. Each elementary rotation $n_j$ acts on \eqref{elliptic:residual} by
+\[
+ h\mapsto h+c_1e_j+c_2z,\qquad e_j\mapsto e_j+c_1 z,\qquad c_1\ne0,
+\]
+fixing the other basis vectors. Conjugating by rotations gives $b(H)=\epsilon\chi\mathcal R$. Commutators of lifts of rotations in the sign kernel over $L$ with elements of $H$ have $b$-values spanning exactly the middle and bottom space. They preserve all additive character tests, including the ray data. This permits the simultaneous adjustment of $b$ after its top coordinate has been fixed to zero. The verification on an inert coset uses the same commutators by multiplication on the left.
+
+All prescriptions concern finite Galois data, so Chebotarev realizes them at arbitrarily large primes. Choose the ray modulus deep enough to ensure a local cube at each protected place. An ideal trivial in the exponent-three ray quotient is a cube of an ideal times a principal ideal with a generator satisfying these congruences. Its generator supplies the multiplier with the specified valuations modulo three and no other new support. When several primes are prescribed before changing the twist, use their product. Protect each resulting support in subsequent moves.
+
+
+\subsection{Supply and conversion of orbits}
+First use one $\mathrm P$ prime and the two $\mathrm N_0$ primes. The designated primary classes survive, by the zero prescriptions. At an inert prime the restriction of $\gamma$ evaluates on the cube of the chosen Frobenius, hence vanishes there too. This makes all three differences equal to one. Thereafter use $\mathrm P$ primes to reduce $\mathcal A$ to $\langle c\rangle$ and both $\mathcal D$ groups to zero. These groups can only shrink. Indeed a nonzero evaluation in an old unramified condition removes that direction. The evaluations can detect any class of $\mathcal A$ outside $\langle c\rangle$, and any nonzero class on either $\mathcal D$ side, since the restriction of $c$ is excluded from both by the old slope tests. A single class can be targeted at a time. The restriction of the two sign spaces from $k$ to $L$ is injective, since neither character acquires invariants.
+
+Add as many further $\mathrm P$ primes as desired. Let $n$ be the total number of $\mathrm P$ primes after the very first one. We now have
+\[
+ \dim\mathcal B=n,\qquad \dim\mathcal C_\pm=3n+1.
+\]
+The old exclusion $\gamma\notin\mathcal B$ embeds $\mathcal B$ by restriction in $H^1(L,\epsilon\chi)/\langle\gamma\rangle$. Its image is fixed by $p$. In the same ambient space put
+\[
+ V_\pm=\mathcal C_\pm/\langle\gamma\rangle,\qquad
+ Z=p-1,\quad r_j(V)=\dim(V\cap\ker Z^j),\quad j=1,2.
+\]
+These are local names for this calculation. We do not assume $pV=V$. After the $\mathcal D$ groups vanish, every further $\mathrm P$ prime adds all three possible inertia directions at its three places in each $\mathcal C$. This follows from the dimension increase by three and the fact that the older subgroup is exactly the kernel of the new inertia projection. Conditions are nested at these primes. Thus there is a joint surjection on the triples over all such further primes. As $Z^2=1+p+p^2$ sums the three inertia entries, $3n-r_2(V_\pm)\ge n-O(1)$, with the constant fixed before these additions. Take $n\ge4$ so large that both differences are at least six.
+
+Next use primes of type $\mathrm Q$. Impose zero on the marked classes, nonconstant $a_i$, a nonzero old evaluation on $\mathcal B$, and surjective old evaluations \eqref{elliptic:triple} on each $\mathcal C_\pm$. The opposite groups stay at their targets. In fact any new opposite class must be unramified by reciprocity against the surjecting old classes, so it belongs to the old opposite group by transversality. The surviving class $c$ stays by prescription. Thus all dimensions stay unchanged.
+
+At the new prime each new $V$ class has inertia and Frobenius triples, unaffected by adding $\gamma$. For a class killed by $Z$ both triples are constant, and \eqref{elliptic:Q} forces both to vanish. For a class killed by $Z^2$ both triples sum to zero. Its inertia triple $v$ satisfies $\sum v_i=\sum a_i v_i=0$, leaving at most a line. If inertia vanishes then the Frobenius triple also vanishes. Consequently $r_1$ drops by at least the old evaluation rank on the $Z$-kernel, and $r_2$ changes by at most one minus the old evaluation rank on the $Z^2$-kernel.
+
+
+Here are the simultaneous choices. In each nonzero $Z^2$-kernel choose one nonzero class in the $Z$-kernel if possible, and any nonzero class there otherwise. Require $f$ to be nonzero on these vectors and on one nonzero element of $\mathcal B$. At most three homogeneous nonvanishings leave at least $2/9$ of the choices. Indeed the first leaves $2/3$ and each further test can remove at most $2/9$ of the original space inside that first condition. This kills both $r_1$ successively and does not increase $r_2$ beyond the larger of its original value and one.
+
+Once $r_1=0$ on both sides, target a side having $r_2\ge2$. Take independent $u,v$ there in $V\cap\ker Z^2$. Then $Zu,Zv$ are independent fixed vectors. Require $f(Zu)\ne0$, a nonzero test on $\mathcal B$ and, if needed, $f(Zu')\ne0$ for one such short vector $u'$ on the other side. These are tests on the fixed space only. Since $u,v$ are independent modulo that space, we may also require the rows $(f(u),f(v))$, $(f(Zu),f(Zv))$ to be independent, leaving at least $4/27$ of all choices. The evaluation rank on the targeted space is two, so its $r_2$ drops. The other remains at most its former value or one, whichever is greater.
+
+Throughout these moves failure of either surjectivity requirement has proportion at most
+\[
+ 13\cdot 3^{-(3n-r_2(V_+))}+13\cdot 3^{-(3n-r_2(V_-))}<4/27.
+\]
+Indeed containment of the triple image in any of the thirteen planes says that $f$ vanishes on the image of $V$ under a nonzero polynomial of degree at most two in $Z$. Since $Z^3=0$ its kernel is contained in $\ker Z^2$. Therefore we arrive after finitely many moves at
+\begin{equation}\label{elliptic:short}
+ r_1(V_\pm)=0,\qquad r_2(V_\pm)\le1 .
+\end{equation}
+
+\subsection{The last simultaneous evaluation}
+Take a finite ambient space containing the two $V$'s, their conjugates, and $\mathcal B$. Extend any isomorphism $\mathcal B\to\F_3^n$ to a uniformly chosen linear map $f$ on that ambient space. For either sign we claim the probability that
+\[
+ V\longrightarrow (\F_3^n)^3,\qquad w\longmapsto(f(w),f(Zw),f(Z^2w))
+\]
+is an isomorphism exceeds one half.
+
+First expose the map on $\ker Z$. The image $Z^2 V$ has dimension at least $3n-1$. If $r=\dim(\mathcal B\cap Z^2 V)$, there are at most $(3^{n-r}-1)/2$ lines of linear functionals on the target which vanish on the prescribed intersection. Each vanishes on the full image with probability $3^{-\dim Z^2 V+r}$. The failure probability for the third row to have rank $n$ is thus at most $\tfrac12 3^{-2n+1}$. If $V\cap\ker Z^2$ is spanned by a nonzero $u$, require also $f(Zu)\ne0$ at cost at most $3^{-n}$ using \eqref{elliptic:short}.
+
+
+On success put $V'=\ker(f Z^2|_V)$, of dimension $2n$. Expose $f$ next on $\ker Z^2$. The image of $ZV'$ modulo $\ker Z$ has dimension at least $2n-1$. By the same count, the second row restricted to $V'$ has rank $n$ except with conditional probability at most $\tfrac12 3^{-n+1}$. On success its kernel there has dimension $n$ and misses $\ker Z^2$ by the condition on $Zu$. The first row restricted to this last kernel is thus a uniform square matrix. Its invertibility probability is
+$\prod_{i=1}^n(1-3^{-i})\ge(2/3)(1-\sum_{i\ge2}3^{-i})=5/9$. The overall probability is at least
+\[
+ \left(1-\tfrac12 3^{-2n+1}-3^{-n}-\tfrac12 3^{-n+1}\right)5/9>1/2.
+\]
+Choose one map succeeding for both signs. Replacing $1,Z,Z^2$ by $1,p,p^2$ is an invertible change of rows. Thus its $n$ coordinates can be imposed at $n$ new primes of type $\mathrm N$ using \eqref{elliptic:triple}, with vanishing on $\gamma$. Choose all primes for the same pre-change groups and then twist once. The zero local conditions at these primes kill $\mathcal B$ and cut both $\mathcal C_\pm$ down to $\langle\gamma\rangle$. The differences in Table~\ref{elliptic:types} give the remaining dimensions in \eqref{elliptic:goal}.
+
+To finish Proposition~\ref{elliptic:base}, on each curve the opposite isogeny acts injectively on $\Sha$, so the forward isogeny is surjective there. Its kernel has order at most three and a square order since the two finite groups have alternating perfect pairings. Hence both directions are injective, forcing the primary groups to vanish. The product of the two Mordell--Weil cokernel-to-kernel ratios is then three by \eqref{elliptic:goal} and triviality of the rational kernels. This proves the rank assertion. The sixfold conclusions follow by restriction of scalars and the two lattice inclusions, and $c$ now gives the claimed companion point. At any further indicated prime the signs on both residual elliptic kernels are negative even after a cubic residue degree. Local $H^1$ vanishes by duality and Euler characteristic, proving persistence.
+\hfill$\square$
+

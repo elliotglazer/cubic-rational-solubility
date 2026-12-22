@@ -1,0 +1,403 @@
+\section{A ramified cubic field in the stopping argument}
+\label{sec:cmfield}
+
+The field alternative of Corollary~\ref{cmthree:surface} does not
+give a full matrix algebra on its three-dimensional summand.
+Here we adapt Theorem~\ref{properprecision:main} to this alternative.
+We keep its interpolation parameter $\lambda$ throughout. In particular
+there is no need to interpolate by twists of order nine.
+
+\begin{theorem}\label{cmfield:stop}
+In Theorem~\ref{properprecision:main} allow one factor of the product
+algebra to be $D_9=\Q_3(\xi)$, $\xi^3=\zeta$, acting on a line
+over $D_9$. On this factor suppose the adjoint is conjugation, the
+negative action is semilinear for conjugation, and the self-dual
+lattice is a fractional ideal of $\mathscr O=\Z_3[\xi]$.
+Assume the positive action contains an element acting by
+$\xi^a$ times an Eisenstein unit congruent to one modulo $\lambda$,
+where $3\nmid a$. With the same hypotheses on parities and
+finiteness, the conclusion still holds.
+\end{theorem}
+
+\begin{proof}
+We give the changes to Section~\ref{sec:properprecision}. The
+field will enter twice. First we need a free module for the
+columns surviving across a gap in the pivot orders. Then we
+must specify only the forms compatible with field multiplication.
+In the second step we must establish this compatibility even
+though the linear splittings of cochains used to compute the
+matrices need not commute with the field.
+
+Put
+\[
+ \pi=\xi-\xi^{-1},\qquad
+ \OO=\Z_3[\zeta],\qquad
+ \mathscr A=\mathscr O/\lambda\mathscr O
+                      \simeq\F_3[\pi]/(\pi^3).
+\]
+The element $\pi$ is a uniformizer, with $\ol\pi=-\pi$ and
+$\pi^3$ a unit times $\lambda$. These assertions follow from
+$\pi^3+3\pi=\lambda$. Multiplication by $\pi$ sends one signed
+module to the other. It preserves all Kummer conditions by
+the Tate argument of Section~\ref{properprecision:lattices}.
+We use the signed convention of Section~\ref{packet:raw}. For
+example a free $\mathscr O$-generator of one sign gives the
+three $\OO$-generators obtained by multiplying it by
+$1,\pi,\pi^2$, with the middle sign reversed. A signed module
+means a module with its two sign parts, interchanged by $\pi$.
+Over the ground field an action of $\pi$ on the coefficient
+module is interpreted between the corresponding signs. For
+the field representation we can choose a generator so the
+residual action on the two signs has positive scalar action and
+negative action by scalar times conjugation. We also use the
+perfect form
+\[
+       \mathfrak t(x)=\tfrac13\Tr_{D_9/F}(x),\qquad F=\Q_3(\zeta),
+\]
+meaning that $\mathfrak t(xy)$ is a perfect pairing on
+$\mathscr O$. For example use the basis $1,\xi,\xi^2$ and
+its conjugate. The Hermitian form of the coefficient lattice
+is $\mathfrak t(\nu\ol x y)$ in one choice of convention,
+with $\nu$ a real unit by self-duality.
+
+\paragraph{Recording.}
+Use the same $r,q$ as in Section~\ref{properprecision:lattices}.
+Take $R=q+6$ and use $R_0=R+6$ in
+Section~\ref{properprecision:records} and subsequently. In
+\eqref{properprecision:saturation} replace the matrix ring for
+the field factor by $\mathscr O$. The regular recording proof is
+unchanged for exactly the reasons given there. We specify the
+possible couplings in place of all matrices on that factor.
+
+Join the two copies of its residual coefficient module, one of
+each sign, writing the resulting signed module as $P_*$.
+It is free of rank two over $\mathscr A$ with one generator in
+each sign. Indeed the two copies of $1$ are such a basis, since
+$\pi$ passes to the other copy. On the one-sign spaces the
+actions of the recorded entries after division by $\lambda^b$
+take the form
+\[
+                v\longmapsto a v+s b' u\ol v ,
+        \qquad a,b'\in\mathscr A,\quad s=\pm1,
+\]
+where $u$ is a fixed unit from the negative operator $\iota$.
+This describes all degree-preserving $\mathscr A$-endomorphisms
+of $P_*$, with degree referring to the sign. Indeed the two
+images of $1$ can be specified independently as $a\pm b'u$.
+The displayed pair is invertible when both images are units,
+by reduction of the two-generator matrix modulo $\pi$. The
+differences of such invertible maps span all degree-preserving
+maps, since differences of units span $\mathscr A$.
+The same holds for the inverses. The sum of the two residual
+pairings $\beta$ in the respective signs identifies the module
+with its dual, with adjoint of $\pi$ equal to $-\pi$.
+
+Use all the indicated invertible types on the field factor,
+independently of all choices on the other factors. We have the same
+bound $c$ for the remaining dimensions as in
+Section~\ref{properprecision:records}. Use
+Section~\ref{properprecision:gap} with the increased $R_0$.
+In particular use the same odd $b$, arity parameter $p$,
+$\ell=2p-b$, and separation from the other pivots.
+The proof of the gap uses only the Hermitian presentation over
+$\OO$ and works unchanged. Write $H$ for the high coordinate
+space of the field factor, presently assumed active. At zero
+its reduction modulo $\lambda$ is identified with the surviving
+residual classes modulo torsion at every length between
+$\ell$ and $\ell+2R_0$. We denote this common space by $H_0$.
+
+\paragraph{Freeness across the gap.}
+We claim $H_0$ is free over $\mathscr A$.
+Here and below the action on the joined signs is understood,
+including for invariants, coboundaries and Kummers.
+For any signed invariant fraction of the coefficient lattice,
+an element as in the hypothesis acts with difference a uniformizer
+times a unit. Therefore the global torsion on the field summand
+in either sign is killed by $\pi$. This assertion holds also
+on every cubic twist, since its extra scalar is one modulo $\lambda$.
+
+Let a class of $H_0$ be killed by $\pi$, and represent it by a
+Selmer cocycle $Y$ of length $\ell+2$ at zero. Modulo $\lambda$
+we have $\pi Y=t+d v$ for a torsion Kummer $t$. Such a Kummer
+is represented by $g\mapsto(R_g-1)P$ with $P$ an invariant
+fraction modulo the lattice and the action in the relevant
+sign. Indeed divide the point by $\lambda$ to form its Kummer
+cocycle and identify the numerator modulo $\lambda$. If $P$
+is nonzero modulo the lattice then $t$ has a unit reading modulo
+$\pi$ at the element in the hypothesis. There every coboundary
+is zero modulo $\pi$, so $t$ must vanish.
+Take a lift of $v$ to the lattice. Then $v/\pi$ gives an invariant
+fraction in the preceding sign, since $d v$ is divisible by
+$\pi$. Subtract from $Y$ the compatible torsion Kummer
+$d v/\pi$, with the division reversing the sign. Its residual
+class modulo torsion is unchanged and the resulting cocycle is
+divisible as a cochain by $\pi^2$.
+Division gives a Selmer cocycle through length at least $\ell+1$.
+For this last use of the preimage property one may work on
+torsion fractions. Multiplication by a power of $\pi$ in
+numerator coordinates realizes the inclusion of the shorter
+torsion, with the corresponding sign, into the longer torsion.
+Local Kummer membership is vanishing of the image in
+Weil--Ch\^atelet cohomology. After division one can project to
+the next shorter whole $\lambda$-length by a scalar map,
+which again preserves Kummers. Equivalently this follows
+from the local division cocycles on the isogenous lattice.
+
+We have proved $\ker(\pi|H_0)=\pi^2 H_0$.
+Thus every Jordan block of $\pi$ has length three, proving
+freeness. The same proof at any fixed twist works for the
+stable residual image, taking a length for which the images
+have stabilized. In particular the odd dimension hypothesis
+implies that $H_0$ has odd rank over $\mathscr A$.
+
+Choose a signed $\mathscr A$-basis of $H_0$, by lifting
+homogeneous generators modulo $\pi$ and using Nakayama's lemma.
+Take actual high Selmer lifts of them at zero through length
+$\ell+2R_0$, and take their $\pi$ and $\pi^2$ multiples as the
+other lifts. Thus we may use a free signed $\mathscr O$-module
+$H_{\rm int}$ of coordinates, represented by these cochains to
+the given precision. In the high basis of the congruence
+elimination we can use these representatives through any
+precision $\le R_0+2$ at zero. Indeed the projections on the
+removed pivots vanish to order at least $2R_0$ by their orders
+and the length of the lifts. The remaining coordinate matrix
+is invertible by reduction. Differences of representatives by
+coboundaries and compatible torsion columns are immaterial.
+
+\paragraph{The two weights.}
+Let $I\subset H_0$ be the subspace of classes inflated from
+the fixed finite field of Section~\ref{properprecision:records}
+modulo torsion. It is an $\mathscr A$-submodule by functoriality.
+Define the signed free lattice
+\[
+              H^\flat=\lambda^{-1}
+               \{v\in H_{\rm int}:v\bmod\lambda\in I\}.
+\]
+It contains $H_{\rm int}$, and its quotient by $H_{\rm int}$
+is killed by $\lambda$. As an $\OO$-lattice it is obtained
+by dividing the weight-one generators by $\lambda$ in an
+adapted basis, with the indicated change of sign. We do not
+assume that $I$ is free over $\mathscr A$. Use such an adapted
+$\OO$-basis on $H_{\rm int}$. In weight one make the same
+torsion and coboundary adjustments as in
+Section~\ref{packet:readings}. Write $\mathcal V=H^\flat/\lambda H^\flat$.
+
+The readings of \eqref{packet:reading}, with the path sign
+on weight one included, now give signed $\mathscr A$-linear maps
+$\mathcal V\to P_*$. We check this carefully. For
+$y\in H^\flat$ use a lift $Z$ representing $\lambda y$ whose
+residual cocycle is literally inflated, and use the differing
+sign for this lift. For $h$ in the kernel of the fixed finite
+quotient write $z_h=Z(h)/\lambda\bmod\lambda$. The three
+readings on $y$ are
+\[
+ z_{\delta_i}-z_{\delta_j},\qquad
+ \rho_{\lambda y}(g)z_{\delta_i}-z_{\delta_i}-Z(g)\bmod\lambda,
+ \qquad
+ z_h-f(h)z_{\delta_j}+\sum b_q z_{\delta_{j(q)}} .
+\]
+Here $\rho_{\lambda y}$ denotes the residual representation
+in the sign of $\lambda y$, and the reference indices, $f(h)$
+and $b_q$ are those in \eqref{packet:reading}.
+For a weight-zero generator one uses $Z$ equal to $\lambda$
+times its original lift. This gives precisely the weight-zero
+readings. For the divided generators the displayed expressions
+are the negatives of the weight-one readings as required.
+
+The adjustments just used give no ambiguity under addition or
+multiplication by $\pi$. Indeed a difference in the chosen lifts
+coming from a torsion Kummer and a coboundary can have inflated
+residual value only if its torsion fraction is zero. At a scalar
+reference $\delta_i$ with $f(\delta_i)=1$ a nontrivial torsion
+fraction has reading of valuation two in $\pi$ and a coboundary
+has zero residual reading. For an integral coboundary $d u$ the
+three formulas give zero, using $\sum b_q=0$. Also changing $y$
+by $\lambda y'$ adds $\lambda$ times a lift with inflated
+residual value and does not change the formulas.
+Finally every formula commutes with $\pi$ between the signs by
+the signed action rule. This proves the asserted linearity. The
+joint map to finitely many copies of $P_*$ is injective by
+Lemma~\ref{packet:separate}, since the adapted $\OO$-basis
+uses exactly the original two weights.
+
+\paragraph{Retaining relations.}
+Apply Sections~\ref{properprecision:comparison}--\ref{properprecision:eliminate}
+through the formula \eqref{properprecision:schur}. In addition to
+the identity for the distinguished column, retain at precision
+$R+2$ the finitely many relations between the high columns
+expressing multiplication by $\pi$ in $H_{\rm int}$. Retain also
+the expression of the distinguished column in this chosen basis.
+These equalities hold at zero modulo specified torsion columns
+and coboundaries, by the preceding choice of lifts. The argument
+of Section~\ref{properprecision:comparison} applies literally,
+using evaluations of the relations with these corrections.
+Multiplication by $\pi$ between the signs commutes with the
+action even on the changed twist and adds no support. The
+number of relations is bounded by the high dimensions. The
+back-substitutions in the Schur calculation do not affect
+the comparisons at this precision, since $p-b>R+2$ and the
+lower pivots are separated by $R_0$.
+
+The formula for $F_H$ now gives on $H^\flat$ a skew-Hermitian
+form over $\OO$ modulo $\lambda^R$, with the sign rule
+\eqref{properprecision:sign}. We claim it is balanced under
+$\mathscr O$, that is
+\begin{equation}\label{cmfield:balanced}
+                     F_H(\pi u,v)=F_H(u,-\pi v).
+\end{equation}
+It is essential here to check the actual form, since the leading
+symbols alone cannot prove an identity through higher powers.
+
+First use the unweighted integral lattice. After the two pivot
+eliminations the approximate high solutions have all their
+errors $Q,L$ divisible by $\lambda^\ell$, by
+\eqref{packet:reconstruction}. To see this also when torsion
+rows were dropped, recall that the true Hermitian presentation
+$B'(a)M'(a)$ has its torsion rows zero identically. The fixed-row
+presentation differs from this by left multiplication by a matrix
+equal to the identity modulo $\lambda^p$. Therefore divisibility
+on the retained rows implies the same divisibility on all the
+rows. It follows that one may use the true cup expressions
+\eqref{packet:right} and \eqref{packet:left} for the Schur
+entries through order $\ell+R+2$. Indeed replacing the fixed
+row identification by the actual one costs order at least
+$\ell+p$, and the eliminated rows of the fixed presentation are
+zero to the required precision.
+
+In the first argument of \eqref{packet:right} we need its
+cochain and Kummer projection only modulo $\lambda^{R+2}$.
+They agree to this precision, since $\ell>R+2$. Hence for
+the column of $\pi u$ we may substitute $\pi$ times the column
+of $u$ there. The corrections from retained torsion Kummers
+and coboundaries pair to zero by \eqref{packet:left}, being
+genuine solutions. Equivalently one uses these corrected
+columns with their true Kummer restrictions, so both errors
+for a correction are zero. By the same reasoning using
+\eqref{packet:left} we can substitute $-\pi$ times the second
+column in its second argument. To compare the two expressions,
+apply the cup Leibniz identity to the pair consisting of the
+$\pi$ multiple and the unmultiplied column, with Kummer
+restrictions multiplied by $\pi$ in the first slot. Their local
+Kummer cups vanish. The error pair of the multiple is the
+multiple of the error pair, so moving $\pi$ across the
+coefficient pairing gives $-\pi$ in the other sign, as
+claimed. The same identity holds for the conjugate transpose
+by interchanging the two arguments and using $\ol\pi=-\pi$.
+It therefore holds after taking the indicated half-sum.
+The sign projection in Section~\ref{packet:hermitian}
+is the same on both sides since the product of the signs agrees.
+This proves the identity for the effective Schur matrix on
+$H_{\rm int}$ through $\ell+R+2$. Dividing by $\lambda^\ell$
+and passing to $H^\flat$ costs at most the two further layers.
+This proves \eqref{cmfield:balanced}.
+
+\paragraph{The range of the quadratic map.}
+By perfectness of $\mathfrak t$, balanced skew-Hermitian forms
+over $\OO$ on $H^\flat$ modulo $\lambda^R$ are exactly
+$\mathfrak t$ of skew-Hermitian forms over $\mathscr O$ modulo
+$\lambda^R$, in any signed $\mathscr O$-basis. To recover a
+coefficient use all pairings against scalar multiples of the
+second argument. The same procedure gives the sign identity
+\eqref{properprecision:sign} on the $\mathscr O$-coefficients.
+At grade $j$ a balanced form over $\mathscr A$ has the sign
+constraint that it pairs signs differing by $(-1)^j$, and its
+adjoint sign is $-(-1)^j$. Conversely all such digits lift,
+by lifting the coefficients, multiplying by $\lambda^j$, and
+projecting by the sign and adjoint involutions. These projections
+commute and two is a unit.
+
+We use the proof of Lemma~\ref{properprecision:attain} with this
+smaller target on the field summand, retaining the ordinary
+targets on the other factors. We justify the only change needed
+in the rank test for a character at its last nonzero grade $j$.
+The joint reading map
+\[
+                     \mathcal V\longrightarrow P_*^{\,n_0}
+\]
+is a signed split injection over $\mathscr A$. In fact its
+reduction modulo $\pi$ is injective, since a primitive element
+mapping into $\pi P_*^{\,n_0}$ would give a nonzero element of
+the kernel on multiplication by $\pi^2$. Lift a left inverse
+and correct by an invertible matrix, then take its signed part.
+The same holds with both signs shifted. It follows that all
+balanced scalar bilinear forms on $\mathcal V$ with the sign
+constraint of grade $j$ are spanned by
+\[
+                 (x,y)\longmapsto
+                 \beta_*\big(R_i x,B R_l y\big)
+\]
+using the two sign shifts in \eqref{properprecision:U} on the
+two copies of $P_*$. Here $\beta_*$ is the direct sum of the
+residual pairings on matching signs and $B$ varies through the
+degree-preserving $\mathscr A$-endomorphisms.
+Indeed transport the form by the two left inverses, and in
+each pair of slots use the perfect balanced pairing $\beta_*$
+to represent the transported form by such a map.
+
+The displayed expressions are precisely the unsymmetrized
+products from the two probe directions in the proof of
+Lemma~\ref{properprecision:attain}, using the inverse couplings
+of the recording paragraph. Taking differences of couplings
+in this summand alone spans all the displayed maps, independently
+of the other summands. Taking the signed transpose combination
+then spans the full required grade. Thus the same unbounded
+polar rank and Fourier argument gives arbitrary prescriptions
+in the balanced target simultaneously with the prescriptions
+for the other factors. All additional comparison equations were
+among the fixed lower outputs before homogeneous extraction.
+In particular the balance condition holds on the additive
+parameter group used in that argument.
+
+\paragraph{Survival in the field factor.}
+The signed $\mathscr O$-rank of $H^\flat$ is odd. Choose the
+primitive signed generator $e$ of the intersection of $H^\flat$
+with the field line of the distinguished high column in
+$H_{\rm int}$. Here one may lift its coordinate vector from
+the working precision to the lattice, respecting signs. Choose
+a homogeneous $\mathscr O$-basis containing $e$, by reduction
+modulo $\pi$.
+Prescribe the $\mathscr O$-valued skew-Hermitian form with
+zero row and column there, pairing the remaining generators in
+same-sign pairs by the ordinary alternating blocks. If each of
+the remaining sign counts is odd, use a single opposite-sign
+pair with both off-diagonal entries equal to $\pi$ and pair
+the rest as before. This obeys \eqref{properprecision:sign}.
+Its inverse on the complement costs at most one $\pi$-layer.
+
+An actual long solution on the switched twist therefore has
+high coordinate in $\mathscr O e$ modulo
+$\lambda^{R-2}H^\flat$. Indeed on the test side moving from
+$H_{\rm int}$ to $H^\flat$ costs at most one $\lambda$-layer,
+and the inverse costs at most one more. If
+\[
+                 H_{\rm int}\cap D_9 e=\pi^a\mathscr O e,
+                 \qquad 0\le a\le3 ,
+\]
+its high coordinate thus belongs to $\mathscr O\pi^a e$
+modulo $\lambda^{R-3}H_{\rm int}$.
+
+By the parity and finiteness argument of
+Section~\ref{properprecision:eliminate}, the final stable
+residual image modulo torsion is nonzero. We can take a Kummer
+solution whose high coordinate is primitive modulo $\pi$ in
+$H_{\rm int}$. To verify this point, at length $\lambda$ the
+map to high coordinates on stable classes is injective, since
+all removed coordinates vanish at this precision and the
+residual cochains are a basis modulo torsion and coboundaries.
+It is $\mathscr A$-linear by the retained comparisons. The
+source is a nonzero free $\mathscr A$-module by the freeness
+argument above. The same multiplication by $\pi^2$ therefore
+gives injectivity on reduction modulo $\pi$.
+The chosen Kummer coordinate is consequently a unit multiple
+of $\pi^a e$ through the required precision. Take its
+homogeneous component of the required sign by projection,
+choosing the original Kummer class homogeneous as well.
+The projected coefficient remains a unit since the nonzero
+residue has the matching sign. Taking its inverse and
+the multiple giving the distinguished column, using the retained
+relations between continued cocycles, makes that column Kummer
+through $q$. Indeed $R-3\ge q$ and the low and packet coordinates
+already vanish through that precision. The distinguished identity
+\eqref{properprecision:identity} and the original bottom-layer
+argument finish the proof.
+\end{proof}

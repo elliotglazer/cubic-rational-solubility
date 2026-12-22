@@ -1,0 +1,10 @@
+V* h0 = 1 h1 = 3
+strict H1 = 0
+Sym^2 M* h0 = 4 h1 = 0
+Alt^2 M* chi h0 = 0 h1 = 1
+Alt^2 V* chi h0 = 1 h1 = 0
+Stabilisers [(1, 36), (2, 36), (4, 9)]
+Mod-9 commuting scalar tests 4374 nonzero raw coboundaries 1944
+Tests reducing to identity 2187 nonzero raw coboundaries 972
+Dyadic delta on inertia 1 invariant dim 6
+Dyadic delta on inertia -1 invariant dim 1

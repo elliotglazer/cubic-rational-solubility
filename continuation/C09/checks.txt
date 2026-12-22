@@ -1,0 +1,6 @@
+Alternating affine forms: 3
+Dimension H^1(affine group, V dual): 3
+Tensor representation verified on all 18 elements
+a = 9/10, normalized form = 0 , positive tame residue test = 1
+Odd filler e=27 gives opposite dimension 13
+One usable direction for all admissible residues modulo 9

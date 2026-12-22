@@ -1,0 +1,5 @@
+Explicit real cyclotomic point: trace -6 and norm 1
+Cubic discriminants, shifts and Cardano norm checked
+Three distinct ramified Kummer lines mod π⁴ verified
+Cubic covers and directed monomial quotient on a 10×10×10 interpolation grid verified
+Trace-zero cyclic norm and diagonal sections checked on interpolation grids

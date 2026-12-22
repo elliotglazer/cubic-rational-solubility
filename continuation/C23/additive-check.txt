@@ -1,0 +1,6 @@
+p 7 paired triples 0
+p 13 paired triples 54
+p 19 paired triples 180
+p 31 paired triples 648
+p 37 paired triples 990
+p 43 paired triples 1404

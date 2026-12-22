@@ -1,0 +1,142 @@
+% Alternative proof by contracting six skew lines. Uses notation from pencil.tex Section 8.
+\subsection{Descent and a twisted plane}
+
+Suppose \(H,G,J\) are irreducible, \(J\simeq H\) as cubic fields,
+and \(\delta=1\). Then \(g=\chi\) by the discriminant identity.
+Set \(K=\mathbf Q(\zeta,\sqrt h)\), with the square root denoting the
+quadratic sign field of \(H\), and let \(T/K\) be the common cyclic cubic
+splitting field of \(H\) and \(J\). Number \(t_i,u_i\) in equivariant
+correspondence. On their common Galois closure over \(\mathbf Q\)
+let \(\sigma\) advance both indices by one and, in the noncyclic case,
+let \(\tau\) negate both indices. Directly from the coordinate formulas,
+\[
+           \sigma P_i=P_{i+1}-Q,\qquad \tau P_i=-P_{-i}.
+\]
+Indeed reading the new tuple at the next index shifts the coordinates
+one place to the left. Over \(K\) we likewise have
+\[
+   \gamma P'_i=P'_{i+b_H(\gamma)}-b_G(\gamma)Q'
+          \qquad (\gamma\in G_K)
+\]
+for the rotation characters in the chosen numberings.
+
+\begin{proposition}\label{prop:coincidenceplane}
+Allow \(j\in\mathbf F_3\) for \(h=1\) and only \(j=0\) otherwise.
+There is a class \(\beta_j\in H^1(\mathbf Q(s),A)[3]\)
+with \(\phi\beta_j=-\epsilon b_G Q'\) in \(H^1(\mathbf Q(s),A')\),
+where the right side denotes the image of the kernel class.
+One has \(\beta_j=\beta_0+jb_H Q\) when \(h=1\).
+
+For every ordinary cyclic character \(k\) with values in \(\mathbf F_3\),
+the torsor \(\beta_j+kQ\) has a plane cubic pencil on a
+Severi--Brauer surface over \(\mathbf Q\). Over the algebraic closure
+the pencil has nine simple base points. Its \(H\)-members are triangles
+and its \(G\)-members are irreducible nodal cubics, smooth at the base
+points. If at every rational place the torsor has a local point at
+some smooth specialization, the plane splits. Write \(s=S/T_0\) in
+rational coordinates on the split plane, with coprime cubic forms
+\(S,T_0\). Then \(G(S,T_0)\) is irreducible of degree nine.
+If \(k\) remains nonzero over the common \(H\) and \(J\) closure,
+\(H(S,T_0)\) is also irreducible of degree nine. For \(k=0\)
+it is the product, up to scalar, of three irreducible cubic forms.
+\end{proposition}
+
+\begin{proof}
+Use the affine Galois action on the split generic fibre defined by
+\[
+  \sigma_*(Z)=\sigma Z+P_0+jQ,\qquad
+  \tau_*(Z)=\tau Z+P_0\quad\text{when present}.
+\]
+The rotation has cube one by the group sum of the \(P_i\), and
+the reflection has square one. In the reflection case \(j=0\)
+and \(\tau_*\sigma_*\tau_*=\sigma_*^{-1}\), the two translations
+being \(-P_2-Q\). The corresponding cocycle gives \(\beta_j\).
+It is killed by three, since its restriction to the reflection
+subgroup is trivial by \(P_0=\tau P_1-P_1\), and that subgroup
+has index three. In the cyclic case use the trivial subgroup instead.
+The formula for changing \(j\) is immediate.
+Over \(K\) the coboundary of \(-\epsilon P'_1\) on a lift of \(\sigma\)
+is \(\epsilon(P'_1-P'_2)+\epsilon b_G Q'\). On \(G_T\) it is
+\(\epsilon b_G Q'\). Lemma~\ref{lem:linesections} proves the image
+formula over \(K\), hence over \(\mathbf Q\) by restriction and
+corestriction. Adding \(k(\gamma)Q\) to the affine translations
+defines the further twist.
+
+Use the split surface
+\[
+ z_0z_1z_2=H(S,M),\qquad M=(z_0+z_1+z_2)/3 .
+\]
+It is smooth by separability of \(H\) and \(G\). Indeed on \(M\ne0\) a
+singularity requires the three pairwise products equal, hence two
+zero entries or three equal entries, together with the vanishing
+derivative in \(s\). On \(M=0\) vanishing of the \(S\)-derivative forces
+\(S=0\), giving smooth coordinate flexes. The pencil has those
+three flexes as base points. Consider the nine sections
+\[
+   A_n=nQ,\qquad B_n=P_0+nQ,\qquad C_n=-P_2+nQ
+                   \qquad(n\in\mathbf F_3).
+\]
+The last six are skew lines. Within each cyclic triple an intersection
+would force three equal coordinates, excluded by the coefficient
+comparison in Lemma~\ref{lem:linesections}. At infinity the three
+coordinates are nonzero and sum to zero. Across the two triples
+the relative permutation is a transposition. Its fixed slot with
+root \(t_i\) forces \(S=t_i M\), since \(u_0\ne u_2\).
+For either other index \(l\) and the remaining index \(m\), comparison at
+\(s=t_i\) then gives
+\[
+ \frac{3(u_0-t_l)}{t_m-t_l}+
+ \frac{3(u_2-t_l)}{t_m-t_l}=3,
+\]
+so \(u_1=t_i\), impossible by the nonzero constant difference of
+the monic cubics. The six lines miss all three flexes at \(S=M=0\).
+
+Contract the six skew lines to a projective plane, using the
+classical blowdown of six disjoint lines on a smooth cubic surface.
+The pencil becomes a pencil of cubics since it was anticanonical.
+The six centres and three flexes give nine distinct base points,
+simple by the intersection number nine. Every smooth member maps
+isomorphically to its plane image. Each triangle at \(s=t_i\)
+maps to a triangle, since its three uncontracted components have
+total plane degree three. The \(G\)-members retain their ordinary nodes
+because the sections avoid them and the contraction takes place
+at smooth points of the members.
+
+Label the components at \(t_i\) by their zero coordinates \(l\).
+The line of component \(l\) contains precisely the base points
+\begin{equation}\label{eq:componenttriple}
+             A_l,\qquad B_{l-i},\qquad C_{l+i}.
+\end{equation}
+In fact \(P_0\) specializes to component \(i\) there, and negation
+reverses the index. The nine triangle lines are distinct since the
+pencil has finite base locus. Under the affine rotation the nine
+sections transform as
+\[
+   A_n\longmapsto B_{n+j},\quad B_n\longmapsto C_{n+j-1},
+   \quad C_n\longmapsto A_{n+j+1}.
+\]
+The affine reflection interchanges \(A_n,B_n\) and fixes \(C_n\).
+Thus the component triples \((i,l)\) are sent to
+\((i+1,l+i+1+j)\) and \((-i,l-i)\), respectively.
+The extra translation by \(k\) adds its value to every subscript \(l\).
+These permutations preserve the hyperplane class of the embedded
+generic cubic, as each triple in \eqref{eq:componenttriple} cuts
+a hyperplane divisor on it. The complete linear series therefore
+extends the descent action to projectivities of the plane. Each
+projectivity is constant in \(s\), since it acts on nine constant points
+containing a projective frame. For example take two points on each
+of two sides of a triangle, avoiding its vertices. This descends
+the plane with its pencil and unchanged parameter.
+
+A smooth fibre point supplies a point of this plane form, so the
+assertion about splitting follows by Brauer--Hasse--Noether.
+The descended pencil has a presentation by two coprime cubic forms
+since the rational map to the parameter line is defined over
+\(\mathbf Q\) and geometrically has that degree.
+The three nodal cubics form one orbit. For \(k=0\) the stabilizer
+of root 0 fixes every component there, giving three line orbits of
+size three. Under the stated independence hypothesis, the subgroup fixing
+the original closure is transitive on the components of each
+fixed triangle. This gives one orbit of all nine lines, proving the
+factorization assertions.
+\end{proof}

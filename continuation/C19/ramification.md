@@ -1,0 +1,41 @@
+# Separating the two kinds of ramification and prescribing both split classes
+
+This is a refinement of [conductor.md](conductor.md) and [sextic-rank.md](sextic-rank.md) for every smooth cubic surface over $\mathbb Q$. It uses the same hypotheses, including a starting rational point for the existence assertions. No extra Tate–Shafarevich hypothesis is involved.
+
+## 1. No mixed ramification outside the prescribed set
+
+In the tangent-centre construction choose $Q$ in the generic open of Section 1 of the sextic rank note, so that the two binary forms $h_0,r_0$ of degrees $12,27$ have simple disjoint roots. The avoidance lemma ensures that their product remains a nonzero binary form on reduction modulo every prime outside the excluded set $S$ and the prescribed set $W$. A finite number of additional primes, depending on the centre, can make the homogeneous resultant or either discriminant vanish. At each such prime outside $S\cup W$, choose a direction where the product is a unit. This is possible since its degree is $39$, the reduction is nonzero, and $p>39$. Use CRT to include these choices among the fixed progressions. Their number and size do not affect the support bound, because they contribute no factors. In the quantitative argument this changes only the implied constants and height threshold.
+
+At every remaining prime $p\notin S\cup W$, evaluate the final binary forms at a primitive parameter vector, dividing out any common integer factor first. Then $h_0$ and $r_0$ cannot both vanish modulo $p$. The associated tangent point is primitive at $p$ as well, since its zero vector modulo $p$ would give both vanishings. If $p\mid r_0$, the reduction is on exactly one geometric line. Indeed two lines would give multiplicity at least two in the pulled-back degree-nine divisor. The uniqueness implies the line is defined over $\mathbb F_p$. The direction discriminant is a unit, so the two directions are distinct. One contains the indicated line and the other direction is not on a line. Thus they are both rational and the quadratic field $H$ splits at $p$. The local formula of Section 2 of the conductor note gives a nonzero cubic valuation modulo three only possibly on the first sheet. The companion value on the other sheet is a unit modulo cubes.
+
+If $p\mid h_0$, the cubic values on both directions are units in primitive local coordinates by the same resultant formula. The quadratic field may ramify, necessarily with quadratic discriminant exponent one since $p>3$. Thus outside $S\cup W$ there is no joint ramification of the quadratic field and the cubic relative extension. The only possible ramification of the latter occurs over a split rational prime with Frobenius fixing an actual line on $X$, and at exactly one of the two primes above it. At such a prime the other local cubic class need not be trivial.
+
+For the sextic $E=H(\sqrt[3]t)$ this gives the exact discriminant shape outside $S\cup W$,
+$$
+ |\operatorname{disc} E|_{S\cup W}^{\rm away}
+      = a^2 b^3,
+$$
+where the left side retains the prime factors outside the indicated set, $a,b$ are coprime squarefree positive integers, $a$ is the product of rational primes supporting the nonzero relative cubic valuations, and $b$ is the product of the ramified quadratic primes. The exponents follow from tame cubic different exponent two at one degree-one prime and the factor $\operatorname{disc}(H)^3$ in the discriminant formula. In the normal closure over $\mathbb Q(\mu_3)$ the possible inertia types at these primes are a single coordinate rotation of order three or an involution conjugate to the sheet exchange, respectively. This strengthens the bounded number of prime factors without bounding their locations.
+
+## 2. At a designated prime with a rational line the companion unit is arbitrary
+
+For sufficiently large good $p$, fix any line $L$ on $X_{\mathbb F_p}$ defined over $\mathbb F_p$. At points $Y\in L$ of an open set, one direction is $L$ and the second is distinct and rational. Let $c'(Y)$ be the cubic direction coefficient of the second in a rational frame. Its class in $\mathbb F_p(L)^\times/\mathbb F_p(L)^{\times3}$ is geometrically nontrivial.
+
+Indeed $L$ meets ten other geometric lines in the 27-line configuration. It has at most two Eckardt points. They must occur at critical points of the separable degree-two tangent-plane map along $L$, since the second fundamental form is zero there. Each accounts for two of the ten incident lines. At any of the at least six remaining crossings with a line $M$ the tangent plane section is $L+M+N$ with $N$ not passing through the crossing. Hence the two directions are distinct at the crossing. The direction cover of the surface is étale there, and the second sheet meets the line divisor of $M$ transversely as $Y$ varies on $L$, since the lines meet transversely on the smooth surface. The local coefficient for $M$ is a simple divisor parameter by the Grassmannian calculation in [bounded-support.md](bounded-support.md). Thus $c'$ has valuation one modulo three at that geometric crossing. This proves the assertion even when no crossing is rational.
+
+For every prescribed residual unit $u$ the cover $w^3=c'/u$ of the open of $L$ is therefore geometrically integral. For large $p$ it has an $\mathbb F_p$-point away from all exceptional directions and intersections, by the [explicit Lang–Weil estimate](https://arxiv.org/pdf/0808.2169#page=36). The geometric complexity is uniformly bounded. For example in a rational parameter on $L$, choose an affine vector $Y$ of degree one and a fixed independent line vector $T$ as the first tangent direction. A second vector $U$ can be chosen among $l_Y(e_i)e_j-l_Y(e_j)e_i$ of degree two. These vectors span the tangent hyperplane generically. The direction quadratic in $T,U$ has the form $b\,uv+c\,v^2$ with $\deg b\le3,\deg c\le5$. The second vector $-cT+bU$ has degree at most five, so its cubic coefficient has degree at most fifteen and finitely many discarded zeros of bounded total degree. This supplies an absolute threshold, enlarging the earlier one if necessary.
+
+At a lift of the chosen residue point use the direction sheet of $L$. Its coefficient $c$ is a regular transverse parameter, and the other coefficient is a unit with the chosen cube class. By Hensel lifting choose $c$ as small and nonzero as needed with **any** prescribed nonzero valuation modulo three and unit factor, while the other coefficient remains in its unit class. Both directions remain rational over $\mathbb Q_p$. These conditions are open and so are simultaneously obtainable at any finite list by the local result of [conductor.md](conductor.md), with the size of the remaining support uniformly bounded. This gives geometric realizations of all such pairs without assuming free choice of a unit on the companion sheet from a dimension count.
+
+## 3. A check in diagonal coordinates
+
+Suppose $F=\sum_i c_i X_i^3$. At a rational point off the coordinate planes and the 27 lines put $a,b,c,d=c_i X_i^3$ in order, with $a+b+c+d=0$. The field of directions is obtained by adjoining $\omega=\sqrt{abcd}$, by the quartic formula or direct calculation. In tangent coordinates $v_i=X_i s_i$, use
+$$
+ (s_0,s_1,s_2,s_3)=(b,-a,dr,-cr),\qquad r=\omega/(cd).
+$$
+Here $a+b\ne0$ off the lines. The two tangent equations vanish and
+$$
+ t=ab(a+b)\big((b-a)-(d-c)r\big),\qquad
+ t\bar t=\big(ab(a+b)\big)^3\left(\frac1a+\frac1b+\frac1c+\frac1d\right).
+$$
+The latter follows from $(b-a)^2=(a+b)^2-4ab$ and its analogue for $c,d$. Therefore the norm of the cubic class is the sum of the four reciprocal weighted cubes modulo cubes. The three pair sums $a+b,a+c,a+d$ have product equal to the third elementary symmetric polynomial of the four weighted cubes, in agreement with the degree-nine resultant. At an unprescribed quadratic ramification prime in Section 1 exactly one coordinate vanishes on reduction, say the $i$th. The sole reduced direction is then $e_i$, so the cubic unit class over the ramified quadratic completion is the class of $c_i$. The other three coordinates are units since the point is off the lines and all coefficient primes are excluded. This illustrates why the companion-unit freedom at split line primes does not carry over automatically to quadratic ramification primes.

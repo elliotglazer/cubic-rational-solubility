@@ -1,0 +1,8 @@
+outer 12 Q_B=0, scalar=0
+close 3 1 8 excluded / 2 compatible, outside rows verified
+close 3 -1 8 excluded / 2 compatible, outside rows verified
+close 6 1 8 excluded / 2 compatible, outside rows verified
+four residues 10 passed
+distant 0 10 passed
+distant 1 10 passed
+distant 2 10 passed

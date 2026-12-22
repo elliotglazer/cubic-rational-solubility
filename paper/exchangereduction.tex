@@ -1,0 +1,577 @@
+\section{The determinant test in good reduction}
+\label{sec:exchangereduction}
+
+We retain the hypotheses and the normalized inertia operator
+$R$ of Proposition~\ref{deepexchange:inertia}. In particular
+$q$ now denotes a rational prime, and the two definite axes
+are exchanged with common degree divisible by nine.
+
+\begin{proposition}\label{exchangereduction:main}
+Alternative \textup{(ii)} of
+Proposition~\ref{deepexchange:inertia} is impossible.
+In alternative \textup{(iii)} the two eigenvalues of $R$ are
+$\zeta,\zeta^2$, with multiplicities three and two in some
+order. In the geometric good reduction the three-dimensional
+eigenfactor has only the majority deck tangent character.
+The surface eigenfactor has both deck tangent characters.
+The two induced polarizations have degree nine as isogenies.
+\end{proposition}
+
+\subsection{Eigenspaces and induced polarizations}
+
+For both alternatives, $q\equiv1\bmod3$ and there is potential
+good reduction. Over a finite Galois extension giving good
+reduction, write $J_0$ for the geometric special fibre.
+The operator $R$ acts on $J_0$ by a polarization-preserving
+automorphism $a$ commuting with the deck. Indeed inertia acts
+by descent on the special fibre, and the normalization on
+this inertia generator is a deck power. The Tate comparison
+for good reduction preserves all these operators and the
+pairing. In particular $a^3=1$ by faithfulness. Let $\zeta$
+act through the indicated Eisenstein structure on $J_0$.
+Use
+\[
+      P_i=\frac13\sum_{j=0}^2\zeta^{-ij}a^j,\qquad
+      B_i=\im(3P_i)\subset J_0,\qquad
+      T_i=T\cap\ker(R-\zeta^i)\quad(i=0,1,2),
+\]
+where the subscript on $T_i$ refers only to this local
+decomposition.
+The $P_i$ are pairwise orthogonal symmetric idempotents for
+the Rosati involution. Thus the sum of the inclusions is an
+isogeny from the product of the nonzero $B_i$ to $J_0$, and
+its kernel is killed by three. Also $T_3 B_i=T_i$ since the
+Tate lattice of a subvariety is saturated. The restriction
+of the principal polarization to $B_i$ has kernel killed by
+three. Indeed, if $j_i$ is the inclusion, its kernel as a
+polarization consists of points killed by the polarized
+adjoint $j_i^\vee\lambda_{J_0}$ on $j_i B_i$. These points
+are killed by $3P_i$ since this endomorphism is symmetric
+and has image in $j_i B_i$. But $3P_i$ is multiplication by
+three on $B_i$.
+
+\begin{lemma}\label{exchangereduction:sign}
+If $B_i\ne0$ has only the majority deck tangent character,
+write $G_i$ for the Gram matrix in any $\OO$-basis of $T_i$
+with $\OO=\Z_3[\zeta]$. Then
+\[
+            3^{-v_3(\det G_i)}\det G_i\equiv1\bmod3 .
+\]
+\end{lemma}
+
+\begin{proof}
+The surface or higher-dimensional factor in this assertion is
+ordinary, as is the elliptic case. Indeed the two idempotents
+of $\Z[\zeta]\otimes\Z_q\simeq\Z_q\times\Z_q$ decompose the
+$q$-divisible group into two parts. The restricted polarization
+has degree prime to $q$ and its Rosati action interchanges the
+idempotents, so these parts are Cartier dual. One has zero Lie
+algebra, hence is \'etale. The other is multiplicative.
+
+Use the canonical Serre--Tate lift and embed the fraction
+field of the Witt vectors into $\C$. We use here the
+functoriality, compatibility with duality and polarization,
+and comparison of prime-to-$q$ Tate modules in
+\href{https://translations.thosgood.net/IM-8-1969-238.html}%
+{Deligne, \emph{Vari\'et\'es ab\'eliennes ordinaires sur
+un corps fini}, \S3, (3.1)--(3.2)}. In particular the lift
+has the same deck action and polarization degree. Choose
+compatible roots of unity in the comparisons of the pairings.
+The deck tangent character is unchanged, by the two integral
+Lie projectors. On the lifted integral homology the Hermitian
+form of \eqref{scalarell:norm} is therefore positive definite.
+Equivalently, because this factor has a single deck tangent
+character, the lifted torus is the product of copies of the
+elliptic curve of this type, using a basis of the free
+Eisenstein lattice. The Hermitian matrix is the matrix of the
+polarization relative to the product principal polarization.
+
+Its determinant is a positive integer, and the degree of the
+polarization is the square of this integer by the determinant
+on integral homology. It follows that the determinant is
+a power of three. The comparison with $G_i$ changes the basis
+by an integral three-adic unit determinant. The norm of that
+unit is one modulo three, proving the assertion.
+\end{proof}
+
+\subsection{The two rotation supports}
+
+\begin{proof}[Proof of Proposition~\ref{exchangereduction:main}]
+Suppose first that the rotation has support one. Its eigenvalue
+multiplicities are $1,2,2$ as in
+Proposition~\ref{deepexchange:inertia}. At least one of
+$B_1,B_2$ has only majority tangent since the minor character
+has multiplicity one in the fivefold and the product isogeny
+is prime to $q$.
+
+For either $i=1,2$ use the regular summand
+$\langle h_0,Rh_0,R^2h_0\rangle_{\OO}$ and its orthogonal
+complement from the end of that proof. The generator $u_i$ in
+the regular summand satisfies
+\[
+                  H(u_i,u_i)/3\equiv-1\bmod3 .
+\]
+The vector $b_+$ or $b_-$, respectively, has norm one modulo
+three and spans the integral eigenline in the complement, being
+primitive there. Consequently $\det G_i$ has valuation one
+and $\det G_i/3\equiv-1\bmod3$. For the majority surface this
+contradicts Lemma~\ref{exchangereduction:sign}.
+
+Suppose instead that the support is three. Then
+$(\bar R-1)^2=0$ and $\rank(\bar R-1)=2$. In particular
+all three projectors $P_i$ have denominator at most $\lambda$
+on $T$: each numerator $3P_i$ reduces to
+$1+\bar R+\bar R^2=(\bar R-1)^2$. As $P_i T=T_i^\#$ for
+the Hermitian dual by primitivity, each discriminant module
+$T_i^\#/T_i$ is killed by $\lambda$.
+
+We claim that every rank-two $T_i$ has both elementary lengths
+equal to one. Its determinant lies in $\Q_3$, so the sum of
+the lengths is even. If both lengths were zero, $T_i$ would
+split off unimodularly. The image of $\bar R-1$ would lie in
+its nondegenerate three-dimensional orthogonal complement.
+This is impossible since that image is totally isotropic
+of dimension two, by unitarity and $(\bar R-1)^2=0$.
+
+Thus on each rank-two lattice the diagonal entries of $G_i$
+are divisible by three and the off-diagonal entry is $\lambda$
+times a unit. In particular
+\[
+                    \det G_i/3\equiv-1\bmod3 .
+\]
+Lemma~\ref{exchangereduction:sign} shows that each corresponding
+surface contains the minority tangent. There cannot be two such
+surfaces. Both primitive eigenvalues have multiplicity at least
+two, by Proposition~\ref{deepexchange:inertia} and its proof.
+The only remaining multiplicities are three and two on the
+primitive roots. The surface has one copy of each tangent
+character, and the threefold has only majority tangent.
+Finally the two lattices are orthogonal complements, with
+isomorphic discriminant modules of order nine. This gives the
+asserted degrees, since the trace pairing defining $H$ identifies
+the Hermitian dual with the polarized alternating dual and the
+polarization kernels are killed by three.
+\end{proof}
+
+
+
+\subsection{The size of a prime of the remaining type}
+
+The congruence obtained by projecting onto the two axes can
+be sharpened by using the definite eigenfactor as well.
+For this argument write $B$ for the surface and $C_0$ for the
+threefold in Proposition~\ref{exchangereduction:main}, and use
+$L_B,L_C$ for their three-adic Tate lattices. Use
+$\pi=a_0+b_0\zeta\in\Z[\zeta]$ for the Frobenius of the
+reference elliptic curve $E_*$ at $q$, with the same
+majority deck convention. Thus $\pi\ol\pi=q$ and
+$\pi\equiv1\bmod3$ since $E_*[3]$ is rational over
+$\Q(\zeta)$. For instance in the model $Y^2+Y=X^3$ the
+nonzero three-torsion has $X=0$ or $X^3=-1$, by the division
+polynomial, and these fibres split over $\Q(\zeta)$.
+
+\begin{proposition}\label{exchangereduction:size}
+In the remaining case \textup{(iii)} of
+Proposition~\ref{deepexchange:inertia} we have
+\[
+                    m_*\mid b_0,\qquad
+                q\ge(3m_*^2+1)/4\ge61 .
+\]
+\end{proposition}
+
+\begin{proof}
+The whole inertia image on the Tate space is finite. Its
+wild part is trivial, since $q\ge7$ does not divide the order
+of the Weyl group acting on $M$, and the kernel of reduction
+is pro-three. We can therefore use a cyclic inertia group.
+The three-part of its order is exactly three: the chosen
+generator of that part acts by $R$ times a deck power. Hence
+a lift of arithmetic Frobenius commutes with $R$, since
+$q\equiv1\bmod3$. Change this lift by inertia so that $\psi$
+is zero on it. It then acts by $\epsilon\pi$ on both axes,
+for the same sixth root of unity $\epsilon$.
+
+On the geometric special fibre denote the corresponding
+Frobenius isogeny by $\Phi$. Explicitly one composes the
+relative $q$-Frobenius with the isomorphism back supplied by
+the chosen descent action. It induces the chosen action on
+prime-to-$q$ Tate modules. It preserves $B,C_0$, and acts as
+a similitude of multiplier $q$. Denote by $w_B,w_C$ the
+primitive axis generators in $L_B,L_C$ respectively. We
+continue to write their common residual vector as $z$.
+Use the normalized operator
+\[
+                        V=(\epsilon\pi)^{-1}\Phi
+\]
+on the three-adic lattice. It is unitary and fixes the two
+generators.
+
+\paragraph{The elliptic complement in $B$.}
+Both original elliptic embeddings extend over an extension
+of good reduction. Their specializations are nonzero, as
+is seen on the three-adic Tate modules. In particular $B$
+contains the elliptic image of majority type corresponding to
+$w_B$. Its polarized complement is an elliptic curve with
+the minority deck character. Indeed the projection to either
+curve has a rational Tate description and is stable under
+$\Phi$. To justify the tangent assertion also if $q$ divides
+the degree of the elliptic restriction, both elliptic curves
+are ordinary by the split Eisenstein action. In an isogeny
+between their product and $B$, the heights of the two
+multiplicative components for the two $q$-adic idempotents
+are invariant. These heights give the Lie dimensions on
+ordinary factors. Thus the two elliptic characters are
+opposite by Proposition~\ref{exchangereduction:main}.
+
+The complementary elliptic curve is equianharmonic. Its
+$\OO$-linear Frobenius eigenvalue, with the deck convention,
+is a sixth root of unity times $\ol\pi$, since the relative
+Frobenius followed by a descent isomorphism differs from that
+of the reference curve by an automorphism and the deck action
+is conjugate. Therefore on $L_B[1/3]$ we have
+\[
+    V=\delta+(1-\delta)P_{w_B},\qquad
+           \delta=\kappa\ol\pi/\pi,\qquad \kappa\in\mu_6 ,
+\]
+where $P_{w_B}$ is the orthogonal projection onto the line
+of $w_B$. In particular $\delta\ne1$, since the two primes
+of the Eisenstein ring above $q$ are distinct and are
+generated by $\pi,\ol\pi$.
+
+Both elementary lengths on $L_B$ are one. Thus
+$H(w_B,L_B)=\lambda\OO$, by primitivity. Since
+$v_\lambda H(w_B,w_B)=2d$, integrality of $V$ implies
+\begin{equation}\label{exchangereduction:first}
+               v_\lambda(\delta-1)\ge 2d-1\ge3 .
+\end{equation}
+It follows that $\kappa=1$, since $\pi\equiv1\bmod3$
+and only the identity sixth root is one modulo three.
+In particular the valuation on the left is odd, equal to
+$1+2v_3(b_0)$.
+
+\paragraph{Improving the congruence at three.}
+The definite $C_0$, with its deck action, is isomorphic over
+the geometric residue field to a product of three copies of
+$E_*$. Indeed in the canonical lift used for
+Lemma~\ref{exchangereduction:sign}, a basis of Eisenstein
+homology gives such an isomorphism over the complex numbers.
+By rigidity of homomorphisms it is defined over a finite
+extension of the fraction field, and the isomorphism and
+its inverse specialize by good reduction.
+
+In these coordinates $\Phi|_{C_0}$ is $\pi$ times an integral
+Eisenstein automorphism, by naturality of relative Frobenius.
+The automorphism is unitary for the induced positive definite
+Hermitian form since $\Phi$ and $\pi$ have the same multiplier.
+Thus $V|_{L_C}$ comes from a finite-order isometry $U$ of the
+global positive definite Eisenstein lattice of determinant
+three. The description also follows by lifting the polarized
+product with its endomorphisms canonically.
+
+Suppose equality holds in \eqref{exchangereduction:first}.
+Then on $L_B/\lambda L_B$ the operator $V-1$ has rank one
+and square zero, by the exact denominator $2d-1$ of $P_{w_B}$
+and by $(V-1)^2=(\delta-1)(V-1)$ on this space before
+reduction. The same holds on $L_B^\#/L_B$ by multiplication
+by $\lambda$. Unimodular gluing identifies this latter module
+equivariantly with $L_C^\#/L_C$, since both are images of
+$T/(L_B+L_C)$ under projection. Multiplying by $\lambda$
+identifies $L_C^\#/L_C$ with the radical of
+$L_C/\lambda L_C$, of dimension two. It contains $z$,
+because $z$ is also the reduction of $w_B$ in the orthogonal
+summand. Thus on this radical $U-1$ has image and kernel
+both equal to $Z$.
+
+We next show that the multiplicity of $1$ on the rational
+three-space of $U$ is at least two. Otherwise the fixed axis
+would be the line of $w_C$. The product of the two remaining
+linear factors of the characteristic polynomial, evaluated
+at $U$, is then a nonzero scalar multiple of the projector
+to $w_C$. Its coefficients are integral and the scalar has
+$\lambda$-valuation at most two, since the eigenvalues are
+roots of unity. But $H(w_C,L_C)$ contains $\lambda\OO$
+because $\lambda L_C^\#\subset L_C$ and $w_C$ is primitive.
+The projector therefore needs denominator of valuation at
+least $2d-1\ge3$.
+
+The third eigenvalue must be a nontrivial cube root $\alpha$,
+since it is a sixth root and an eigenvalue distinct from one
+modulo $\lambda$ would give an integral splitting and no
+unipotent action on reduction. Let $r$ be a primitive generator
+of this eigenline in the global Eisenstein lattice. Then
+\[
+                U-1=(\alpha-1)P_r,\qquad
+                        \ol r\in Z\setminus\{0\}.
+\]
+For the reduction assertion, the image on the radical is $Z$
+and the integral image is contained in the primitive line.
+At three the pairing ideal of $r$ is $\lambda\OO$, by the
+elementary lengths and its reduction into the radical.
+Integrality of $U-1$ now gives $v_\lambda H(r,r)=2$:
+the valuation is at most two by the projection, and is even
+and positive. At every other prime the lattice is unimodular
+and $P_r$ is integral, so the global norm is a unit there.
+Positivity therefore gives $H(r,r)=3$.
+
+Write $w_C=c r+\lambda s$ with $c$ a unit, $s\in L_C$.
+Since $w_C$ is fixed, $H(w_C,r)=0$. Taking the norm of
+$\lambda s=w_C-c r$ and dividing by three gives
+\[
+              H(s,s)=H(w_C,w_C)/3+c\ol c\equiv1\bmod3 .
+\]
+This is impossible. Indeed $L_C/\lambda L_C$ inside $M$
+is the orthogonal complement of $L_B/\lambda L_B$.
+The latter space is the image of $\bar R-1$, since
+$(R-\zeta^i)T$ lies in $L_B$ for the eigenvalue
+$\zeta^i$ on $C_0$, and reduction has rank two.
+By the rotation formula this image is $\langle z,v\rangle$,
+so the norm values in its perpendicular come from
+$v^\perp/\langle v\rangle$ in the middle dot product.
+The latter line has nonsquare norm, since removing a
+hyperbolic plane from the standard three-space leaves
+determinant class $-1$. This contradiction improves
+\eqref{exchangereduction:first} to
+\[
+                      v_\lambda(\delta-1)\ge2d+1 .
+\]
+Consequently $3^d\mid b_0$. Already this gives
+$q\ge61$ by $4q=(2a_0-b_0)^2+3b_0^2$ and $d\ge2$.
+
+\paragraph{Primitivity and the other primes.}
+We check that the original elliptic embedding on the surface
+remains an embedding in the geometric special fibre. This
+is immediate on Tate modules away from $q$, by saturation
+for the elliptic subvariety in the generic fibre and good
+reduction.
+At $q$ a separate argument is needed.
+
+The order of the entire inertia action divides twelve. In
+fact a generator commutes with the deck and with $R$, and
+on $B$ preserves the original elliptic image and its
+complement, so there its order divides six. On the definite
+threefold it belongs to $\mathrm{GL}_3(\Z[\zeta])$ as above.
+The prime-to-three part $n$ of the order of any eigenvalue
+has $\varphi(n)\le3$, since the primitive $n$-th roots
+have degree $\varphi(n)$ over $\Q(\zeta)$ for $3\nmid n$.
+Thus $n\mid4$. The three-part of the group was already
+shown to have order three.
+
+Work over a complete strictly henselian valuation ring giving
+good reduction with ramification index at most twelve. This
+is possible by killing the finite inertia action over the
+maximal unramified extension and using the
+N\'eron--Ogg--Shafarevich criterion. It suffices for the
+elliptic curve too, by its inclusion on Tate modules. Its
+$q$-torsion over this ring is
+$\mu_q\oplus\Z/q$ by the two Eisenstein idempotents and
+ordinarity. The connected part of the target $q$-torsion is
+$\mu_q^5$ and the \'etale quotient is constant, by ordinarity
+of the factors. Indeed the connected components of the special
+fibre lift uniquely to open and closed subschemes of the finite
+flat group by henselianity. They give a constant component
+quotient. The Cartier dual of the identity component is
+\'etale since its special fibre is \'etale, and hence constant
+over this ring.
+
+The inclusion on $\mu_q$ remains injective on the special
+fibre since maps between multiplicative groups are read
+on their constant character modules. The map on the \'etale
+quotient cannot be zero, since then the constant summand
+would map into $\mu_q^5$ and the field contains no primitive
+$q$-th root of unity, by $q-1>12$. Thus the specialized
+homomorphism is injective on $q$-torsion as group schemes.
+This proves primitivity also at $q$.
+
+Finally write $i:E_0\hookrightarrow B$ for this specialized
+elliptic embedding. Equip $E_0$ with its principal polarization,
+let $\mu$ be the induced polarization on $B$ and write
+$j=i^\vee\mu:B\to E_0$ with the principal identification
+understood. Then $ji=[m_*]$ by specialization. As rational
+endomorphisms of $B$ the Frobenius computation gives
+\[
+                  \epsilon^{-1}\Phi-\ol\pi
+                       =i\,\frac{\pi-\ol\pi}{m_*}\,j .
+\]
+Indeed this holds on the rational three-adic Tate module,
+which detects equality. The left side is integral. Its image
+lies in $i E_0$, hence $(\pi-\ol\pi)j/m_*$ is an actual
+homomorphism because $i$ is an embedding. Dualize and compose
+with $3\mu^{-1}$, an actual homomorphism since the polarization
+kernel is killed by three. The result, in the same principal
+identification, is $i$ times the conjugate of
+$3(\pi-\ol\pi)/m_*$. Factoring again through the embedding
+shows that this conjugate is an actual endomorphism of $E_0$,
+hence an Eisenstein integer. It follows that the part of $m_*$
+prime to three divides $b_0$. Together with $3^d\mid b_0$ this
+proves the divisibility. Since $b_0\ne0$ the size bound follows
+from the norm formula and $q$ prime.
+\end{proof}
+
+
+
+\subsection{An unramified dyadic specialization}
+\label{exchangereduction:dyadicsection}
+
+We now return to the order-nine permutation case. Here
+the prime is two and the hypothesis of potential good
+reduction will have a different consequence.
+
+\begin{proposition}\label{exchangereduction:dyadic}
+In Proposition~\ref{deepexchange:nine} the alternative
+$m_*=18$ is impossible. Thus $m_*=9$ and the toric rank of
+$W$ after semistable reduction at two is two.
+\end{proposition}
+
+\begin{proof}
+Suppose $m_*=18$. By Proposition~\ref{deepexchange:nine} and
+its proof, $J$ has potential good reduction at two. If $\Phi$
+is a lift of arithmetic Frobenius, put $g=\Phi^2$. The
+Eisenstein characteristic polynomial of $g$ on $J$ is
+\begin{equation}\label{exchangereduction:dyadicpoly}
+                   (T^3+8)(T^2+T+4)
+\end{equation}
+since $B=1$ in that proof. Also $g$ on $M$ has a single
+Jordan block of size five by \eqref{deepexchange:block}.
+
+\paragraph{Removing inertia without extending the ramification
+index.}
+The line field is unramified at two, so finite inertia acts
+trivially on $M$. Its image is a three-group, hence tame cyclic.
+Let $\tau$ generate the image. Its order divides three, since
+$\tau^3$ belongs to the torsion-free congruence subgroup at
+$3$ in the three-adic general linear group. Indeed
+$\tau\equiv1\bmod\lambda$ and cubing gives the required
+divisibility. As $(\tau-1)/\lambda$ has distinct residual
+eigenvalues for the different cube roots, $T$ splits integrally
+into the eigenspaces. They are all preserved by $\Phi$: its
+conjugation inverts inertia and interchanges the two
+primitive cube roots in the coefficient ring.
+The Jordan block on $M$ therefore permits just one eigenspace.
+Inertia acts by a deck power. A scalar cubic twist by a suitable
+power of two cancels this action, since adjoining a cube root
+of two over the unramified quadratic field gives a totally
+ramified cubic extension. The square of Frobenius is unchanged
+by the twist, since Frobenius conjugates the extra deck power
+to its inverse.
+
+Thus we may now use a good model over $\Z_2$ by the
+N\'eron--Ogg--Shafarevich criterion. Both axes still give
+elliptic embeddings over the unramified quadratic field:
+the deck preserves their images, so twisting the source
+accordingly gives the embeddings. They also have good
+reduction since their Tate modules embed in an unramified one.
+We use below that the degree of the restricted polarization,
+measured as the degree of the polarizing line bundle on the
+source, is still eighteen under this geometric identification.
+
+\paragraph{The two parts of the reduction.}
+Let $J_0$ be the special fibre, and write $\mathcal F$ and
+$\mathcal V$ for its Frobenius and Verschiebung over $\F_2$.
+Thus $g=\mathcal F^2$ on the three-adic Tate module. The
+relatively prime factors in \eqref{exchangereduction:dyadicpoly}
+give orthogonal abelian subvarieties $S$ and $D'$ of dimensions
+three and two with respective identities
+\[
+          \mathcal F^6=-8\quad\text{on }S,\qquad
+             \mathcal F^4+\mathcal F^2+4=0
+                       \quad\text{on }D'.
+\]
+Indeed each is the image of the other factor evaluated at
+$\mathcal F^2$, by faithfulness on the Tate module. The
+factors have disjoint roots and each root set is stable
+under $r\mapsto4/r$, giving orthogonality since the Rosati
+adjoint of $\mathcal F$ is $\mathcal V$. Both subvarieties
+are deck-stable since $\mathcal F^2$ commutes with the deck.
+
+On $S$ also $\mathcal V^6=-8$. In particular $S[2]$ is
+connected, as is its Cartier dual. On $D'$ we have
+$\mathcal F^2+\mathcal V^2=-1$, by cancelling the isogeny
+$\mathcal F^2$. This shows directly that the intersection
+of the two subvarieties has odd order: on any common
+two-torsion both Frobenius and Verschiebung would be
+nilpotent and commuting, whereas the sum of their squares
+would be invertible. Thus the product isogeny has odd degree
+and the induced polarization on $S$ has odd degree.
+
+The surface $D'$ is ordinary. For example, on the connected
+part of its two-torsion, Frobenius is nilpotent, so
+Verschiebung is invertible and the connected part is
+multiplicative. Its Lie algebra has one of each deck character.
+Indeed the multiplicative part has rank two on character
+modules over $\F_2$, and its order-three operator has no fixed
+vectors by $1+\sigma+\sigma^2=0$. Over the geometric residue
+field its two characters are therefore distinct. As the
+total Lie multiplicities are four and one and the product
+isogeny is prime to two, $S$ has only the majority character.
+
+It follows that the differential of $\mathcal V$ on $S$
+is zero. The deck relation is
+$\mathcal V\sigma=\sigma^{-1}\mathcal V$ since the deck
+and its inverse are conjugate by Frobenius. Thus
+$\mathcal V$ factors through $\mathcal F$ on $S$. Indeed
+the differential vanishes everywhere by translation, so
+functions pull back locally to squares by smoothness over
+the perfect field. The factor is an isomorphism, as both
+isogenies have degree $2^3$. Consequently
+\[
+                 G=-\mathcal F^2/2
+\]
+is an actual automorphism of $S$, by
+$\mathcal V\mathcal F=2$.
+It is unitary for the induced polarization,
+commutes with the deck and has cube one.
+
+\paragraph{The degree of the specialized elliptic map.}
+Specialize either of the given elliptic embeddings and write
+$i_0:E\to J_0$ for the resulting homomorphism over the
+unramified quadratic residue extension. Its elliptic image
+$E_0$ is contained in $S$ by \eqref{exchangereduction:dyadicpoly}
+and the eigenvalue on the original axis. On $S$ the three
+eigenvalues of $G$ have one-dimensional Eisenstein spaces.
+Thus $E_0$ is one of the three images of
+\[
+                     1+\zeta^{-i}G+\zeta^{-2i}G^2 .
+\]
+The indicated actual endomorphism of $S$ is symmetric,
+has image in $E_0$ and acts by three on $E_0$. Hence the
+restriction to $E_0$ of the polarization on $S$ has odd
+degree. In detail, if $j:E_0\hookrightarrow S$ is the
+inclusion and $\mu$ the polarization, a point killed by
+$j^\vee\mu j$ maps under $j$ to a point killed by $3\mu$,
+by symmetry and the image assertion. The latter kernel
+has odd order, and the argument applies to group schemes.
+
+The elliptic image lies in $S$, so $E$ is supersingular.
+Indeed $E_0[2]$ is connected and $E$ is isogenous to $E_0$.
+The degree of the isogeny $E\to E_0$ has two-adic valuation
+exactly one: the pullback line bundle has degree eighteen
+by specialization, and the restriction on $E_0$ has odd
+degree. It follows that the inseparable degree is two, since
+a supersingular elliptic curve has no nontrivial geometric
+two-torsion. The differential of $i_0$ is zero but at least
+one formal coordinate has order exactly two, since $j$ is
+an embedding.
+
+This last possibility is incompatible with lifting the
+homomorphism over an unramified dyadic ring. The embedding
+on the generic fibre extends to a homomorphism of the good
+models. In formal coordinates at the origin write it and the
+source multiplication by two as
+\[
+          f(t)=A_1 t+A_2 t^2+O(t^3),\qquad
+          [2]_E(t)=2t+c t^2+O(t^3),
+\]
+with vector coefficients for $f$. We have $A_1\equiv0\bmod2$
+by the differential and $c\equiv0\bmod2$ since multiplication
+by two on a supersingular elliptic curve has inseparable degree
+four. Let $Q$ be the quadratic part of multiplication by
+two on the target. Comparison of the quadratic coefficients
+of $f([2]_E(t))$ and $[2]_{J}(f(t))$ gives
+\[
+                      c A_1+4A_2=2A_2+Q(A_1).
+\]
+Thus $2A_2\equiv0\bmod4$, so $A_2\equiv0\bmod2$. This
+contradicts order two on the special fibre, proving the
+proposition.
+\end{proof}
+

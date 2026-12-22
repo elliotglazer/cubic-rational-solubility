@@ -1,0 +1,14 @@
+rational inputs 180 valid pairs 1968
+v3(c) -6 local cubes 22 other 132
+v3(c) -5 local cubes 0 other 154
+v3(c) -4 local cubes 0 other 154
+v3(c) -3 local cubes 22 other 132
+v3(c) -2 local cubes 0 other 154
+v3(c) -1 local cubes 0 other 142
+v3(c) 0 local cubes 44 other 88
+v3(c) 1 local cubes 0 other 154
+v3(c) 2 local cubes 0 other 154
+v3(c) 3 local cubes 66 other 88
+v3(c) 4 local cubes 0 other 154
+v3(c) 5 local cubes 0 other 154
+v3(c) 6 local cubes 66 other 88

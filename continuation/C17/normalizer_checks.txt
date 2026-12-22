@@ -1,0 +1,5 @@
+Eigenvector (1, 0, 0, 0, 0, 0) signs -1 1
+Eigenvector (1, 0, 1, 1, 0, 0) signs -1 -1
+Eigenvector (1, 0, 0, 1, 0, 0) signs 1 1
+All lattice and normalizer checks passed
+Order-48 subgroup and all 15 subgroups of the semidihedral group verified

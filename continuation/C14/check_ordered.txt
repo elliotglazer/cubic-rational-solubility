@@ -1,0 +1,12 @@
+single-donor q,u= 1 1 seed= 7 trial= 2 dim(Y,A_P,B_P)= 8 6 6
+single-donor q,u= 2 0 seed= 7 trial= 4 dim(Y,A_P,B_P)= 7 5 5
+exceptional q,u= 2 1 seed= 7 trial= 3 dim(Y,A_P,B_P)= 12 4 2
+exceptional q,u= 3 0 seed= 7 trial= 3 dim(Y,A_P,B_P)= 12 4 2
+single-donor q,u= 1 1 seed= 23 trial= 6 dim(Y,A_P,B_P)= 8 6 6
+single-donor q,u= 2 0 seed= 23 trial= 1 dim(Y,A_P,B_P)= 7 5 5
+exceptional q,u= 2 1 seed= 23 trial= 2 dim(Y,A_P,B_P)= 12 4 2
+exceptional q,u= 3 0 seed= 23 trial= 2 dim(Y,A_P,B_P)= 12 4 2
+single-donor q,u= 1 1 seed= 101 trial= 1 dim(Y,A_P,B_P)= 8 6 6
+single-donor q,u= 2 0 seed= 101 trial= 1 dim(Y,A_P,B_P)= 7 5 5
+exceptional q,u= 2 1 seed= 101 trial= 2 dim(Y,A_P,B_P)= 12 4 2
+exceptional q,u= 3 0 seed= 101 trial= 2 dim(Y,A_P,B_P)= 12 4 2

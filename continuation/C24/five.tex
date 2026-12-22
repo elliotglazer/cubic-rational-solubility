@@ -1,0 +1,362 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\F}{\mathbf F}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\allowdisplaybreaks
+\emergencystretch=2em
+\begin{document}
+\begin{center}
+{\bfseries A five-dimensional affine choice for the two-curve criterion}\\[4pt]
+22 December 2026
+\end{center}
+
+Use U for \emph{A fixed degree for the two-curve parity criterion}
+(source \texttt{c05dbe9a5c68}) and the same labels A, V, D, E, R,
+S and I as there. This note reduces the degree in U by a factor
+of \(49\) at the cost of two more local calculations.
+The arithmetic inputs of U remain in force, in particular
+the ordinary rank parity premise.
+
+\begin{theorem}
+The conclusion of U holds with \(N=7^5=16807\). Thus in
+that sufficient parity hypothesis one may restrict to totally
+imaginary fields of degree \(100842\). Alternatively one may
+restrict to fields of degree \(151263\) with three or nine real
+places, or to fields of the latter degree with \(3N\) or \(9N\)
+real places. All the disjointness conditions and the bounds on
+the derived length and exponent of the normal closures in U
+are retained.
+\end{theorem}
+
+\section{Fields and local counts}
+
+Use U1 with a five-dimensional affine module, the tame cubic
+scalar acting trivially on one coordinate and by a common
+nontrivial scalar on the other four. We still have either
+\(N\) rational base completions or seven rational and
+\((N-7)/3=5600\) unramified cubic base completions at the
+prescribed tame primes. Keep the optional quadratic sign on
+all five coordinates for the one-real-place variant.
+At \(n=v_3(a)=1\) use U2 with
+\(V_0=\F_7\oplus\F_{7^4}\), \(J=(N-7)/6=2800\).
+Nothing else changes in that case.
+
+For \(n\ne1\) use the same two standard representations
+\(R_1,R_2\) of \(S_3\) as in U3 with local fields
+\[
+        C_u=\Q_3(\sqrt[3]{3u}),\qquad B=\Q_3(\sqrt[3]4).
+\]
+Here \(u\) is as in U3. These are the fixed cubic fields
+of the indicated local transpositions. Write
+\(C=\Q_3(\zeta_9)^+\). Use
+\[
+             V_0=R_1\oplus R_2\oplus H
+\]
+with \(H\) the cubic scalar character giving \(C\)
+at three, except that \(H\) is trivial for \(n\ge6\)
+divisible by three. The common tame scalar acts on the
+first four coordinates.
+
+As in U3 each base place nonsplit for the sign comes
+from an orbit with a representative
+\(((x,x),(y,y),z)\). For the nontrivial \(H\), nonzero
+coordinates \(x,y,z\) impose respectively \(C_u,B,C\)
+in the local field. The stabilizer consists of the
+common involution and exactly the cubic factors whose
+coordinates vanish. An orbit with \(z\ne0\) has three
+such representatives, and an orbit with \(z=0\) has
+one. For trivial \(H\), \(z\) labels seven repetitions,
+and there is one such representative per orbit.
+In particular the base multiplicities are
+\[
+\begin{array}{c|rrrrrr}
+H&\Q_3&C_u&B&C&C_u B C&C_u B\text{ alone}\\ \hline
+\chi_C&1&6&6&2&72&36\\
+1&7&42&42&0&0&252 .
+\end{array}
+\]
+Here \(C_u B C\) is the degree-27 field \(K_\circ\)
+of U3. The other mixed fields for nontrivial \(H\)
+are \(C_u C,B C\) with twelve copies apiece.
+
+\subsection{Two more unit calculations}
+
+Use \(K(U_0)\) for the local odd elliptic condition
+on \(Y(Y+U_0)=X^3\). We need the following dimensions,
+writing \(C_1=\Q_3(\sqrt[3]3)\), \(Z=C_1(\sqrt{-1})\).
+\[
+ \begin{array}{c|rrrrr}
+ &K(1)&K(2)&K(4)&K(3)&K(9)\\ \hline
+ C&2&1&1&2&3\\
+ Z&3&2&3&\text{unused}&\text{unused}
+ \end{array}
+\]
+For both rows use a uniformizer \(\pi\) with
+\(\pi^3\equiv3\bmod\pi^5\), taking
+\(\pi^3=3(1-\pi^2)\) on \(C\) as in D3. The unit
+grades modulo cubes are \(1,2,4\), and the first
+three entries over \(C\) follow as in U4.1.
+Over \(Z\) the first two entries follow from A11.3
+and the calculation in I3, which uses just this
+congruence on the uniformizer.
+
+For \(K(9)\) over \(C\) we may take \(U_0=1-\pi^2\)
+since \(3=\pi^3/(1-\pi^2)\).
+Torsion gives grade two, and \(X=\pi\) with \(Y\)
+small gives grade four in \(1+Y/U_0\), since
+\[
+ \frac{1+Y/U_0}{(1+\pi)^3}
+                  \equiv1-\pi^4\bmod\pi^5 .
+\]
+For grade one let \(z=1+2Y/U_0\), so it suffices
+to attain \(1-z^2=4/U_0^2\) up to cubes. The right
+side is \(1-\pi^2\) to leading order modulo cubes.
+More precisely divide by \((1+\pi)^3\) to get a unit
+\(V\equiv1-\pi^2\bmod\pi^3\). Then \(1-V\) is
+a square by Hensel, giving \(z\) of depth one.
+The reading \(Y=U_0(z-1)/2\) has grade one. All
+readings are unit classes by valuation, proving the count.
+For \(K(3)\) take \(U_0=1/(1-\pi^2)\). The same two
+deeper grades occur. A grade-one reading would require
+\(z\) of depth one with
+\(1-z^2\sim 4/U_0^2\equiv 1+\pi^2\bmod\pi^3\).
+This is impossible over the residue field \(\F_3\).
+The nonunit cases give nothing further by the valuations
+of the factors.
+
+For \(K(4)\) over \(Z\), let \(U_0=4\).
+Nonunit cases give only grade four, since the valuations
+are divisible by three and \(U_0\) has grade four.
+All of grade four occurs via the small roots with
+\(X=\pi w\) for \(w\) in the unramified field. Indeed
+\[
+     \frac{1+Y/U_0}{(1+\pi w)^3}
+                  \equiv1-\pi^4w\bmod\pi^5 .
+\]
+If \(Y,Y+U_0,2Y+U_0\) are units, \(Y\) is
+Teichm\"uller modulo \(\pi^3\) by the invertible
+derivative, as in I3. In the remaining unit case
+\(z=1+2Y/U_0\) is small. We have
+\(1-z^2\sim 1/4\), whose leading grade is four
+with coefficient \(1\), since
+\(4/(1+\pi)^3\equiv1-\pi^4\bmod\pi^5\).
+Thus \(z\) has grade two with leading coefficient
+\(\pm\sqrt{-1}\) over the residue field. Conversely
+\(z=\pi^2\sqrt{-1}\) works modulo cubes. Modulo
+grade four the readings are therefore exactly one
+line in grade two. This proves the last count.
+
+\section{The prescribed wild places}
+
+We list only the places nonsplit for the sign.
+All other such base completions take the quadratic
+extension adjoining \(\zeta_3\). At completions
+already split for the sign one may require the
+quadratic algebra to contain \(\sqrt{-1}\).
+Use restrictions of the rational negative lift where
+\(n<0\) or \(3\nmid n\), as in U4. At the noncube
+unit cases with \(3\mid n\) the remaining places
+contain \(\sqrt{-1}\), \(C_1\) or \(B\), so the
+quadratic or cubic lifts of A7.3 or the zero lift
+are available. In particular no \(C\) alone occurs
+in those cases. Use zero lifts where \(d=\theta=0\)
+unless a mark is specified.
+
+For \(n\ne1\) we use the three types of repeated
+places in U5, with the following local fields \(P\),
+multiplicities \(M\), and degrees \(e_0\).
+\[
+\begin{array}{c|crr}
+ H&P&M&e_0\\ \hline
+ \chi_C&K_\circ&144&27\\
+ 1&B&84&3
+\end{array}
+\]
+Each is the split quadratic algebra over every
+indicated base completion. Both fields kill \(d,\theta\)
+in the respective cases. In the second row a rational unit
+is a cube on \(B\) because \(4\) is. Use \(b=1\)
+locally in the second row. In the first row all rational
+classes at three are cubes on \(P\).
+Put \(q=(e_0-1)/2\). The table for a uniformizer \(\pi\)
+of \(P\) is
+\[
+\begin{array}{c|rrr}
+ T&k_1=k_2&k_F&k'_0=k'_1\\ \hline
+ \pi&q+2&e_0+2&q+1\\
+ \pi^2&q+1&e_0+2&q+2\\
+ 1&q&e_0-1&q
+\end{array}
+\]
+as in U5. Indeed V5 gives the first two rows and
+the proof of V8 for \(K(1)\) applies equally to \(B\)
+with \(e_0=3\), since \(2\) is a cube and precisely
+one grade occurs between \(3e_0/4\) and \(3e_0/2\)
+away from multiples of three. Both degrees are
+\(3\bmod4\). The V5 mark on \(T=\pi\) works unchanged
+when required. Its proof only uses \(d=\theta=0\),
+the odd dimension \(q\) of the additive first elliptic
+condition and the disjoint additive surface axes.
+In particular it does not require \(L=0\) there.
+Use just one such mark. The arbitrary local
+interpolation of A2 removes the repetition requirement
+in V6. For the zero-projection cases the computation
+at \(d=\theta=0\) in A13.4 applies at every copy, even
+when \(L\ne0\).
+
+Let \(W=\Q_3(\sqrt{-1})\). Use the following additional
+prescriptions. A superscript denotes the sign of
+\(\tau=\pm d\), with \(\pm\) meaning one of each.
+A preceding integer counts identical completions.
+Write \(a_0=k'-k_1\) as in U5, and omit the possible
+toric increment \(c_t\) in \(c_0\) for the moment.
+\[
+\begin{array}{c|l|c|rrr|r}
+\text{case}&\text{additional copies}&b&w_0&c_0&a_0&\Delta\\ \hline
+ n<0&\Q_3^\pm&3&1&-1&2&1\\
+ n\ge4,\ 3\nmid n&C_u^\pm&D&-1&1&1&-1\\
+ n=2,\ m_2=1&\Q_3^\pm,C_u^\pm&1&1&0&0&1\\
+ n=2,\ m_2=5&\Q_3^\pm,C_u^\pm,4C^+&1&7&-8&-4&5\\
+ n\ge6,\ 3\mid n,\ D\sim2&7W,4C_1^+,3Z^-&1&5&-10&-3&-1\\
+ n\ge6,\ 3\mid n,\ D\sim4&7W,4C_1^+,4Z^-&1&1&8&4&-1\\
+ n\ge6,\ d_3=0&\text{none}&1&0&0&0&0
+\end{array}
+\]
+Here \(W\) uses the geometric scalar of A7.3.
+Use split quadratic algebras for the paired rational
+and cubic copies, and the unramified quadratic
+extension of \(C_1\) for each \(Z\).
+The \(Z^-\) lifts are restrictions of the negative
+cubic lift in U4.1. The extra \(C^+\) copies use
+the rational positive lift by restriction, and kill
+\(\theta\).
+
+We verify the table. The entries in each row of
+the next array are \(k_1,k_2,k_F,k'_0,k'_1\), with
+the inverse parameters \(b/T,bD/T\) and both counts
+included even when unnecessary. The rational parameters
+in the third through fifth rows have \(n=2\), so \(D\sim9\).
+\[
+\begin{array}{c|c|rrrrr}
+\text{copy}&b&k_1&k_2&k_F&k'_0&k'_1\\ \hline
+ \Q_3^+\ (n<0)&3&1&0&2&2&2\\
+ \Q_3^-\ (n<0)&3&1&1&1&2&2\\
+ \Q_3^+&1&1&0&4&2&0\\
+ \Q_3^-&1&2&1&1&1&2\\
+ C^+&1&3&2&4&2&2\\
+ C_u^+&1&1&2&2&1&2\\
+ C_u^-&1&1&1&3&1&1\\
+ C_u^+&D&1&2&2&2&1\\
+ C_u^-&D&1&1&3&1&2\\
+ W\ (D\sim2)&1&2&2&3&2&1\\
+ W\ (D\sim4)&1&2&1&4&2&2\\
+ Z^-\ (D\sim2)&1&3&2&5&2&3\\
+ Z^-\ (D\sim4)&1&2&3&6&3&2
+\end{array}
+\]
+For \(n\ge2\) and a signed copy these follow from
+\(K(T),K(T/D),K(1/T)\oplus K(TD)\), with \(T\sim D^{\pm1}\),
+using U4.1 and the unit calculations above.
+The \(W\) rows use the four dimensions of A7.3, since
+at \(b=1\) the two inverse conditions are \(K(1/T),K(D/T)\).
+For the latter count apply its unit-digit table with
+digit \(t_D-t\), with \(t=\pm\sqrt{-1}\). The first
+two rows follow as in U4.2. Summing gives equality of
+the auxiliary indices and the claimed values.
+
+Use \(m_2=\Delta+2\) on the mixed profiles and the stated
+\(m_2\) at \(n=2\). All fixed tests of U4.3 still apply.
+In V8 one positive and one negative rational copy supply
+the exclusions directly. By A4 and the witness calculation
+of V8 the number of these copies is immaterial. More
+explicitly one first reaches a predecessor obtained by
+replacing one extra additive direction of the second
+elliptic, retaining \(s,\theta\), with any direction
+outside the target annihilating \(\tau,d,L,\beta\).
+Then insert the extra direction last by A4. The
+site-two odd commutator of V8 changes its \(\theta\)
+entry by a unit. The exclusion in V9 of \(\tau\) from
+\(U_z+\langle d,L,\beta\rangle\) follows from the rational
+opposite signs, with the coefficient of \(\beta\) first
+excluded as in S2.3. The ordered A5 and A10 argument
+of U6 is therefore unchanged.
+
+\section{The indices and margins}
+
+For \(n\ne1\) apply the exact formulas of U5. Add \(c_t=6\)
+to \(c_0\) only when using the six nonsplit toric copies
+in V8. The three contributions to \(k_1-l-N\),
+\(k_F-2k_1\) and \(k'-k_1\) on each of the three repeated
+types are independent of \(e_0\), as follows from the
+table for \(P\). For explicit verification take
+\[
+\begin{split}
+  i&=k_1-h,\quad e=3-2r_F-2i-c_0,\qquad z=1-i-a_0-e,\\
+  t_+&=\max(z,0),\qquad t_-=\max(-z,0),\\
+  3A_0+t_0&=1+i-w_0-e+M/2-t_-,\qquad 0\le t_0\le2 .
+\end{split}
+\]
+Here \(i=-1\) on the mixed rows, \(1\) on V8 and \(0\)
+or \(2\) in the zero-projection cases, with \(2\)
+only for A11.4. Use \(t_+,t_-,t_0\) supplementary inert
+primes as in U5. The three multiplicities are
+\(A_0,A_0+e,M-2A_0-e\). For the respective cases
+the following intervals follow by substitution, allowing
+\(0\le r_F\le2\) on the first row, \(r_F=0\) on V8,
+and \(0\le r_F\le1\) on the others.
+\[
+\begin{array}{c|ccc}
+ &A_0&A_0+e&M-2A_0-e\\\hline
+ n<0&19\text{--}22&24\text{--}25&98\text{--}100\\
+ n\ge4,\ 3\nmid n&22\text{--}23&25\text{--}26&96\\
+ n=2&17\text{--}26&21\text{--}26&97\text{--}101\\
+ n\ge6,\ 3\mid n,\ D\sim2&4\text{--}5&18\text{--}19&61\\
+ n\ge6,\ 3\mid n,\ D\sim4&14\text{--}15&10\text{--}11&59\\
+ n\ge6,\ d_3=0&12\text{--}16&13\text{--}15&55\text{--}57
+\end{array}
+\]
+There are at most ten supplementary inert primes. These
+choices give precisely the same terminal target indices
+as in U5. Fix the field first, then choose the rational
+\(b\) at the stage of I2 and I3, retaining the specified
+classes at three.
+
+For the incidence estimates in U6 retain the \(2048\)
+unmarked split toric copies and the marked tests. They
+fit since the base has \(5600\) cubic copies at any toric
+prime. Use \(6000\) instead of \(10000\) copies of each
+required sign at the tame ramification. Even at a single
+inert prime this uses at most \(12000<N\) copies.
+The other split toric places use U1.3. The total local
+scalar dimension of exceptional nonsplit copies, including
+unbalanced excess, is at most
+\[
+         7\cdot3+6\cdot4+4\cdot7+6+10+15\cdot28=509 .
+\]
+Here the number of cubic exceptions is at most six,
+there are at most four \(Z\) copies, and \(|e|\le15\).
+The rank-one margins therefore still exceed \(1000\)
+on the two axes and on both diagonals, prior to the
+bounded losses in U6. For a two-witness surface the
+nondiagonal transform estimate is used only at \(n<0\).
+There are at least nineteen balanced pairs of the original
+degree-27 types in that case. All other bounds use the
+tame copies of the indicated sizes.
+
+At \(n=1\), the two diagonal margins in U2 before
+bounded corrections are at least \(J=2800\) when a split
+ramification exists, and \(4J,6J-7\) otherwise. Thus
+the same graph and all subsequent scalar changes apply.
+No bound in S3 or I4 requires the field degree to grow
+further, since the extra ordinary split primes used to
+condition the graph are chosen after the field is fixed.
+The proof of U6--7 now gives the result with the new
+value of \(N\).
+\hfill\(\square\)
+\end{document}

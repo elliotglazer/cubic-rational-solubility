@@ -1,0 +1,14 @@
+checking twelve
+['lat 3093 profiles 7479', 'cases 14451 vec 259', 'lengths Counter({7: 177, 8: 163, 6: 126, 5: 92, 9: 83, 10: 44, 4: 40, 11: 21, 3: 18, 12: 6, 2: 5, 0: 1, 1: 1})']
+checking twelve_w
+checking twelve_expressions
+checking twelve_reconstruct
+checking twelve_exact
+checking twelve_height
+checking twelve_disc
+checking twelve_double
+checking twelve_short
+checking twelve_pair
+checking tw_zero_count
+checking tw_linear
+all degree-twelve certificates passed

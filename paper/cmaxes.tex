@@ -1,0 +1,611 @@
+\section{Separate elliptic axes with a surface complement}
+\label{sec:cmaxes}
+
+Retain the hypotheses on $X/\Q$ and on finiteness in
+Section~\ref{sec:partition}. Let $m=2$, so $W$ is the minority
+surface and $C$ is pure of dimension three. Use
+$E=\Q(\zeta)$, $F=\Q_3(\zeta)$ and $\OO=\Z_3[\zeta]$.
+Denote the finite positive image on the majority Hom lattice
+of $C$ by $\Gamma$, as in Section~\ref{sec:cmthree},
+and let $H$ be a Sylow three-subgroup of $\Gamma$.
+The Tate action includes the common elliptic scalar.
+
+\subsection{Three axes over the ground field}
+
+\begin{proposition}\label{cmaxes:qcases}
+Suppose $C$ is the sum up to isogeny of three deck-stable
+elliptic subvarieties $E_1,E_2,E_3$ defined over $\Q$,
+whose characters on the positive Hom space are pairwise
+distinct on $\Gamma$. Then the preceding arithmetic
+constructions give $X(\Q)\ne\varnothing$.
+The characters need not be distinct on $H$.
+\end{proposition}
+
+\begin{proof}
+Put $D_C=C[\lambda]\subset M$ and $\delta_i=E_i[\lambda]$.
+We view one-dimensional modules also as sign characters.
+All composition factors of $D_C$ are sign characters.
+Indeed the isogeny from the product realizes its saturated
+Tate lattice inside a scalar enlargement by $3^{-a}$ of
+the product lattice for $a$ sufficiently large. Every layer
+of the latter modulo a power of $\lambda$ is a sum of sign
+characters, allowing the twist by $\chi$ from multiplication
+by $\lambda$ on the negative coset.
+
+If $D_C$ is nondegenerate the image of a pro-three Sylow on
+$M$ is trivial or cyclic of order three. Indeed the binary
+orthogonal group has order prime to three and the ternary
+orthogonal group has three-part three. A nonidentity element
+$g$ of order three here has $(g-1)^2\ne0$, since on the
+ternary space its Cayley transform is skew of rank two.
+Thus $I$ is excluded by \eqref{definitepair:rotations}.
+Proposition~\ref{definitepair:sylow} gives the conclusion.
+
+Otherwise the two-space $D_C^\perp$ contains the nonzero
+radical of $D_C$. Hence all its composition factors are
+one-dimensional as well. Using
+$M/D_C^\perp\simeq D_C^\vee$ shows that every $2$-subgroup
+in the image on $M$ acts through an elementary abelian group.
+This is the extra property needed at two to obtain simultaneous
+parities.
+
+Write $\Delta_i=(\det M)\delta_i$. Use the index $d$
+and determinant bit of Section~\ref{sec:prymparity}. At
+every initial place $q$ we shall use a special local
+\'etale algebra of \emph{odd} total degree, with a line on
+each factor, contributing
+\begin{equation}\label{cmaxes:local}
+ \sum_{D}\big(d_D(J_t)+d_D(E_{i,t})\big)
+ \equiv [\Delta_i(\mathrm{rec}_{\Q_q}(-3))]
+              +\mathbf 1_{q=3}\pmod2
+\end{equation}
+for all $i$, summing over the local field factors $D$.
+At infinity use $\R$. At odd primes other than three
+use the odd-degree field of \eqref{prymparity:inertia},
+cutting down the simultaneous data of all three elliptic
+second kernels, and a uniformizer twist. At three the
+proof of Proposition~\ref{prymparity:three} works at once for
+all three curves. Include all three first kernels in $H_0$
+there. The extra quadratic characters do not increase the
+bound eight on tame inertia. The line, deformation and
+branch calculation use $X$ alone, the odd residue degree can
+satisfy all the size conditions, and a common ramified cubic
+extension and uniformizer work for each elliptic calculation.
+In each case norm compatibility identifies the desired bits
+on the odd-degree field with those over the ground field.
+
+At two first take the same joint odd-degree field $D$ as for
+\eqref{prymparity:inertia}. In the elementary abelian image
+on all four first kernels let $x$ be the image of
+$\mathrm{rec}_D(-3)$, an inertia element. Pass to a totally
+ramified extension $D'/D$ of two-power degree in which
+the inertia image is exactly $\langle x\rangle$. Indeed
+take the inverse image of this subgroup in inertia, and
+adjoin an absolute Frobenius lift. The lift normalizes the
+subgroup and its procyclic closure maps isomorphically to
+the unramified quotient. Thus the resulting closed subgroup
+has the stated inertia and index.
+The uniformizer twist over $D'$ gives the right side of
+\eqref{cmaxes:local} simultaneously, since on an even
+dimensional sum of sign lines the fixed dimension modulo
+two is the determinant bit of the generator.
+If $[D':D]$ is even include two additional factors $D$
+and the totally ramified quartic over $D$ used at the end
+of the dyadic alternative in Section~\ref{sec:prymparity}.
+The latter preserves the inertia image, so their contributions
+cancel for all three comparisons by
+\eqref{prymparity:inertia}, again using uniformizers.
+This gives the desired odd total degree.
+
+The assembly in Theorem~\ref{prymparity:main} now works with
+these special products, repeating a whole product at a place
+$3^c$ or $3^{c+1}$ times to give dimension one modulo four.
+Take all three elliptic curves into the initial data.
+The direction and cyclotomic fillers have zero combined index
+for every pair and the multiplicities work for all residue-free
+tests exactly as there. Every further good place also has
+zero combined index. By the quadratic product formula and
+Lemma~\ref{prymparity:index} the resulting field $k$ and initial
+twist give
+\[
+          \rank J_t(k)+\rank E_{i,t}(k)\equiv1\pmod2
+          \qquad(1\le i\le3).
+\]
+Use the optional prime of Proposition~\ref{basejoint:main}
+to make the first rank even. This gives odd ranks on each
+elliptic curve and, by subtraction, on the surface $W_t$.
+
+We verify the lattice conditions before base change. The
+elliptic lines admit stable self-dual lattices by scaling.
+For $W$ the discriminant module of the intersection with
+$T=\chi T_3J$ is isomorphic to that for $C$ by the projection
+argument of Lemma~\ref{properprecision:choices}. Its composition
+factors are therefore sign characters, by embedding the
+discriminant on $C$ in a scalar enlargement as above.
+Whenever the discriminant is nonzero its $\lambda$-torsion
+contains a stable line, so successive enlargement as in
+that lemma gives the required lattice for $W$.
+
+Finally, over $E$ the rational algebra is the product of
+$\End_F(V_3W)$ and three copies of $F$. Indeed
+Lemma~\ref{partition:minority} applies with positive field
+$E$ even when the geometric endomorphism field of $W$ is
+larger. The three inequivalent character lines on $C$
+are orthogonal by invariance of the definite form.
+In the preceding assembly retain this entire algebra by the
+finite disjointness test in Proposition~\ref{partition:four}.
+Exactly as there, the separate rank parities pass to the
+individual lattices, Theorem~\ref{properprecision:main}
+gives the Kummer assertion and
+Lemmas~\ref{fano:residual} and~\ref{fano:point}
+give the required solubility.
+\end{proof}
+
+\subsection{A positive irreducible action with distinct Sylow lines}
+
+\begin{proposition}\label{cmaxes:irred}
+Suppose $H$ acts on the definite Hom space through three
+distinct one-dimensional characters, but the action of
+$\Gamma$ on this space over $F$ is irreducible.
+Then the preceding arithmetic constructions give
+$X(\Q)\ne\varnothing$.
+\end{proposition}
+
+\begin{proof}
+The centralizer of $\Gamma$ is a division algebra
+contained in the diagonal algebra for $H$, hence equals $F$.
+It follows that the image algebra is full. We show that
+$C$ and $W$ admit stable self-dual lattices over the original
+ground field.
+
+The discriminants of their integral intersections with $T$
+are equivariantly identified, with opposite pairings, by
+orthogonal projection. Enlarge both along corresponding
+stable isotropic subgroups. Their discriminants stay
+identified, being replaced by the orthogonal of the subgroup
+modulo the subgroup. If their exponent is $\lambda^n$
+with $n\ge2$, the image under $\lambda^{n-1}$ is nonzero
+and isotropic. Thus a final obstruction could only be a
+module killed by $\lambda$.
+Its dimension is at most two by the rank of $W$. The
+discriminant pairing, valued in
+$\lambda^{-1}\OO/\OO$, is perfect alternating on this
+module, with multiplier $\chi$. Indeed the Hermitian
+multiplier reduces to one by the invariant residual pairing
+on $M$, and conjugation negates $\lambda^{-1}$.
+Consequently an obstruction would have to be a two-space
+$U$ without a stable line.
+
+The positive image on $U$ is contained in
+$\mathrm{SL}_2(\F_3)$ and is irreducible. Otherwise a
+unique invariant line is stable under the entire group.
+Two distinct invariant lines would make the positive image
+scalar, since the determinant is one. In this case a
+negative element has square scalar and determinant $-1$.
+Its square cannot be $-1$, as that would give characteristic
+polynomial $X^2+1$ and determinant one. Thus a line is
+again stable.
+
+Removing the common elliptic scalar on positive elements,
+we obtain an irreducible representation of $\Gamma$
+in $\mathrm{SL}_2(\F_3)$ occurring as a composition
+factor of the three-dimensional Hom lattice modulo
+$\lambda$. This follows by embedding the original
+discriminant in a scalar enlargement of the Tate lattice
+of $C$, whose positive layers have precisely that common
+scalar modulo $\lambda$. Write $P$ for this representation
+and $\nu$ for the remaining sign character. Put
+\[
+      \Pi=(P,\nu)(\Gamma)
+            \subset\mathrm{SL}_2(\F_3)\times\{\pm1\},
+      \qquad N=\ker(P,\nu).
+\]
+The finite group $N$ is a normal three-subgroup, since
+it acts unipotently on a common composition series modulo
+$\lambda$ and the congruence kernel is pro-three.
+Thus $N\subset H$.
+
+If $N$ acts by scalars, consider an element of order
+four in $P(\Gamma)$. Such an element exists. Otherwise
+its Sylow two-subgroup has order at most two, so a
+Sylow three-subgroup is normal and gives an invariant
+line unless the image is scalar. Here we used the
+quaternion Sylow two-subgroup of $\mathrm{SL}_2(\F_3)$,
+given by the eight matrices generated by
+\[
+       \begin{pmatrix}0&1\\-1&0\end{pmatrix},\qquad
+       \begin{pmatrix}1&1\\1&-1\end{pmatrix}.
+\]
+Squaring a lift in $\Pi$ gives $(-1,1)$.
+Lift this central element to an involution $g$ in
+$\Gamma$ by taking an odd power. Every conjugate of $g$
+differs from it by a scalar of odd order in $N$, so
+equals $g$. This contradicts irreducibility, since $g$
+would be scalar whereas its reduction has both signs.
+
+Otherwise the character spaces of $N$ are permuted
+transitively by $\Gamma$ by irreducibility. As there are
+three dimensions they are three lines. The permutation
+action factors through $\Pi$ and its kernel in $\Pi$
+is abelian since the original kernel is diagonal.
+In particular $3$ divides $|P(\Gamma)|$. Two distinct
+Sylow three-subgroups must occur in $P(\Gamma)$, or their
+common fixed line would be stable. Their fixed lines are
+distinct, and in the basis of those lines they give the
+upper and lower elementary unipotents. Thus
+$P(\Gamma)=\mathrm{SL}_2(\F_3)$. The quaternion subgroup
+above is normal, since its six elements of order four
+exhaust the trace-zero elements of determinant one.
+Its inverse image in $\Pi$ is a normal nonabelian
+two-subgroup. This subgroup maps trivially to the
+transitive permutation group on three letters, contradicting
+the abelian kernel.
+
+This excludes the lattice obstruction. By
+Lemma~\ref{partition:minority} the algebra on $W$ over
+$E$ is full, and simultaneous independence follows from the
+different dimensions of the two simple constituents.
+Now apply Theorem~\ref{cmparity:main} with both ranks odd,
+retaining the algebra as before. Theorem~\ref{properprecision:main}
+concludes as in Proposition~\ref{cmaxes:qcases}.
+\end{proof}
+
+\subsection{A positive pair and a singleton}
+
+Suppose again that $H$ has three distinct characters.
+Assume that the positive rational space of $C$ is the sum
+of a line and an irreducible plane over $F$. Their subspaces
+are defined over $E$ on the Hom space. Indeed each is the
+sum of the corresponding $H$-axes, whose characters take values
+in $\mu_3$. Both subspaces are stable under the negative coset
+as they have different dimensions. They give a majority elliptic
+curve $E_1$ and a pure abelian surface $B$ over $\Q$.
+As before the centralizer on the plane is scalar because the
+two $H$-characters are distinct.
+
+\begin{proposition}\label{cmaxes:inert}
+In this situation write $\delta=\det B[\lambda]$.
+Suppose a prime $p\equiv2\bmod 3$ ramifies on $\delta$.
+Then the preceding arithmetic constructions give
+$X(\Q)\ne\varnothing$.
+\end{proposition}
+
+\begin{proof}
+Use the actual subvariety $B$ to define $D_B=B[\lambda]
+\subset M$. We can assume that its restriction of the
+residual pairing is singular. Otherwise a Sylow three-group
+acts trivially on $D_B$ since the binary orthogonal group
+has order prime to three, giving a point by
+Corollary~\ref{definitepair:fixed}. We can also assume that
+the line $E_1[\lambda]$ is isotropic by
+Proposition~\ref{axis:point}, applied after the positive
+Sylow restriction.
+
+If $D_B$ has radical of dimension one then that line
+is stable. If $D_B$ is totally isotropic it contains
+$E_1[\lambda]$, since otherwise their orthogonal sum
+would give a totally isotropic three-space in $M$.
+Thus $D_B$ has one-dimensional composition factors.
+The same holds on $D_C$, by the scalar enlargement
+argument in Proposition~\ref{cmaxes:qcases}.
+The proof there for a nondegenerate $D_C$ applies
+unchanged, so we may assume $D_C$ singular.
+As in that proof, all composition factors on $M$
+are sign characters. In particular all three rational
+factors have stable self-dual lattices, using successive
+enlargement of their discriminants. We can take actual
+isogenous varieties as in Section~\ref{sec:cmparity},
+using the product of a self-dual model for $B$ and
+the elliptic factor for the parity computation on $C$.
+The determinant on the new $B[\lambda]$ agrees on the
+positive group with the original $\delta$ by independence
+of semisimplified linear reduction under change of lattice.
+In particular it agrees on inertia at $p$. We write
+$\delta'$ for the determinant on the new model.
+
+We record two operations on the vector
+\[
+                  \bigl(\rank W_t(k),\rank B_t(k)\bigr)
+                         \pmod2
+\]
+in the construction of Proposition~\ref{basejoint:main}.
+For the first entry we compute on $J_t$ plus the new
+$C_t$, and for the second subtract the corresponding
+computation on $J_t$ plus $E_{1,t}$. These are sums
+of local indices by Lemma~\ref{prymparity:index}, since
+the chosen polarizations are invertible at three.
+Each direction and cyclotomic filler and each new good
+place contributes zero to these combinations, by
+Sections~\ref{sec:prymparity} and~\ref{sec:cmparity}
+with $T=0$ in the latter section.
+
+First the odd-degree special products give the vector
+$(1,0)$. Use exactly the local choices of
+Proposition~\ref{cmaxes:qcases} with all the required
+joint finite data, now including the pure Hom action.
+At two the construction with $x$ there works also for
+the new first kernels, since their actions on the joint
+two-group still split into sign lines. At three use
+\eqref{cmparity:three} with $T=0$ in conjunction with
+Proposition~\ref{prymparity:three}. Thus for both comparisons
+we have the determinant bit of $-3$ plus the extra bit
+at three, giving the asserted vector by the product formula.
+Alternatively we can omit the special products entirely,
+starting with $(0,0)$ and total degree divisible by four.
+
+Second, at $p$ take the odd-degree local field $D$ of
+a two-Sylow on the lines, the second kernels and the
+finite Hom action. A line exists and the sign is
+unramified nontrivial. Inertia on the residual kernel
+of $B$ still has nontrivial determinant since $D$ has
+odd degree. Select an inertia element of negative determinant
+on the residual kernel of $B$. Pass to a totally ramified
+extension of $D$ whose inertia image on all the first
+kernels is generated by that element. This is the
+elementary abelian construction with a Frobenius lift
+in the dyadic argument above and works here also for
+odd $p$. Denote the new field by $D'$.
+Its inertia fixes exactly a line on $B[\lambda]$,
+since the two eigenvalues are $+1,-1$.
+
+Over $D'$ the uniformizer twist gives $d_{D'}(B_t)$ odd
+by the calculation of \eqref{prymparity:inertia}.
+In contrast the untwisted $B$ becomes good over an extension of two-power degree.
+For $B$ this follows from its description as a twist
+of a power of a geometric elliptic curve, hence its
+potentially good reduction, and injectivity of reduction
+modulo three on finite inertia, since the congruence
+kernel is torsion-free. Thus $d_{D'}(B_1)=0$.
+Indeed the local Kummer subgroup becomes the unramified
+subgroup over such an extension. The same equality holds
+over $D'$ by restriction and norm for the Kummer condition
+and by injectivity on inertia cohomology on restriction
+of index prime to three. The unramified dimension for $B_1^\chi[\lambda]$
+equals its invariant dimension by computing Frobenius
+coinvariants on inertia invariants.
+
+Include four copies of $D'$ as an additional special
+product at $p$, one with the uniformizer twist and
+three untwisted. Its dimension is divisible by four
+and it contributes $(b,1)$ for some bit $b$. Repeat this
+product an odd power-of-three number of times sufficient
+for the test cancellations. Include the odd-degree
+products at all places if and only if $b=0$.
+The combined vector is $(1,1)$. The fillers and finite
+disjointness choices in the previous assembly work
+unchanged. All special factors have lines and all special
+multiplicities are divisible by the same prescribed
+power of three. The optional negative prime now makes
+the elliptic parity odd without changing either surface
+parity.
+
+As in Proposition~\ref{cmaxes:qcases}, use
+Lemma~\ref{partition:minority} before imposing
+disjointness. It gives the full algebra on $W$. The two
+surface spaces are inequivalent by the vanishing of
+the geometric deck-linear homomorphisms between $C$
+and $W$ and the Tate theorem. Hence all three algebras
+occur independently, and
+Theorem~\ref{properprecision:main} applies as before.
+\end{proof}
+
+\subsection{A local lift from a cyclic second kernel}
+
+The next variation allows a scalar at a special local place
+without a local line. First we give the elementary
+second-kernel calculation. Write $T=\chi T_3J$ as before.
+
+\begin{lemma}\label{cmaxes:cyclic}
+Over a local field $D$ of characteristic zero suppose that
+the positive Galois image on $T/\lambda^2T$, enlarged by
+the Kummer characters of two scalar choices $t,t'$, is
+cyclic, generated by $g$. Suppose their Kummer readings
+on $g$ are distinct. Let $s$ be the action of $g$ on $M$.
+In any of the following cases the local mark is Kummer
+on at least one of the two twists.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $s$ fixes a geometric line.
+\item $s$ generates a conjugate of $I$.
+\item $s$ has order three and the radical of
+$\beta|_{M^s}$ is a line obtained by reducing a
+$g$-stable rank-one Tate lattice inside $T$, with
+nonzero image in $M$.
+\end{enumerate}
+In the last condition one uses a lift of $g$ to the
+local positive group.
+\end{lemma}
+
+\begin{proof}
+It suffices to prove the assertion over $D(\zeta)$ by
+restriction and corestriction of the obstruction in
+$H^1(D,J_t)$. The case of a fixed line is immediate by
+changing the reference line. Put $V=M^s$ and
+$I_0=\beta|_V$. Identify $M/(s-1)M$ with $V^\vee$ by
+$\beta$. The untwisted Kummer map on the first-kernel
+points, evaluated at $g$ and reduced in this quotient,
+is the form
+\[
+     B_g(x,y)=
+       \beta\left(\frac{R(g)-1}{\lambda}\widetilde x
+                                  \bmod\lambda,\ y\right),
+                \qquad x,y\in V ,
+\]
+up to an irrelevant overall sign, with any lift
+$\widetilde x\in T$. This indeed computes the connecting
+cocycle by taking the corresponding division point in
+the second kernel. The form is symmetric. Move $R(g)-1$
+to the other argument of the Hermitian pairing.
+The multiplier is one modulo $\lambda^2$ since $g$ is
+positive, and $\ol\lambda=-\lambda$. This replaces
+$R(g)-1$ by $1-R(g)^{-1}$, which gives the same value
+after division and pairing against a fixed vector.
+The twisted maps therefore have the form
+$B_g+bI_0$ for two distinct scalars $b$.
+Matching the functional $\ell=\beta(\eta(g),-)|_V$
+suffices. Indeed both cocycles factor through the
+cyclic quotient, and a coboundary at its generator
+gives a coboundary on the whole quotient.
+
+By Proposition~\ref{definitepair:sylow} and
+\eqref{definitepair:rotations} the two remaining types
+are as follows. On $I$ one has $s=r_u$ up to choice of
+generator, $V=Z+u^\perp$ with $u^\perp$ taken in the
+middle space, and $\ell$ annihilates the radical
+$Z+\langle u\rangle$. Thus $\ell$ is in the image of
+the rank-one form $I_0$. On the two-coordinate type
+take $s=r_{(1,1,0)}$. Then
+\[
+         V=Z+\langle e_1-e_2,e_3\rangle,\qquad
+         \eta(s)=e_2-e_1\bmod Z .
+\]
+Here $\eta(s)$ denotes the mark on this generator.
+The quotient by $Z$ is split binary and $\ell$ is
+represented on it by a vector of nonzero norm.
+By (iii), $B_g$ annihilates $Z$, since on a stable
+primitive lift the divided difference is a multiple
+of the same vector modulo $\lambda$.
+
+If both choices fail, symmetry supplies a kernel
+vector for each form on which $\ell$ is nonzero.
+The two vectors are orthogonal for $I_0$ by subtraction.
+This is impossible in rank one. In the binary case
+their images in the quotient cannot be proportional,
+since subtraction would then give a radical vector
+on the quotient. They therefore span two orthogonal
+nonisotropic lines. The split binary plane over $\F_3$
+has exactly two nonisotropic lines, so one of those
+lines is annihilated by $\ell$. This too is impossible.
+\end{proof}
+
+We describe the resulting arithmetic alternative for the pair
+in Proposition~\ref{cmaxes:inert}. Write $\epsilon$ for
+permutation of its two elliptic axes. This is a global sign
+character. Indeed the joint positive image on $T$ and the
+finite Hom group has normal pro-three Sylow. Its image on
+$M$ has one-dimensional composition factors, as proved
+there unless we already have a point. The kernel on their
+graded quotients is pro-three by the congruence filtration,
+including the finite Hom action by using a reference
+elliptic curve with first kernel rational over $E$.
+Consequently the Sylow eigenaxes are permuted by the whole
+group. For $g$ in the positive pro-three subgroup write
+$\psi(g)\in\F_3$ for the logarithm of the ratio of the
+two axis characters in a fixed ordering. This only involves
+the finite Hom action. Conjugation acts on $\psi$ by
+$\chi\epsilon$.
+
+\begin{proposition}\label{cmaxes:rotation}
+Keep the positive pair and singleton setting. Suppose that
+one of the following conditions holds at a rational prime $p$.
+All local group conditions refer to the joint finite image
+on the lines, $\chi$, the second kernel, the pure Hom action
+and the cube roots of $2$.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item $p\equiv2\bmod3$ and a generator $g$ of the
+three-primary inertia subgroup has $\psi(g)\ne0$.
+\item $p=3$, there is a negative inertia involution $\sigma_0$
+preserving the two axes individually, and some three-element
+$g$ with $\psi(g)\ne0$ satisfies
+$\sigma_0g\sigma_0^{-1}=g^{-1}$.
+\end{enumerate}
+In either case assume also that $g$ has one of the three
+residual types allowed in Lemma~\ref{cmaxes:cyclic}.
+Then the preceding arithmetic constructions give
+$X(\Q)\ne\varnothing$.
+\end{proposition}
+
+\begin{proof}
+A two-subgroup in the joint image has elementary abelian
+action on $M$ and injects into its action there together
+with the sign, again by the congruence filtration.
+In (a), the three-primary inertia subgroup is normal by
+normality of the Sylow and is cyclic by tame inertia.
+Take $\sigma_0$ the two-part of an arithmetic Frobenius
+lift. It is a negative involution and inverts this subgroup
+by the tame relation since $p\equiv-1\bmod3$. The action
+on $\psi$ therefore shows that $\sigma_0$ preserves the axes.
+In (b) the image of inertia has two-part of order two by
+tameness of this part.
+
+Let $D_0$ be the local field fixed by
+$\langle g,\sigma_0\rangle$ in this finite extension.
+Its sign is nonsplit. The residue degree is odd in (a),
+the ramification index odd in (b). The two axes are
+stable over $D_0$. Work with the self-dual model on their
+orthogonal sum obtained by separately making their norms
+units. This is a globally stable lattice since the two
+axes are permuted and such a lattice on a line is unique.
+Equivalently, take the lattices of the actual elliptic
+subvarieties, each enlarged by $\lambda^{-d}$ with $d$
+the three-exponent of the common polarization degree.
+The resulting two elliptic factors over $D_0$ differ
+from the originals only by a possible common sign twist.
+Indeed the quotient by the first kernel effects the sign
+twist via $\lambda$.
+
+Each individual elliptic factor is a cubic twist, up
+to a possible quadratic sign twist by $\chi$, of the
+same reference curve. Take $y^2+y=x^3$ in (a) and
+$y^2=x^3+1$ in (b). In fact over $D_0(\zeta)$ the
+reference first kernel is rational and the first
+kernel of each axis is trivial as a representation
+of the positive group. Thus the quadratic part of its
+sextic twist is at most $\chi$. We can ignore these
+quadratic sign twists in computing parity at a field
+$D$ equal to $D_0$ in (a) and to the unramified quadratic
+extension of $D_0$ in (b). Indeed the two opposite local
+indices on an elliptic factor add to the index for $[3]$,
+even in both cases.
+
+Take the two scalar choices over $D_0$ which cancel,
+in turn, one of the two cubic twists relative to the
+reference curve. Their Kummer characters introduce no
+extra positive extension over $D_0$. Indeed over
+$D_0(\zeta)$ they are read off by comparing the two
+elliptic second kernels with that of the reference
+curve. The actual axis second kernels embed in the
+second kernel of $J$, and the reference second kernels
+split over $\Q_p(\zeta,\sqrt[3]{2})$ by the division
+polynomial. The cubic deck action is faithful on the
+second kernel. Their readings on $g$ differ because
+$\psi(g)\ne0$. Thus Lemma~\ref{cmaxes:cyclic} gives
+a choice for which the local mark is Kummer, also
+after passage to $D$.
+
+In (a) the noncancelled cubic character is ramified,
+whereas the reference curve has good reduction at $p$.
+Thus the pair has odd local index, by the
+first-kernel torsion calculation of
+\eqref{prymparity:inertia} on the ramified curve
+and the unramified condition on the other.
+In (b) precisely one parameter is a cube and the other
+remains a noncube. Lemma~\ref{mixedpairthree:cube}
+gives odd index again.
+
+Complete $D$ to a special local product of degree divisible
+by four with the same odd contribution on $B$. In (a)
+use copies of the field fixed by $\sigma_0$ alone.
+Its degree relative to $D_0$ is odd, there is a line,
+and inertia acts trivially on the original second kernels
+because $\sigma_0$ acts nontrivially on residue fields.
+For $B$ this gives good reduction, hence zero local index
+at the untwisted choice. In (b) one may add a copy of
+the whole finite field used in the construction. Its
+degree is $2|g|[D_0:\Q_3]$, congruent to $[D:\Q_3]$
+modulo four. The sign there is split and the index of
+the pair even. Again a line exists.
+
+On the one special factor without a prescribed line
+the Kummer assertion suffices. Choose a local point
+realizing the Kummer class and take successive division
+cocycles, adjusting by a coboundary to give the literal
+mark. Use these same lifts and frames on every copy.
+All residue-free contributions here cancel by the fixed
+repetition in the proof of Theorem~\ref{prymparity:main}.
+Indeed the test classes have fixed bounded exponent,
+and no determination of their individual invariants
+on these extra copies is needed. Thus this product
+supplies the same operation $(b,1)$ as in
+Proposition~\ref{cmaxes:inert}, which completes
+the proof as there.
+\end{proof}

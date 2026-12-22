@@ -1,0 +1,397 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\FF}{\mathbf F}
+\newcommand{\RR}{\mathbf R}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\Large\bfseries Simultaneous Selmer corank growth for all rational\\[4pt]
+twists of the congruent number curve\par}
+\medskip
+Working note \enspace $\cdot$ \enspace 22 December 2026
+\end{center}
+
+\begin{abstract}
+We give one explicit quadratic extension of number fields in
+which every rational quadratic twist of the congruent number
+curve gains positive three-primary Selmer corank.
+If the corresponding three-primary Tate--Shafarevich group
+over the larger field is finite, its rank increases by at least
+two. The argument uses one dyadic local contribution of odd
+dimension in a semidihedral symmetry calculation, including a
+correction when the three-torsion is rational over the auxiliary
+field.
+\end{abstract}
+
+\section{The fields and statement}
+
+For nonzero rational \(d\) write
+\[
+   E_d:\ y^2=x^3-d^2x,\qquad
+   s_d(M)=\operatorname{corank}_{\ZZ_3}\Sel_{3^\infty}(E_d/M)
+\]
+for a number field \(M\). Take positive real radicals
+\[
+   u_0=\sqrt{1+2/\sqrt3},\qquad
+   v_0=\sqrt{2u_0/\sqrt3},\qquad c=\sqrt[3]{10}
+\]
+and put
+\[
+\begin{array}{ll}
+    F_0=\QQ(v_0,c), & F_0^+=\QQ(u_0,c),\\
+    F=F_0(\sqrt2), & F^+=F_0^+(\sqrt2).
+\end{array}
+\]
+The superscript \(+\) denotes the fixed field of a specified
+involution. The fields use the displayed real embeddings.
+
+\begin{theorem}\label{thm:twist}
+We have \([F:\QQ]=48,\ [F:F^+]=2\). For every
+\(d\in\QQ^\times\),
+\[
+                 s_d(F)\ge s_d(F^+)+1 .
+\]
+If \(\Sha(E_d/F)[3^\infty]\) is finite then
+\[
+                 \rk E_d(F)\ge\rk E_d(F^+)+2 .
+\]
+When \(v_2(d)\) is even the same assertions hold with the
+degree-24 field \(F_0\) and its degree-12 subfield \(F_0^+\),
+using finiteness over \(F_0\) for the rank conclusion.
+\end{theorem}
+
+In particular if the stated finiteness over \(F\) holds for
+all positive rational \(d\), then every such \(d\) is the
+area of a right triangle with sides in \(F\). Indeed an infinite
+order point \((x,y)\) on \(E_d\) gives sides
+\[
+           \left|\frac{x^2-d^2}{y}\right|,\qquad
+           \left|\frac{2dx}{y}\right|,\qquad
+           \left|\frac{x^2+d^2}{y}\right|.
+\]
+Their identities follow by substitution. The assertion on
+rank concerns new points relative to the fixed index-two
+subfield. The corank result uses no finiteness conjecture.
+
+For context, T.~Dokchitser and V.~Dokchitser,
+\href{https://arxiv.org/abs/0802.4027}{\emph{Elliptic curves
+with all quadratic twists of positive rank}}, study the related
+phenomenon of curves with the same root number on all quadratic
+twists over a number field. Here the twists are restricted to
+rational parameters and the assertion compares two fields.
+
+\section{The Galois group}
+
+Set \(E_0^{\rm base}:y^2=x^3-x\), and put
+\[
+             K=\QQ(E_0^{\rm base}[3]),\qquad L=K(c) .
+\]
+We first record the dyadic computation, also used in the note
+\emph{Audit of the semidihedral count and a dyadic local
+obstruction}. The division polynomial is \(3x^4-6x^2-1\),
+so \(x^2=1\pm2/\sqrt3\) at nonzero three-torsion.
+The field of these four \(x\)-coordinates over \(\QQ_2\) is
+\[
+                   \QQ_2(\sqrt3,\sqrt{-3},u_0)
+\]
+of degree eight. The first two radicals give independent
+quadratic extensions. If \(1+2/\sqrt3=(r+s\sqrt3)^2\)
+over \(\QQ_2(\sqrt{-3})\), then
+\(r^2=(3\pm\sqrt{-3})/6\), of norm \(1/3\) to \(\QQ_2\),
+which is not a square. This proves the degree assertion.
+
+The group acting on the four \(x\)-coordinates is the
+projective image on three-torsion. A subgroup of
+\(\mathrm{GL}_2(\FF_3)\) with projective image of order eight
+contains \(-I\). Indeed that projective image is a Sylow
+two-subgroup of \(S_4\), hence contains an element of order four.
+A lift has fourth power \(-I\), since every element of order
+four in \(\mathrm{GL}_2(\FF_3)\) squares to \(-I\).
+The full dyadic group thus has order sixteen.
+
+Globally the same bound of sixteen holds. The endomorphism
+\((x,y)\mapsto(-x,iy)\), \(i^2=-1\), generates \(\FF_9\) on
+three-torsion, and the Galois group preserves this field of
+endomorphisms, acting by either automorphism on it.
+Consequently the linear group lies in
+\(\FF_9^\times\rtimes\Gal(\FF_9/\FF_3)\), of order sixteen.
+Thus \(K\) has just one place above two.
+The three quadratic subfields are
+\(\QQ(\sqrt3),\QQ(\sqrt{-3}),\QQ(i)\): the indicated
+semidirect product has elementary abelianization of order four.
+The residue degree at two is two, since the maximal cyclic
+quotient has order two and \(\QQ_2(\sqrt{-3})\) is unramified.
+In particular the ramification index is eight. The field \(K\)
+contains \(v_0\) by the three-torsion equation at \(x=u_0\).
+In fact \(\QQ(v_0)\) has degree eight:
+\(v_0^4=4(1+2/\sqrt3)/3\) recovers \(\sqrt3\) and then \(u_0\),
+the field \(\QQ(u_0)\) has degree four by the dyadic computation,
+and the automorphism \(-I\) fixes \(u_0\) and negates \(v_0\).
+
+Since \(10\) has valuation eight in the dyadic completion of
+\(K\), \(L/K\) is cyclic of degree three, totally ramified there.
+At each place above three it splits: \(10\) is a cube in
+\(\QQ_3\) since \((1+3x)^3=10\) reduces after division by nine
+to \(x+3x^2+3x^3=1\), soluble by Hensel's lemma.
+Write
+\[
+        J=\Gal(L/K)=\langle g\rangle,\qquad
+        P=\Gal(L/\QQ(c)),\qquad R=\Gal(L/\QQ)=J\rtimes P .
+\]
+Here \(P\) is identified with \(\Gal(K/\QQ)\). In this group
+choose \(t\) a generator of \(\FF_9^\times\) and \(b\) complex
+conjugation. The latter acts nontrivially on \(\FF_9\) and
+has order two. Both have determinant \(-1\) on three-torsion,
+so both invert \(g\) by the Weil pairing. Thus
+\[
+  t^8=b^2=1,\quad btb=t^3,\qquad
+  bgb=tgt^{-1}=g^{-1},\qquad u=t^2,\quad a=t^4 .
+\]
+In particular \(a\) is central, \(u\) commutes with \(g\), and
+\(bub=a u\). We have \(F_0=L^{\langle b\rangle}\) and
+\(F_0^+=L^{\langle a,b\rangle}\) by the degree calculations.
+As every quadratic subfield of \(L\) is in \(K\), adjoining
+\(\sqrt2\) doubles both degrees.
+
+\section{Local kernels}
+
+We first take \(v_2(d)\) even. For a place \(w\) of \(K\)
+and any extension \(\tilde w\) to \(L\) put
+\[
+ {\cal B}_w=\ker\big(H^1(K_w,E_d)\longrightarrow
+                             H^1(L_{\tilde w},E_d)\big),\qquad
+ {\cal B}=\bigoplus_w {\cal B}_w .
+\]
+Use the superscript \(-\) for the \(a=-1\) part and \(*\)
+for \(a=-1,b=+1\) simultaneously. These are exact functors on
+three-primary groups with the indicated action.
+
+\begin{lemma}\label{lem:dyad}
+At the unique dyadic place \(w\), \({\cal B}_w^*\) has order
+three. Moreover the order of \({\cal B}^*\) is three times a square.
+\end{lemma}
+
+\begin{proof}
+All dyadic unit square classes are represented by \(1,-1,3,-3\).
+Hence the dyadic completion of \(K\) contains \(\sqrt d\).
+All local three-torsion of \(E_d\) is defined there, with
+\(a\) acting as \(-I\) since \(a\) fixes all quadratic subfields.
+There is no further three-primary torsion over the completion
+of \(L\). Indeed the representation on \(E_d[3]\) is irreducible,
+being a quadratic twist of the irreducible dyadic representation.
+A point of order nine over this completion would make the
+nonzero image under tripling of the rational nine-torsion all
+of \(E_d[3]\). This forces all nine-torsion to be rational,
+contrary to the Weil pairing since the residue cardinality four
+excludes \(\mu_9\).
+
+Over a dyadic field, quotienting the elliptic curve points by
+their finite three-primary torsion leaves a uniquely
+three-divisible group, by the formal group and the finite
+quotient by a sufficiently small open subgroup.
+Inflation--restriction therefore gives
+\[
+        {\cal B}_w= H^1(J,E_d(L_{\tilde w}))
+                  =\operatorname{Hom}(J,E_d[3]).
+\]
+Its two dimensions are negative for \(a\), with the two
+\(b\)-eigenspaces interchanged by \(u\).
+This proves the first assertion.
+
+There is no term over three. Elsewhere the nonzero local kernels
+are finite \(\FF_3\)-spaces and only finitely many occur, by
+local duality and good reduction outside finitely many primes.
+For completeness at a good unramified place away from three,
+the formal group has zero first cohomology by invertibility
+of tripling. On reduction with Frobenius \(\varphi\) any element
+\(x\) killed by \(1+\varphi+\varphi^2\) is
+\((\varphi-1)y\) with \(\varphi^3y=y\), since \(\varphi-1\)
+is surjective on the geometric elliptic curve. This proves
+the vanishing there.
+
+Consider another orbit of \(P\) on places with a nonzero kernel.
+A stabilizer \(P_w\) is proper: otherwise the decomposition
+group contains all of \(R\), impossible at residue characteristic
+greater than three. Such a group of order prime to the residue
+characteristic would have a cyclic normal subgroup with cyclic
+quotient by the tame inertia sequence. This subgroup must
+contain \(J\) and \(\langle t^2\rangle\) by commutators,
+but their common centralizer is just
+\(J\times\langle t^2\rangle\), whose quotient is \((\ZZ/2)^2\).
+
+On the orbit sum the two \(b\)-eigenspaces in the negative
+part have equal dimension by \(u\).
+If \(a\notin P_w\), then \(|P_w|\le2\), since every subgroup
+of order four in \(P\) contains \(a\) by the displayed relations.
+The orbit size is divisible by eight and \(a\) exchanges the
+places in pairs. Thus the negative part has dimension divisible
+by four. If \(a\in P_w\), that dimension is
+\([P:P_w]\dim_{\FF_3}{\cal B}_w^-\).
+Only \(|P_w|=8\) needs attention. Then \(P_w\) contains a square
+root of \(a\) in its intersection with \(\langle t\rangle\).
+Its square is minus the identity on \({\cal B}_w^-\), forcing
+even dimension since \(-1\) is nonsquare in \(\FF_3\).
+This proves the required order for the full starred sum.
+\end{proof}
+
+\section{The global comparison}
+
+\begin{proof}[Proof of Theorem~\ref{thm:twist}]
+Continue to assume \(v_2(d)\) even. To simplify notation put
+\(E=E_d\) and \(T=\Sha(E/L)[3^\infty]\).
+We first prove
+\begin{equation}\label{eq:growth}
+ (E(L)\otimes\QQ)^-\ne0\quad\text{or}\quad
+             \big(T_3(T_{\rm div})\otimes\QQ_3\big)^-\ne0 .
+\end{equation}
+Suppose both spaces vanish. Then \(T^-\) is finite, since the
+three-primary group modulo its divisible part is finite by
+finiteness of its three-torsion.
+It has a perfect alternating Cassels--Tate pairing.
+Indeed the radical on \(T\) is \(T_{\rm div}\)
+(see \href{https://math.mit.edu/~poonen/papers/sha.pdf}{B.~Poonen
+and M.~Stoll, \emph{The Cassels--Tate pairing on polarized abelian
+varieties}}), and the eigenspaces for the two involutions
+are orthogonal by invariance. In particular this gives a perfect
+alternating pairing on \(T^*\).
+
+The endomorphism \(U=u(g-g^{-1})\) of \(T^-\) preserves \(T^*\),
+since \(b\) negates both factors by conjugation on \(T^-\).
+Both factors are skew-adjoint, the first because \(u^{-1}=a u\),
+and they commute. Thus \(U\) is self-adjoint.
+The pairing \((x,y)\mapsto\langle Ux,y\rangle\) on \(T^*\)
+is alternating by odd order, with radical exactly \((T^J)^*\)
+since \(g-g^{-1}=g(1-g)\). Therefore
+\begin{equation}\label{eq:square}
+                       \#(T^J)^*\ \text{is a square},
+\end{equation}
+as both \(T^*\) and its quotient by this radical carry perfect
+alternating pairings.
+
+\paragraph{Inflation and torsion.}
+Set \(e=1\) when \(\sqrt d\in K\) and \(e=0\) otherwise.
+Over \(L\), the absolute Galois group acts on \(E[3]\)
+through the quadratic character of \(d\). Since \(L/K\)
+has odd degree, the three-torsion over \(L\) is zero for \(e=0\)
+and is the full \(E[3]\), already over \(K\), for \(e=1\).
+There is no higher three-primary torsion by the dyadic calculation.
+By the vanishing assumed in \eqref{eq:growth}, the negative part
+of \(E(L)\otimes\ZZ_3\) consists exactly of this torsion.
+It follows that
+\[
+                 \# H^1(J,E(L))^*=3^e .
+\]
+Indeed extension of scalars to \(\ZZ_3\) preserves this cohomology,
+and in the nonzero case the negative part is
+\(\operatorname{Hom}(J,E[3])\), with the two \(b\)-eigenspaces
+interchanged by \(u\).
+
+Let \(Y\) be the preimage of \(T\) in \(H^1(K,E)[3^\infty]\).
+Inflation--restriction gives
+\[
+       0\longrightarrow H^1(J,E(L))^*
+          \longrightarrow Y^*\longrightarrow (T^J)^*
+          \longrightarrow H^2(J,E(L))^* .
+\]
+The last arrow vanishes even in the torsion case. Indeed
+\(H^2(J,E(L))^-\) injects into \(H^2(J,E(L_{\tilde w}))\)
+at the dyadic place: if \(e=0\) the source is zero, and
+otherwise the source and the negative part of the target are
+both computed on the same full \(E[3]\), by unique divisibility
+of the local quotient. The local obstruction is zero since every
+element of \(T\) is locally trivial.
+Consequently \(Y^-\) is finite, and
+\begin{equation}\label{eq:firstcount}
+                  \#Y^*=3^e\,\#(T^J)^* .
+\end{equation}
+This also shows that \(\Sha(E/K)[3^\infty]^-\) is finite.
+
+\paragraph{Localization and torsion.}
+The generalized Cassels--Tate dual exact sequence identifies
+the dual of the cokernel of
+\[
+ H^1(K,E)[3^\infty]\longrightarrow
+               \bigoplus_w H^1(K_w,E)[3^\infty]
+\]
+with \(\varprojlim_n\Sel_{3^n}(E/K)\), by local duality.
+See \href{https://arxiv.org/pdf/math/0608587\#page=2}{C.~D.
+Gonz\'alez-Avil\'es and K.-S.~Tan, \emph{A generalization of the
+Cassels--Tate dual exact sequence}}, Main Theorem and equation~(6).
+The starred part of this inverse limit is just the starred part of
+the three-adic completion of \(E(K)\), since the corresponding
+part of its Tate--Shafarevich group is finite. By the two
+vanishings assumed in \eqref{eq:growth} and the torsion calculation,
+this has order \(3^e\).
+
+The image of \({\cal B}^*\) in the starred cokernel is all of it.
+Only the case \(e=1\) needs checking. At the dyadic place \(w\)
+local Tate duality pairs \({\cal B}_w\) perfectly with
+\(E(K_w)/N E(L_{\tilde w})\), where \(N\) is the norm.
+The natural map from the global \(E(K)[3]\) onto this quotient
+is then an isomorphism. Indeed the local points modulo their
+three-primary torsion are uniquely three-divisible, and the
+entire three-primary torsion over both local fields is the same
+\(E[3]\). The norm on their three-adic completions is therefore
+tripling on \(E[3]\), hence zero. Equivalently a point upstairs
+is the sum of a three-torsion point and three times a local point,
+so the norm lands in \(3E(K_w)\), and it contains that subgroup.
+The perfect pairing restricts to the starred summands by
+orthogonality. As the localization pairing with global rational
+points is given by these local pairings, the dyadic term alone
+maps onto the starred cokernel.
+
+It follows that
+\begin{equation}\label{eq:secondcount}
+            \#Y^*=\#\Sha(E/K)[3^\infty]^*
+                              \cdot\#{\cal B}^*/3^e .
+\end{equation}
+In fact the inverse image of \({\cal B}\) under localization
+is exactly \(Y\). The first factor in \eqref{eq:secondcount}
+has square order by the perfect pairing on this finite
+eigensummand. Lemma~\ref{lem:dyad} and \eqref{eq:square}
+show that \eqref{eq:firstcount} and \eqref{eq:secondcount}
+have opposite valuation parity at three. This proves
+\eqref{eq:growth} for every \(d\) of even two-adic valuation.
+
+\paragraph{Passage to the real fields.}
+In either nonzero space of \eqref{eq:growth}, \(u\) interchanges
+the two \(b\)-eigenspaces, so the positive one is nonzero.
+For rational Mordell--Weil points the full negative \(a\)-space
+has dimension at least four if nonzero, since \(t^4=-1\) there
+and \(X^4+1\) is irreducible over \(\QQ\).
+Thus the \(b=+1\) part in this case has dimension at least two.
+
+For a finite Galois extension the rational Mordell--Weil space
+downstairs identifies with the invariants upstairs. The same
+holds for the rational Tate module of the divisible part of
+the three-primary Tate--Shafarevich group: restriction and
+corestriction preserve divisible groups, with composites given
+by the degree and the group sum. Thus the nonzero simultaneous
+\(a=-1,b=+1\) contribution in \eqref{eq:growth} gives precisely
+a contribution over \(F_0\) outside that from \(F_0^+\).
+The three-primary Selmer corank is the rank plus the dimension
+of this rational Tate module, by the Kummer sequence. This
+proves the assertions for \(F_0\).
+
+On extending to \(F\), lift \(a\) to fix \(\sqrt2\). The same
+negative contribution persists by restriction since its
+corestriction composite is multiplication by two. If \(v_2(d)\)
+is odd, use \(2d\) instead. The curves \(E_d,E_{2d}\) are
+isomorphic over \(F^+\) since \(F^+\) contains \(\sqrt2\), so
+the conclusion transfers. If \(\Sha(E_d/F)[3^\infty]\) is
+finite, the nonzero contribution cannot be in its divisible
+part, and the rank gain is at least two as asserted.
+\end{proof}
+
+\end{document}

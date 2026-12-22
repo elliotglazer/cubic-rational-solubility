@@ -1,0 +1,131 @@
+\section{An ordered division at a single exceptional axis}
+\label{sec:middleaxis}
+
+Sometimes the local quotient $Z$ in
+Section~\ref{sec:middlegraph} need not vanish, and still
+no residue-symbol distribution theorem is required. This is
+because an ordering of the norm-plane entries records a
+\emph{first division point}, not just the Kummer character
+of the elliptic point.
+
+\begin{lemma}\label{middleaxis:ordered}
+Keep the setting of Lemma~\ref{middlelocal:PT}. Use the
+ordered norm plane for $\alpha$, the first of the two
+elliptic characters. At every place with
+$FD_v\not\subset\Pi_v$, suppose
+\begin{equation}\label{middleaxis:condition}
+                (J e_\beta)D_v\subset\Pi_v .
+\end{equation}
+Assume that there the local comparison is taken from actual
+local points, and that the ordered first division of the
+$\alpha$ point from this comparison is used on the norm plane.
+Do not cycle the entries there. Approximate the prescribed
+plane elements sufficiently closely, allowing preliminary
+multiplication by local base scalars. Use compatible scalar
+identifications and second letters as in
+Section~\ref{sec:middlelocal}.
+
+Then every test \eqref{middlelocal:test} with $\mu=0$
+vanishes on the discrepancy of that section. Thus, with
+the graph decomposition of Section~\ref{sec:middlegraph},
+Lemma~\ref{middlelocal:kernel} handles all remaining tests.
+\end{lemma}
+
+\begin{proof}
+At a relevant completion use the common geometric model
+$y^2=x^3+D_0t^2$, $D_0\in-3k^{\times2}$.
+Write $T_0=(0,t\sqrt{D_0})$ and let $Q$ be the specified
+first division. Thus $Q$ has conjugates in the sign convention
+of Lemma~\ref{middlelocal:kernel}.
+We may add sufficiently divisible rational local points
+to avoid the exceptional fibres and all zero denominators
+without changing the comparison through length three.
+The ordered coordinates are
+\[
+    w_j=\frac{2t}{x(Q+jT_0)},\qquad t=-D_0\Nm(w)/2 .
+\]
+The equation for $x(Q)$ and the identity
+\[
+       x(Q+T_0)-x(Q-T_0)
+           =-4t\sqrt{D_0}\,y(Q)/x(Q)^2
+\]
+recover $Q$ with its sign. Indeed changing the sign exchanges
+the other two coordinates, which are distinct. Conversely
+the ordered roots of the cubic for the first divisions give
+this very point: choose first either sign over $x(Q)$, then
+use the order of the other two entries. These formulas commute
+with multiplying all three entries by $a\in k_v^\times$ and
+identifying the curves by $(x,y)\mapsto(a^2x,a^3y)$.
+Consequently after a compatible identification the first
+division $Q'$ given by the global plane element is arbitrarily
+close to $Q$. The two have the same translation cocycle, so
+their difference is rational on the first-division curve.
+
+Multiplication by $\lambda^2=-3$ has open image over the
+completion: in characteristic zero its differential at the
+origin is invertible. We can therefore write
+$Q'-Q=\lambda^2R$ with $R$ rational there.
+Adding $R$ to a further two-step division identifies the
+cochains through the third letter literally. The actual
+global choice of this further division can differ by a
+geometric $\lambda^2$-kernel point. Over the sign field the
+resulting change at the third letter is a multiple of
+$\tau_v$, since the scalar action on this kernel is
+$1+\lambda\tau_v$. Its lower letters are unchanged there.
+
+A pure test $w_v$ belongs to the annihilator of $\Pi_v$.
+At a split place $\Pi_v$ contains $F\tau_v$, by division
+of the plane kernel points. At a nonsplit place the pairing
+of $w_v$ with this possible change also has invariant zero:
+over the sign field both factors are anti-invariant in
+constant coordinates, whereas local degree-two cohomology
+in constant coordinates is anti-invariant. Equivalently,
+average the restricted cochains over the sign group.
+Any common scalar change of basis at a split place acts on
+both comparisons, including the third letters. The possible
+cyclic reorderings at other places play no role here.
+
+Hence the discrepancy in the actual third letter of $\alpha$
+contributes zero to the invariant of every pure test.
+The change in the third letter of $\beta$ belongs locally to
+$D_v$, after matching the second letters. Its contribution
+vanishes by \eqref{middleaxis:condition}. At every other
+place $\Pi_v$ contains $FD_v$, so both changes are annihilated
+without any further choice. This proves the assertion directly
+on the discrepancies used in Lemma~\ref{middlelocal:PT}.
+\end{proof}
+
+\paragraph{Direction in an orthogonal basis.}
+Suppose the plane metric is scalar in the original
+coordinates, with $f=(1,1)^t$, $m=(1,-1)^t$, and $J$
+skew invertible. Suppose the only exceptional local
+projections have the form
+\[
+          \Pi_v=fD_v\oplus mD_{m,v},\qquad r_v=0 .
+\]
+Take $\alpha=m^t J r$ up to a nonzero scalar. Equivalently
+$\alpha$ is proportional to $f^t r$. The second character
+can be any independent one, since the column multiplying
+its third letter now belongs to $\ker m^t=\langle f\rangle$.
+
+If the middle summand splits off in the local Kummer space,
+then $\Xi_v=\Pi_v$. In particular the contributions to $X,Z$
+are
+\[
+   m\otimes \frac{D_{m,v}}{D_{m,v}\cap D_v},\qquad
+   m\otimes \frac{D_v}{D_{m,v}\cap D_v},
+\]
+respectively. There is no further loss in $Z$ since $r_v=0$.
+When these are the only contributions, $h\le z$ gives all
+axis inequalities of Lemma~\ref{middlegraph:exact}.
+Any coupled projection direction outside $\langle f\rangle$
+can be used for surjectivity onto $Z$.
+At a negative place above three with middle space $D_v^\perp$,
+the local contributions to $h-z$ and to the difference of the
+two local indices, threefold minus elliptic, differ by the
+absolute local degree. In fact if $N_v=\dim U_v$, the
+dimensions of the Kummer conditions are
+$N_v+\dim D_{m,v}$ and $\dim D_v$, and the kernel dimensions
+are two and one. Subtracting the archimedean terms allocates
+$N_v-1=[k_v:\Q_3]$ to this difference, giving the contribution
+$\dim D_{m,v}-\dim D_v$ to both normalized quantities.

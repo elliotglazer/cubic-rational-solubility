@@ -1,0 +1,7 @@
+exact norm substitutions 1369
+smooth affine surjectivity, prime powers 60
+conic square completions 11500
+L inputs distinct collisions 25 625 617 641
+L inputs distinct collisions 50 2500 2475 2550
+L inputs distinct collisions 100 10000 9932 10136
+L inputs distinct collisions 200 40000 39852 40298

@@ -1,0 +1,130 @@
+\subsection{A family detected only by the tritangent plane}
+
+\begin{proposition}\label{prop:tritangent}
+For each positive integer \(d\) prime to six, put
+\[
+ D=\QQ(v),\qquad v^3-v+d=0,\qquad
+            H(s)=\frac{27d}{4}(s^3-s).
+\]
+Then \(X_D\) has points at every completion and no rational point.
+Only \(\mathcal C\) occurs in Theorem~\ref{thm:main}.
+Its evaluation has constant nonzero value at 3 and vanishes at
+every other place. The family represents infinitely many geometric
+isomorphism classes, and \(D\) can also vary through infinitely
+many isomorphism classes.
+\end{proposition}
+
+\begin{proof}
+The monic polynomial associated to \(J\) is \(X^3-X+d\),
+irreducible modulo three. Its discriminant \(4-27d^2\) is negative.
+The monic polynomial for \(G\) is \(X^3-X-4/(27d)\).
+If \(a/b\) were a rational root in lowest terms, then
+\(27d a(a^2-b^2)=4b^3\). Thus \(b\) is odd and
+\(a(a^2-b^2)\) divides four. Its 2-adic order must be two, forcing
+\(|a|=4\) and \(a^2-b^2=\pm1\), impossible.
+Both cubics are separable. We take \(t_0=0,t_1=1,t_2=-1\).
+
+Write \(v_0,v_1,v_2\) for the roots of \(J\), with \(v_0=v\), and
+\[
+ \Delta=(v_1-v_2)(3v_0^2-1),\qquad M=\QQ(\Delta),\qquad
+ \Delta^2=4-27d^2,
+\]
+\[
+ e=\frac{9d}{\Delta+2},\qquad
+ A=\frac{\Delta+4-2ev-6v^2}{3\Delta}\in DM .
+\]
+A form for the tritangent plane in~\eqref{eq:horizontal} is
+\begin{equation}\label{eq:explicitplane}
+                  F_X=eS+\Tr_{DM/M}(Au).
+\end{equation}
+Indeed set \(A_i=A(v_i)\) by substitution. Then \(\sum A_i=1\)
+and
+\[
+  A_1(v_0-1)=A_2(v_0+1),\qquad
+  e=3v_0A_0-3(v_0-1)A_1 .
+\]
+For the first relation multiply \(v_0(A_1-A_2)=A_1+A_2\)
+by \(3v_0^2-1\), use the formula for \(\Delta\), and reduce
+\(v_0^3=v_0-d\). For the second the first relation gives
+\[
+ 2v_0\big(v_0A_0-(v_0-1)A_1\big)
+       =(3v_0^2-1)A_0-(v_0^2-1)=2v_0 e/3 .
+\]
+These identities make~\eqref{eq:explicitplane} vanish on the
+section \(P_0\) of~\eqref{eq:P} and hence on the two affine
+conjugate sections. We use the ratio \(F_X/S\).
+
+At primes \(q\ge5\) dividing \(d(4-27d^2)\), \(D\) has a rational
+factor locally. Indeed the first case gives a simple root zero on
+reduction, and in the second case the repeated root has a distinct
+simple companion. Thus there are points and the rotation vanishes.
+At every other \(q\ge5\) both cubics have good reduction, since
+the monic discriminant for \(G\) is \(-4(4-27d^2)/(27d^2)\).
+Use a smooth residue fibre to get local points. At 5 the two values
+of \(s^3-s\) for \(s=2,3\) are nonzero and opposite, so at least
+one works. At these primes \(F_X,S\) are integral primitive forms,
+using \(\Tr A=1\). Their divisors are norms on the smooth model,
+so both give zero contribution to the evaluation of the ratio,
+as in Section~\ref{sec:Brauer}. At infinity \(D\) has a real factor.
+
+At 2 and 3 the polynomial of \(v\) is irreducible and separable on
+reduction. Thus \(D\) gives an unramified cubic at each place and
+\(M\) splits. The two conjugate rotation characters over each of
+these rational places are nontrivial and opposite.
+At 2 take \(u=1\) and lift the simple root zero modulo two of
+\(s^3-s-4/(27d)\). For any primitive integral representative of a
+local point, \(u\) is a unit, since otherwise \(T\) is even and
+\(S\) odd, contradicting
+\[
+                  S(S-T)(S+T)=4\nn u/(27d).
+\]
+The right side has order two. If \(T\) is even the left side
+cannot have this order. If \(S,T\) are both odd the order is
+at least three. Thus \(T\) is odd and \(\ord_2 S=2\).
+For either choice of \(\Delta\) one has \(A\equiv1\bmod 2\),
+so \(F_X\) is a unit. The two readings of the ratio have the same
+order and their contributions cancel.
+
+At 3 the decisive model uses \(S_0=3S\) and \(t=\Tr u\).
+The equation is
+\begin{equation}\label{eq:goodthree}
+             4\nn u=d(S_0^3-S_0t^2).
+\end{equation}
+The reduction is smooth. Over the algebraic closure the
+\(S_0\)-derivative forces \(t=0\) at a singularity, and then the
+other derivatives force all pairwise products of norm coordinates
+to vanish. Together with their zero sum this makes every coordinate
+zero, a contradiction. There is a residue point with \(u=1\) and
+\(S_0=d^{-1}\), so there is a local point.
+In this model the ratio \(F_X/S\) is the quotient by \(S_0\) of
+\[
+ e S_0+(1+4/\Delta)t-(2e/\Delta)\Tr(vu)
+                               -(6/\Delta)\Tr(v^2u).
+\]
+The three trace forms are independent integral coordinates by
+the unit discriminant. At the place with \(\Delta\equiv-2\bmod3\),
+one has \(\ord_3(\Delta+2)=3\) and the numerator has content
+of order \(-1\). At the other place \(\ord_3(\Delta-2)=3\),
+so \(\ord_3 e=2\) and the numerator has content of order one.
+After extracting either content the remaining form and \(S_0\)
+are primitive. On the smooth model~\eqref{eq:goodthree} their
+horizontal norm divisors have no additional vertical components.
+As in Section~\ref{sec:Brauer}, the resulting ratio has zero
+unramified cyclic invariant. The two original contributions thus
+give the difference of orders \(-1-1=-2\) against a nonzero
+unramified reading. This is nonzero modulo three at every local
+point. Reciprocity proves insolubility.
+
+The marked-subgroup argument of Proposition~\ref{prop:43} applies
+again. After normalizing the \(T\)-scale, the change of \(S\) is a
+scalar \(a\) by depression, and comparing its cubic and linear terms
+gives \(a^3=a\). The positive \(d\)'s must therefore agree under
+a marked isomorphism. To vary the fields also, take a new large
+prime \(q\equiv1\bmod12\) unramified in all previously chosen fields.
+The polynomial \(4-27d^2\) has simple roots modulo \(q\), since
+\(3\) is a square there. Choose \(d\) by congruences positive,
+prime to six, with \(\ord_q(4-27d^2)=1\).
+Then \(q\) ramifies in \(D\), because the field discriminant
+differs from the displayed polynomial discriminant by a square
+index. This proves the last assertion.
+\end{proof}

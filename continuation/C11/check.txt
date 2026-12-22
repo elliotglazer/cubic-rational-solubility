@@ -1,0 +1,5 @@
+Rational identities OK: Vélu, pullback, norm, scalar, shifted equation
+F3 solutions (c,j,epsilon,G,K): [(1, 1, 1, 2, 1), (1, 1, -1, 2, 1), (-1, 1, 1, 0, 0), (-1, 1, -1, 0, 0)]
+Small possible value of v(H) is 1/3
+Limit and nodal splitting identities OK
+Marked source (1,42): good point counts [3, 12] ; cubic residues mod 103: [1, 56]

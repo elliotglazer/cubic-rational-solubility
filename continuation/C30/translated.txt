@@ -1,0 +1,3 @@
+section count 127 18
+Macaulay 6 210 192 18 4
+Plucker rank lower bounds Counter({28: 48620})

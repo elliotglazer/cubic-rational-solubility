@@ -1,0 +1,2 @@
+Reduced digit and j displacement checks: 59049
+Full cocycle and all three frame choices: 5000 random triples

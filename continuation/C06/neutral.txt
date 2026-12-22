@@ -1,0 +1,14 @@
+cyclotomic
+t 1 dims 4 4 5 pivots [1, 4, 5, 7, 9]
+t 2 dims 4 4 5 pivots [1, 2, 5, 8, 9]
+t 4 dims 4 4 5 pivots [2, 4, 7, 8, 9]
+t 5 dims 4 4 4 pivots [5, 7, 8, 9] extras []
+t 7 dims 4 4 5 pivots [4, 5, 7, 8, 9]
+t 8 dims 4 4 4 pivots [5, 7, 8, 9] extras [8, 14]
+pure
+t 1 dims 4 4 5 pivots [1, 4, 5, 7, 9]
+t 2 dims 4 4 5 pivots [1, 2, 5, 8, 9]
+t 4 dims 4 4 5 pivots [2, 4, 7, 8, 9]
+t 5 dims 4 4 4 pivots [5, 7, 8, 9] extras []
+t 7 dims 4 4 5 pivots [4, 5, 7, 8, 9]
+t 8 dims 4 4 4 pivots [5, 7, 8, 9] extras [8, 14]

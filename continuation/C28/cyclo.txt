@@ -1,0 +1,2 @@
+raw class triples by rank {0: 9, 1: 48}
+normalized patterns by type {'triple': 19, 'zero paired': 15, 'opposed pairs': 8, 'outer loose': 1, 'inner loose': 2, 'beta': 6, 'alpha single': 2, 'monochrome pairs': 8, 'alpha pairs': 6}

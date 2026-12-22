@@ -1,0 +1,52 @@
+We record a more precise comparison which will lower the required
+working degree. Use the choice of \(\alpha,\beta\) in the proof of
+Lemma~\ref{lem:row} throughout. With this choice one may take
+\(\epsilon=-1\). At \(u=0\) the three points there have scaled
+\(x,y,p\) respectively proportional over \(k_0\) to
+\(\omega_i,1,\omega_i^{-1}\), all nonzero. Absorb these factors
+in the coordinates, multiplying the first pure coefficient by
+\(2s-1\) and the third by its inverse. This exhibits a point on
+the torsor for \(w+\rho\), with third coordinate nonzero.
+
+\begin{lemma}\label{lem:blocks}
+At each of the six mixed triangle targets, with characters
+\(\rho\pm\sigma\) up to sign, one has \(w(c)=\rho(c)\) over
+\(k_0(c)\). At each of the six row targets one has \(\rho(c)=0\).
+\end{lemma}
+\begin{proof}
+Use \(Y\) from \eqref{eq:sextic}, and put
+\[
+ Z=Y^3,\quad L_1=a_1 Z+b_1g^2,\quad N_1'=a_1 Z-b_1g,\qquad
+ A_*=-\theta g^2,\quad B_*=\theta g .
+\]
+The triangle equation becomes
+\[
+ (YL_1+gN_1')^3+gL_1N_1'a_1d_6(Y)=0 .
+\]
+Its left side equals
+\[
+ ZL_1^3+g^3(N_1')^3+
+          gL_1N_1'(a_1 Z^2+a_1\kappa Z+b_1g^3)
+                 =a_1^3\tau\prod_{i=1}^4(Z-Z_i)
+\]
+where, putting \(R_*=\big((s^2+2s+4)/(s-1)\big)^3\), one has
+\[
+ \left(\frac{Z_i}{R_*}\right)_{i=1}^4
+ =\left(\frac{(s+1)(2s-1)}{2s(2-s)},
+      \frac{2s-1}{4(s+1)(2-s)},\frac1{s^2(2-s)},
+      \frac{2s-1}{8s^3}\right).
+\]
+These identities follow by expansion with
+\(F=s^2+2s+4,\ G=4s^2+2s+1,\ g=FG/(2s(s-1)^2)\),
+\(\theta=-(2s-1)F^2/((2-s)G^2)\) and \eqref{eq:sextic}.
+Direct substitution also gives
+\[
+            B_*\frac{A_*-Z_i}{B_*-Z_i}=Z_{5-i}.
+\]
+The left side represents w, since \(w=[L_1/(B_*^2 N_1')]\).
+Using \(D=2(s+1)^2/s\) and \(8Hs=(2s-1)(2-s)\),
+the four classes \([Z_i]\) are respectively
+\(-\rho-\sigma,-\rho+\sigma,\rho,\rho\).
+The first two blocks are thus mixed and have reading \(\rho\).
+At the last two blocks the row itself is a cube.
+\end{proof}

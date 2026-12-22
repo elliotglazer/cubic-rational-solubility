@@ -1,0 +1,2 @@
+Two lower gauges and B*, Q* identities hold as polynomials over F_3.
+Local variation (3) holds modulo a scalar first pairing.

@@ -1,0 +1,732 @@
+\section{Simultaneous first spaces and their witnesses}
+\label{add:profiles}
+
+We use the non-elementary alternatives of
+Section~\ref{wildext:general}, with \(d,\theta\ne0\) and \(d,L\)
+independent. Write \(n=v_3(a)\), and let \(d_3\) denote the local
+class at three. Here \(n=2\) is already treated in the wild
+argument. Use the local Kummers of Sections~\ref{wildext:profiles}
+and~\ref{wildext:fixed}. We first give all target dimensions and
+then prove simultaneous attainability, including the positions
+of the witnesses needed in Section~\ref{wildext:primary}. In
+particular the surfaces and both elliptics use one scalar.
+
+Let \(K_i\) denote the odd first local conditions and \(D_i\) the
+additive first local conditions, for \(i=1,2,F\). The same notation
+denotes their sums on a recording set. These are mutual annihilators,
+using the metric \((-1,1)\) on the surface axes \(t,e\).
+Use \(\mathcal A_i,\mathcal B_i\) for the corresponding global
+additive and odd first spaces, including torsion. Put
+\[
+ A=\langle s,\theta\rangle,\qquad B_0=\langle\tau,d,L\rangle,\qquad
+ R_F=A^2\cap D_F,\qquad r=\dim R_F .
+\]
+For a first surface pair \(\delta\) write
+\(\delta=\delta_t t+\delta_e e\). The odd first space on the
+surface will always be
+\begin{equation}\label{add:oddF}
+                  \mathcal B_F=\langle\tau t,dt,(\tau+d)e\rangle.
+\end{equation}
+Its additive space will have dimension \(2r\), with
+\begin{equation}\label{add:addF}
+            \mathcal A_F= R_F\oplus
+                  \langle\delta^1,\ldots,\delta^r\rangle.
+\end{equation}
+All \(2r\) scalar components of these witnesses will be independent
+modulo \(\mathcal A_1+\mathcal A_2\).
+
+\subsection{Tame choices and the field}
+
+We use even degrees \(N\) prime to three throughout this section.
+A local copy means one prescribed completion of the chosen field.
+Fixed tame data are over the rational prime if it splits the sign,
+and over its unramified quadratic extension otherwise, except for
+specified nonsplit copies below. Use a basic copy of this kind at
+each of the finitely many initial tame primes. We may double it.
+Further split copies can kill \(d,\theta\) at toric places, by a
+bounded extension. The remaining degree at each initial prime is
+filled by one unramified extension of even degree whenever needed.
+Take even total prescribed degree at that prime. There are then only
+boundedly many additional toric copies. To test a proposed fixed
+row, the basic copy already tests every further unramified extension
+of even degree with the restricted data. Thus the multiplicity choices
+below can be made after determining \(r\). In the few specified
+nonsplit tame copies \(\theta=0\).
+
+At a sign-split ramification of \(d\) take the indicated negative or
+positive scalar, respectively \(\tau=-d,d\). With \(U_{\rm nr}\)
+the unramified line, the odd local table is
+\[
+\begin{array}{c|cccc}
+ &K_1&K_2&K_{F,t}&K_{F,e}\\ \hline
+ -&\langle d\rangle&\langle d\rangle&\langle d\rangle&U_{\rm nr}\\
+ +&\langle d\rangle&U_{\rm nr}&\langle d\rangle&\langle d\rangle .
+\end{array}
+\]
+Here each local surface condition is the direct sum on the two axes.
+The additive lines are the same after identification over the
+sign-split field. The corresponding \(s\) values are \(0,\theta\).
+We can arrange split copies even at a rational prime inert for the
+sign without losing the ramification of \(d\). Whenever both signs
+are used we take many copies of each at one suitable prime.
+
+At a tame toric site with \(T=1\) the two elliptic conditions are
+unramified, and the surface is a diagonal \(z(t+k e)\) with
+\(k=\pm1\) and the entire local scalar space allowed for \(z\).
+A marked toric copy with \(d=\theta=0\) uses \(s\ne0\) as in
+Section~\ref{wildext:profiles}. Unmarked copies killing these
+characters use the zero lift. At other split tame sites with
+\(d=0,\theta\ne0\) the mixed profiles use the true difference
+axis with \(s=-\theta\). The profiles with \(s=0\) use the corrected
+local lifts of Section~\ref{wildext:fixed}. At ordinary tame places
+use the corresponding unramified or torsion choices.
+
+In every case also take a good sign-split rational prime with
+\(d=\theta=0\), \(L\ne0\) unramified, chosen by Chebotarev using the
+independence of \(d,L\) and the opposite sign of \(\theta\).
+Take ramified scalar and zero lift there. The common graph on all
+axes excludes \(L\) in each coordinate. This site forces independence
+of \(\tau,d\), since \(d\) is nonzero at a prescribed site elsewhere.
+A ramification of \(d\) away from three is available whenever used
+below. For \(n\ne1\) in the mixed cases it follows from tame
+ramification of \(\theta\), and for \(d_3=0\) it follows directly
+from \(d\ne0\) over \(\Q\).
+
+Choose the degree and signature specified below, and impose at a
+further prime, unramified in the line and sign field, an Eisenstein
+polynomial of degree \(N\). Weak approximation of the coefficient
+tuples with the prescribed local factorizations, including the
+signature, gives one field with these completions. Total ramification
+at the further prime makes it disjoint from the line and sign field.
+One may take this prime completely split in that field and of good
+reduction. In particular the even degree does not remove the
+involution on the line data. The later sign splittings use the
+order-two quotient with three-group kernel.
+
+Take the recording set \(S\) of the first interpolation including the
+class group and localization conditions of the wild argument. The
+relaxed additive image \(H\) has dimension
+\[
+ h=1+r_2+l,\qquad U=\bigoplus_{v\in S}H^1(k_v,\F_3),\qquad u=\dim U,
+\]
+where \(r_2\) counts complex places and \(l\) finite sign-split
+places of \(S\). The relaxed odd image is \(H^\perp\) under the sum
+of local cups. In this formula the scalar localization maps are
+injective, and \(H\) may subsequently change by
+Proposition~\ref{c22:generalmove}. Write \(k_i=\dim K_i\).
+At a finite place of local scalar dimension \(u_v\), a sign-split
+copy has odd dimensions \((u_v/2,u_v/2,u_v)\) by local duality,
+where \(u_v=2\) away from three and \(u_v=2+[k_v:\Q_3]\) above
+three. At a nonsplit copy \(u_v\) is one less. At further ordinary
+unramified places and good split scalar graphs the increments in
+\(k_1,k_2,k_F\) equal \(1,1,2\) times the increment in \(l\).
+They also give zero difference in all the local dimension comparisons
+below. Thus the indices can be prescribed before the field and
+interpolating twist are constructed.
+
+\subsection{The mixed profiles}
+\label{add:profilesmixed}
+
+Use this case for \(n<0\), for \(n\ge4\) with \(d_3\ne0\), and
+for \(d_3=0\) with a sign-inert tame ramification of \(d\). The
+last option includes \(n=1\). The target is
+\begin{equation}\label{add:mixedtable}
+\begin{array}{c|cc}
+ &\mathcal A_i&\mathcal B_i\\ \hline
+ E_1&A\oplus\langle\gamma\rangle&\langle\tau,d\rangle\\
+ E_2&\dim m_2,\quad s-\theta\in\mathcal A_2&
+                              \langle\tau-d\rangle\\
+ F&\text{as in \eqref{add:addF}}&\text{as in \eqref{add:oddF}} .
+\end{array}
+\end{equation}
+In these profiles \(\dim A=2\). Usually
+\(A\cap D_2=\langle s-\theta\rangle\). If \(n=1\) and \(\theta\)
+is unramified away from three, \(A\subset D_2\) and \(m_2=3\).
+The extra additive elliptic rows on the two elliptics are independent
+modulo \(A\).
+
+Use both signs at a tame ramification of \(\theta\) if there is
+one, and otherwise at a tame ramification of \(d\). At a common
+ramification of \(d,\theta\), \(\theta\) is a nonzero multiple of
+\(d\), so the positive copy excludes \(\theta\) from \(D_2\) and
+the negative copy excludes \(\theta e\) in a fixed surface row,
+since \(s=0\) there. The local projections put \(s\) in \(D_1\)
+and \(s-\theta\) in \(D_2\). In these cases \(\theta\) belongs to
+\(D_1\) everywhere by the prescribed tame choices and the wild
+descriptions below. The positive tame choice forces the odd
+combination on \(E_2\) to be \(\tau-d\) up to scale, and the
+negative one forces the \(e\)-component on \(F\) to be a multiple
+of \(\tau+d\). Together with the good prime excluding \(L\)
+and the local torsion and \(d\) projections this proves
+\begin{equation}\label{add:mixedodd}
+ B_0\cap K_1=\langle\tau,d\rangle,\quad
+ B_0\cap K_2=\langle\tau-d\rangle,\quad
+ B_0^2\cap K_F=\langle\tau t,dt,(\tau+d)e\rangle .
+\end{equation}
+
+\paragraph{Valuations other than one.}
+At three use the two pure-axis descriptions of
+Section~\ref{wildext:profiles}. Write \(K(T)\) for the odd
+elliptic condition on the scalar \(T\). The surface axes are
+\(K(1/T),K(TD)\) for \(n\ge4\) and \(K(T),K(4/T)\) for \(n<0\).
+At a degree-27 copy use
+\[
+ K_\circ=\Q_3(\sqrt[3]{3},\sqrt[3]{4},\Q_3(\zeta_9)^+)
+\]
+and a uniformizer \(\pi\) there. This is the totally ramified
+extension of Section 8 of the wild argument. After adjoining
+\(\zeta_3\) the radicals \(3,4,\zeta_3\) are independent by valuation
+and unit grades two and one respectively, and their span misses
+the unramified line of grade three. The extension kills \(d,L\),
+and here \(\theta_3=0\). The local odd dimensions are
+\begin{equation}\label{add:fillers}
+\begin{array}{c|ccc|r}
+ T&k_{1,v}&k_{2,v}&k_{F,v}& k_{F,v}-2k_{1,v}\\ \hline
+ \pi&15&15&29&-1\\
+ \pi^2&14&14&29&1\\
+ 1&13&13&26&0 .
+\end{array}
+\end{equation}
+Indeed \(K(T)\) and \(K(1/T)\) are the two surface axes in
+one order or the other. For the first two rows their sum is the
+entire odd space by the complementary unit grades and torsion
+calculation in the wild argument, Sections 5 and 8. The proof for
+\(K(1)\) in its Section 8 applies unchanged, since the scalar
+elliptic equation and field are the same. Thus the two additive
+surface axes in either nontrivial row have zero intersection.
+
+For \(n\ge4\) take marked \(T=\pi\) copies with \(s\ne0\)
+excluded from the additive \(t\) projection, and split marked tame
+toric copies killing \(\theta\). These prove independence of
+\(s,\theta\) and exclude the \(s t\) and then the \(s e\)
+coefficients in \(R_F\). Consequently \(R_F\) is zero or
+\(\langle\theta t\rangle\), as decided by testing \(\theta t\)
+at the other places. For \(n<0\) use zero lifts on the degree-27
+copies and mark each available tame toric slope on split copies
+killing \(\theta\). Again \(s,\theta\) are independent. When both
+slopes occur, both \(s\) coefficients vanish in \(R_F\). When there
+is just one slope \(k\), the row \(s(t+k e)\) is allowed everywhere.
+At three this follows because the first elliptic and the surface
+\(t\) conditions agree and \(s+\theta=s\) is in the surface \(e\)
+projection. At tame places use the marked diagonal, the two
+ramification choices and the ordinary direct conditions. Hence
+\(R_F\) has as basis the admissible subset of
+\(\theta t,s(t+k e)\). In particular \(r\le2\).
+
+The desired indices in all mixed cases are
+\begin{equation}\label{add:mixedindices}
+ k_1-h=-1,\qquad k_2-h=1-m_2,\qquad k_F-2h=3-2r .
+\end{equation}
+Before the degree-27 copies, the following table gives the two
+differences \(\Delta=k_1-k_2,\ c=k_F-2k_1\).
+Use \(C=\Q_3(\sqrt[3]3)\), \(W=\Q_3(i)\) and the prescribed scalar
+of Section~\ref{wildext:profiles} on \(W\). The signs at three
+denote \(\tau=\pm d\).
+\begin{equation}\label{add:wildbudget}
+\begin{array}{c|c|r|rr|r}
+ \text{case}&\text{copies above three}&\text{degree}&\Delta&c&m_2\\\hline
+ n\ge4,\ n\equiv1\pmod3&\Q_3^-&1&-1&0&1\\
+ n\ge4,\ n\equiv2\pmod3&\Q_3^-&1&1&-3&3\\
+ n\ge6,\ 3\mid n,\ D\sim2&C^+,2W&7&-1&-2&1\\
+ n\ge6,\ 3\mid n,\ D\sim4&C^+,2W&7&1&0&3\\
+ n\ge6,\ 3\mid n,\ d_3=0&\Q_3,\ T=1&1&3&-1&5\\
+ n<0&2\Q_3^-,3\Q_3^+&5&3&-2&5
+\end{array}
+\end{equation}
+In the \(d_3=0\) row the differences include three positive and
+one negative rational copies at one sign-inert tame ramification
+of \(d\). Their odd triples are \((1,0,2)\) and \((1,1,1)\)
+respectively by torsion and the vanishing of the unramified odd
+line at a nonsplit tame site. The rational wild triple there is
+zero. All other initial tame places in this table are split.
+For the first two rows the rational negative triples are
+\((1,2,2)\) and \((2,1,1)\). The \(C\) triple is \((1,2,2)\),
+while \(W\) gives \((2,2,3)\) or \((2,1,4)\) respectively by the
+unit calculation of Section~\ref{wildext:profiles}. The last row
+uses \((1,1,1)\) and \((1,0,2)\) on its negative and positive
+copies. These give the displayed differences directly.
+
+Choose the number of \(\pi^2\) copies minus the number of \(\pi\)
+copies equal to \(5-2r-c\). Add arbitrarily many balanced pairs
+of the two types, leaving many unmarked pairs. Then add enough
+\(T=1\) copies to make the degree even and \(r_2=k_1-l\) feasible.
+Each such copy increases \(r_2\) by \(13\) against \(27/2\) in
+\(N/2\). All initial degrees in \eqref{add:wildbudget} are prime
+to three and stay so. This gives \eqref{add:mixedindices}.
+The final padding can also accommodate any fixed numbers of tame
+copies used for the dimension estimates below.
+
+\paragraph{Valuation one with an inert ramification.}
+Here \(d_3=0\). Write \(k_3\) for the wild surface slope and put
+\[
+       C_2=\Q_3(\sqrt3),\qquad P=\Q_3(\zeta_9,i).
+\]
+Use \(T=1\) on these copies. On \(C_2\) the odd elliptic dimension
+is zero. Indeed set \(\pi=\sqrt3\). All units of depth three are
+cubes, since cubing in grade one gives \(a\mapsto a+a^3\) in
+grade three, a bijection on \(\F_3\), and higher grades are covered
+by the logarithm. On \(Y(Y+1)=X^3\), any nonzero valuation of a
+factor is divisible by three. Thus a nonunit case has trivial
+reading, using \(1+Y\) for small \(Y\) and \(1+1/Y\) for large
+\(Y\). If both are units, \(b=2Y+1\) lies in the maximal ideal and
+\(1-b^2\sim4=1+\pi^2\) modulo cubes, impossible in grade two.
+The odd surface dimension on \(C_2\) is three by the full diagonal
+description. The true difference-axis lift there has
+\(s=-\theta\ne0\), since \(\theta_3\ne0\) survives the quadratic
+extension. The split degree-twelve copies \(P\) have
+\(\theta=0\) and odd dimensions \((7,7,14)\).
+Take a marked \(P\) with \(s\ne0\) and many unmarked copies.
+In particular, all wild split copies used here have \(\theta=0\).
+
+The mark on \(P\) proves independence of \(s,\theta\) and forces
+the \(s\) coefficients of a fixed surface row to follow the wild
+slope. The \(C_2\) condition then forces the same for the \(\theta\)
+coefficients. If \(\theta\) ramifies tamely, the negative copy
+there excludes its slope row. Marking an available opposite tame
+toric slope on copies killing \(\theta\) excludes the \(s\) row.
+In the absence of either exclusion the elementary case of
+Section~\ref{wildext:toric} applies. Thus \(r\le1\).
+With a single slope and tame ramification of \(\theta\), the
+possible row is \(s(t+k_3 e)\), by the same local tests as above.
+With \(\theta\) unramified away from three, the possible row is
+\(\theta(t+k_3 e)\), tested at all the remaining tame copies.
+Here \(\theta\) also belongs to \(D_2\), since it vanishes at
+ramification of \(d\), and at three the two elliptic conditions
+coincide.
+
+Use \(J\) copies of \(P\) counting the marked copies. At one
+sign-inert rational ramification of \(d\) take a positive rational
+copy, together with a negative rational one for \(r=0\) or a
+nonsplit cubic copy killing \(d\) for \(r=1\). The latter is
+obtained by adjoining a cube root of \(D\), and uses trivial scalar.
+There \(\theta=0\), all odd first images are zero by the ordinary
+tame or near-root description, and the zero lift suffices.
+All other prescribed tame copies are split. We obtain
+\[
+\begin{array}{c|c|r|rr|r}
+ r&\text{nonsplit wild copies}&N&
+       k_1-l-N/2&k_F-2l-N&k_1-k_2\\\hline
+ 0&2C_2&4+12J&0&5&1\\
+ 1&C_2&2+12J&0&3&1 .
+\end{array}
+\]
+Thus \(r_2=N/2\) gives \eqref{add:mixedindices} with \(m_2=3\).
+The degree is prime to three.
+
+\subsection{A zero projection with both tame signs}
+\label{add:profilesequal}
+
+Suppose now \(d_3=0\) and every tame ramification of \(d\)
+splits the sign. We have \(n=1\) or \(n\ge6,\ 3\mid n\).
+For this and the next two cases impose
+\(s=0,\ A_{1,v}=0\) as in Section~\ref{wildext:fixed}, using the
+restricted interpolation of Proposition~\ref{c22:restrictedprop}.
+Thus \(A=\langle\theta\rangle\). In every case \(\theta\) belongs
+to \(D_1\cap D_2\).
+
+First suppose there is a ramification of \(d\) with \(\theta=0\).
+Use both tame signs there and only negative copies at the other
+ramifications. Then \eqref{add:mixedodd} still holds. The first
+spaces on \(E_1,E_2\) are to be
+\begin{equation}\label{add:equaltable}
+\begin{array}{c|cc}
+ &\mathcal A_i&\mathcal B_i\\ \hline
+ E_1&\langle\theta,\gamma\rangle&\langle\tau,d\rangle\\
+ E_2&\langle\theta\rangle&\langle\tau-d\rangle .
+\end{array}
+\end{equation}
+For \(n\ge6\) the negative copies at tame ramification of \(\theta\)
+leave at most \(\theta t\) as a fixed surface row. At \(n=1\) the
+rational wild diagonal leaves at most \(\theta(t+k_3e)\). Again test
+the one possible row at all other places, giving \(r=0\) or \(1\).
+The required indices are
+\begin{equation}\label{add:equalindices}
+                     k_1=k_2=h,\qquad k_F-2h=3-2r .
+\end{equation}
+
+For \(n\ge6\) take two rational wild copies with \(T=1\) and
+zero lift. Use the degree-27 table \eqref{add:fillers} with
+zero lifts, excess \(3-2r\) of \(\pi^2\) over \(\pi\), many
+unmarked pairs, then enough \(T=1\) copies for even degree and
+the signature \(r_2=k_1-l-1\). This gives \eqref{add:equalindices}.
+As above the counts can accommodate arbitrarily many prescribed
+tame copies.
+
+At \(n=1\) take one rational \(T=9\) place, restrict the same
+local Kummer to
+\[
+ C_{3,f}=\Q_3(\sqrt[3]3)\,\Q_3^{\mathrm{ur},f},
+      \qquad f=3\ (r=0),\quad f=1\ (r=1),
+\]
+and take \(J\) split \(P\) copies with trivial scalar and zero lift.
+The superscript \(\mathrm{ur},f\) denotes the unramified extension
+of degree \(f\). The rational odd triple is \((1,1,3)\) by the
+diagonal modulo torsion description in Section~\ref{wildext:fixed}.
+On \(C_{3,f}\) the scalar becomes a cube and the triple is
+\((f+1,f+1,3f+1)\).
+
+Here are the details of the elliptic count on \(C_{3,f}\).
+For \(\pi^3=3\) the nonzero unit grades modulo cubes are \(1,2,4\),
+of residue dimension \(f\) each. Cubes from grade one remove grade
+three by the residue Frobenius, and every unit of depth at least
+five is a cube by the logarithm. Small roots of
+\(Y(Y+1)=(\pi z)^3\) give all of grade four, since
+\[
+               (1+Y)/(1+\pi z)^3\equiv1-\pi^4 z\bmod\pi^5 .
+\]
+All nonunit cases give at most that grade by the valuations of the
+factors. If both factors and \(2Y+1\) are units, then \(Y\) is
+Teichm\"uller modulo \(\pi^3\). Indeed its product is a cube and
+hence Teichm\"uller modulo \(\pi^3\), the lift of its residue
+in the unramified field satisfies the same equation modulo three,
+and the derivative is a unit. If \(b=2Y+1\) is in the maximal
+ideal, use \(1-b^2\sim4\). As
+\(4/(1+\pi)^3\equiv1-\pi^4\bmod\pi^5\), one must have
+\(v_\pi(b)=2\) and leading coefficient \(1\) or \(-1\).
+This gives precisely one further dimension, realized by taking
+\(b=\pi^2\). The surface count follows from the full diagonal.
+
+Consequently
+\[
+\begin{array}{c|r|r|r|r}
+ r&N&k_1-l&r_2&N-2r_2\\ \hline
+ 0&10+12J&5+6J&4+6J&2\\
+ 1&4+12J&3+6J&2+6J&0 .
+\end{array}
+\]
+These choices have degree prime to three and the required indices.
+The rational \(T=9\) prescription gives a nonzero \(\theta\)
+regardless of what survives on the other copies.
+
+\subsection{All negative with active cyclotomic digit}
+\label{add:profilesactive}
+
+Continue with \(d_3=0\) and sign-split ramifications of \(d\),
+but now suppose every such ramification has \(\theta\ne0\).
+Take only negative copies there. Write \(\mu\) for the cyclotomic
+digit. In this subsection assume it is nonzero at some such prime.
+The two elliptic first conditions agree everywhere. At a negative
+ramification the unramified surface \(e\) line excludes \(\theta e\),
+so the fixed surface row can only be \(\theta t\). At \(n=1\) the
+wild diagonal excludes that as well and \(r=0\).
+
+We prescribe one further odd scalar tuple \(\gamma_-\), also
+written \(\gamma\) when working only with this active case.
+At one active negative copy put \(\gamma_-=d\), and at another
+identical copy put zero. At a private sign-split diagonal copy with
+\(T=1,\ d=\theta=0\) take a nonzero \(\gamma_-\in K_1=K_2\).
+Use a split \(P\) copy at \(n=1\), or a tame toric copy killing
+\(\theta\) at \(n\ge6\). Set all remaining entries to zero. Put
+\(B=B_0+\langle\gamma_-\rangle\) in this case. The tuple annihilates
+\(A\), since \(\theta\) is proportional to \(d\) at the selected
+ramification, and
+\begin{equation}\label{add:activevalue}
+       \sum_{v:\ d\ {\rm ramified\ away\ from}\ 3}
+               \inv_v(\mu\cup\gamma_-)\ne0 .
+\end{equation}
+Only the designated active copy contributes. The chosen two copies
+show independence from \(B_0\), using also the exclusion of \(L\).
+In \(B^2\cap K_F\) the \(e\) coefficient of \(\gamma_-\) is forced
+to vanish by these two copies, and the private diagonal then
+excludes its \(t\) coefficient. Thus the fixed odd surface space
+is still \eqref{add:oddF}. The odd elliptic intersections now give
+the following simultaneous target on both elliptics.
+\begin{equation}\label{add:activetable}
+      \mathcal A_1=\mathcal A_2=\langle\theta\rangle,\qquad
+      \mathcal B_1=\mathcal B_2=\langle\tau,d,\gamma_-\rangle .
+\end{equation}
+We need \(k_1=k_2=h+2,\ k_F-2k_1=-1-2r\).
+
+For \(n\ge6\) use the two rational wild \(T=1\) copies as above,
+the degree-27 table with excess \(-1-2r\), arbitrarily many
+unmarked pairs and sufficient padding for even degree and
+\(r_2=k_1-l-3\). For \(n=1\) put
+\(C'_3=\Q_3(\zeta_9)^+\) and use this table.
+\[
+\begin{array}{c|r|c|rr}
+ \text{completion}&\text{degree}&T&k_{1,v}=k_{2,v}&k_{F,v}\\\hline
+ C'_3&3&\pi&3&5\\
+ C_{3,1}&3&9&2&4\\
+ C_2&2&9&2&4\\
+ P\ \text{each of }J\text{ copies}&12&1&7&14
+\end{array}
+\]
+Here \(\pi\) is a uniformizer of \(C'_3\). On the first and last
+fields \(\theta=d=0\), so use zero lift. On the two middle fields
+restrict the rational \(T=9\) choice of Section~\ref{wildext:fixed}.
+In particular \(\theta\) survives on \(C_2\). The middle cubic was
+computed above. On \(C'_3\) and \(C_2\) the valuations of the
+parameters are \(1,4\), both one modulo three. The complementary
+grade count for \(K(T),K(1/T)\) in Section 5 of the wild argument
+gives dimensions \(3,2\) respectively for \(K(T)\). The nonsplit
+surface at nonzero scalar has its full odd diagonal and one extra
+torsion axis, of total dimension the local degree plus two. This
+gives \(N=8+12J,\ k_1-l=7+6J,\ r_2=4+6J=N/2\), as desired.
+
+\subsection{All negative with inactive cyclotomic digit}
+\label{add:profilesinactive}
+
+Use the same hypotheses and tame signs, now with \(\mu=0\) at
+all tame ramifications of \(d\). Omit \(\gamma_-\) and set \(B=B_0\).
+The fixed odd surface intersection follows from a negative
+ramification and the prime excluding \(L\) as before. Both
+elliptics have the common target
+\begin{equation}\label{add:inactivetable}
+           \mathcal A_1=\mathcal A_2=\langle\theta,x\rangle,\qquad
+           \mathcal B_1=\mathcal B_2=\langle\tau,d\rangle .
+\end{equation}
+Use exactly the wild choices and signature of
+Section~\ref{add:profilesequal}, with the indices
+\eqref{add:equalindices}. The tame sign change at split
+ramification leaves all indices unchanged. Again \(r=0\) if \(n=1\).
+The graph proof below ensures that \(x\) is independent of \(\theta\)
+and of the two components of the extra surface witness if present.
+
+\subsection{The simultaneous subspace argument}
+
+\begin{proposition}\label{add:profileprop}
+In each of the preceding cases, after the indicated first
+interpolation one can choose the common scalar graph so that the
+stated first spaces, including \eqref{add:oddF} and
+\eqref{add:addF}, hold simultaneously. The extra elliptic
+directions on distinct elliptic spaces in
+\eqref{add:mixedtable} are independent modulo \(A\).
+The \(2r\) extra surface coordinates are independent modulo
+\(\mathcal A_1+\mathcal A_2\). A last movement can be made with
+the witness residues specified below. In the mixed and
+two-sign zero-projection cases \(U_z=0\) on the target. In the
+all-negative cases \(U_z\subseteq\langle\tau+d\rangle\).
+\end{proposition}
+
+\begin{proof}
+Set \(B=B_0\) except in the active all-negative case, where
+\(B=B_0+\langle\gamma_-\rangle\). Write
+\(a_*=\dim A,\ b_*=\dim B\). Then \(A\perp B\) by reciprocity
+and the explicit prescription of \(\gamma_-\). In particular,
+before any movement the actual \(s,\theta\) and \(\tau,d,L\)
+belong to the indicated relaxed spaces in opposite signs.
+Use
+\[
+ E=A^\perp/B,\qquad E^\vee=B^\perp/A,\qquad
+ v=u-h-b_*,\qquad w=h-a_* .
+\]
+The two spaces have dimension \(v+w\). We construct a \(v\)-plane
+\(Z\) in \(E\) and take as target \(H_*\) the inverse image in
+\(B^\perp\) of \(Z^\perp\). Thus \(H_*^\perp/B=Z\).
+The additional odd tuple in the active case is imposed only
+on this target. It need not be a global class before moving.
+
+Let \(L_i\) be the image of \(K_i\cap A^\perp\) in \(E\) for
+\(i=1,2\). Write \(m_i\) for the desired additive dimension
+and \(b_i=\dim(B\cap K_i)\) for the prescribed odd dimension.
+The local counts in every case give
+\[
+ k_i-h=b_i-m_i,\qquad k_F-2h=3-2r .
+\]
+The annihilator of \(K_i\) is \(D_i\), so
+\[
+ \dim L_i=k_i-a_*+\dim(A\cap D_i)-b_i
+         =w-m_i+\dim(A\cap D_i).
+\]
+Each is at most \(w\). In the mixed and two-sign zero-projection
+cases \(\dim L_1=w-1\). In the all-negative cases \(L_1=L_2\).
+Choose a \(w\)-plane containing \(L_2\) and take \(Z\) to be a
+uniform random complement to that plane. A fixed projective line
+of \(E\) lies in \(Z\) with probability at most \(3^{-w}\), by
+writing \(Z\) as the graph of a uniform linear map to the
+\(w\)-plane. Thus the cost of any unwanted intersection with
+\(L_1,L_2\) is less than \(1/6\). Avoiding them gives exactly
+\(H_*^\perp\cap K_i=B\cap K_i\), and hence
+\[
+                  \dim(H_*\cap D_i)=h-k_i+b_i=m_i .
+\]
+
+The reduced surface input is
+\[
+       M=\big((D_F\cap(B^\perp)^2)+A^2\big)/A^2
+                       \subset (E^\vee)^2 .
+\]
+The kernel on \(D_F\cap(B^\perp)^2\) is \(R_F\). Since
+\(B^2\cap K_F\) has dimension three, we have
+\[
+       \dim M=2u-k_F-(2b_*-3)-r=2v+r .
+\]
+Consequently \(M\cap(Z^\perp)^2\) has dimension at least \(r\).
+It has dimension exactly \(r\) precisely when the additive surface
+dimension is \(2r\), which forces the claimed odd dimension three
+by duality. All these dimension computations use a single \(Z\).
+
+Here are the local bounds used in the probability estimate.
+Take a fixed margin \(C_0=30\).
+\begin{enumerate}
+\item For each of the four projective scalar directions in
+\(\F_3^2\), the part of \(M\) supported on that direction has
+dimension at most \(v-C_0\).
+\item If \(r=2\), then for every nonscalar
+\(G\in{\rm GL}_2(\F_3)\), the subspace of \(m\in M\) with
+\(Gm\in M\) has dimension at most \(2v+r-C_0\).
+\item For \(r\ge1\) and any nonzero list of \(2r\) coefficients,
+the requirement that the indicated linear combination of the
+\(2r\) components of \(r\) pairs belong to the image of
+\(D_1+D_2\) modulo \(A\) has codimension at least \(C_0\)
+in \(M^r\).
+\item In the mixed case the image of
+\(D_1\cap(D_2+A)\) in \(U/A\) has dimension at most \(v-C_0\).
+\end{enumerate}
+To prove the first bound, compare with the local contributions to
+\(u-k_1=v+O(1)\). For any slope condition modulo \(A\) the
+nonzero linear combination vanishing modulo \(A\) can take at most
+\(a_*\) dimensions of values there, a bounded loss. For the second
+and third bounds, on the unmarked copies specified below the
+restrictions of \(A\) can be taken zero whenever this is used.
+For the third bound, even at other copies
+\(A\subset D_1\), so the condition is independent of the lift.
+Restriction to \(B^\perp\) and quotienting restore at most
+\(2b_*-3+r\) dimensions per surface pair, also bounded. We may
+therefore establish arbitrarily large margins by the following
+local comparisons.
+
+For \(n\ne1\) use arbitrarily many unmarked split toric copies
+with \(d=\theta=0\). They save one dimension on each pure axis,
+at cost at most one on a diagonal. Each balanced pair from the
+first two rows of \eqref{add:fillers} has zero total cost on
+either axis, since the two local additive axis dimensions \(13,14\)
+are exchanged between the two copies. It saves \(27\) dimensions
+on each diagonal by the trivial intersection of the two additive
+axes. Padding copies with \(T=1\) have zero cost. Each negative
+split ramification of \(d\) saves one on each diagonal and
+has zero axis cost. The positive ones have zero axis cost and
+cannot incur a diagonal loss. Fix first enough toric and tame
+ramified copies, then enough balanced wild pairs, then the
+signature padding.
+
+For the third bound choose a pair with a nonzero coefficient
+vector. A pure \(t\) combination ranges freely at each unmarked
+split toric site while \(D_1=D_2\) is only the unramified line.
+A combination with nonzero \(e\) coefficient has image outside
+\(D_1+D_2\) at every negative split ramification, where both
+elliptic lines and the surface \(t\) line agree but the \(e\)
+line differs. Fixing all other pairs cannot increase the kernel
+dimension. For the second bound, used only at \(n<0\), a nonscalar
+diagonal matrix moves the toric slope, imposing zero on the
+entire local pair. A nondiagonal matrix on a nontrivial unmarked
+degree-27 copy forces one of the two entries to vanish, since
+the two surface axes are disjoint. This costs at least thirteen
+dimensions there.
+
+For \(n=1\) let \(J\) be the number of degree-twelve copies of
+\(P\). Each unmarked \(P\) saves seven in either pure axis and
+on the opposite diagonal, at cost seven on the diagonal of
+slope \(k_3\). The number of marked copies stays bounded. Each
+negative split ramification still saves one on both diagonals.
+If a rational ramification of \(d\) is split, take
+\(8J+O(1)\) negative split copies there, and, when both signs
+are used, \(J+O(1)\) positive split copies at the selected
+prime. In the zero-projection case with both signs, take the
+positive copies only at the chosen ramification with
+\(\theta=0\), and use that prime for the growing negative
+block as well. In the mixed case with tame ramification of
+\(\theta\), take the two growing blocks at such a common
+ramification. The available degree \(12J+O(1)\) suffices.
+
+If no rational ramification of \(d\) is split, we are in the
+mixed case and \(\theta\) is tamely unramified. An opposite
+toric slope then exists by the elementary alternative of
+Section~\ref{wildext:toric}. At the inert ramification use
+\(5J+O(1)\) negative and \(J/2+O(1)\) positive split copies
+over the unramified quadratic extension. Their total degree
+\(11J+O(1)\) fits even with the required nonsplit exceptions.
+At the distinct opposite toric prime use \(3J+O(1)\) split
+copies of degree at most two each. These need no killing of
+\(\theta\), since only the bounded marked copies require it.
+They save one on the wild slope and cost one on its opposite.
+Thus the total savings on these two slopes grow at least as
+\(J+O(1)\) and \(9J+O(1)\) respectively. For the third bound
+in either case, the pure \(t\) projection saves seven at each
+unmarked \(P\) and every combination with an \(e\) coefficient
+saves one at each negative split ramification as before. No
+second bound is needed for \(n=1\).
+
+Finally on each growing positive split copy the two elliptic
+lines differ. Thus intersecting \(D_1\) with \(D_2\) saves one
+per copy, and allowing \(A\) can restore at most two dimensions.
+This proves the fourth bound in the mixed case. All growth estimates
+allow bounded parity corrections when choosing the repetitions.
+
+For completeness we give the simultaneous incidence count. A fixed
+list in \(E^\vee\) of span dimension \(j\) lies in \(Z^\perp\)
+with probability at most \(3^{-jv}\). Its restriction to the chosen
+\(w\)-plane must retain rank \(j\), since that plane and \(Z\)
+sum to \(E\). In this case exactly \(jv\) entries of the uniform
+graph are imposed. The expected number of projective lines in
+\(M\cap(Z^\perp)^2\) is thus at most
+\[
+                         3^r/2+2\cdot3^{-C_0}.
+\]
+Indeed pairs with independent rows cost \(3^{-2v}\) each,
+and the four rank-one directions use bound 1 with cost \(3^{-v}\)
+per line. The probability that the dimension exceeds \(r\)
+is at most
+\[
+            \frac{3^r/2+2\cdot3^{-C_0}}{(3^{r+1}-1)/2}.
+\]
+Exclude every surviving nonzero rank-one pair separately at
+cost \(2\cdot3^{-C_0}\).
+
+When \(r=2\), consider any two independent surviving pairs.
+If their four components have span dimension two, the second
+pair is a nonscalar invertible transform of the first. Bound 2
+gives probability at most \(48\cdot3^{r-C_0}\). If the dimension
+is three, a nonzero linear combination of the second pair equals
+a combination of the first. There are fewer than \(81\) relations.
+For a fixed first pair the possible second pairs lie in a fibre
+of dimension at most \(v-C_0\) by bound 1. The probability is
+therefore at most
+\[
+             81\cdot3^{2v+r+v-C_0}3^{-3v}
+                        =81\cdot3^{r-C_0}.
+\]
+Finally, for \(r\) surviving pairs with \(2r\) independent
+components, bound 3 and the \(2r\)-row probability give cost
+at most \(81\cdot3^{r^2-C_0}\) for any unwanted combination
+in the image of \(D_1+D_2\). Omit this condition for \(r=0\).
+Bound 4 costs at most \(3^{-C_0}/2\), and excludes any nonzero
+common elliptic extra modulo \(A\), since every such row has
+a representative in \(D_1\cap(D_2+A)\). Adding also the earlier
+\(1/6\), the total failure bound is less than one for each
+\(r=0,1,2\). This proves the claimed dimensions and independence.
+
+By Proposition~\ref{c22:generalmove} the target is reachable.
+For a requested last movement choose a hyperplane of \(H_*\)
+containing \(A\). Its normal may be given the following readings
+simultaneously.
+\begin{itemize}
+\item Give value one on the extra first elliptic row
+\(\gamma\) or \(x\) when needed. If the second elliptic
+also requires a witness on \(\theta\) in the mixed case,
+give value one on its extra row.
+\item For a fixed \(\theta t\) or \(\theta(t+k_3e)\) give the
+corresponding surface witness readings \((1,0)\).
+For \(s(t+k e)\) give the corresponding witness readings
+\((0,1)\).
+\end{itemize}
+The asserted independence permits these prescriptions. If any
+readings are requested, choose a vector of the target with normal
+value one. First move to the sum of the hyperplane and a line
+in \(B_0^\perp\) outside \(H_*\), possible since \(u-h-3>0\)
+for large repetitions. Replace that line by the chosen vector
+in the last movement. The retained rows vanish on the new sites
+and the inserted vector has residue one at the second site and
+zero at the others. These are precisely the required readings.
+We use the Frobenius adjustments of that movement only in the
+subsequent pairing arguments.
+
+The space \(U_z\) is contained in the intersection of the two
+odd elliptic spaces and in the odd surface \(e\) projection
+locally. With both tame signs the intersection is
+\(\langle\tau-d\rangle\), excluded by a negative ramification.
+On the all-negative profiles the same local test leaves at most
+\(\langle\tau+d\rangle\). In the active case the two copies where
+\(\gamma_-\) has different readings separately eliminate its
+coefficient. This proves the last assertion.
+\end{proof}

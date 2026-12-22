@@ -1,0 +1,19 @@
+mixed defect= 0 dE,dB= 0 0 seed= 7 trial= 4 dim(U,H,D,E,Y)= 34 17 17 13 4 dim(A_P,B_P)= 3 3
+pure defect= 0 dE,dB= 1 0 seed= 7 trial= 5 dim(U,H,D,E,Y)= 37 20 18 13 7 dim(A_P,B_P)= 4 4
+pure defect= 0 dE,dB= 1 -2 seed= 7 trial= 2 dim(U,H,D,E,Y)= 39 22 18 13 9 dim(A_P,B_P)= 6 4
+rank1 defect= 1 dE,dB= 0 0 seed= 7 trial= 7 dim(U,H,D,E,Y)= 36 18 18 15 4 dim(A_P,B_P)= 5 5
+rank2 defect= 1 dE,dB= 0 0 seed= 7 trial= 4 dim(U,H,D,E,Y)= 34 17 17 14 3 dim(A_P,B_P)= 4 4
+mixed defect= 1 dE,dB= 0 0 seed= 7 trial= 17 dim(U,H,D,E,Y)= 36 18 18 14 4 dim(A_P,B_P)= 3 3
+mixed defect= 0 dE,dB= 0 0 seed= 23 trial= 2 dim(U,H,D,E,Y)= 34 17 17 13 4 dim(A_P,B_P)= 3 3
+pure defect= 0 dE,dB= 1 0 seed= 23 trial= 1 dim(U,H,D,E,Y)= 37 20 18 13 7 dim(A_P,B_P)= 4 4
+pure defect= 0 dE,dB= 1 -2 seed= 23 trial= 3 dim(U,H,D,E,Y)= 39 22 18 13 9 dim(A_P,B_P)= 6 4
+rank1 defect= 1 dE,dB= 0 0 seed= 23 trial= 5 dim(U,H,D,E,Y)= 36 18 18 15 4 dim(A_P,B_P)= 5 5
+rank2 defect= 1 dE,dB= 0 0 seed= 23 trial= 10 dim(U,H,D,E,Y)= 34 17 17 14 3 dim(A_P,B_P)= 4 4
+mixed defect= 1 dE,dB= 0 0 seed= 23 trial= 1 dim(U,H,D,E,Y)= 36 18 18 14 4 dim(A_P,B_P)= 3 3
+mixed defect= 0 dE,dB= 0 0 seed= 101 trial= 1 dim(U,H,D,E,Y)= 34 17 17 13 4 dim(A_P,B_P)= 3 3
+pure defect= 0 dE,dB= 1 0 seed= 101 trial= 2 dim(U,H,D,E,Y)= 37 20 18 13 7 dim(A_P,B_P)= 4 4
+pure defect= 0 dE,dB= 1 -2 seed= 101 trial= 5 dim(U,H,D,E,Y)= 39 22 18 13 9 dim(A_P,B_P)= 6 4
+rank1 defect= 1 dE,dB= 0 0 seed= 101 trial= 3 dim(U,H,D,E,Y)= 36 18 18 15 4 dim(A_P,B_P)= 5 5
+rank2 defect= 1 dE,dB= 0 0 seed= 101 trial= 1 dim(U,H,D,E,Y)= 34 17 17 14 3 dim(A_P,B_P)= 4 4
+mixed defect= 1 dE,dB= 0 0 seed= 101 trial= 2 dim(U,H,D,E,Y)= 36 18 18 14 4 dim(A_P,B_P)= 3 3
+36 tame slope trials agree with (6) and (7)

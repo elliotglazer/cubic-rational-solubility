@@ -1,0 +1,474 @@
+\section{The four-dimensional pure complement}\label{sec:cmfour}
+
+We prove the following reduction for the last possible multiplicity
+of a pure summand. The bound on gluing away from three is important.
+A lattice projection integral at three need not be the action of
+an automorphism of an abelian variety.
+
+\begin{theorem}\label{cmfour:main}
+Let $X/\Q$ be everywhere locally soluble and let $m=1$ in
+Lemma~\ref{partition:minority}. Then $X(\Q)\ne\varnothing$
+or $X$ is geometrically cyclic.
+\end{theorem}
+
+\subsection{The scalar ratio}
+
+Use $E=\Q(\zeta)$, $R=\Z[\zeta]$, $\OO=R\otimes\Z_3$,
+$F=E\otimes\Q_3$ and $\lambda=\zeta-\zeta^2$.
+On Hermitian lattices we place the majority type first, as in
+\eqref{scalarell:norm}. The minority elliptic curve $W$ is over
+$\Q$ and has geometric $j$-invariant zero, since it admits the deck
+action. All the following are geometric abelian subvarieties,
+with their fields of definition specified by the Galois action.
+We work over $E$ for the Galois calculations.
+
+For normalization, take $E_*:y^2=x^3+16$ with majority deck action,
+and let $\rho_p$ be its character over $E$ on the $p$-adic Tate
+module, a free rank-one module over $R_p=R\otimes\Z_p$. Put
+\[
+                        \theta_p=\ol{\rho_p}/\rho_p .
+\]
+Here the bar is the involution of the coefficient ring. The
+opposite deck action replaces the character by its conjugate.
+For the actual $W$ there is a single additional finite twist
+$\omega:G_E\to\mu_6$, independent of $p$, since the automorphisms
+of an elliptic curve fixing zero and of geometric $j$-invariant
+zero are the six units of $R$. Divide the action on the entire
+fivefold by $\omega\rho_p$ in each Tate space. We now have
+\begin{equation}\label{cmfour:normalized}
+         \theta_p\ \text{on }W,\qquad
+         \Gamma\subset\mathrm{GL}_4(R)\ \text{on }C .
+\end{equation}
+The second action comes from the action on
+$L=\Hom_R(E_*,C)$ multiplied by $\omega^{-1}$, using the
+period-lattice description above. Thus $\Gamma$ is finite and acts
+by isometries. We make this division only to study lattices and
+gluing. It changes neither stable subspaces nor the isotypic
+decomposition of the pure part. At three the dividing character
+is trivial modulo $\lambda$ on a pro-three group.
+
+\begin{lemma}\label{cmfour:ratio}
+The character $\theta_3$ is trivial modulo $\lambda^3$. Its
+coefficient at $\lambda^3$ is a nonzero additive character
+modulo $\lambda$. For $p\ne3$, the order of the image of
+$\theta_p$ modulo $p^b$, $b\ge1$, is
+\[
+                         p^{b-1}(p-\epsilon_p),
+ \qquad \epsilon_p=1\ \text{for }p\equiv1\bmod3,\quad
+        \epsilon_p=-1\ \text{otherwise}.
+\]
+In particular the two cubic characters at $\lambda^3$ and
+modulo $2$ are independent.
+\end{lemma}
+
+
+\begin{proof}
+The full three-torsion of $E_*$ is rational over $E$. Its nonzero
+points have $x=0$ or $x^3=-64$, by the division polynomial, and
+the corresponding squares of $y$ are $16,-48$. Thus
+$\rho_3\equiv1\bmod3$, implying the asserted vanishing since
+conjugation acts trivially modulo $\lambda$.
+
+Here is a direct way to obtain enough elements in the joint images.
+For any prime ideal of $R$ away from $2,3$ of split rational
+characteristic, Frobenius on the reduction is an Eisenstein
+integer of norm the rational prime. Indeed it commutes with $R$
+and hence belongs to its quadratic field, by the centralizer in
+the rational endomorphism algebra of an elliptic curve. It is
+integral, and its degree is its norm. See, for instance,
+\href{https://ocw.mit.edu/courses/18-783-elliptic-curves-spring-2021/6b139f926bbbe94db322ea23300b0246_MIT18_783S21_notes13.pdf}{Sutherland,
+\emph{Ordinary and supersingular curves}} for the endomorphism
+algebras. Its action on the tangent space of the reduction is zero,
+so the ideal it generates is the specified prime ideal, using
+the tangent embedding of $R$. It is the unique generator
+congruent to one modulo $3$, since $R$ is a PID and the six units
+map bijectively to $(R/3R)^\times$. Its action on Tate modules
+away from the residue characteristic is that of arithmetic
+Frobenius, by reduction of torsion.
+
+Consequently the joint image of the ratios at any finite list
+of primes contains $\ol a/a$ for every $a\in R$ congruent to one
+modulo $3$ and prime to the list and to $2$. Factor its ideal and
+multiply the Frobenius ratios. Inert factors, being rational up to
+the indicated normalization, give ratio one. If using the opposite
+tangent embedding, all ratios are inverted and the conclusion is
+unchanged. Now use the Chinese remainder theorem. At three take
+$a\equiv 1+\lambda^3\bmod\lambda^4$ to obtain the nonzero
+coefficient. At any other prime the image is the unit group
+modulo the rational units, by taking $a\mapsto\ol a/a$.
+Its order is as stated, by counting units in the split and
+unramified quadratic rings. The same argument permits the choices
+at three and two independently.
+\end{proof}
+
+Fix a pro-three Sylow $U$ in the joint image as in
+Lemma~\ref{definitepair:fieldlemma}. Include the original and
+normalized finite data and the three-adic data just used.
+Equivalently one can use a pro-three Sylow of $G_E$ and its
+images, using the open preimages in finite or virtually pro-three
+quotients whenever a field is needed. Independence of the two
+cubic characters persists on $U$ since their joint quotient is a
+three-group.
+
+If the pure fourfold contains an irreducible three-dimensional
+constituent on $U$, use Proposition~\ref{cmthree:minorityresult}.
+In all other cases it splits on $U$ into characters over $E$.
+Indeed irreducible complex representations of a three-group have
+degree a power of three, and $E$ contains the cubic roots.
+A character of order nine would give a full orbit of size three
+over $F$ as well as over $E$ and hence an irreducible constituent
+of dimension three. No larger order fits. An absolutely
+irreducible constituent of dimension three would have to occur
+with a character line, which is defined over $E$ by the same orbit
+bound. Its orthogonal complement then realizes that constituent
+over $F$. Thus in the split case the characters of the normalized
+finite group on $U$ take values in $\mu_3$.
+
+
+\subsection{Axis degrees at three}
+
+For the remainder of the proof suppose that $X(\Q)$ is empty,
+and write $U$ for a pro-three Sylow of $G_E$. All the actions
+on the lines and on $T_3J$ used below factor through the
+virtually pro-three image of Lemma~\ref{definitepair:fieldlemma}.
+After the normalization \eqref{cmfour:normalized} let $\delta_i$
+be the distinct characters on the majority part, and write
+\[
+       \delta_i\equiv 1+\lambda a_i\pmod{\lambda^2},
+       \qquad a_i:U\longrightarrow\F_3.
+\]
+The $a_i$ distinguish the $\delta_i$. Write $\delta_0=\theta_3$
+for the minority character, so $a_0=0$. The rational character
+spaces are orthogonal. On the majority part they are defined on
+the $E$-space of geometric homomorphisms, so define genuine abelian
+factors. We call a character space of dimension one a singleton.
+Choose primitive generators $w_i$ on the singleton lattices and
+$w_0$ on the minority lattice, using integral homology and
+comparison with Tate modules. Write
+\[
+ H(w_i,w_i)=m_i\quad (i>0),\qquad H(w_0,w_0)=-m_0,\qquad
+ v_i=w_i\bmod\lambda .
+\]
+Here $m_i>0$ is the degree of the restricted elliptic polarizing
+line bundle. Use the Hermitian form normalized as in
+\eqref{scalarell:norm}. The form at three is unimodular. For a
+space of higher dimension use its intersection lattice in the
+whole Tate lattice $T$ at three.
+
+\begin{lemma}\label{cmfour:axis}
+The image $S$ of $U$ on the lines is $\mathrm{Rep},A$ or $V$ in
+Proposition~\ref{definitepair:sylow}. The reduction of each
+character lattice lies in $Z$ for $\mathrm{Rep},V$ and in
+$\Pi=\langle u,z\rangle$ for $A$. All singleton degrees and
+$m_0$ are divisible by three. Moreover
+\[
+             v_3(m_0)\le2,\qquad
+             v_3(m_i)=1\quad\text{if }a_i\ne0.
+\]
+\end{lemma}
+
+\begin{proof}
+The action of $U$ on the rational Tate space is abelian, hence
+so is $S$. A generator of the cyclic group $C_9$ would have a
+single Jordan block of length five on $M$. Indeed it has order
+nine there by faithfulness and its fixed space is just $Z$, by
+\eqref{definitepair:rotations}. But our normalized action $R(g)$
+satisfies
+\[
+                   (R(g)^3-1)(R(g)-\theta_3(g))=0 ,
+\]
+and the normalization does not change the reduction on $U$.
+This excludes $C_9$. Proposition~\ref{scalarell:three} excludes
+$I$. The remaining options follow from
+Proposition~\ref{definitepair:sylow}.
+
+The reductions are fixed pointwise by $S$. A vector of nonzero
+norm on any such lattice would give a stable rank-one lift and
+a point by Proposition~\ref{axis:point}. In the rotation model,
+$M^V=Z$, $M^A=\Pi$ and $M^{\rm Rep}=Z+\langle e_2-e_3\rangle$.
+The latter has just one isotropic line. This proves the
+assertions on reductions and divisibility.
+
+Let $P_i$ be the rational orthogonal projection onto an axis.
+By primitivity and unimodularity the least $b$ such that
+$\lambda^bP_i$ is integral at three is $2v_3(m_i)$. For the
+minority projection use
+$R(g)^3-1=(\theta_3(g)^3-1)P_0$, choosing $g$ with
+$v_\lambda(\theta_3(g)-1)=3$ by Lemma~\ref{cmfour:ratio}.
+The multiplier has valuation five, yielding the claimed bound.
+
+Fix a singleton with $a_i\ne0$. To kill the other positive
+character spaces use at most two factors of the form
+$R(g)-\delta_j(g)$. Each can be chosen to have valuation one
+on the $i$-th space. Indeed if there are three other characters,
+two of the differences $a_j-a_i,a_k-a_i$ are independent,
+since a line over $\F_3$ has only two nonzero elements.
+Take $g$ with these two differences equal and nonzero, killing
+both spaces in one operation. The last positive space can be
+killed individually. A further factor $R(g)-\theta_3(g)$ kills
+the minority and has valuation one on our space if $a_i(g)\ne0$.
+Thus a scalar multiple of $P_i$ of valuation at most three is
+integral. Its required valuation is even and positive.
+\end{proof}
+
+\begin{lemma}\label{cmfour:triple}
+If there are three mutually orthogonal majority elliptic axes
+of degree three whose reductions are the same line, then $X$
+is geometrically cyclic.
+\end{lemma}
+
+\begin{proof}
+Normalize the three generators to reduce to the same vector.
+In the three-space the integral lattice contains
+\[
+           L'=R w_1+R(w_2-w_1)/\lambda+R(w_3-w_1)/\lambda .
+\]
+Divisibility at $\lambda$ gives integrality everywhere since
+$\lambda$ is a unit away from three. Its Gram determinant is
+$27/9=3$ and the reduction has rank one, since the bottom block
+has diagonal $2,2$ and off-diagonal $1$ modulo three.
+Hence $\lambda (L')^\sharp\subset L'$. Projection of the whole
+lattice lands in $(L')^\sharp$, even if $L'$ is not saturated.
+Consequently the deck action on this three-space and the
+identity on its complement give an integral polarized
+automorphism. The tangent cone argument in the proof of
+Proposition~\ref{cyclicbridge:definite} now proves geometric
+cyclicity. Only the recovery of the surface from the
+automorphism is used here.
+\end{proof}
+
+
+\subsection{Bounding the degrees away from three}
+
+Let $N$ be the normalizer of $U$ in $G_E$. The normalized action
+of $N$ on the reduction at three fixes $v_0$ and permutes the
+positive character spaces. It preserves the Hermitian form, since
+the divisor $\omega\rho_p$ in the normalization has norm equal
+to the cyclotomic character. For a positive character space $B$
+write $d_B$ for the determinant of its integral Hermitian lattice
+over $R$. This is a positive integer and equals $m_i$ on a
+singleton. We use $x_{(3')}$ for the positive prime-to-three
+part of a positive integer $x$.
+
+\begin{lemma}\label{cmfour:away}
+Assume that for every positive singleton stable under $N$, its
+reduction is fixed pointwise by $N$ in the normalized action.
+If there is a repeated space, assume that it has dimension two,
+reduces to $\Pi$, and its Hermitian form divided by $\lambda$
+reduces to a perfect alternating form.
+Then
+\[
+                    \prod_B (d_B)_{(3')}=(m_0)_{(3')}\in\{1,2\}.
+\]
+If $2\mid m_i$ on a positive singleton, its $\delta_i$ on $U$
+reduces modulo two to $\theta_2$. In particular $a_i\ne0$.
+\end{lemma}
+
+\begin{proof}
+At a rational prime $p\ne3$, the positive intersection lattice
+splits integrally into its $U$-character lattices. Distinct
+characters are distinguished by a unit difference at every prime
+above $p$, or one can use the character idempotents of the finite
+three-group. The discriminant module of this lattice is the
+direct sum of theirs. By the graph description of the gluing in
+the proof of Proposition~\ref{cmthree:minorityresult}, this
+discriminant module agrees equivariantly with $R_p/m_0R_p$
+on the minority side. The normalized action on the latter is by
+$\theta_p$. The comparison is equivariant after normalization
+because we divide on both sides by the same unit scalar.
+At each prime of $R$ above $p$ the respective lengths of the
+positive modules are $v_p(d_B)$, including at split primes as
+the determinants are rational. By cyclicity at most one can
+contribute. Thus
+\[
+                 v_p(m_0)=\sum_B v_p(d_B),
+\]
+and the contributing space, if any, is stable under $N$.
+
+On a stable singleton the normalized image of $N$ consists of
+units of $R$ trivial modulo $\lambda$, hence lies in $\mu_3$.
+On a repeated space the reduction of the image has determinant
+one by the alternating form assumption. Since it fixes the
+nonzero $v_0\in\Pi$, it is a three-group. The kernel of reduction
+lies in a pro-three group, so the entire finite image there is a
+three-group. No matrix of order nine occurs in dimension two over
+$E$, since a primitive ninth root has degree three. Thus the
+action of every element on any contributing space has order at
+most three.
+
+If $b=v_p(m_0)>0$, this gives exponent dividing three for
+$\theta_p(N)$ modulo $p^b$. But $N$ maps onto every finite
+abelian quotient of $G_E$, by the normalizer argument of
+Lemma~\ref{definitepair:fieldlemma}, or by conjugating two
+Sylows inside the preimage of their common image. Hence
+$p^{b-1}(p-\epsilon_p)$ divides three by
+Lemma~\ref{cmfour:ratio}. This forces $p=2$ and $b=1$.
+For a contributing singleton compare the scalars on the
+nonzero discriminant line over $R/2R$. The assertion follows
+since $\theta_2$ is nontrivial there even on $U$.
+\end{proof}
+
+\subsection{Four different positive characters}
+
+Suppose first that all four characters on the positive space are
+different. We treat the possible failure of coincidence of the
+five residual directions.
+
+\begin{lemma}\label{cmfour:directions}
+Either every $v_i$, $0\le i\le4$, spans the same line, or $X$
+is geometrically cyclic.
+\end{lemma}
+
+\begin{proof}
+We need only treat $S=A$ with $\langle v_0,\ldots,v_4\rangle=\Pi$.
+For a relation $\sum c_i v_i=0$, choose integral lifts of the
+coefficients and put $y=(\sum c_i w_i)/\lambda$. By
+Lemma~\ref{cmfour:axis} it is integral and its reduction lies in
+$\Pi^\perp$. For $g\in U$,
+\[
+                    (g-1)\ol y=\sum_i c_i a_i(g)v_i .
+\]
+On $\Pi^\perp$ the image of $g-1$ is in $Z$, and is zero when
+$g$ maps to $I$. Write $\tau:U\to A/I$ for the quotient.
+On $\ker\tau$ we can consequently define for each $g$ a linear
+endomorphism of $\Pi$ by $v_i\mapsto a_i(g)v_i$. If at least
+three directions occur, the endomorphism is scalar. All four
+positive characters would agree on $\ker\tau$, leaving at most
+three choices, which is impossible.
+
+There are therefore two directions. Any two occurrences of a
+direction different from $Z$ have equal $a_i$, by applying the
+display to the relation between them on all of $U$. In the $Z$
+direction the $a_i$ agree on $\ker\tau$. Hence three positive
+axes reduce to $Z$, and one to another line. Normalize lifts so
+that occurrences of a common direction use the same vector.
+
+If $v_0=z$, among the three positive axes above $z$ there is an
+$i$ with $a_i=0$, since those three characters factor through
+$\tau$. The reduction of $(w_i-w_0)/\lambda$ is fixed, hence
+lies in $\Pi$. For the other two positive indices $j,k$ above
+$z$ the reductions of
+\[
+                     (w_i-w_j)/\lambda,\qquad
+                     (w_i-w_k)/\lambda
+\]
+belong to $\Pi^\perp$. Pairing the first with
+$(w_i-w_0)/\lambda$ gives $m_i/3\equiv0\bmod3$.
+Thus the displayed pair has orthogonal reductions, of nonzero
+norms by Lemma~\ref{cmfour:axis}, in the one-dimensional
+nondegenerate quotient $\Pi^\perp/\Pi$. This is impossible.
+
+Otherwise the positive index $i$ outside $Z$ has $a_i=0$
+and $v_i=v_0$. Its space is $N$-stable, since it has the
+unique trivial positive character on $U$. The saturated
+two-space for $w_i,w_0$ has basis $w_0$ and
+\[
+                  y=(w_i-c w_0)/\lambda^b
+\]
+where $b\ge1$ is maximal and $c\in\OO^\times$. Indeed maximality
+makes the reductions independent and such $b$ is bounded by
+pairing with $w_0$. For all $g\in U$, $(g-1)\ol y$ belongs to
+$\langle v_0\rangle$, by computing with the two characters.
+By \eqref{definitepair:rotations}, if the span of all these
+differences on $A$ is a nonzero line, it is $Z$. Thus $\ol y$
+is fixed and the two-space reduces to $\Pi$. The normalized
+actions of $N$ on $w_i,w_0$ are both trivial modulo $\lambda$,
+since $v_i=v_0$. Hence every element acts unipotently on $\Pi$,
+also in the indicated saturated basis. It preserves $Z$ because
+it permutes the remaining three positive axes. It therefore
+fixes $z$ as well.
+
+Apply Lemma~\ref{cmfour:away}. For the three positive indices
+$j$ over $z$ we have $a_j\ne0$ and thus $m_j=3$ or $6$, with
+at most one $6$. For any two of them the reduction of
+$(w_j-w_k)/\lambda$ lies in $\Pi^\perp$ and is not fixed by
+$A$ since $a_j\ne a_k$. Its norm is nonzero in
+$\Pi^\perp/\Pi$, so $(m_j+m_k)/3$ is nonzero modulo three.
+All three degrees are therefore three. Lemma~\ref{cmfour:triple}
+gives the conclusion.
+\end{proof}
+
+
+\begin{lemma}\label{cmfour:collision}
+If all five singleton reductions span the same line, then $X$
+is geometrically cyclic.
+\end{lemma}
+
+\begin{proof}
+Choose the signs so that $v_i=v_0=v$ for all five. This vector
+is fixed by $N$ in the normalized action. At least three positive
+characters have $a_i\ne0$, with degree three or six, at most one
+six, by Lemmas~\ref{cmfour:axis} and~\ref{cmfour:away}. If there
+are three positive degrees equal to three we are done by
+Lemma~\ref{cmfour:triple}. The only other possibility has one
+positive $i$ with $a_i=0$, $9\mid m_i$, $2\nmid m_i$ and
+another positive degree equal to six. In particular
+$(m_0)_{(3')}=2$ and $(m_i)_{(3')}=1$.
+
+Again let $b\ge1$ be maximal with
+$y=(w_i-c w_0)/\lambda^b$ integral, $c\in\OO^\times$. Then
+$\ol y$ is independent of $v$. Applying $R(g)-1$ with
+$v_\lambda(\theta_3(g)-1)=3$ as before gives $b\le3$, since
+$\delta_i=1$ on $U$. If $b\le2$, then $\ol y\in v^\perp$
+by pairing with $w_i$. The three vectors
+\[
+           (w_j-w_i)/\lambda,\qquad j>0,\quad j\ne i
+\]
+also reduce into $v^\perp$. Their Gram matrix is diagonal
+modulo $\lambda$ with entries $m_j/3\ne0\bmod3$, because
+$9\mid m_i$. They span $v^\perp/\langle v\rangle$ upon
+reduction. Yet each pairs trivially with $\ol y$, since
+$v_\lambda(m_i)\ge4>b+1$, a contradiction. For $b=3$,
+pairing $y$ with $w_0$ gives $9\mid m_0$, hence $m_0=18$.
+Now the norm of $y$ gives
+\[
+                   m_i\equiv 18c\ol c\pmod{27}.
+\]
+Since $c\ol c\equiv1\bmod3$, this is impossible for a power of
+three. This completes the proof.
+\end{proof}
+
+\subsection{A repeated positive character}
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{cmfour:main}]
+We are left with repetition. By Lemma~\ref{cmfour:axis}
+the line group is $A$ and any repeated space $B$ has dimension
+two and reduces to $\Pi$. For another positive character, any
+primitive axis in it must reduce to $Z$ by
+Proposition~\ref{repeatedthree:shape}. This excludes two
+different repeated characters by saturation. Thus there are
+two further singleton spaces.
+
+By Proposition~\ref{repeatedthree:four} the form on $B$ divided
+by $\lambda$ reduces to a perfect alternating form. The positive
+singleton degrees are $3\bmod9$, the minority degree is
+$6\bmod9$, and $d_B\equiv6\bmod9$. Choose $w$ in the lattice
+of $B$ reducing to $v_0$, and put $y=(w_0-w)/\lambda$. By
+orthogonality and perfection of the divided form, $\ol y$ pairs
+nontrivially with $\Pi$. In particular it is not fixed by $A$.
+But the differences $(g-1)\ol y$, $g\in U$, belong to the
+line of $v_0$, since $B$ is scalar. As in
+Lemma~\ref{cmfour:directions} this forces $v_0\in Z$.
+Consequently the normalized normalizer fixes the singleton
+reductions. Lemma~\ref{cmfour:away} and the degree congruences
+give $m_0=6$, $d_B=6$ and both singleton degrees equal to three.
+
+It remains to realize the direction $Z$ in $B$ by a vector of
+norm three. Take a shortest nonzero vector of its integral
+positive definite Eisenstein lattice, of norm $a$. It is primitive
+and can be completed to a basis. Subtract a multiple of this
+vector from the second basis vector to make the off-diagonal
+entry $c$ satisfy $|c|^2\le a^2/3$, by the covering radius
+of the Eisenstein integers. The other diagonal entry $b$ is
+at least $a$. Hence $6=ab-|c|^2\ge 2a^2/3$. Both diagonal
+entries are multiples of three, so $a=b=3$ and $|c|^2=3$.
+After a unit change the off-diagonal entry is $\lambda$.
+Every projective direction modulo $\lambda$ is represented by
+a vector of norm three. In addition to the two axes, use
+$(1,\zeta)$ and $(1,-\zeta^2)$, interchanging conjugates if
+the form is linear in its first entry. Indeed the cross terms
+are $-3$ and the residues of the second entries are opposite.
+This gives a third axis orthogonal to the two singletons with
+the required reduction. Apply Lemma~\ref{cmfour:triple}.
+\end{proof}
+

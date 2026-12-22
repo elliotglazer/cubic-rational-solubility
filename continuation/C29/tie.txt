@@ -1,0 +1,1 @@
+Equal nonzero normal forms with 57 terms.

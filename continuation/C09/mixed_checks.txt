@@ -1,0 +1,6 @@
+Verified the three rational Hesse points
+a=24, exact (z,X,equation value,ratio) (Fraction(126, 1), Fraction(-1, 72), Fraction(-4489, 2), Fraction(-9, 7))
+Verified mixed divisors for 294 distinct a=3b^3
+Verified parameter, rotation, ordinate and scalar identities on 12218 inputs
+Verified the wild unit congruences for all 4374 classes modulo 3^8
+a=1/3, quadratic divisor and exact norms 1280000/61 -78125/131072

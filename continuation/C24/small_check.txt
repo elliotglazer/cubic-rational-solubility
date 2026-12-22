@@ -1,0 +1,21 @@
+U2 {6: 100, 3: 8, 1: 1}
+U3 {18: 24, 9: 16, 3: 8, 6: 4, 1: 1}
+tame {3: 200, 1: 25}
+negative r,ct 0 0 P 8 6 13 5 0 inert 0 6 0
+negative r,ct 1 0 P 8 6 12 6 0 inert 0 4 1
+negative r,ct 2 0 P 8 6 11 7 0 inert 0 2 2
+nonunit r,ct 0 0 P 8 6 11 5 2 inert 0 3 1
+nonunit r,ct 1 0 P 8 6 10 6 2 inert 0 1 2
+V8-1 r,ct 0 0 P 3 0 8 4 17 inert 0 1 1
+V8-1 r,ct 0 6 P 3 0 6 8 15 inert 5 0 2
+V8-5 r,ct 0 0 P 3 0 13 1 15 inert 0 5 2
+V8-5 r,ct 0 6 P 3 0 9 3 17 inert 1 0 1
+D2 r,ct 0 0 P 8 6 13 4 1 inert 0 4 1
+D2 r,ct 1 0 P 8 6 12 5 1 inert 0 2 2
+D4 r,ct 0 0 P 8 6 12 5 1 inert 0 3 1
+D4 r,ct 1 0 P 8 6 11 6 1 inert 0 1 2
+D1 r,ct 0 0 P 8 6 10 5 3 inert 0 2 0
+D1 r,ct 1 0 P 8 6 9 6 3 inert 0 0 1
+D1-active r,ct 0 0 P 8 6 8 7 3 inert 0 0 2
+D1-active r,ct 1 0 P 8 6 7 8 3 inert 2 0 1
+17 schedules, all four indices pass.

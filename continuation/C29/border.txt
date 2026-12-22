@@ -1,0 +1,9 @@
+1 close 0 plane rank 4 pure middle rank 2 contains U
+1 distant 0 plane rank 4 pure middle rank 2 contains U
+1 distant 1 plane rank 4 pure middle rank 2 contains U
+1 distant 2 plane rank 4 pure middle rank 2 contains U
+2 close 0 plane rank 6 pure middle rank 3 contains U
+2 distant 0 plane rank 6 pure middle rank 3 contains U
+2 distant 1 plane rank 6 pure middle rank 3 contains U
+2 distant 2 plane rank 6 pure middle rank 3 contains U
+Unequal planes over K containing U occur exactly at ±U

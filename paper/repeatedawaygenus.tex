@@ -1,0 +1,431 @@
+\section{Level away from three on the mixed surface}
+\label{sec:repeatedaway}
+
+We refine the bounds of Proposition~\ref{repeatedgenus:list}.
+Use its notation and numbering. Write $G_p$ for the $p$-part
+of the gluing module, $p\ne3$, equivalently the discriminant
+module of either orthogonal summand in the polarized integral
+lattice. It splits on the pure side into the discriminants of
+the repeated and singleton axes, since their character
+projectors have prime-to-$p$ denominators. Denote the
+singleton degree by $m'$ and the determinant of the repeated
+binary lattice by $d_0$.
+
+\begin{proposition}\label{repeatedaway:radical}
+In the radical cases the geometric finiteness conclusion holds
+with the exceptions of Proposition~\ref{repeatedgenus:list}
+narrowed as follows. In each remaining case the two lengths
+at three are $(2,2)$.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\setcounter{enumi}{1}
+\item $D=1$, $m'=3$, $d_0=9$.
+\item $D=1$, $m'=3$, $d_0=9$, or $D=6$, $m'=3$, $d_0=18$.
+\end{enumerate}
+\end{proposition}
+
+\subsection{The local tests on a level cover}
+
+Write $Y$ for the norm-one curve in
+Section~\ref{sec:repeatedgenus}, and $Y'$ for the cover
+obtained by reimposing any of the following necessary local
+conditions on the gluing. We use the quotient inside the
+norm-one group and include both central signs. Our index and
+count comparisons are projective. When needed, choose the
+unique sign of an element for which its diagonal coefficient
+$r$ at three is one modulo $\lambda$.
+This gives compatible representatives under products by
+\eqref{repeatedgenus:level}.
+
+In (ii) all gluing actions on these representatives are
+trivial. In (iii) let $\xi,\xi'$ be the marking scalars
+after determinant normalization and put $\rho=\xi'/\xi$.
+They satisfy
+\begin{equation}\label{repeatedaway:link}
+                     \xi=\rho^{-1},\qquad \xi'=1 .
+\end{equation}
+Indeed on the two-dimensional discriminant at three modulo
+$3$ the action relative to the repeated scalar has eigenvalues
+$1,\rho^{-1}$. Here we are using the actual operator in
+(iii) and its powers, which realize all three ratios.
+Thus $\xi^2\rho^{-1}=1\bmod 3$. The chosen sign gives
+$\xi\equiv1\bmod\lambda$, since both normalized eigenvalues
+reduce to one and the two relative eigenvalues do too.
+The three cube roots remain distinct modulo $3$.
+This gives~\eqref{repeatedaway:link}. Moreover the normalized
+action at three determines the ratio, since the action of
+a generator is nonconstant on the two lines modulo $3$ in
+the integral eigenbasis. In particular for an element of
+projective order three the two choices of primitive diagonal
+coefficient $r\bmod3$ correspond to inverse values of $\xi$.
+This follows by writing its determinant-one lift of order
+three in that same basis and using the level condition at
+three. The diagonal residue cannot be one, since its two
+diagonal coefficients would then be one modulo three and
+its off-diagonal coefficients zero modulo three, impossible
+for an element of order three.
+
+We detail the local counts to be used below. At a prime
+$p\ne3$ write $R=\OO_E\otimes\Z_p$. The quaternion
+algebra is split if $p\nmid D$. If $p$ splits in $E$,
+the two components of the minority lattice are dual
+up to the elementary divisors of the pairing.
+The special unitary group identifies with
+$\mathrm{SL}_2(\Q_p)$ on the first component, and it
+preserves that lattice. If there is only one nontrivial
+elementary divisor the level action preserves a line,
+the
+radical of the reduced pairing with the second component.
+If both are nontrivial and the gluing action is scalar
+on $G_p$, it is scalar on the whole first component
+modulo $p$, by using $p^{-1}K_p/K_p\subseteq G_p$
+for the local lattice $K_p$. In either case of a
+nonzero scalar gluing action we can impose a Borel subgroup.
+
+Suppose now $p$ is inert in $E$. Let $a_p\le b_p$ be the
+$p$-exponents of the Hermitian elementary divisors. With
+$\nu=0$ for $p\nmid D$ and $\nu=1$ otherwise, set
+$h=(b_p-a_p-\nu)/2$. This is a nonnegative integer by
+the unramified norm criterion. In a rational basis the
+lattice and form are
+\[
+ R e_1+ p^h R e_2,\qquad p^{a_p}\operatorname{diag}(1,-p^\nu).
+\]
+Indeed one diagonalizes by removing the common content
+and splitting off a unit norm vector, which exists also
+at two by the surjectivity of the trace on residue fields.
+The norm map on units of $R$ is onto.
+
+In the maximal quaternion order $R+Rj$, $j^2=p^\nu$, write
+the norm-one element as $r+sj$. If its discriminant action
+is a scalar $\xi$ then
+\begin{equation}\label{repeatedaway:inert}
+  s\in p^{a_p+h}R,\quad
+  r\equiv \xi\bmod p^{a_p},\quad
+  \bar r\equiv\xi\bmod p^{b_p}.
+\end{equation}
+Apply the matrix to $p^{-a_p}e_1,p^{h-b_p}e_2$ in the dual
+lattice. In general preservation of the lattice already
+requires $s\in p^h R$. In particular at $p\nmid D$ the
+scalar condition for a nonzero module requires reduction
+into the nonsplit torus of order $p+1$ in
+$\mathrm{SL}_2(\F_p)$.
+
+The following comparisons use strong approximation as in
+Section~\ref{sec:repeatedgenus}. Divide all counts on $Y'$
+by its degree over $Y$. An elliptic point on $Y$ of order
+three contributes at most the fraction of cosets fixed
+by a generator of its stabilizer. A cusp contributes the
+number of cycles of the cusp generator divided by the
+degree. In computing such fractions we can conjugate by
+a uniform local unit of reduced norm one, using a finite
+quotient through which the action factors. This is just
+uniform counting on the local group before passage to
+cosets. It works also for constraints linked between
+primes, by fixing the other components first and then
+averaging the bound.
+
+\begin{enumerate}
+\item For a split prime, the Borel test gives both fractions
+at most $2/(p+1)$. An order-three element has distinct
+eigenvalues, and the primitive cusp generator is a nontrivial
+unipotent up to sign, with two cycles on the projective line.
+Here and below a primitive cusp generator on $Y$ has
+this property at every $p\ne3$, because the original
+congruence level in the split algebra is supported at three.
+\item At an inert prime $p\nmid D$ with the torus test, the
+elliptic fraction is at most $2/(p(p-1))$, or $1/(p(p-1))$
+if the torus element is specified. Indeed the centralizer
+has order $p+1$, and there are two possible reductions
+of an order-three element in the torus. The cusp fraction
+is at most $1/p$, since the torus contains no element of
+order $p$.
+\item For an inert $p\mid D$ with $a_p+h\ge1$ and scalar
+gluing, the elliptic fraction is at most $1/p^2$.
+Modulo $p$ the local group consists of all $r,s$ with
+$r\bar r=1$ there. Every such pair lifts by surjectivity
+of the norm on principal units. For an order-three element,
+$r$ reduces to a primitive cube root, so conjugating by
+$1+t j$ varies $s$ freely modulo $p$, by translations
+through $(\bar r-r)t$.
+\end{enumerate}
+
+At $p=2\nmid D$ with scalar gluing we record two improvements.
+If $a_2>0$, an order-three element reducing to a scalar on
+$K_2/2$ would have two equal eigenvalues after reduction,
+which is impossible. If $a_2=0<b_2$ then $b_2\ge2$ and
+the cusp fraction is at most $1/4$. Indeed take the
+trace-two representative of a primitive parabolic element
+$g=r+sj$, writing $r=1+u$. Then $u+\bar u=0$ and
+$u\bar u=s\bar s$, so $u$ is a unit by primitivity.
+As $g^2=1+2(g-1)$, its diagonal coefficient modulo four is
+$1+2u$, which has trace-zero increment with $u$ a unit.
+The square has positive sign at three. A scalar compatible
+with its reduction at two and this sign must be one:
+a cube root of unity reducing to one at two is one.
+Thus the square is excluded by~\eqref{repeatedaway:inert},
+as is every odd power by the torus test.
+
+\begin{proof}[Proof of Proposition~\ref{repeatedaway:radical}]
+At $(\alpha,\beta)=(2,2)$ we have $v_3(m')=1$,
+$v_3(d_0)=2$: the repeated lattice is divisible by three,
+$m'$ is divisible by three, and $v_3(m'd_0)=3$ by the
+single gluing step by $\lambda$.
+In (ii) the curve $Y$ is torsion free of genus one
+with cusps. Every nonzero module away from three gives
+a ramified cover at the cusps by the preceding tests.
+
+In (iii) the base area is $2A_D$. We need
+\[
+    2A_D>\frac{c_{Y'}+\frac23e_3(Y')}{[Y':Y]} .
+\]
+For $D=1$ the base has two cusps and at most three
+elliptic points. Any nonzero $G_p$ from the singleton
+forbids all elliptic points by~\eqref{repeatedaway:link},
+since an element of order three satisfies $g^2+g+1=0$.
+There is then just the cusp test on that same module
+if it is the only gluing away from three.
+For clarity, if both parts occur at this $p$, we use
+the following observation. For the two normalized scalar
+actions, the factor at the singleton always acts as one.
+For the image of a parabolic generator with trace two,
+the coefficient at three satisfies $r\equiv1\bmod3$
+since $s\in3\OO$, $r+\bar r=2$ and
+$(r-1)(\bar r-1)=s\bar s$ up to sign.
+Thus both factors act as one. A trace-minus-two
+generator has the same projective representative.
+The same cusp tests therefore apply.
+
+If the nonzero gluing away from three is all from the
+repeated part, any odd prime there gives both fractions
+strictly below $1/2$. At two the prescribed torus
+element is determined by the component at three,
+so the elliptic fraction is at most $1/2$. One of
+the two improved bounds at two is strict. This proves
+the result when $D=1$.
+
+At $D=6,10$ the area is respectively two and eight,
+and the base has at most six and twelve elliptic points.
+There are no cusps. Again any singleton contribution
+prohibits elliptic points. Thus assume gluing away from
+three comes only from the repeated part. At two we have
+$\nu=1$ and $b_2>0$. Even when $a_2+h=0$, at most
+half the base elliptic points are compatible with
+\eqref{repeatedaway:link}. Indeed at two the residue
+of $r$ in the unramified quadratic residue field is
+unchanged by conjugation by a local unit. In the division case at three
+there is a norm-one unit normalizing the level and
+interchanging the two possible diagonal residues of
+order-three elements. In the division case this is $j$.
+We give a different argument
+for the split case below. In the division case realize the
+normalizer at three modulo a sufficiently deep level by
+strong approximation, keeping all other components in
+their maximal orders. Conjugation permutes the base
+elliptic points and flips the prescribed residue at two
+without changing the observed one. This test does not
+depend on the choice of elliptic generator, since
+inversion inverts both residues.
+
+For $D=10$ use the product of the two Atkin--Lehner
+involutions at two and five. Its quaternion representative
+has norm ten. By strong approximation we may arrange
+that its component at three is the scalar $\sqrt{10}$
+modulo an arbitrarily deep level, since $10\equiv
+1\bmod3$; multiply by a global norm-one unit while
+preserving all the local maximal orders away from three.
+It normalizes the level and preserves the prescribed
+residue at two, whereas conjugation by a uniformizer
+at two inverts the observed residue. This gives the
+same factor of two, proving the strict inequality
+for $D=10$. For $D=6$ an additional prime or a
+higher exponent at two gives elliptic fraction
+strictly below $1/2$ by the local tests. The only
+remaining possibility has $a_2=0$, $b_2=1$ and
+no other prime away from three. Thus $d_0=18$ and
+$m'=3$, as asserted.
+\end{proof}
+
+\begin{proposition}\label{repeatedaway:nonradical}
+In (i) of Proposition~\ref{repeatedgenus:list} the
+possible exceptions can be reduced to the following list:
+\[
+\begin{array}{ll}
+ b=2 &: D=6,\quad m'=9,\quad d_0=6,\\
+ b=1 &: D\in\{6,15\},\quad m'/3\text{ an Eisenstein norm}.
+\end{array}
+\]
+\end{proposition}
+
+\begin{proof}
+Recall that $v_3(d_0)=1$ and $d_0/3\equiv-1\bmod3$,
+by the determinant of the repeated plane after removal
+of its alternating factor, as in
+Corollary~\ref{repeatedmixed:away}. In particular the
+repeated part has nonzero gluing at an inert prime.
+In (i) the action on the discriminant at three determines
+$\xi'$ including its sign, by the proof of
+Proposition~\ref{repeatedmixed:inertia}. Thus the choice
+$r\equiv1\bmod\lambda$ forces both $\xi,\xi'$ to
+belong to $\mu_3$.
+
+Use the norm-one level cover $Y'$ given by the actual
+gluing conditions, before admitting the norm-three coset.
+If such a coset is present, its image gives an involution
+$w'_3$ on $Y'$ lying over $w_3$ on $Y$. Write $c,e,F$
+for the cusp count, order-three count and fixed-point
+count on $Y'$, respectively, each divided by the degree
+over $Y$. If no such coset occurs take $F=0$. It suffices
+to show
+\begin{equation}\label{repeatedaway:goal}
+             2A_D l^2/3> c+\tfrac23 e+F
+\end{equation}
+by the same area and ramification formulas.
+
+\paragraph{Fixed points.}
+The test above a fixed point downstairs is conjugacy of
+a representative $h$ of norm three, trace zero into the
+allowed coset. This follows from the reduction to trace
+zero in Section~\ref{sec:repeatedgenus}, since cubing a
+representative of projective order six keeps it in the
+same coset. The trace-zero involution in a point
+stabilizer is unique projectively, since the stabilizer is
+cyclic. Thus fixed points upstairs are bounded by the
+number of sheets on which the indicated lift is allowed.
+This bound remains valid over elliptic points: each
+fixed point upstairs consumes at least one such sheet.
+
+Now $h$ acts on the Hermitian space projectively via the
+isometry $h/\lambda$. This is an involution. Its required
+marking scalar on the singleton at three is a sign, because
+the discriminant there detects all six units. At every
+other prime, each nonzero component likewise detects the
+order-three part, so that on the entire gluing module
+the required action of $h$ is multiplication by
+$\pm\lambda$ with the \emph{same} sign prescribed by
+the component at three. At an odd inert prime away from
+three with both $a_p,b_p$ positive this is impossible:
+$h$ would be scalar modulo $p$ on $K_p$ and yet have
+distinct eigenvalues.
+
+When $3\mid D$ and an odd inert prime $q\mid D$ occurs
+there is a further saving of a factor of at least two
+in the fixed-point bound on $Y$. At $q$ the diagonal
+residue is invariant under conjugation by local units.
+The condition is
+$\bar r\equiv\pm\lambda\bmod q$ for $h=r+sj$ at $q$,
+by the action on the longer elementary divisor.
+
+Conjugate by a norm-one unit approximating $j$ at three
+as in the preceding proof. This normalizes both the level
+and its norm-three coset. It reverses the prescribed sign:
+$h=r_3+s_3j$ has $\bar r_3=-r_3$, and the scalar on the
+discriminant is read from $\bar r_3/\lambda$.
+It leaves the residue at $q$ unchanged. Replacing $h$ by
+$-h$ reverses both signs, so this comparison is intrinsic.
+The saving applies separately to each CM type since
+the conjugating unit preserves the base order.
+
+\paragraph{Mixed modules.}
+Suppose an inert prime $p\nmid D$ occurs with nonzero
+gluing from \emph{both} parts. Then $a_p>0$ and the
+elliptic fraction is at most $1/(p(p-1))$. Indeed the
+singleton specifies one eigenvalue, via $\xi'$ at three.
+When $h=(b_p-a_p)/2>0$, the lattice already forces
+reduction to the torus, and the longer discriminant
+summand has eigenvalue $\bar r$, read on
+$p^{b_p-1}G_p$. The shorter then has eigenvalue $r$
+on the quotient of the $p$-torsion by this line. Hence
+only one element of the torus is possible. When $h=0$
+the two discriminant lines specify both eigenspaces
+and their assignment on $K_p/pK_p$, again giving at
+most a single element in a conjugacy class of size
+$p(p-1)$. The same description gives cusp fraction at
+most $1/p$: a nontrivial unipotent cannot preserve both
+lines with scalar actions. At $p=2$ the norm-three
+test requires scalar reduction on $K_2/2K_2$. Thus the
+CM type of discriminant $-12$ is excluded when $h=0$.
+
+It is excluded also for $h>0$, since $s\in2R$ and
+the diagonal entries then reduce to one on the maximal
+lattice $R^2$. In each case the trace-zero operator
+is one modulo two on that maximal lattice, so the
+order generated there by this operator contains the
+full ring of integers of its CM field after saturation
+inside the maximal order: explicitly, $(1+h_0)/2$
+is integral there for the trace-zero representative
+$h_0$ of norm three.
+
+\paragraph{The case $b=1$.}
+An odd prime $q\ne3$ in $D$ gives $F\le2$ by the
+fixed-point sign test. This proves~\eqref{repeatedaway:goal}
+at $D=33$ since $e\le4$ and $A_D=10$.
+If $m'/3$ is not an Eisenstein norm, it has odd
+valuation at at least two distinct inert primes since
+$m'/3\equiv1\bmod3$. One of them, say $p$, does not
+divide $D$, and $p$ must occur on the repeated part as well
+by the local norm criterion. For odd $p$ the preceding
+mixed test gives $F=0$ and $e\le4/(p(p-1))$, enough
+even at $D=6$. If $p=2$, we need only $D=15$. Then
+$e\le2$, and $F\le1$ since the CM type of discriminant
+$-12$ is excluded and the remaining type is subject
+to the fixed-point sign test at five. This proves the
+claim for $b=1$.
+
+\paragraph{The case $b=2$.}
+The left side of~\eqref{repeatedaway:goal} is six at
+$D=1,6$. At $D=1$ at least one inert prime has odd
+valuation on the repeated part and hence also on the
+singleton, so the mixed test applies. For odd $p$ we
+have $F=0$ and the claimed inequality. At two the
+bounds are $c\le1$, $e\le3/2$ and $F\le3$ after
+excluding CM discriminant $-12$, again sufficient.
+
+Let $D=6$. The base bounds are $c=0$, $e\le6$, $F\le6$.
+A split prime $p\ne3$ in the gluing gives both elliptic
+and fixed-point fractions at most $2/(p+1)$, since there
+is a preserved line also in the mixed case: if both
+elementary divisors are nontrivial use one of the two
+discriminant lines on $K_p/pK_p$. Both trace types
+have distinct eigenvalues. An odd inert $p\nmid D$
+in the gluing gives both fractions at most
+$2/(p(p-1))$. In the mixed case this follows from
+the mixed test. In the scalar case, for the fixed
+points use~\eqref{repeatedaway:inert} with the scalar
+$\pm\lambda$ and norm three in place of norm one.
+The same count applies since a trace-zero element
+of norm three has irreducible characteristic polynomial
+modulo $p$ and centralizer of order $p+1$ inside
+$\mathrm{SL}_2(\F_p)$. Any such prime therefore proves
+the claim.
+
+It remains to consider gluing only at two and three.
+Write $a_2=A$, $b_2=B$, with $B-A$ odd and positive.
+We claim that $A+B\ge3$ gives elliptic fraction at
+most $1/4$ and fixed-point fraction at most $1/2$.
+For the elliptic fraction the test $s=0\bmod2$
+suffices, and it is necessary if $B-A>1$ or if
+the action is scalar. In the remaining case $A\ge1$,
+$B=A+1$ with mixed action, the two prescribed
+discriminant lines specify the action on $K_2/2K_2$
+since the longer line has eigenvalue $\bar r$ and
+the other has eigenvalue $r$, distinct for the elliptic
+test. Thus again at most one of the four residues
+of $s$ is allowed.
+
+For a trace-zero element of norm three the longer
+discriminant summand gives $\bar r\equiv\pm\lambda\bmod4$
+with prescribed sign since $B\ge2$.
+The residue of $r$ modulo four is unchanged by
+conjugation by local units. Indeed $s$ is even
+because $(1+h_0)/2$ belongs to the unique maximal
+order of the division algebra, and $r-\bar r$ is
+even by trace zero. In the conjugation formula by a
+unit $x+yj$ the change in $r$, multiplied by the
+unit norm of the conjugator, belongs to
+$2((r-\bar r)R+sR+\bar sR)\subseteq4R$.
+The same involution at three as for the odd-prime
+sign test now proves the claimed factor of two.
+Thus $\tfrac23e+F\le1+3<6$. The sole possibility
+left is $A+B=1$. Since $d_0/3\equiv-1\bmod3$
+it gives $d_0=6$ and $m'=9$.
+\end{proof}

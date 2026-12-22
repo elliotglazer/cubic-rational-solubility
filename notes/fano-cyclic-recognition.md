@@ -1,0 +1,56 @@
+# A definite three-dimensional summand forces a cyclic cubic surface
+
+Calculation, 22 December 2026. Use the cyclic threefold and Albanese $J=J_1$ of fano-ambient, and suppose the line group of the cubic surface contains a full Sylow $P$ of $W(E_6)$. We work over a number field and allow restriction to the joint inverse image of $P$ on the positive-sign group $G_K$, $K=k(\mu_3)$. This positive subgroup still maps onto $P$ by coprimality.
+
+## 1. Hypothesis and residual consequences
+
+Assume $J$ has an abelian subvariety $A$ of dimension three stable by the deck action and by this positive subgroup. Suppose the deck action on $A$ has a single tangent character, i.e. its Hermitian signature is definite. Then the surface is geometrically cyclic. The proof below is integral at all primes. It also applies starting with a polarized rational projector over the ground field and the indicated definite image.
+
+Write $R=\mathbf Z[\zeta]$, $\lambda=\zeta-\zeta^{-1}$. On the original lattice $T$, let $T_A$ be the saturated sublattice of the factor. Saturation follows also from the exact sequence for the quotient $J/A$. Consequently its reduction modulo $\lambda$ is a three-dimensional submodule of the five-dimensional kernel module $M$. The possible extra sign on passing to the Tate lattice is trivial on the positive subgroup.
+
+In the notation of fano-coupled-signs, $M=\langle h\rangle\oplus E\oplus\langle z\rangle$ with $E$ the three-dimensional permutation module and $u=(1,1,1)\in E$. A submodule with an element of nonzero $h$ coordinate contains $z$ by a squared rotation and then every middle direction by rotating. A submodule contained in $E+\langle z\rangle$ with nonzero middle image necessarily contains $z$, and its middle image is a submodule of the uniserial three-cycle representation. Hence
+$$
+                        \overline T_A=u^\perp_E\oplus\langle z\rangle .
+$$
+
+The residual form on this submodule has rank one. The image of $P$ on it is a nonabelian group of order 27. Indeed the rotations give the full two-dimensional space of maps $u^\perp_E\to\langle z\rangle$, and conjugating by the cyclic permutation acts nontrivially on that space. The projective image has the same order.
+
+## 2. The finite group and its lattice
+
+Let $E_*$ be the equianharmonic elliptic curve with its deck action chosen to match the single tangent character. Over the algebraic closure $A$ is a product of three such curves, compatibly with $R$. This follows by writing its complex period lattice as a free $R$-module of rank three, since $R$ is a PID and acts through the same embedding on each tangent direction. An $R$-basis is complex linearly independent since its real span together with its $\zeta$ multiples is the full tangent space. The resulting complex isomorphism is algebraic and descends to the algebraic closure by rigidity of homomorphisms of abelian varieties.
+
+Thus the integral module
+$$
+              \Lambda=\operatorname{Hom}_R(E_*,A)
+$$
+is free of rank three, and recovers $A$ by tensor product with $E_*$. The restricted polarization is a positive definite integral Hermitian form on $\Lambda$. The positive Galois group acts on $\Lambda$ through a finite group of $R$-linear isometries. Projectively this action on the three-adic lattice is exactly that on $T_A$, since the elliptic Tate action is scalar. In particular some finite three-subgroup $H$ of this isometry group has projective reduction the nonabelian group of order 27 from §1. The scalar factor on $T_3(E_*)$ does not affect rank of the residual form.
+
+The faithful three-dimensional representation of $H$ is irreducible over the complex numbers. Otherwise it is a sum of characters, since irreducible character degrees of three-groups are powers of three. Its center is therefore scalar and contains a scalar of order three. Since the projective image has size at least 27, $|H|\ge81$.
+
+For clarity, one obtains a monomial basis directly by taking a noncentral element central modulo the center. Its span with the center is an abelian normal subgroup. Its simultaneous eigenspaces are permuted transitively and nontrivially, hence are three lines. The kernel $D$ of the permutation action has index three and is diagonal. In particular $|D|\ge27$. These three eigencharacters have values in $\mu_3$. Otherwise some character has order $3^j$, $j\ge2$, so its orbit over $\mathbf Q(\zeta)$ has size $3^{j-1}$. Since the representation is defined over that field this forces $j=2$ and the three characters are conjugate. They then have common kernel; faithfulness would give $|D|\le9$, a contradiction. It follows that $D=\mu_3^3$, and the eigenlines are defined over $\mathbf Q(\zeta)$. Adjust an element inducing a three-cycle by an element of $D$ so that the product of its three entries is one, then use one rational eigenvector and its two translates as a basis. This makes the cycle a pure permutation.
+
+The three coordinate projection ideals of $\Lambda$ coincide. They are fractional ideals of the PID $R$, so a common rescaling gives
+$$
+               \lambda R^3\subset\Lambda\subset R^3.
+$$
+Indeed independent diagonal rotations produce $(\zeta-1)$ times each coordinate separately. The form is $c I$ by the diagonal and transitive actions, with $c$ positive rational. The lattice between the two bounds corresponds to a cyclically invariant subspace of $\mathbf F_3^3$ with nonzero projection to each axis.
+
+The whole space gives residual form of rank three or zero and is impossible. The constant line gives zero: pairing its lift $(1,1,1)$ with $\lambda e_1$ forces $c\lambda$ integral, hence $c$ is integral at three by evenness of its $\lambda$ order, and then all pairings vanish modulo $\lambda$. Thus
+$$
+                    \Lambda=\{v\in R^3:\sum v_i=0\bmod\lambda\}
+$$
+and $c$ is integral and a three-adic unit, by testing $e_1-e_2$ and using the rank-one condition. Integrality away from three also follows from the full localized lattice there.
+
+In fact $c=1$. At each rational prime other than three the lattice is the full direct sum of the three elliptic axes. A prime divisor of $c$ would make the discriminant group of the restricted alternating polarization there need six generators, since it is $c$ times the product polarization. But in the full unimodular polarized lattice the orthogonal complement has the same discriminant group and rank only four over the local integers. The equality follows by projecting the unimodular lattice onto the dual of each primitive summand; the discriminant on either side is the quotient of the full lattice by the two orthogonal summands. This also proves the claim without making a separate assumption about the saturation of a single eigenaxis.
+
+## 3. From the extra automorphism to the equation
+
+The Hermitian dual is $R^3+\lambda^{-1}R(1,1,1)$. Therefore $\lambda$ kills its quotient by $\Lambda$. This is the polarization discriminant group as well, since the product elliptic polarization identifies the codifferent in the alternating conversion. Equivalently the dual of the lattice in the elliptic product is the orthogonal inverse image of its kernel under the product polarization.
+
+On the rational polarized decomposition let $g$ act by the deck action on $A$ and by the identity on its orthogonal complement. Since $\zeta-1$ or its conjugate kills the discriminant just computed, this automorphism preserves the full integral lattice: its difference from the identity takes the projection to $\Lambda^\sharp$ into $\Lambda$. The inverse has the same property. Thus $g$ is an actual polarized automorphism of $J$ commuting with the original deck operator.
+
+Recall that a polarized automorphism preserves the theta divisor after translation and hence preserves projectively its tangent cone at the unique singularity. This cone is the cubic threefold ([Debarre, Corollary 28](https://perso.imj-prg.fr/wp-content/uploads/debarre-pub/AV.pdf#page=13)). The identification is compatible with the projective deck action: one can take the difference image of the Fano surface as theta, and the tangent lines to the Albanese along that surface projectivize to the original family of lines by the [Clemens–Griffiths tangent bundle theorem](https://mathweb.ucsd.edu/~eizadi/207A-2016/ClemensGriffiths.pdf). Each lies in the tangent cone by differentiating the difference morphism at the diagonal. They sweep out the threefold there. Thus deck projectivization has a four-dimensional vector eigenspace corresponding to the original hyperplane, and a single other eigenline.
+
+The three-dimensional eigenspace of $A$ is necessarily in the four-dimensional eigenspace of the deck action. On the original surface hyperplane the new automorphism thus acts projectively with multiplicities three and one. A smooth invariant cubic equation for a matrix of type $(\zeta,\zeta,\zeta,1)$ has only the ternary cubic and the single pure cube: a nontrivial weight would force divisibility by that last variable. Both terms are nonzero and the ternary cubic is smooth. This proves the assertion.
+
+Finally, in the full Sylow case this cyclic structure descends over a field of degree prime to three, retaining the nonsplit cyclotomic character when present. A cyclic center is a projective point $p$ with nonzero cubic value whose first polar has rank one. Such centers give exactly the indicated direct-sum decompositions, by splitting off the polar kernel. For two distinct centers the associated linear forms are independent by injectivity of the first polar map (a kernel would make the surface singular). Evaluating the symmetric trilinear form on both centers shows that the two forms vanish on the opposite centers. Thus distinct centers are linearly independent and two centers split off two pure cubes. The remaining smooth binary form diagonalizes geometrically by projectivity of triples on a line. There are consequently either one or four centers. In the four-center case the Galois image on centers is a quotient of the line image since the lines determine the projective configuration. More directly the line image of the subgroup fixing every center has order dividing 27 on the positive-sign subgroup: in the Fermat frame its possible actions come just from multiplying the four coordinates by cube roots up to common scale, and from cyclotomic conjugation if the sign field has not been taken. Restrict first to the positive-sign subgroup. Its Sylow image of order 81 must therefore act nontrivially on the four centers, with one fixed center. The normalizer of the chosen Sylow subgroup preserves its unique fixed center. One may work in the joint finite image on the centers, lines and cyclotomic sign; the kernel from that joint image to the lines has order prime to three on the positive sign because in the Fermat coordinates the monomial projective action on the lines is faithful. Indeed the lines are indexed by partitions into two pairs and two coordinate ratios, which detect any interchange of the pairs and any nonconstant diagonal scaling. The index of the normalizer is prime to three by Sylow, and it surjects onto the cyclotomic sign by conjugacy of the Sylow subgroups within the positive group. Its fixed field therefore works.

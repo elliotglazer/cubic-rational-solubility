@@ -1,0 +1,479 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\FF}{\mathbf F}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\Tate}{\mathcal S}
+\newcommand{\Tr}{\operatorname{Tr}}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\Large\bfseries A three-field parity formula for cubic surfaces\\[4pt]
+with either large line group\par}
+\medskip
+Working note \enspace $\cdot$ \enspace 22 December 2026
+\end{center}
+\begin{abstract}
+We compare three-primary Selmer coranks in extensions of
+degrees 27, 36 and 40 over the fixed field of the even Weyl
+group. The sum of the three gains is even subject to conditions
+on decomposition groups. The formula is a difference of two
+dihedral local parity theorems of Mazur and Rubin. For the
+Jacobian of any smooth hyperplane section the geometric contribution
+to the sum is one. Consequently at least one more dimension occurs
+in these three fields, and the full splitting field contributes
+at least twelve. Three-primary Tate--Shafarevich finiteness over
+the three smaller fields suffices to deduce the corresponding
+rank bounds.
+\end{abstract}
+
+\section{Statement}
+
+Write \(W=W(E_6)\), and let \(W^+\) be the kernel of the
+determinant on the reflection representation \(V\).
+Let \(L/k\) be a Galois extension of number fields with
+\(G=\Gal(L/k)\) identified with either \(W\) or \(W^+\).
+Put \(k_+=L^{W^+}\), so \([k_+:k]=1\) or \(2\).
+
+Use the standard blowup basis \(h,e_1,\ldots,e_6\), with
+intersection matrix \(\operatorname{diag}(1,-1,\ldots,-1)\).
+The orthogonal complement to \(3h-\sum e_i\) gives \(V\).
+Write \(s_i\) for the reflections in the following roots,
+using the formula \(s_\alpha(x)=x+(x\cdot\alpha)\alpha\).
+\[
+ e_i-e_{i+1}\ (1\le i\le5),\qquad
+ h-e_1-e_2-e_3\ (i=6),\qquad h-e_4-e_5-e_6\ (i=7).
+\]
+Define
+\[
+        x=s_1s_2,\quad y=s_1s_2s_4s_5,\quad
+        z=s_1s_2s_4s_5s_6s_7,\quad b=s_1s_4 .
+\]
+These three rotations of order three have traces \(3,0,-3\)
+on \(V\). Put \(H_r=\langle r,b\rangle\simeq S_3\)
+for \(r=x,y\). Define fields by subgroups of \(W^+\):
+\[
+ \begin{array}{lll}
+ B_{27}=\operatorname{Stab}_{W^+}(e_1),&
+ B_{36}=C_{W^+}(s_1),&
+ B_{40}=N_{W^+}(\langle z\rangle),\\
+ D_{27}=L^{B_{27}},&D_{36}=L^{B_{36}},&D_{40}=L^{B_{40}} .
+ \end{array}
+\]
+Then \([D_i:k_+]=i\). In the surface case \(D_{27}\) is a
+line field over \(k_+\) and \(D_{36}\) fixes an unordered
+double-six. Indeed the unordered pairs of opposite roots give
+the double-sixes by selecting the lines on which the two
+intersection numbers are \(1\) and \(-1\). For example,
+for \(e_1-e_2\) these are \(e_2\), the four lines
+\(h-e_1-e_j\) for \(3\le j\le6\), and the conic class
+\(2h-\sum_{j\ne2}e_j\), together with the six obtained
+by interchanging \(1,2\). Their signed sums recover the
+root up to sign and a scalar. The group \(B_{40}\) fixes a
+cyclic subgroup acting without nonzero fixed vectors on \(V\).
+
+For an elliptic curve \(E/k\) set
+\[
+ s(M)=\operatorname{corank}_{\ZZ_3}\Sel_{3^\infty}(E/M),
+ \qquad d_i=s(D_i)-s(k_+).
+\]
+Let \(Q_G\) be the cyclic group of order two for \(G=W^+\)
+and the Klein four group for \(G=W\). Use the following condition.
+For each \(r=x,y\) and each finite place \(v\) of \(k\), at least
+one of the following holds.
+\begin{enumerate}
+\item[(a)] A decomposition group at \(v\) contains no \(G\)-conjugate
+of a subgroup \(H_r\times Q\) with
+\(Q\le C_G(H_r)\), \(Q\simeq Q_G\).
+\item[(b)] \(E\) has good reduction at \(v\), ordinary if \(v\mid3\).
+\end{enumerate}
+Call this condition \(\mathcal P\). Two convenient sufficient
+tests independent of \(E\) are as follows.
+\begin{itemize}
+\item For \(W\), the local degree is not divisible by 24 at
+each place above two. No condition is needed at any other place.
+\item For \(W^+\), no inertia group in \(L/k\) has order divisible
+by six. One may instead require that no decomposition group has
+order divisible by twelve.
+\end{itemize}
+
+\begin{theorem}\label{thm:parity}
+If \(\mathcal P\) holds, then
+\[
+                         d_{27}+d_{36}+d_{40}\equiv0\pmod2 .
+\]
+This holds for every elliptic curve under either sufficient
+field test above.
+\end{theorem}
+
+\begin{theorem}\label{thm:main}
+Suppose \(E(L)\otimes\QQ\) contains \(m\) independent copies of
+the reflection representation for some positive odd \(m\).
+Under \(\mathcal P\),
+\[
+ \begin{array}{lll}
+  d_{27}\ge m+1 &\text{or}&
+   d_{27}=m,\quad d_{36}+d_{40}\ge1 .
+ \end{array}
+\]
+The gain \(s(L)-s(k_+)\) is at least \(6(m+1)\) in the first
+case and at least \(6m+15\) in the second.
+If each \(\Sha(E/D_i)[3^\infty]\) is finite, all the bounds
+hold also for Mordell--Weil rank gains. In that assertion no
+finiteness over \(L\) is needed.
+\end{theorem}
+
+\begin{corollary}\label{cor:main}
+Let \(X/k\) be a smooth cubic surface with line group \(W\)
+or \(W^+\), and \(L\) the splitting field of its lines.
+Every smooth hyperplane section has Jacobian \(E\)
+with \(\rk E(L)-\rk E(k_+)\ge6\) and
+\(\rk E(D_{27})-\rk E(k_+)\ge1\).
+Under \(\mathcal P\), Theorem~\ref{thm:main} applies with
+\(m=1\). In particular the full three-primary corank gain is at
+least twelve, and at least twenty-one if the line-field corank
+gains just one. No local solubility of the section is required.
+\end{corollary}
+
+
+\section{The Weyl character identity}
+
+For a finite-dimensional self-dual characteristic-zero representation
+\(M\) of \(W^+\) put
+\[
+      d_i(M)=\dim M^{B_i}-\dim M^{W^+}.
+\]
+We need the following identity and size estimates.
+\begin{lemma}\label{lem:character}
+One has
+\begin{align}
+ \sum_i d_i(M)&\equiv\Tr(x\mid M)-\Tr(y\mid M)\pmod2,
+                                           \label{eq:char}\\
+ \dim M-\dim M^{W^+}
+     &\ge 6d_{27}(M)+14d_{36}(M)+15d_{40}(M). \label{eq:dim}
+\end{align}
+If \(M\) contains \(m\) copies of \(V\) and \(d_{27}(M)=m\),
+one may replace 14 by 15 in \eqref{eq:dim}.
+Also \((d_{27},d_{36},d_{40})(V)=(1,0,0)\).
+\end{lemma}
+
+\begin{proof}
+We may extend scalars to an algebraic closure.
+On \(W^+\) the action of an odd element by conjugation
+takes each element to a \(W^+\)-conjugate of itself or
+of its inverse. Thus the character of \(M\) is invariant
+under this action by self-duality. It is consequently the
+restriction of an actual character of \(W\).
+Indeed the constituents exchanged by odd conjugation occur
+in pairs with equal multiplicities, each pair coming from
+induction. For an invariant irreducible constituent choose
+an intertwining operator for conjugation by \(s_1\) and rescale
+it to have square one by Schur's lemma. This extends that
+constituent to \(W\).
+
+Here is the required table for \(W\), grouping characters
+differing by the reflection sign. The second column is the
+number of characters in the row, and the last column is
+\(\chi(x)-\chi(y)\).
+\[
+\begin{array}{rr|rrr|r}
+ \dim &\#&d_{27}&d_{36}&d_{40}&\text{difference}\\\hline
+ 1&2&0&0&0&0\\
+ 6&2&1&0&0&3\\
+ 10&1&0&0&0&-6\\
+ 15&2&0&0&1&3\\
+ 15&2&0&1&0&-3\\
+ 20&2&1&1&0&6\\
+ 20&1&0&0&0&0\\
+ 24&2&0&0&1&-3\\
+ 30&2&0&0&0&0\\
+ 60&2&0&0&0&0\\
+ 60&1&0&0&0&-6\\
+ 64&2&0&0&0&6\\
+ 80&1&0&0&0&-6\\
+ 81&2&0&0&0&0\\
+ 90&1&0&0&0&0
+\end{array}
+\]
+The estimates and congruence follow row by row. For the
+improvement first remove the \(m\) given copies of \(V\).
+The remaining representation is self-dual and has
+\(d_{27}=0\), excluding the twenty-dimensional row with
+\(d_{36}=1\).
+
+For reproducibility the accompanying \texttt{weyl\_parity.py}
+derives the table by integer arithmetic. It takes the action
+on the 27 classes
+\[
+      e_i,\qquad h-e_i-e_j\ (i<j),\qquad 2h-\sum_{j\ne i}e_j .
+\]
+The images of the \(e_i\) and the first class of the second type
+recover the image of \(h\), so the action is faithful.
+The first six reflections generate \(51840\) permutations, with
+25 conjugacy classes by successive conjugation with the same
+generators. Exactly five of the classes in the even subgroup
+split there, with pairs of order and original size
+\[
+        (6,1440),\ (12,4320),\ (9,5760),\ (6,720),\ (3,80).
+\]
+They are recognized by having no odd centralizer element.
+In each case no even element conjugates a representative to
+its inverse, verifying the assertion about odd conjugation
+since in \(W\) each element is conjugate to its inverse.
+The last fact follows also from the real-valued full table
+constructed as follows.
+
+Start with the trivial character, sign, reflection, line
+permutation and exterior powers two and three of the reflection
+representation. For each test character remove the integral
+multiples of previously obtained orthonormal characters by
+the character inner product. Keep a remainder of norm one,
+choosing its sign to give positive dimension. It is an actual
+irreducible character, since every remainder is a virtual
+character. Iterate with all pairwise products and exterior
+squares of the list. This produces 25 orthonormal irreducibles,
+exhausting the classes. Averaging over each subgroup gives
+the displayed entries. The calculation checks the three indices
+as well as the normalizers used below.
+\end{proof}
+
+\section{Local parity}
+
+Write
+\[
+ \Tate(E/M)=(E(M)\otimes\QQ_3)\oplus
+               (T_3\Sha(E/M)\otimes_{\ZZ_3}\QQ_3)
+\]
+for each intermediate field \(M\).
+The Kummer sequence gives dimension \(s(M)\), and restriction
+and corestriction identify \(\Tate(E/M)\) with the invariants
+of \(\Tate(E/L)\) under \(\Gal(L/M)\).
+By T.~Dokchitser and V.~Dokchitser,
+\href{https://arxiv.org/pdf/0705.1899\#page=4}{\emph{Self-duality
+of Selmer groups}, Theorem~2.1}, the latter rational space is
+self-dual. Indeed its linear dual is isomorphic as a representation
+to the rationalized Pontryagin dual of the Selmer group by
+semisimplicity and the Kummer sequence. This allows us to
+apply Lemma~\ref{lem:character}.
+
+For \(r=x,y\) set \(J=\langle r\rangle\),
+\(H=H_r,\ K=L^J,\ F=L^H\), so \(L/F\) is dihedral of
+order six. The theorem of B.~Mazur and K.~Rubin,
+\href{https://arxiv.org/pdf/math/0512085}{\emph{Finding large
+Selmer rank via an arithmetic theory of local constants}},
+Theorem~6.4 and Proposition~5.2, gives
+\begin{equation}\label{eq:mr}
+   \Tr(r\mid\Tate(E/L))=s(K)-\frac{s(L)-s(K)}{2}
+      \equiv\sum_w \dim_{\FF_3}
+          E(K_w)/N E(L\otimes_K K_w)\pmod2 .
+\end{equation}
+Here \(w\) runs over the places of \(K\).
+Indeed the two nonidentity cubic characters occur with equal
+multiplicity by inversion, so the trace is the indicated
+difference. In the cited formula the norm-kernel abelian
+variety has three-primary Selmer corank \(s(L)-s(K)\)
+by isogeny and restriction of scalars, giving half that
+corank over the quadratic local coefficient ring. The
+local constants are the displayed norm indices in dimension
+notation. Only finitely many summands are nonzero.
+
+\begin{lemma}\label{lem:local}
+Under \(\mathcal P\) the sum in \eqref{eq:mr} is even for
+each \(r=x,y\).
+\end{lemma}
+\begin{proof}
+If a place of \(K\) splits in \(L\) its contribution is zero.
+The involution of \(K/F\) pairs the other places with equal
+terms except when a place is fixed. A fixed nonsplit place has
+a unique place above it in \(L\), fixed by all of \(H\).
+Conversely every \(H\)-fixed place of \(L\) occurs this way.
+
+Fix a place of \(L\) above \(v\) of \(k\), with decomposition
+group \(D\). Its \(G\)-orbit is \(G/D\).
+The \(H\)-fixed cosets \(qD\) correspond to
+\(q^{-1}Hq\le D\). Group them according to the \(D\)-conjugacy
+class of this subgroup, represented by \(H'\).
+The norm dimension is constant in one group, since the cyclic
+order-three subgroup of \(H'\) is characteristic, and all
+the field isomorphisms respect \(E/k\). The number of cosets
+in this group is
+\[
+                        \frac{|N_G(H')|}{|N_D(H')|}.
+\]
+Indeed one may require \(q^{-1}Hq=H'\) and then divide the
+number of choices by \(|N_D(H')|\).
+
+Since \(S_3\) is centre-free with all automorphisms inner,
+\(N_G(H')=H'\times C_G(H')\), and likewise in \(D\).
+The two centralizers \(C_G(H_x),C_G(H_y)\) have order six
+for \(G=W^+\) and order twelve with Klein four Sylow
+two-subgroups for \(G=W\), as the permutation calculation
+verifies. Thus an odd count requires a copy of \(Q_G\)
+in \(C_D(H')\). This excludes any contribution under (a).
+Under (b) the norm dimension is even at every fixed nonsplit
+place by the same Mazur--Rubin paper, Theorem~5.6 and
+Lemmas~6.5--6.6 away from three, and Theorem~6.7 at three.
+The reduction hypothesis holds over \(F\) and \(K\) as well.
+Archimedean places cannot have a nonsplit cubic extension.
+This proves the lemma.
+\end{proof}
+
+
+\paragraph{The field tests.}
+If \(D\) contains \(S_3\times Q_G\), then the inertia
+group intersects this subgroup in a subgroup containing its
+order-three commutator, because the residue quotient is cyclic.
+For \(G=W^+\) the quotient by that commutator is a Klein four,
+so the intersection must also have even order. For \(G=W\)
+the quotient is elementary abelian of order eight, so the
+intersection has a noncyclic two-subgroup. This is possible
+only at a dyadic place by cyclicity of tame inertia modulo
+wild inertia. Also \(|D|\) must be divisible by 24.
+This proves both sufficient tests.
+
+\begin{proof}[Proofs of Theorems~\ref{thm:parity} and~\ref{thm:main}]
+By \eqref{eq:mr} and Lemma~\ref{lem:local}, both traces in
+\eqref{eq:char} are even. This proves the parity formula.
+The \(m\) given copies force \(d_{27}\ge m\), so if equality
+holds the other two gains have odd sum. Apply \eqref{eq:dim}
+and its improvement in the equality case to obtain the two
+lower bounds. Under the stated finiteness assumptions the
+three \(d_i\) are rank gains, also using restriction from
+\(k_+\). The Mordell--Weil representation is self-dual by
+averaging a positive definite rational form. Apply the same
+size estimates to that representation to obtain the full rank
+bounds without assuming finiteness upstairs.
+\end{proof}
+
+\section{Application to the sections}
+
+\begin{proof}[Proof of Corollary~\ref{cor:main}]
+We recall why restriction of divisors supplies the required
+copy of \(V\) even for \(W^+\).
+The root pairs
+\[
+       (s_1,s_2),\qquad(s_4,s_5),\qquad (s_6,s_7)
+\]
+describe three mutually orthogonal \(A_2\)'s. Their three
+order-three products generate \(N\simeq(\ZZ/3)^3\).
+The individual factors are conjugate up to inversion
+in \(W^+\). Indeed the third pair goes to the differences
+\(e_4-e_3,e_1-e_4\) under successive reflections in
+\(h-e_1-e_2-e_4\) and \(h-e_1-e_5-e_6\), and even permutations
+are transitive on ordered triples. The even products of the
+individual root reflections realize all inversions of two
+of the three generators.
+
+Any proper quotient representation killing a nonzero part
+of \(N\) kills all of \(N\). The kernel there is stable under
+the pair inversions, whose three distinct characters split
+the coordinate axes in characteristic three. Thus it contains
+one axis and hence all three. The normal closure of \(N\)
+in \(W^+\) is \(W^+\). Indeed products of adjacent simple
+reflections in the connected Dynkin diagram generate all
+even words by paths. The products among the first five are
+three-cycles, and the product \(s_3s_6\) is conjugate to
+a three-cycle by reflection in \(h-e_1-e_2-e_5\), with the
+conjugating parity adjustable by a disjoint transposition.
+Every one of the three generators of \(N\) is conjugate to its
+inverse inside \(W^+\), so this group is also perfect.
+
+For every prime \(p\), the module \(E(L)[p]\) has dimension at
+most two. At \(p=3\) even \(\mathrm{GL}_2(\FF_3)\) has
+insufficient order for a faithful action of \(N\).
+Away from three a faithful action of \(N\) needs at least
+three characters over an algebraic closure. Thus \(W^+\)
+acts trivially on each \(E(L)[p]\) by the preceding argument.
+It acts trivially on all torsion, because the kernel of
+reduction to the first torsion level on automorphisms of a
+finite abelian \(p\)-group is a \(p\)-group, and \(W^+\)
+is perfect.
+
+The rational reflection representation is irreducible over
+\(W^+\). Indeed over the full group \(W\) the reflection
+representation is irreducible even over \(\mathbf C\), since
+reflection differences on any nonzero invariant subspace
+supply a root, and the roots are conjugate and span. Its
+character is distinct from its sign twist, having trace four
+on a reflection. Its restriction to \(W^+\) therefore has
+inner product one with itself by Frobenius reciprocity.
+
+The line classes are defined over \(L\) and generate the
+geometric Picard group. Restrict classes perpendicular to
+\(3h-\sum e_i\) to the smooth section. The result is a
+\(W^+\)-equivariant map from the integral root lattice into
+the Jacobian \(E(L)\). It cannot have torsion image, since
+then all differences \(e_i-e_j\) for \(i\ne j\) would have
+the same image by transitivity of even permutations. The
+identity \(e_1-e_2+e_2-e_3=e_1-e_3\) would force zero,
+whereas the two skew lines \(e_1,e_2\) cut distinct points
+of the smooth genus-one curve. Thus restriction gives an
+embedding after tensoring with \(\QQ\), proving the claim.
+\end{proof}
+
+\begin{corollary}\label{cor:three}
+In the three-section constructions of the companion note
+\emph{Rank growth from simultaneous plane sections of cubic
+surfaces}, for every elliptic curve \(E/k\)
+one can choose infinitely many mutually linearly disjoint
+full Weyl extensions \(L/k\), avoiding any prescribed finite
+extension, with simultaneous bounds
+\[
+  \rk E(L)-\rk E(k_+)\ge18,\quad
+  \rk E(D_{27})-\rk E(k_+)\ge3,\quad
+  s(L)-s(k_+)\ge24 .
+\]
+If \(d_{27}=3\), then \(d_{36}+d_{40}\ge1\)
+and \(s(L)-s(k_+)\ge33\).
+Finiteness of the three-primary Tate--Shafarevich groups
+over the fields of degrees \(54,72,80\) over \(k\)
+suffices for the corresponding rank bounds.
+\end{corollary}
+
+\begin{proof}
+It suffices to meet the dyadic degree condition within
+the local parameters of those constructions, since their
+Hilbert specialization permits finitely many local opens.
+For \(j(E)=0\) the local scaling in the companion note,
+in its proof of the corank theorem, already gives a local
+degree with two-part at most two.
+
+For \(j(E)\ne0\) write \(E:Y^2=f(x)=x^3+A x+B\) and
+\(f(x,z)=x^3+A xz^2+Bz^3\).
+The family used there is
+\[
+        f(x,z)-z(y^2+w^2)+yw(\mu z+\nu y+\rho w)=0 ,
+ \qquad \nu=-t\rho,\qquad \mu=(1+t^2-s^2)/t .
+\]
+Fix any nonzero local \(s,t\). Put \(\rho=\tau^{-3}\)
+and replace \(y,w\) by \(\tau y,\tau w\).
+At \(\tau=0\) the surface becomes
+\[
+                           f(x,z)+yw(w-ty)=0 ,
+\]
+smooth by separability of both binary cubics. Over the local
+field obtained by adjoining \(\mu_3\) and the roots of \(f\),
+both binary forms become scalar multiples of differences of
+two cubes by matching their three distinct roots.
+The degree of this extension has two-part at most four.
+The 27 lines on the resulting diagonal cubic split after
+adjoining cube roots of coefficient ratios. Indeed each
+partition of the four variables into two pairs gives nine
+lines by cancelling the two monomials in each pair.
+The two-part is therefore still at most four.
+The scheme of lines is finite \'{e}tale in the smooth family,
+so the lines lift over the same finite local field for small
+nonzero \(\tau\) and all nearby parameters. This suffices for
+\(\mathcal P\). Apply Theorem~\ref{thm:main} with \(m=3\).
+\end{proof}
+\end{document}

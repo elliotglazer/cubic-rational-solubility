@@ -1,0 +1,123 @@
+% Optional addition after properprecision:main and its proof.
+% The argument uses the spanning scalar references on the original mark.
+\begin{corollary}[Signs of the distinguished columns]\label{properprecision:activesigns}
+Use the hypotheses of Theorem~\ref{properprecision:main} except
+for finiteness, and suppose the original marked
+lift has the designated scalar references with spanning line
+differences. Write $p_\alpha$ for projection onto $W_\alpha$, and put
+\[
+  \nu_\alpha=\min\{e\ge0:\lambda^e p_\alpha(T)\subset D_\alpha\},
+  \qquad B_\alpha=\lambda^{\nu_\alpha}p_\alpha\bmod\lambda .
+\]
+Let $j_\alpha=0$ if $[B_\alpha\eta]\ne0$ and $j_\alpha=1$
+otherwise. One can take every component active, with
+\[
+ a_\alpha=r-\nu_\alpha+j_\alpha,\qquad
+ s_\alpha=\chi^{\nu_\alpha+j_\alpha},\qquad
+ w_\alpha=1-j_\alpha,\qquad
+ s_\alpha\chi^{w_\alpha}=\chi^{\nu_\alpha+1}.
+\]
+Here $s_\alpha$ is the sign of the distinguished column and
+$w_\alpha$ its weight. Use $r\ge1$ in the construction.
+On the resulting twist the two-sign stable residual image modulo
+torsion in each component has dimension one, in sign $s_\alpha$.
+Under the stated finiteness hypothesis the rank of $J_t(k)$ is $h$.
+
+For any fixed $d\ge2$ one may also arrange that the original
+mark through length $d$ lifts to every length on this twist
+with the specified readings at the designated inertias through
+length two. Under the stated finiteness hypothesis the mark
+through length $d$ is Kummer.
+\end{corollary}
+
+\begin{proof}
+The lattice bounds give $0\le \nu_\alpha\le r$. The map $B_\alpha$
+is nonzero by minimality if $\nu_\alpha>0$. If $\nu_\alpha=0$, use
+\[
+              (p_\alpha T)^\#=T\cap W_\alpha
+                             \subset p_\alpha T .
+\]
+Indeed a vector of $W_\alpha$ pairs integrally against $p_\alpha T$
+if and only if it pairs integrally against $T$. Thus
+$p_\alpha T\subset\lambda D_\alpha$ would imply
+$\lambda^{-1}D_\alpha\subset p_\alpha T$, a contradiction.
+The integral signed map $F_\alpha=\lambda^{\nu_\alpha}p_\alpha$
+respects the Kummer conditions by Section~\ref{properprecision:lattices}.
+
+The residual class of $F_\alpha X_n$ is inflated from $G$.
+If nonzero it is nonzero modulo torsion, since its reading at any
+designated scalar inertia vanishes, whereas a nonzero torsion
+Kummer reads nontrivially there. Otherwise subtract a coboundary
+$d u$ killing the residual cocycle and divide once by $\lambda$.
+On $h_{ij}=\delta_i\delta_j^{-1}$ the full lattice action is trivial.
+Thus the resulting residual readings are
+\[
+                 B_\alpha(w_j-w_i).
+\]
+They cannot all vanish. Neither a torsion division nor a
+coboundary nor an inflation from $G$ reads nontrivially on any
+$h_{ij}$. This proves the asserted weights and signs.
+Multiplication by $\lambda^{r-\nu_\alpha}$ gives
+\eqref{properprecision:identity} with the displayed $a_\alpha$.
+Since $r\ge1$, one has $a_\alpha\le r+1<2r+1$.
+
+The upper bound through $\ell+R_0$ in
+Section~\ref{properprecision:eliminate} and the final parity
+argument therefore leave exactly one stable residual direction
+in every component. Under finiteness the stable images are
+the global Kummers. On the isogenous variety the sum of their
+dimensions modulo torsion is its rank. In fact the two indices
+of the isogenies on the free groups of rational points multiply
+to the index of multiplication by three on either free group.
+The projections split the two residual Kummer images, including
+their torsion subgroups. Adding over $\alpha$ proves the assertion
+on the rank, which is unchanged under isogeny.
+
+Finally replace $q$ by $2r+d$ and $R_0$ by $q+4$ before choosing
+the packet grade, gap and marked height. All estimates still hold.
+In particular $p\ge b+2R_0+6$ and $b\ge R_0+6$, and
+$n-q>\ell_c+4R_0$ is imposed with these new values. The argument
+through~\eqref{properprecision:identity} and its continuation
+uses only $a_\alpha<q$ and the precision margins just stated.
+The other estimates use
+$2(\ell+R_0-1)+1<2(2p+1)$, $\ell+R_0<2p$,
+$3p-2b\ge\ell+R_0$ and $R_0-3>q$.
+During the final family use the actual affine first change on
+$T$, preserving the original readings at the old designated
+inertias. Equivalently include these finitely many length-two
+readings in the lower outputs of
+Section~\ref{properprecision:comparison}. Their support is
+smaller than the smallest arity. After the same simultaneous
+prescriptions every component of $fX_q$ lifts to every length.
+Indeed take a lift to any sufficiently high length of a nonzero
+stable residual direction modulo torsion. Its reduction through
+$q$ is a unit times the distinguished column, up to an actual
+torsion Kummer and a coboundary. The unit has even powers of
+$\lambda$ only, since it preserves signs. Invert it and use
+compatible torsion lifts. This gives lifts of the distinguished
+column, hence also of the component by
+\eqref{properprecision:identity}.
+
+Thus $gfX_q$, which is the bottom inclusion of $X_d$ at length
+$q$, has arbitrarily long lifts. Change each lift by a
+coboundary to realize that inclusion literally through $q$.
+Its cochain is then divisible by $\lambda^{2r}$. Divide by
+that power, using the local preimage property. This gives
+arbitrarily long lifts of $X_d$ on the same twist. Under
+finiteness its Weil--Ch\^atelet image vanishes by projection
+from lengths $d+2j$ as $j$ tends to infinity. The choice of the
+twist may depend on $d$.
+\end{proof}
+
+In particular for $d=2$ compatible Selmer lifts of $X_2$ have
+the maximal image in Corollary~\ref{packet:fullmarkedimage}
+without finiteness. Under finiteness choose a global Kummer point $P\in A_1(k)$
+for $X_2$, viewed in $H^1(k,A_1[3])$ with the convention
+$\lambda^2=-3$. Compatible divisions of this point have readings
+$\lambda(w_j-w_i)$ modulo $\lambda^2$ on $h_{ij}$, since
+coboundaries vanish there. The spanning argument with scalar
+conjugation in Corollary~\ref{packet:fullmarkedimage} therefore
+gives the same maximal image and division-field degrees for
+this point on the common twist. This last assertion concerns
+the point realizing $X_2$, and need not hold for every point
+with the prescribed first class alone.

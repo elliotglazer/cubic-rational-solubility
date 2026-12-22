@@ -1,0 +1,692 @@
+\section[The zero second character]{A weakly ramified place for the zero second character}
+\label{sec:reverseweak}
+\begingroup
+
+Keep the notation of Sections~\ref{sec:reversebridge}--\ref{sec:reverselower}.
+We give a separate sufficient condition, allowing the extra
+constant test that can occur when $h=0$.
+
+\begin{theorem}\label{reverseweak:main}
+Suppose the original frame is defined over $\Q$, with $w\ne0$,
+$u,U$ independent, $h=0$ and
+\[
+                v_3\!\left(\frac{27U}{d^3-U}\right)=3.
+\]
+Under the adelic and finiteness hypotheses of
+Theorem~\ref{reverselower:main}, the same conclusion holds.
+\end{theorem}
+
+\subsection{A local calculation}
+
+Let $F$ be a split completion at three, to be chosen below.
+Use the cubic roots of unity to identify both signs.
+Write $V=H^1(F,\F_3)$, $2N=\dim V=2+[F:\Q_3]$.
+With $W=W_B\subset V^2$ and $W_0\subset V$ as in
+\eqref{reverselower:test}, write
+\[
+   L_1=\{a:(a,0)\in W\},\quad L_2=\{b:(0,b)\in W\},
+   \quad D_1=\{a:(a,b)\in W\ \text{for some }b\in W_0\}.
+\]
+
+\begin{lemma}\label{reverseweak:local}
+There are split local data with $u,U,w,h,[2],[3]$ trivial,
+$T=M_0=\gamma=0$, satisfying the local upper and lower
+conditions and contributing zero to the two cubic ray constraints,
+such that
+\[
+      L_1,L_2\subset W_0,\qquad
+      \dim L_1=\dim L_2<N .
+\]
+In particular, there is $(b_1,b_2)\in W$ with $b_2\notin D_1\cup L_2$.
+\end{lemma}
+
+\begin{proof}
+We give details because equality of Euler characteristics on
+the full two-dimensional kernel would be insufficient.
+
+\paragraph{Local fields and isogenies.}
+Normalize $d^3-U=1$ by scaling: this is possible since $h=0$.
+Then $U$ is a unit at three and $d$ is integral.
+The coordinates of Section~\ref{sec:reversebridge} give the model
+\[
+                 y^2-3dxy-y=x^3,\qquad Q=(0,0),
+\]
+using $x=-x_0/m_0$, $y=-\zeta m_1/m_0$ on the untwisted
+curve. Indeed $m_0+\zeta m_1+\zeta^2m_2=3dx_0$.
+For $a_1=-3d,a_3=-1$ the quotient by $Q$ keeps $a_1,a_3$
+and adds $a_4=-5a_1a_3$, $a_6=-a_3(a_1^3+7a_3)$, with
+differential multiplier one, by the normalized quotient formula
+(summing the translates by $Q,-Q$). The two discriminants are
+$a_3^3(a_1^3-27a_3)$ and $a_3(a_1^3-27a_3)^3$ of valuations
+$3,9$. The first $c_4=a_1^4-24a_1a_3$ has valuation at least
+two, so the reduction is potentially good supersingular.
+On good models the multipliers for both $\phi$ and $\nu$ therefore
+have valuation $1/2$ normalized at three, by the discriminant
+scalings and $\nu\phi=[3]$.
+
+Take a local field $F_0$ of odd degree over $\Q_3$ killing
+the indicated characters except $\chi$, after which inertia on
+$J,J'$ is tame, as in Proposition~\ref{reverseeuler:main}.
+Let $F_1/F_0$ be totally ramified of odd degree $r>150$, and
+use $c_1$ from \eqref{reverseeuler:weak} over $F_1$.
+Take $F$ by adjoining a fourth root of the uniformizer of $F_1$
+and a sufficiently large unramified extension of degree a power
+of two. We may take the uniformizer of $F_1$ to be an $r$th
+root of one for $F_0$. These extensions give good reduction for
+$J,J'$ and the two reference curves in \eqref{reverseeuler:weak}
+at trivial label. We can and do take $\zeta\in F$.
+Put $e=v_F(3)$. Use \eqref{reverseconic:scalar} at
+\[
+                m=1-2c_1,\qquad c=[c_1].
+\]
+Indeed $[2]=0$, and $m-1=-2c_1$ while
+$m(m-1)=2c_1(2c_1-1)$ is a cube, since
+$v_F(c_1-1)=3e/2-2$ and
+$v_F(c_1(2c_1-1)-1)>3e/2$.
+This gives the asserted labels. The companion condition follows
+also from the actual point in the scalar construction: the paired
+label $[H]=c$ is on the same split twist. Ray and lower
+compatibility are those of \eqref{reverseconic:scalar}.
+
+Write $L=F(\sqrt[3]{c_1})$. Its unique ramification break is
+two, hence its different exponent is six. We recall the
+calculation for later use. In a field containing $\zeta$ with
+absolute ramification $E$, let $U_j$ denote the images of
+$1+\mathfrak m^j$ in the cube group for $j\ge1$, and let $U_0$
+denote the units.
+ A nontrivial class of largest depth
+$j<3E/2$ among the units has $3\nmid j$; using the cube
+of $1+a\pi^{j/3}$ would otherwise increase the depth.
+For such a class with representative $b$ the extension has
+break $3E/2-j$: $\sqrt[3]b-1$ has valuation $j$ upstairs
+by its Newton polygon and its difference from a conjugate has
+valuation $3E/2$. Take a power with exponent prime to three
+and multiply by an element of the base to get a uniformizer.
+A class of nonzero valuation modulo three similarly gives
+break $3E/2$. At depth $3E/2$ the extension is unramified
+or trivial by dividing the cubic in $\sqrt[3]b-1$ by
+$(\zeta-1)^3$ after substituting $(\zeta-1)X$, giving separable
+reduction. These calculations also show that $U_{3e/4}$
+over $F$ has dimension $N$: each lower positive index prime
+to three contributes the residue degree and a multiple of
+three contributes zero, while valuations contribute one.
+Indeed a cube of depth strictly below $3e/2$ must have depth
+a multiple of three.
+
+\paragraph{An upper inclusion for both lines.}
+On good models let $f_1$ be either $\phi,\nu$ or the CM
+difference of the trivial elliptic label. They have formal
+kernel with nonzero parameter valuations $E/4$ over a base
+as above of absolute ramification $E$ containing the kernel.
+In fact the degree-three map is purely inseparable on the
+special fibre, and factoring its formal power series by the
+three roots gives this valuation from the derivative and
+the equality of valuations at opposite points.
+For a point of formal depth at least $a\ge1$, the Kummer
+extension, if ramified, has break at most $3E/4-a$.
+To check this, a preimage is formal. Its parameter has
+valuation $b$ upstairs; a generator displaces it by an element
+of valuation $3E/4$ by the formal group law.
+ If $j_0$ is the
+break then the displacement has valuation at least $b+j_0$
+by expansion in a uniformizer. Hence $b<3E/4$ and all three
+formal factors have valuation $b$, so $3b\ge3a$.
+For the trivial CM label a point over $F$ may be taken formal
+by changing by an image: reduction has order prime to three
+by supersingularity. Consequently $W_0\subset U_{3e/4}$, and
+equality follows by dimension.
+
+Write $C'=\operatorname{Res}^1_{L/F}J'$. The two pure kernel
+maps out of $B$ are
+\[
+   f_1':B\to C'\quad\text{induced by the difference on }C',
+   \qquad f_2':B\to C\quad\text{induced by }\nu .
+\]
+Here signs are split. Their kernels are generated by $e_1,e_2$
+respectively. The images of their Kummer maps are exactly $L_i$:
+the remaining isogeny to $B$ factors the difference, and a
+class is locally Kummer precisely when it dies on mapping
+into $H^1(F,B)$.
+
+Let $P$ be a point in the target of either map, with components
+$P_j$ over $L$. They are conjugate and sum to zero. They reduce
+to the same point, hence to the origin by supersingularity.
+Thus $P_j-P_{j'}$ has formal depth at least three for any
+two indices, by the break two. For the first map, take a lift
+$(Z_i)$ in $C'$ with difference $P$. Then
+$3Z_i=P_{i-1}-P_{i+1}$ and the Kummer character on $G_L$
+is that of $\phi$ on this difference since
+$\nu Z_i$ maps to it under $\phi$ and
+$\nu\wt Q=Q$. For the second map take a lift represented by
+$(Z_i)$ with $\nu Z_i=P_i$; then $Z_1-Z_0$ gives the
+$\nu$ character on $P_1-P_0$.
+ Thus any ramified
+restriction of either pure class to $L$ has break at most
+$9e/4-3$. If the original class were outside $U_{3e/4}$,
+its break $j_1$ would be at least $3e/4+1$. Its restriction
+would have break $2+3(j_1-2)$, too large. Indeed in the
+bicyclic compositum the upper breaks are $2,j_1$ by
+\href{https://kskedlaya.org/cft/sec_filtration.html}
+{Herbrand's quotient theorem}; the second lower break is
+$2+3(j_1-2)$ and lower numbering restricts to subgroups.
+This proves $L_i\subset W_0$.
+
+\paragraph{Strictness by a bounded-depth comparison.}
+Over $L$ the three varieties $B,C,C'$ have good reduction.
+The derivative determinant of either pure kernel map has
+valuation $1/2$ normalized at three. In fact the map
+$C'\to B$ has that valuation by the quotient by the diagonal
+$R_0$, which in product coordinates uses $\nu$ once. Composing
+it with the two maps gives the difference on $C'$ and the
+entrywise $\nu$, both of determinant valuation one.
+Compare to the construction with $J'$ replaced by the reference
+CM curve $y^2=x^3+1$ and $R_0$ by the CM kernel. The same
+valuations hold there.
+
+All three good models on each side are identified with their
+counterparts to depth $150$ over $L$ with the descent action
+to $F$. To see this, before the extra large ramification the
+good elliptic curves have supersingular special fibres, hence
+are isomorphic after increasing the residue extensions. In detail, in characteristic three the
+equations have form $y^2=x^3+ax+b$ with $a\ne0$. Their
+geometric automorphism groups and isomorphisms are defined by
+fourth roots and translations solving additive cubics.
+ Adjoin
+the odd unramified part already at $F_0$, which preserves the
+odd residue degree, and the remaining part in $F/F_1$.
+The marked special subgroup of order three is unique as in
+the proof of \eqref{reverseeuler:table}. The comparison now
+holds over the truncation because the extra ramification
+$r>150$ makes the original maps factor through the residue
+field. The sum-zero construction and the finite flat quotient
+respect this identification. The only descent actions to
+compare are field action and permutations.
+
+Use Lemma~\ref{reverseeuler:depth} with $s_0=48$ on source
+and target. The same proof for a map between two models
+uses its actual determinant in the first term of
+\eqref{reverseeuler:ratio}, the fixed lattices on source
+and target in that order and their actual reduction images
+in reverse order. Thus both local ratios agree with the
+CM ratios; the kernels have three points throughout.
+
+In the CM calculation $f_+,f_-$ in Section~\ref{sec:reverseeuler}
+exhibit $B$ as the product of the elliptic twists for $c,-c$.
+Both $e_i$ project nontrivially on both coordinates: the two
+images of the diagonal $\wt Q$ use $\pm(3/\varpi_*)\wt Q$,
+and those of $(iR_0)$ use $\sum i^2R_0=-R_0$.
+So the dimensions of both pure spaces equal the dimension of the
+intersection of the two CM Kummer spaces for opposite labels.
+Each has dimension $N$ and they are distinct. Indeed over $F_1$
+their ordinary dimensions already differ by one by
+\eqref{reverseeuler:weak}. Membership on restriction to $F$
+is equivalent to membership over $F_1$ for a class defined there,
+by corestriction and $3\nmid[F:F_1]$.
+This proves the strict dimension claim.
+
+Finally $\operatorname{pr}_2 W=L_1^\perp$ by the residual
+antidiagonal pairing, and $W_0=W_0^\perp$. Since
+$L_1\subset W_0$, this projection contains $W_0$. Therefore
+$\dim D_1=\dim L_1+N-\dim L_2=N$ while
+$\dim\operatorname{pr}_2 W>N$, proving the last assertion.
+\end{proof}
+
+\begin{lemma}\label{reverseweak:decrement}
+In Lemma~\ref{reverseweak:local} we may arrange
+$\dim L_i=N-2$ for both $i$.
+\end{lemma}
+\begin{proof}
+Take the unramified part of $F/F_1$ there of even degree.
+By the bounded-depth comparison it suffices to compute
+the ratios for the reference curve $E:y^2=x^3+1$ and its
+CM kernel. Put $f=[\kappa_F:\F_3]$ and $n=[F:\Q_3]$,
+so $N=1+n/2$. Use volume with respect to invariant
+differentials, with additive volume one on the integer ring,
+and take logarithms to base three.
+
+First,
+\[
+      [E(F):\operatorname{Tr}E(L)]=3^f.
+\]
+Indeed the reduction groups have order prime to three and
+the trace on reduction is multiplication by three, since
+$L/F$ is totally ramified. In the formal group choose a
+parameter without quadratic term in the group law (divide
+by two). Then its cubic term is $bXY(X+Y)$ with $b$ in
+the maximal ideal, since the cubic coefficient of $[3]$ is
+$8b$ and the reduction is supersingular. Thus the nonlinear
+part of the formal trace has valuation at least $4j$ in $L$
+at depth $j=1$ and at least $\min(3j+3,4j)$ at arbitrary
+depth $j\ge1$. The linear trace of $\mathfrak m_L^j$ is
+$\mathfrak m_F^{\lfloor(j+6)/3\rfloor}$ by the different.
+Consequently the image of the first formal subgroup is
+contained in the second one downstairs. For every $l\ge2$
+use $j=3l-4$. The nonlinear part has valuation $>3l$
+upstairs, so the image covers the depth-$l$ quotient.
+Completeness proves the index assertion.
+
+On $C'=\operatorname{Res}^1 E$ use the product of the
+minimal $E$ differentials on any two entries of the
+sum-zero triple, an invariant volume form. With the
+three-entry product form on the full restriction, $E(L)$
+has logarithmic volume $-f-3f$: the minimal measure gives
+$-f$ by good supersingular reduction and the determinant
+of the three embeddings on an integral basis has valuation
+three over $F$ by the discriminant. The image under trace
+has logarithmic volume $-2f$ by the index calculation.
+The product of the two-entry form with the pullback from
+the sum is the three-entry form. Therefore $C'(F)$ has
+logarithmic volume $-2f$.
+The other target is identical up to an elliptic isomorphism
+over $F$ since the isogeny is the CM difference.
+
+In the two-factor presentation of the source, use
+$y^2=x^3+c_1^{\pm2}$ for the twists as in
+\eqref{reverseeuler:weak}. Write $e=v_F(3)$.
+After translating $x$ by $-1$, scale by the uniformizer to
+power $e/4-1$, in weights two and three. The quadratic,
+linear and constant coefficients then have valuations
+$e/2+2,4,4$. Tate's algorithm gives type $\mathrm{IV}^*$:
+in its quadratic test the unit from the constant term
+is a square in the residue field, because the residue degree
+over $F_1$ is even and the parameter can be taken to
+be the fourth root of the old uniformizer. Thus each
+Tamagawa number is three, and the product of minimal
+differentials gives logarithmic volume two. On the trivial
+twist the good scaling instead has power $e/4$. Hence
+under geometric untwisting the good differential of the
+trivial twist has one extra power of the uniformizer relative
+to the indicated minimal differential on each factor.
+
+Thus the negative logarithm of the absolute determinant
+of either map in the chosen measures is $n/2+2f$,
+using the geometric good-model valuation $1/2$ above.
+The logarithm of the quotient of cokernel by kernel
+sizes is therefore $-2f-2+n/2+2f=n/2-2$. Adding one
+for the kernel proves the result.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{reverseweak:main}]
+\paragraph{Choice of indices.}
+Use the original degree-eight local algebras in
+Section~\ref{sec:reverseconic}. Call the data free if on at
+least one of these factors
+\[
+                    (\gamma,0)\notin W_B
+\]
+and constrained otherwise. In the free case use the schedules
+of Proposition~\ref{reverseeuler:main}. In the constrained
+case we want branch difference $-1$ before the terminal
+primes, keeping both scalar differences $-1$. This means
+replacing total $(0,0,3)$ by $(0,0,1)$ in that proof.
+For a nonsplit potentially multiplicative place away from
+three keep just the even-degree factor. In the tame case
+$\epsilon_*=1$ use one weak row with $I=0$ and one trivial row,
+both with $t=-1$, then $f$ good inert places of contribution
+$(1,1,2)$. For $\epsilon_*=-1$ use $f$ weak rows with $I=0$
+and $t$ summing to one, then one trivial row with $t=-1$.
+In the good case take one real place and $(f_*-1)/2$ inert
+places of contribution $(1,1,0)$.
+All these variants have the same degree parity as before.
+
+Supply arbitrarily many extra copies of
+Lemma~\ref{reverseweak:local}, at least four. Their contributions
+to the full indices are zero. Each gives a strictly negative
+contribution relative to the split half-degree baseline for
+$Y_\ell$ of \eqref{reverseupper:line} on $\ell=\langle e_1\rangle$:
+the dimension of its local condition is strictly below $N$.
+All remaining contributions above three can be kept fixed.
+Away from three, when increasing the common degree, at each of
+the original finite places add a \emph{single} split factor of
+the full increment degree, by enlarging the split field killing
+the constants by an unramified extension, using trivial scalar
+data. This costs at most one per such place.
+The increments can be taken multiples of all required degrees
+and of $24$. At further good places the unramified condition
+has zero excess. Thus we can and do arrange
+\[
+                       \dim Y_\ell-\dim X_\ell^*<-20 .
+\]
+Only finitely many places are needed independently of the degree
+at this stage: for any further small good places one merely
+imposes compatible unit conditions. At split good odd places
+with very small residue field one can instead prescribe scalar
+data at the outset after including those finitely many places.
+The later auxiliary ramified split graphs preserve $\ell$,
+so the inequality persists.
+
+Use exactly the scalar choices, $\theta$ if present, $P,\Delta$,
+$\psi_0,I$ and the nonzero-$w$ triple and nonzero-$U$ type $x$
+test of Section~\ref{sec:reverseupper}, inserting the following
+extra pair before the common classes and making the supports
+private as there. The only subsequent type $r$ assignments
+needed are those in these preliminary tests, since all
+decreases in the common eigenline case use type $x$.
+
+\paragraph{Free case.}
+Use a sign pair $\nu_*$ in $X_B$ taking at one old place
+a value with $(\gamma,\nu_2)$ of nonzero invariant; this
+exists by the cross pairing and the definition of freedom.
+Initially set the other old restrictions to zero.
+For globalization we need $W(\nu_1)=W(\nu_2)=0$ with $W$
+now the functional of Section~\ref{sec:reverseconic}. Use one
+extra nonzero-$w$ type $r$ triple for this. There the columns
+$(c,0),(U,c)$ independently change the two sums since $U$
+is unramified and $w$ pairs nontrivially with $c$. They do not
+affect $L(\nu_2)$ since $\gamma=-c$.
+Choose the global $\nu_2$ first with these local values,
+supported additionally at one split prime $p_2$ with
+$w=u=\theta=0$ and $U\ne0$, as in
+Section~\ref{sec:reverseupper}. Impose $c=\nu_2$ at this type
+$x$ place and prescribe $\nu_1=U$ there. This adds zero to
+$W(\nu_1)$. Now choose $\nu_1$ with one more supporting prime
+$p_1$ at which $w=u=\theta=\nu_2=0$ and $U\ne0$. Use
+$c=\nu_1$ at this type $x$ place. The old conditions give
+the required ordinary splitting on each ray; all indicated
+sign conditions are free by the private supports. Take
+both components zero at the test triple and the test of $U$,
+which can be chosen afterwards.
+
+This gives \eqref{reverseupper:intersection} with
+$H_X=\langle\Delta,\theta,u,U,\nu_1,\nu_2\rangle$.
+Indeed after the private tests have removed everything but
+the $\nu_i$, the place $p_1$ excludes $\nu_1$ from the second
+coordinate.
+ At $p_2$ the coefficient of $\nu_1$ in the first
+coordinate must equal that of $\nu_2$ in the second.
+Subtract the corresponding multiple of $\nu_*$.
+A nonzero multiple of $(\nu_2,0)$ is impossible by pairing
+with $z$ at the old places, since $L(\nu_2)\ne0$.
+Thus all upper reductions and terminal ranks in
+Section~\ref{sec:reverseupper} apply, giving
+\eqref{reverseupper:target}. We do not assert that
+$(\gamma,0)$ is absent from $\mathcal D$.
+
+\paragraph{Constrained case.}
+Omit $\nu_*$ and instead protect an ordinary pair $y_*=(y_1,y_2)$.
+At a copy of Lemma~\ref{reverseweak:local} prescribe the pair
+$(b_1,b_2)$ there. At an identical copy prescribe its negative.
+Use two more copies with $c$ replaced by $-c$ and corresponding
+pairs $(b_1,-b_2)$ and $(-b_1,b_2)$, using $c_1^{-1}$ in the
+choice of $m$. This change identifies the branch planes by
+reversing the index $i$. Take zero at all other places already
+prescribed.
+
+First realize $y_2$ with one additional ramified split prime
+where $u=U=w=[2]=[3]=0$, also killing all previous protected
+classes trivial at the four copies. More explicitly, for any
+prescribed old restrictions the Poitou--Tate argument preceding
+\ref{reverseupper:probes} prescribes the evaluation on every
+old sign class at a new prime with a fixed nonzero inertia:
+the new symbol must be minus the sum of the old symbols.
+This gives the displayed conditions since the five constants
+are trivial at the four copies. Impose $y_1=0$ at this prime.
+If $\theta$ is used its local data can be taken zero there
+and at the four copies, since $\gamma=0$ at the latter.
+Now realize $y_1$ with two additional ramified split primes,
+imposing $u=w=[2]=[3]=\theta=y_2=0$ and $U\ne0$ there.
+Take opposite nonzero inertia coefficients. The difference
+of the two sign evaluations is prescribed by the old data
+and vanishes on $U,u,[2],[3],\theta$; thus the common
+$U$ evaluation can be made nonzero. The ordinary conditions
+are independent. At all three new primes take type $x$ with
+$c$ equal to the ramifying coordinate in the chosen component.
+At the first prime this gives the second column and at the
+other two the first. Make the five terminal evaluations of
+each $y_i$ vanish: the two pairs of identical old data already
+cancel against each of the five local inputs, while at the new
+places choose the conic coordinate $y$ a cube unit and choose
+$b$ a cube unit in $A=a+bj$ as in
+\ref{reverseupper:probes}. Thus $y,D,s,r$ are local cubes,
+and $[x]=c$ pairs to zero with the prescribed coordinate.
+Require both coordinates of $y_*$ to vanish at all further
+auxiliary places with changing branch plane.
+
+Use $H_Y=\langle P,I,\psi_0,w,y_1,y_2\rangle$ and
+$H_X=\langle\Delta,\theta,u,U\rangle$. Then
+\[
+ Y_B\cap H_Y^2=P^2+\langle y_*\rangle,\qquad
+ X_B\cap H_X^2=\Delta^2.
+\]
+For the only new assertion, reduce by the usual tests to
+combinations of $y_1,y_2$. The private primes of $y_1$ exclude
+it from the second coordinate by $U\ne0$. After subtracting
+a multiple of $y_*$ we have $(b y_2,d_1 y_2)$ for constants
+$b,d_1$. At the two orientations the required membership is
+$(b b_2,\pm d_1 b_2)\in W$ on the original copy.
+Both coefficients vanish by the choice of $b_2$.
+
+Use the first-axis reduction of \ref{sec:reverseupper} with
+ordinary target $P^2+\langle y_*\rangle$, opposite target
+$\Delta^2$, consistent with difference $-1$.
+One must include translates of the first-axis conditions here.
+Let $Y[\ell]$ comprise those branch classes whose second
+coordinate lies in $H_Y$. For each second coordinate in $H_Y$
+locally allowable everywhere, choose admissible local first
+coordinates and pair them with the opposite scalar group
+$X_\ell^*$, summing the invariants. The result depends linearly
+only on that second coordinate by scalar orthogonality.
+The common kernel $D_\ell$ of these functionals on $X_\ell^*$
+has dimension at least $21-\dim H_Y\ge12$.
+
+At a type $x$ prime killing the protected classes, a pair in
+the new $Y[\ell]$ has second coordinate zero locally and thus
+a second coordinate admissible for the old conditions. In
+computing its functional one could originally take first
+coordinate zero there. Nonzero evaluation on $D_\ell$ therefore
+prevents a new valuation of the first coordinate by reciprocity.
+Require such sign evaluation, with the prescribed zeros on
+$H_X$ except $U=1$. This is possible by the dimension bound.
+Whenever $Y[\ell]$ exceeds its protected target, choose an
+ordinary evaluation killing $H_Y$ but detecting an excess pair.
+The pair disappears by transversality and this cuts $Y[\ell]$
+without growth. Thereafter if the full branch is oversized, an
+ordinary image not contained in the first axis is available by
+the completed cut. Require also nonzero sign evaluation on
+$X_B$ besides that on $D_\ell$; two proper affine exclusions
+are harmless. Thus the noninvariant decreases of
+Section~\ref{sec:reverseupper} work without regrowth.
+The subsequent scalar reductions need no vanishing of $y_*$
+since they change only scalar conditions at type $s$ places.
+Any contribution there to the two ordinary rows on the five
+outputs is on the $s$ column only, where the branch stays
+unramified.
+
+The terminal ranks on the branch are now six on each side.
+The final opposite dimension is at most two and the ordinary
+one at most three. These are attained by
+\[
+        X_{B,f}=\langle(c,0),(U,c)\rangle,\qquad
+        Y_{B,f}=\langle z,z_1,y_*\rangle,\qquad z_1=(\gamma,0).
+\]
+Indeed $z_1$ is locally admissible everywhere: by assumption
+at the original factors, by $\gamma=0$ at the extra old
+factors other than type $r$, and by the first column at type
+$r$ including $q_r$. At this last prime it and $z$ have independent
+valuations. The scalar arguments and the rest of the upper
+rank calculation are unchanged.
+
+\paragraph{The exceptional row.}
+In both cases $\mathcal D\cap\langle w,\gamma\rangle^2$ is
+contained in the span of $z,(0,\gamma),z_1$ by the
+nonzero-$w$ triple in \ref{reverseupper:end}.
+If $z_1\in\mathcal D$ then we can ensure
+$\mathcal P(z_1)=0$ as follows.
+
+On the global Galois group define the ordinary character
+$\xi$ by
+\[
+           \chi_g gV'-V'=U_g\wt Q+\xi_g R_0,
+                  \qquad \nu V'=R.
+\]
+It is additive since $h=0$. Write $\kappa_9$ for the ordinary
+character given by the cyclotomic character modulo nine,
+$\chi_g(1+3\kappa_9(g))$. Include their ramification in
+the original set.
+
+With pointwise square on one-cochains the global two-cochain
+\[
+                q'\cup\gamma-c\cup\gamma^2/2
+\]
+is closed since $dq'=c\cup\gamma$. Subtract it by reciprocity
+in \eqref{reverselower:functional}. Up to a common sign it
+therefore suffices to sum the local invariants of
+$q'_v\cup\gamma-c\cup\gamma^2/2$, with compatible local
+second divisions. At the original factors the two orientations
+cancel: reversal takes $(c,\gamma)$ to $(-c,-\gamma)$ and
+leaves $q'_v$ unchanged. Indeed the reversal on triples fixes
+$e_1,L_2$, negates $e_2,L_1$ and anticommutes with the
+difference, so one uses its negative on the second division.
+This is compatible with the paired points by reversing the
+labelling of the original section. The remaining choices of
+paired first divisions cause no change: the common shift is
+absorbed on the omitted axis and by the column $(U,c)$,
+whereas translating the section indices adds a multiple of
+$\gamma$ to $q'_v$. For the column change one must check
+its cup with $\gamma$. In fact at $h=0$ one has
+$[c\cup\gamma]=0$ locally by $dq'_v=c\cup\gamma$.
+The translation assertion follows from replacing $i$ by
+$i+j$ in $L_2$ modulo diagonal $R_0$.
+
+Other than the type $r$ places, the remaining contributions
+vanish by $\gamma=0$ or unramifiedness.
+At type $r$, including $q_r$, use $z=(U,c)$ and hence the
+first division $L_2$ of $e_2$ from \eqref{reversebridge:second}.
+A further division is $(-iV')_i$ with representatives $0,1,-1$.
+Taking the difference gives $L_2$ modulo diagonal $R_0$.
+Its displacement has $p_v=cU=-wc$ as required by
+\eqref{reversebridge:equal} for the opposite axis divisions,
+and $q'_v=-\xi-c^2$. Indeed the integer carry in replacing
+$i-c_g$ by its representative, divided by three with sign
+chosen as $(i-c_g-\operatorname{rep}(i-c_g))/3$, is
+$i^2c_g-ic_g^2$ modulo three. The displayed invariant is
+thus that of
+\[
+                \xi\cup c+c^2\cup c+c\cup c^2
+                 =(\xi-\kappa_9)\cup c
+                      \quad\text{in cohomology}.
+\]
+The sum of the two square terms is the integral carry for
+$c(g)+c(h)$, hence the Bockstein for constant coefficients.
+In the ninth roots of unity there is the extra differential
+$\kappa_9\cup c$ at these split places, and the Bockstein
+then vanishes by Kummer theory.
+
+Put $\xi_0=\xi-\kappa_9$. Arrange identical $\xi_0$ values
+within each type $r$ triple, relying on the same private-support
+argument as for $w$. In the free case where one of the triples
+was used to extend $\nu_*$, make this choice when constructing
+that triple. The contributions then cancel in each triple.
+If $\xi_0$ is proportional to $w$ it already vanishes on $q_r$.
+Otherwise, before the search we may adjust its value there
+by scaling both $x,y$ by a power of a uniformizer at one
+more good split place with $w=0$ and $\xi_0$ nonzero,
+with all ordinary protected evaluations zero. Such a place
+exists by the private ramification of the protected characters
+off the conductors of $w,\xi_0$. Use original unit data there
+before scaling. This keeps every upper label unchanged,
+retains both cubic rays by conjugation and $w=0$, and adds
+twice the chosen exponent to the valuation of $r=F\bar F$.
+ Thus by reciprocity for $r$, using the valuation ideal in
+Theorem~\ref{reverseprimes:main}, we can set
+$\xi_0(\Frob_{q_r})=0$. The adjustment does not alter any
+prescribed ordinary row. This proves $\mathcal P(z_1)=0$
+whenever that test is present.
+
+\paragraph{Variation and conclusion.}
+Apply Proposition~\ref{reverselower:variation}, with the
+following details to account for the larger space of fixed
+tests. The two output variations in
+\eqref{reverselower:change} realize all functionals on
+$\mathcal D$ killing its intersection with
+$\langle w,\gamma\rangle^2$. Indeed the proof there only uses
+the assertion about the old intersection to identify the
+annihilator. Here every test in the intersection has already
+been dealt with. The independent companion row is unchanged,
+using the private type $x$ places of $I$ where $w=\gamma=0$.
+
+In the constrained case impose also a nonzero value of
+$\CT_B(z_1,y_*)$. Its variation is, up to a common nonzero
+factor, the expression in \eqref{reverselower:change}
+evaluated on $(y_2,0)$, even though this pair need not be a
+test in $\mathcal D$. Indeed a global second division cocycle
+for $z_1$ has entries $(-q',0)$ by $h=0$ and
+\eqref{reversebridge:cochains}. Thus its primary pairing
+against $y_*$ compares the changes of $-q'$ against $y_2$.
+The local terms at old places cancel by using the same local
+divisions; $z_1$ is unchanged and the restrictions of $c$ are
+the same. At all four split terminal primes both components of
+$y_*$ vanish, and at the inert prime the branch condition is
+unramified. All other varying local terms are unramified.
+The correction from $q'$ to $q^\flat$ is therefore precisely
+the same one used in that comparison: any extra multiple of
+$\gamma$ in the old local change of $q'_v$ pairs trivially
+since $y_2=0$ wherever the old $\gamma$ is nonzero.
+
+Modulo $\langle w,\gamma\rangle^2$, the new pair $(y_2,0)$
+is outside $\mathcal D$ by the first of the four chosen
+local factors, since $w=\gamma=0$ there and $b_2\notin D_1$.
+The companion variation remains independent after adjoining
+this pair. In case A this follows from the same commutator as
+before. In case B apply the exclusion in
+\eqref{reverselower:extra} to the enlarged space, using
+$y_2=0$ at the private type $x$ places of $\eta_1$.
+
+Consequently one can make $\mathcal P$ zero and the companion
+pairing nondegenerate, and in the constrained case also make
+$\CT_B(z_1,y_*)$ nonzero. In that case the primary branch
+pairing has rank two and radical $\langle z\rangle$.
+The opposite kernel on the Tate--Shafarevich group is trivial
+because its Selmer group consists of the two torsion boundaries.
+The primary kernel has even dimension by the square-order
+argument of Proposition~\ref{reverseupper:main}; it is at least
+two and at most three, hence two. Its one-dimensional Kummer
+subspace must thus be precisely $\langle z\rangle$.
+All other upper assertions are as before. Lemma~\ref{reverselower:obstruction}
+and Proposition~\ref{reversebridge:target} now apply.
+\end{proof}
+\begin{corollary}\label{reverseweak:small}
+Theorem~\ref{reverseweak:main} remains valid if the valuation
+in its hypothesis is less than three.
+\end{corollary}
+\begin{proof}
+In the normalization $d^3-U=1$ the new hypothesis says
+$v_3(d)\le-1$. If $v_3(d)=-1$, the model
+$y^2-3dxy-y=x^3$ has unit discriminant and $Q$ is nonzero
+on reduction. The isogeny $\phi$ is therefore \'etale on
+the good models. If $v_3(d)<-1$ the curve has potentially
+multiplicative reduction with $Q$ on a nonidentity component.
+Indeed scaling with $a_1=-3d$ as the new unit gives a minimal
+model reducing to $y^2+xy=x^3$, with $Q$ at the node.
+The component remains nonidentity after extension.
+
+Take a split field $F$ at three killing all constants and
+$[2],[3]$, using $c=T=M_0=\gamma=0$ by the scalar choice
+with $m$ a sufficiently small cube. In the notation of
+Lemma~\ref{reverseweak:local}, now
+\[
+          W=L_1\oplus L_2,\qquad L_2=L_1^\perp,
+                     \qquad \dim L_1\le1<N .
+\]
+Indeed at $c=0$ the first direction uses $\phi$ and the second
+$\nu$ as in \eqref{reverseeuler:branch}. The first image is
+unramified in the \'etale case and zero in the component
+case. Thus $D_1=L_1$ and we may choose
+$b_2\in L_2\setminus D_1$.
+Use repetitions of this field instead of the weakly ramified
+choices; they still give strictly negative scalar excess.
+
+In the potentially multiplicative schedule with the selected
+nonsplit place above three, take just the third factor in the
+constrained case, adding $f$ good inert places of contribution
+$(1,1,0)$ in the case of odd absolute ramification.
+Use $y_*=(0,y_2)$ with opposite restrictions $b_2,-b_2$ at
+two copies. The extra private primes of $y_1$ are omitted.
+The requisite intersection follows immediately after the
+earlier tests, since $(a y_2,b y_2)$ can lie in the branch
+space only if $a=0$ by the first copy. This copy also
+excludes $(y_2,0)$ from the lower space, even modulo
+$\langle w,\gamma\rangle^2$. The translated first-axis cut
+and all other arguments thus apply unchanged.
+\end{proof}
+\endgroup

@@ -1,0 +1,268 @@
+\section{A three-prime change with arbitrary scalar hyperplane}
+\label{c22:threeprime}
+
+This is an alternative to Proposition~\ref{wild:move} and
+Corollary~\ref{wild:pivot}.  It uses the supplementary-prime
+construction of Section~\ref{wild:first}.  All the notation for the
+old fields, recording set, lattices, tensor and scalar graphs is as
+in Section~\ref{wild:movesection}.  In particular \(\mathcal L/k\)
+is the line and sign extension of group \(\Gamma\), and
+\(N=G_{\mathcal L}\).  The old set \(\Sigma\) consists of the
+recording set \(S\) and all earlier graph sites.  We use the class
+group condition upstairs and the two injective relaxed localization
+maps, with images \(H,H^\perp\) at \(S\).
+
+\begin{proposition}\label{c22:generalmove}
+Suppose \(d,\theta\) are nonzero and have the indicated opposite
+signs, \(d,L,\tau\) are independent, and
+\(X_2=\eta+\lambda\xi\) is a two-layer Selmer lift with
+\(s=\xi_h\).  Assume the common scalar graphs at the previous
+auxiliary sites, where \(d,\theta,L\) vanish.
+For every nonzero functional \(\Phi\) on \(H\) killing \(s,\theta\)
+and every \(w\notin H\) annihilating \(d,L,\tau\), one can replace
+\[
+                    H\quad\hbox{by}\quad
+                    \ker\Phi+\langle w\rangle
+\]
+and \(H^\perp\) by its annihilator, using three new primes split
+in \(\mathcal L\).  Both injections persist.  The new scalar
+agrees with the old scalar at \(\Sigma\), and the two-layer lift
+is retained with the same \(s\), up to scalar frames and
+coboundaries at old sites.  At the new sites its representative
+is zero.  The new class of localization \(w\) is zero on earlier
+graph sites and on sites 1 and 3, and has residue one at site 2.
+The second Frobenius admits the additional odd adjustments on
+\(N\) of Proposition~\ref{wild:move}.
+
+There is no requirement on \(U_z\), on the intersection of
+\(\ker\Phi\) with any local space, or on the independence of
+\(s,\theta\).  Consequently one can reach any target \(H_*\)
+of the correct dimension between
+\(\langle s,\theta\rangle\) and \(\langle d,L,\tau\rangle^\perp\).
+\end{proposition}
+
+\begin{proof}
+Work on positive elements for coefficient computations.  Denote
+the tensor basis by \(r,u=b+b^*,y,z'=-z\), with its sign twist as
+in \eqref{wild:tensor}.  In the untwisted affine action,
+\[
+          g r=r+d_g u+\theta_g y+d_g\theta_g z'
+\]
+for all \(g\in\Gamma\), using the chosen involution fixing \(r\).
+The action on the tensor itself has the additional multiplier
+\(\chi(g)\).  We construct a tensor cocycle
+\(U=(\psi,p,q,l)\), old locally a coboundary, with residue \(r\)
+at each new site.  Then \eqref{wild:tensor} gives the switched
+lift, locally Kummer at the old sites.  Explicitly the
+coboundary of a local vector with \(r\)-coefficient \(c_v\)
+gives the frame \(1-\lambda c_v\) on positive elements, and
+the other coordinates give a lower coboundary.  The signs
+descend by restriction and trace.  At a new site \(F_i,I_i\)
+denote arithmetic Frobenius and tame inertia, with
+\(\psi(I_i)=1\).  We will impose
+\begin{equation}\label{c22:targets}
+ \begin{split}
+ s(F_i)&=(\xi_b-\xi_{b^*})(F_i)=0,\\
+ p(F_i)&=\xi_{b^*}(F_i),\qquad
+ q(F_i)=\xi_y(F_i),\qquad l(F_i)=-\xi_z(F_i).
+ \end{split}
+\end{equation}
+Indeed the old lift is unramified and its upper representative
+vanishes on the entire local group there.  These equalities
+make the new local cochain zero on the two generators.
+
+\smallskip
+\noindent\textit{The old readings.}
+The restriction of \(\Delta=\xi_b-\xi_{b^*}\) to \(N\) is an
+additive character.  In fact its differential on the positive
+group is
+\begin{equation}\label{c22:delta}
+       \partial\Delta=-L\cup d+\theta\cup(s+\theta).
+\end{equation}
+To see this, read the two letters on the first neighbor.  The
+upper \(B,b^*,e\) coefficients are \(d,d,s+\theta\).
+Any ambiguity of the second letter from the pole \(h\) is
+along \(Q\), hence has zero \(B,b^*\) coefficients.  The action
+on \(C\) in Section~\ref{wild:lattice} gives the formula by
+subtraction.  In particular a commutator on positive elements
+dual to \(L,d\), both killing \(s,\theta\), has nonzero
+\(\Delta\) reading and lies in \(N\).  It changes no ordinary
+scalar reading.  Its additive projection on the elementary
+abelianization of \(N\) has the same effect.  The elements exist
+by independence of \(L,d\) and the separation of the two signs.
+
+Write \(\mathcal H=H^1(G_{\mathcal L,\Sigma},\F_3)\) and
+\(\mathcal V=\bigoplus_{\nu\mid\Sigma}H^1(\mathcal L_\nu,\F_3)\).
+As in Section~\ref{wild:first}, use the pairing \(\Psi\) in
+Frobenius and residue convention \(um'-mu'\).  By the old
+class group condition \(\mathcal H\) injects into \(\mathcal V\)
+and is its own annihilator there.  Thus all functionals on
+\(\mathcal H\) have the form \(\Psi(h,-)\) for \(h\in\mathcal V\).
+
+Extend \(\Phi\) to the space of additive characters over \(k\)
+unramified outside \(\Sigma\), retaining its given values on the
+relaxed group.  Take \(w_1\) in the recording space with
+\[
+          \langle w_1,\tau\rangle=1,\qquad
+          \langle w_1,d\rangle=\langle w_1,L\rangle=0 .
+\]
+This is possible by independence and injectivity of the old odd
+localization.  Put \(w_2=w,\ w_3=-w_1-w_2\) in this proof only.
+These subscripts denote local vectors, unrelated to the elliptic
+axes.  On the full old odd space use the functionals
+\(v_i(a)=\langle w_i,a\rangle_S\).
+
+Choose three functionals \(F_i\) on \(\mathcal H\) with sum zero,
+having ordinary additive readings \(\Phi,-\Phi,0\), respectively,
+and odd readings \(v_i\).  All kill \(\Delta\).
+Indeed restriction of the old scalar spaces to \(N\) loses just
+\(\theta,d\) in the two signs.  The prescribed readings respect
+these kernels, and the two signs are disjoint.  Choose \(F_2\)
+and \(F_1\) independently and arrange their \(\Delta\) readings
+by \eqref{c22:delta}, then set \(F_3=-F_1-F_2\).
+An additional odd adjustment of \(F_2\) preserving the ordinary
+readings is allowed before this last choice.
+Take \(h_i\in\mathcal V\) with \(F_i=\Psi(h_i,-)\) and
+\(\sum_i h_i=0\) literally, by the same procedure.
+
+\smallskip
+\noindent\textit{The columns and the scalar graph.}
+For each \(i\) take a new split prime with a specified place
+\(\nu_i\) above it realizing \(F_i\) on \(\mathcal H\).
+Choose the unique additive character \(a_i\) of \(\mathcal L\)
+with localizations \(h_i\), residue one at \(\nu_i\), unramified
+elsewhere off \(\Sigma\).  The unramified coordinate there is
+free.  Existence and uniqueness are exactly the scalar
+Poitou--Tate assertion of Section~\ref{wild:first}.
+Set
+\[
+        U=\sum_i\cor_{\mathcal L/k}(a_i\otimes r),
+                              \qquad \tau'=\tau+\psi .
+\]
+Here \(\psi\) is the first coordinate of \(U\).  On the old set
+the entire class vanishes by \(\sum h_i=0\).  At the new sites the
+specified places give the tensor residue \(r\).
+
+For each \(i\) let \(X_i\) be an additive scalar character over
+\(k\), with residue one at site \(i\), localizations \(w_i\) on
+\(S\), zero on \(\Sigma\setminus S\), and unramified off
+\(\Sigma\) and site \(i\).  Such a character is
+\(\cor_{\mathcal L/k} a_i\) plus a fixed old character.
+In fact its required localizations differ from the old
+corestrictions by a vector annihilating every old odd character
+by the prescription \(v_i\) and reciprocity.  Poitou--Tate
+gives the old correction, fixed before choosing the new primes.
+
+Write \(t_j=\tau'(F_j)\), using actual Frobenius lifts from here
+on.  Set
+\[
+ A_{ji}=X_i(F_j)-\delta_{ij}t_j .
+\]
+This matrix is independent of the lifts and its column sums are
+\(-\tau(F_i)\) by reciprocity of \(X_i\) against \(\psi\).
+We will arrange
+\begin{equation}\label{c22:matrix}
+                         A=\operatorname{diag}(-1,0,1).
+\end{equation}
+It suffices to set all its off-diagonal entries to zero.
+
+Given this matrix, any new relaxed additive class, after
+subtracting its new residues \(m_i\) times the \(X_i\), is an
+old relaxed class \(x\).  The new graph conditions are exactly
+\[
+          (1,-1,0)^t\Phi(x)+A(m_1,m_2,m_3)^t=0.
+\]
+Thus \(m_1=m_3=\Phi(x)=0\) and \(m_2\) is free.  This proves
+the asserted additive image and injection since \(w\notin H\).
+An odd class zero on \(S\) with residues \(n_i\) satisfies
+\(A^t n=0\) by pairing against the \(X_i\).  The earlier graph
+sites give zero because the \(X_i\) vanish there.  Pairing also
+against an old relaxed class of \(\Phi\)-value one gives
+\(n_1-n_2=0\).  Hence \(n=0\) and old injectivity applies.
+Duality gives the asserted odd image.
+
+\smallskip
+\noindent\textit{Simultaneous control of the edges.}
+For \(i\ne j\) and \(g\in\Gamma\) let
+\(x_{ij,g}=(g a_j)(F_{\nu_i})\), with the scalar coefficients
+upstairs trivialized as in Section~\ref{wild:first}.
+When \(i\) is chosen later, all these readings on earlier
+columns are independent over the old data by their distinct
+conjugate inertia supports.  Reciprocity on
+\(a_i\cup g a_j\) gives
+\[
+       x_{ji,g^{-1}}=
+           \chi(g)\big(x_{ij,g}-\Psi(h_i,g h_j)\big).
+\]
+In particular the offsets are fixed before any prime choices.
+The two off-diagonal entries associated to this pair vary by
+\(\sum_g\delta x_{ij,g}\) and
+\(\sum_g\chi(g)\delta x_{ij,g}\), since the \(X_i\) are ordinary
+additive corestrictions up to fixed old corrections.
+The sums over each sign are independent.  This proves
+\eqref{c22:matrix} can be imposed.  Thereafter vary the
+symbols with total zero separately in each sign.
+
+For the tensor conditions the variations on this pair are
+\[
+      \big(\chi(g)g r,\ g^{-1}r\big)\delta x_{ij,g}
+\]
+where \(g r\) uses the untwisted affine action.  Denote a
+functional on the three lower entries at site \(i\) by
+\((P_i,Q_i,D_i)\) in order \(u,y,z'\).
+For \(\varepsilon=\chi(g)\), the corresponding lower variation
+vectors are
+\[
+       (\varepsilon d_g,\varepsilon\theta_g,
+                   \varepsilon d_g\theta_g),\qquad
+       (-\varepsilon d_g,-\theta_g,\varepsilon d_g\theta_g).
+\]
+Thus a functional killing the remaining variations must satisfy
+\[
+       D_i+D_j=0,\qquad P_i-P_j=0,\qquad
+                         \varepsilon Q_i-Q_j=0
+\]
+on every pair and both signs, since \(d_g,\theta_g\) range
+independently.  The triangle of three pairs forces all \(D_i=0\).
+The two signs force all \(Q_i=0\).  Only the constant \(P_i\)
+remains.
+
+Its test is automatic.  Before imposing the lower equations
+of \eqref{c22:targets}, the switched two-layer lift is a global
+cocycle, Kummer outside the new primes, by \eqref{wild:tensor}.
+Apply \(B^\dagger\) and pair with the two-layer Kummer of the
+first-kernel torsion on the first elliptic, whose first class is
+\(\tau'\).  At each new prime \(d=0\), the projected lift has
+only the unramified lower entry \(\xi_{b^*}(F_i)-p(F_i)\), and
+\(\tau'(I_i)=1\).  The sum of these lower entries is zero by
+the Weil cup and reciprocity, in the common orientation.
+This proves compatibility with the sole remaining functional.
+
+For precision about the order of the choices, use finite pools
+of candidates and the transversal argument of
+Section~\ref{wild:first}.  Color each candidate by the lower
+three entries of its own tensor contribution.  Each is
+independent of the Frobenius lift, since the inertia column has
+only the first entry.  The old readings including the correction
+to each \(X_i\) are already fixed.  Choose a forward array
+containing every symbol pattern on every transversal problem
+of the indicated positive densities in the three pools, as
+in that argument.  Freeze one largest color class in each.
+There is at least one transversal with the prescribed scalar
+entries, and the constant \(P_i\) test vanishes there.  The
+linear calculation then gives a full forward pattern for those
+same colors satisfying all lower equations.  Realize it on a
+transversal of these subpools.  This yields the desired lift and
+matrix simultaneously.  In particular at site 2 the new
+additive vector is \(X_2\) in the scalar notation of this proof
+and the lower tensor equation gives \(q(F_2)=\xi_y(F_2)\)
+with \(q(I_2)=0\), as in \eqref{wild:qreading}.
+
+Finally, \(s,\theta,d,L\) are retained literally and the old
+localization of \(\tau'\) is unchanged.  Independence of the odd
+triple persists by injectivity or by the new ramification.
+To reach \(H_*\) choose a hyperplane of \(H\) containing
+\(H\cap H_*\) and insert any vector of \(H_*\setminus H\).
+This increases the intersection dimension.  Iteration proves
+the last assertion.
+\end{proof}

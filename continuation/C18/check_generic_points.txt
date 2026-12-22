@@ -1,0 +1,5 @@
+31 36 elliptic points, 504 regular pairs, 216 liftable
+37 48 elliptic points, 1188 regular pairs, 324 liftable
+43 36 elliptic points, 504 regular pairs, 216 liftable
+67 84 elliptic points, 4968 regular pairs, 1512 liftable
+73 84 elliptic points, 4968 regular pairs, 1512 liftable

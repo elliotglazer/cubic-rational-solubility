@@ -1,0 +1,685 @@
+\section{Simultaneous second divisions on the conic}
+\label{sec:reverselower}
+
+We keep the notation of Section~\ref{sec:reversebridge}. Here
+$\epsilon=\chi$, $L/k$ is the cyclic extension cut out by $w\ne0$,
+and $\sigma\in\operatorname{Gal}(L/k)$ has $w(\sigma)=1$.
+Write $j^2=-3$, $A=a+bj$ of class $u+w$, and use the identities
+of the conic construction
+\begin{equation}\label{reverselower:conic}
+\begin{gathered}
+ D=x-y,\quad s=x+y,\quad m=s/D,\quad b_*=\bar A/A,\quad [b_*]=w,\\
+ F=ax+bjy=(D/2)(Am+\bar A),\quad r=F\bar F,\\
+ T=[-xyDsr/4],\qquad c=[2u xyr/D],\qquad M-c=[m].
+\end{gathered}
+\end{equation}
+Here $u$ inside the brackets means a fixed representative. Conjugate
+the elements of $K$ before taking classes. The two given points on
+the exchanged factors have tangent ratios
+\[
+                 H_1=2Axy/(D\bar F),\qquad H_2=1/\bar H_1,
+            \qquad [H_1]=\gamma+c,\quad [H_2]=\gamma-c .
+\]
+We use the actual points in what follows. We will vary the linear
+outputs with the exceptional prime held fixed and avoid imposing
+any Frobenius conditions in extensions of growing conductor.
+
+\subsection{The obstruction space}
+
+Use $W_{B,v},W_{0,v}$ for the ordinary local conditions in
+Section~\ref{sec:reversebridge}, and $X_{B,v},X_{0,v}$ for their
+opposites. Put
+\begin{equation}\label{reverselower:test}
+ \mathcal D=\{(r_1,r_2)\in H^1(k,\F_3)^2:
+  \ \forall v\ \exists t_v,\ (r_1,t_v)_v\in W_{B,v},\
+                           r_2-t_v\in W_{0,v}\}.
+\end{equation}
+The $t_v$ are local characters and we suppress restrictions.
+This group includes $Y_B$ and $0\times Y_0$. We first use only
+the local data from \ref{reverseconic:local}. In particular
+$z=(-w,-\gamma)\in Y_B$ and $\gamma\in Y_0$.
+
+\begin{lemma}\label{reverselower:obstruction}
+There is a linear functional $\mathcal P$ on $\mathcal D$ which
+vanishes exactly when \eqref{reversebridge:cochains},
+\eqref{reversebridge:axiscochains} and \eqref{reversebridge:equal}
+can be solved by global cocycles which are second Kummer at every
+place, with the prescribed top cocycles and the fixed exchanged
+points. Its restrictions to $Y_B$ and $0\times Y_0$ are, up to
+nonzero constants, the primary Cassels--Tate rows of $z$ and
+$\gamma$. In particular it kills $z,(0,\gamma)$.
+
+If $z,\gamma$ are actual global Kummer classes on $B,E_0$ and
+$X_B,X_0$ consist of Kummer classes, the same vanishing suffices
+for actual global solutions.
+\end{lemma}
+\begin{proof}
+Use the fixed global second divisions of the exchanged points
+and their sum $k_*$. Choose first divisions to give exactly the
+top cocycles as in Section~\ref{sec:reversebridge}. We first
+explain why the local compatibility applies with these choices.
+Over $K$ the two first divisions can differ from previously
+chosen ones by two first-kernel points. A common change contributes
+a multiple of $2M$ to $k_*$. This can be absorbed since
+$M=M_0-U$, with $M_0$ an opposite torsion column on $E_0$ and
+$U$ a projected column on $B$. Opposite changes by $i,-i$
+contribute $2iw=-iw$. The reindexing of the section triple by
+adding $i$ preserves the top cocycle and changes $p$ by $iw$,
+as seen by substituting in \eqref{reversebridge:p} or in the
+quadratic expression for $\alpha$ preceding it. This reindexing
+is available even at a place where $c=0$. Any fixed multiple of
+$c$ can be absorbed by the first opposite branch column. These
+changes ensure compatibility with the actual paired choices.
+
+For a nonsplit completion one can check the compatibility just
+described over its quadratic extension. Indeed start with any two
+actual lifts with the given first cocycles, using the separate
+top local Kummer conditions. The discrepancy in
+\eqref{reversebridge:equal} is a sign class, adjustable by the sum
+of the projected opposite branch Kummer space and the opposite
+unpaired Kummer space. Restriction followed by norm acts by two,
+and the Kummer maps commute with norm. Thus the assertion follows
+from the split calculation. Changes of representatives by lower
+coboundaries are always possible. This gives local actual lifts
+$p_v,q'_v,b_{0,v}$ satisfying \eqref{reversebridge:equal}.
+
+Take arbitrary global solutions $p,q'$ of
+\eqref{reversebridge:cochains}. They exist since the two
+obstruction classes are in $H^2(k,\bmu_3)$, vanish locally,
+and the Brauer invariant sequence is exact. Define $b_0$ by
+\eqref{reversebridge:equal}. Its differential is the required
+one by $d(wc)=-w\cup c-c\cup w$. Use the differences
+$P_v=p-p_v,\ Q_v=q'-q'_v$ in local cohomology and set
+\begin{equation}\label{reverselower:functional}
+     \mathcal P(r_1,r_2)=
+       \sum_v\cInv_v(r_2\cup P_v+r_1\cup Q_v).
+\end{equation}
+The sum is finite by unramifiedness. A change of global solution
+has zero contribution by reciprocity. Two actual lifts with the
+same literal top differ in their second coordinates by an
+opposite Kummer cocycle. Indeed the first divisions then differ
+by a rational point, and conversely any such point may be used.
+This applies both locally and globally. Thus the allowed local
+changes of $(P_v,Q_v)$ are exactly
+\[
+       \{(a_0,b_1)\in X_{B,v}:\ a_0\in X_{0,v}\},
+\]
+since the change of the unpaired lower entry is $-a_0$.
+Their annihilators give \eqref{reverselower:test} by the local
+pairing at the end of Section~\ref{sec:reversebridge}. The
+functional is therefore independent of the local lifts. The
+middle Poitou--Tate sequence for two copies of $\bmu_3$ with
+these local conditions says that its vanishing is equivalent
+to a global change matching the local differences modulo the
+allowed changes.
+
+On $Y_B$ the cochain definition in
+\href{https://arxiv.org/pdf/2103.08530}
+{Morgan--Smith, Definition 3.2 and \S6.1} for
+\[
+   0\longrightarrow B^\chi[\lambda^\chi]\longrightarrow
+   B^\chi[3]\xrightarrow{\lambda^\chi} B[\lambda]
+     \longrightarrow0
+\]
+gives exactly this expression up to a common unit and the order
+of the cups, by Lemma~\ref{reversebridge:columns}. There is no
+primitive term since the global lift is a cocycle. The same
+argument on $E_0$ uses the difference $-P_v$. Alternation of
+the primary pairings gives the two vanishings.
+Finally, if global actual lifts exist separately, a simultaneous
+locally actual solution differs from these lifts by opposite
+Selmer cocycles. Under the last hypotheses these changes are
+actual, as claimed.
+\end{proof}
+
+\subsection{Support and the variable tests}
+
+Take a fixed finite old set $S$ containing the initial places and
+those used in the preliminary switches. It includes the places
+above three and the bad places of all constant data. In the
+variation we can impose additional unit conditions at good places
+outside $S$. In particular none of these auxiliary places permits
+ramification of an ordinary test. Write
+\[
+                A_S=H^1(k,\F_3)_{\text{unramified outside } S}.
+\]
+This is finite dimensional by Kummer theory over $K$. The only
+other places where the first classes may ramify are the four
+linear primes $q_x,q_y,q_D,q_s$ and the prime $q_r$ under the
+exceptional prime supporting $F$. Use the component supporting
+$F$ above $q_r$. Recall the local data
+\[
+\begin{array}{c|cccc}
+ & q_x,q_y&q_D&q_s&q_r\\ \hline
+ c & T&-T&0&T\\
+ \gamma &0&0&0&-T .
+\end{array}
+\]
+The four primes other than $q_s$ split in $K$, with
+$u=U=w=0$ locally, and $q_s$ is inert with $u=U=0$.
+Here and in such tables $\gamma$ is read over the chosen
+component of $K$. At all five primes $T$ ramifies.
+
+In the following calculation we use three sign classes $\delta_i$
+from $\Delta$ in \ref{reverseupper:probes}. Each is unramified
+outside $S$. At $S$ it satisfies the opposite scalar condition
+for $E_0$, and its two embeddings into the branch plane satisfy
+the opposite branch condition. Their evaluations are independent
+on $q_x,q_y,q_D$ and zero at $q_r$. The ordinary characters in
+$A_S$ have fixed evaluations on the linear primes by the abelian
+rays. Use a fixed exceptional input in Theorem~\ref{reverseprimes:main},
+so that $F$ changes by small cubes and $\gamma$ is unchanged.
+
+\begin{lemma}\label{reverselower:space}
+Every test in $\mathcal D$ is unramified outside $S\cup\{q_r\}$.
+After subtracting a multiple of $(0,\gamma)$ it has the form
+\begin{equation}\label{reverselower:star}
+                  (r_1,r_2)=(r_*+i\gamma,t_*),
+       \qquad r_*,t_*\in A_S,\quad i\in\F_3 .
+\end{equation}
+Here $r_*,t_*$ vanish at the three split linear primes and
+$r_*$ vanishes at $q_r$. With this description $\mathcal D$
+is the same for every search.
+\end{lemma}
+\begin{proof}
+At $q_s$ ordinary characters cannot ramify since the residue
+cardinality is $-1\bmod 3$. For each coordinate of a test, the
+sum of its local pairings with each $\delta_i$ vanishes by
+reciprocity. Every term at $S$ is zero by the simultaneous
+conditions on $\delta_i$ and \eqref{reverselower:test}.
+It follows that all valuations at the split linear primes are
+zero by the independence of the three evaluations. Elsewhere
+outside $S\cup\{q_r\}$ we have unramified conditions.
+The decomposition follows since $\gamma$ ramifies at $q_r$.
+
+At each of the four split terminal primes the first projection of
+the branch plane is on the ramified line of $c$. The pure second
+condition is on the same line, by the columns $(c,-h),(0,c)$
+and local dimension two. The scalar condition is also on this
+line since $M_0=T=\pm c$. Thus an unramified first component must
+vanish, and when it vanishes an unramified second component must
+vanish too. Apply this at the three split linear primes using
+$\gamma=0$, and at $q_r$ for the first component after subtracting
+a multiple of $c=-\gamma$. The spaces at $q_r$ do not change
+since $T=c=-\gamma$ there. At $q_s$ the unramified branch plane
+admits all ordinary tests. Hence membership in \eqref{reverselower:test}
+is independent of the search.
+\end{proof}
+
+\subsection{A cochain correction for the moving conductor}
+
+We may compare \eqref{reverselower:functional} over $K$ and divide
+the resulting sum by two. At a completion of $K$ we can use
+\emph{any} compatible local lifts with the specified paired $k_*$
+and the literal first cocycles. Indeed a change lies in the
+intersection of adjustment spaces over that completion, and the
+restriction of a test is orthogonal to this intersection by its
+local decomposition. We may also change global primitives on
+$G_K$ by global characters by reciprocity.
+
+Write primes on symbols for a second search, with
+$F'/F=\xi_*^3$ and $\xi_*$ close to $1$ at the fixed places.
+Write $\tau_x=[x'/x]$, and similarly for $y,D,s$. Then
+\[
+ \tau_-=\tau_x+\tau_y-\tau_D=c'-c,\qquad
+ \tau_+=\tau_x+\tau_y+\tau_D,\qquad
+ \tau_m=\tau_s-\tau_D,\qquad
+ T'-T=\tau_-+\tau_m .
+\]
+The differential of $p$ changes by $\tau_-\cup w$. For a similar
+comparison on the other coordinate we must eliminate a term
+involving $\gamma$.
+
+Over $K$ put
+\[
+ z_1=m/b_*,\qquad z_2=m b_*,\qquad
+ a_1=1+z_1=\frac{2F}{D\bar A},\qquad
+ a_2=1+z_2=\frac{2\bar F}{DA}.
+\]
+Since $[A\bar A]=2u$ and $1/2=-1$ in $\F_3$,
+\[
+      \gamma=\tfrac12([a_1]-[a_2]),\qquad
+      c+\tfrac12([a_1]+[a_2])=[xyD/2].
+\]
+For $z'\ne0,-1$ choose $v^3=z'$, $t_i^3=1+\zeta^i v$ for
+$i\in\F_3$. Define
+\[
+  S(z')(g)=-\sum_i iY_i(g),\qquad
+     \zeta^{Y_i(g)}=g(t_{i-[z'](g)})/t_i .
+\]
+Reindexing gives $dS(z')=[z']\cup[1+z']$ since
+$\sum_i Y_i=[1+z']$. Thus for the second branch coordinate put
+\begin{equation}\label{reverselower:flat}
+ q^\flat=q'-k_*+\tfrac12(S(z_1)-S(z_2)),\qquad
+             d q^\flat=-h\cup w-w\cup[xyD/2].
+\end{equation}
+Here $q'$ denotes the second entry throughout.
+Indeed the differential of the half-difference is
+$[m]\cup\gamma-\frac12 w\cup([a_1]+[a_2])$. Substitution of
+\eqref{reversebridge:cochains} and \eqref{reversebridge:axiscochains}
+gives the identity. The change of the differential is now
+$-w\cup\tau_+$.
+
+Use the same $S$ in the global and local versions of
+\eqref{reverselower:flat}. Their subtraction thus recovers exactly
+$Q_v$. In calculating the variation we first choose the local
+lifts and then allow global cocycle corrections.
+At a fixed place identify the two searches by cube roots of
+ratios near one. Put $j_x\in\F_3$ for the exponent of the
+discrepancy between this identification of the cube roots of
+$x$ and their global choices, and similarly for the other
+linear outputs. Use composite roots obtained by multiplying and
+dividing these and the roots of fixed coefficients. In particular
+\[
+        j_c=j_x+j_y-j_D,\quad j_m=j_s-j_D,\quad j_T=j_c+j_m.
+\]
+Use $\xi_*$ and its conjugate for the changes of roots of
+$F,\bar F$. Take the product roots of $a_i$ in the definition
+of $S$ to be the indicated composite roots, and the roots of
+the two tangent ratios so their product agrees with the root of
+$a_1/a_2=H_1 H_2$. These choices are compatible. One may take
+the root of $H_1$ from its formula and divide to get the other.
+The identities among the labels allow fixed constant cube roots
+in these formulas, the same in both searches.
+
+Denote differences between searches by $\Delta_{\rm v}$ at a
+fixed place. For actual local lifts we can use
+\[
+          \Delta_{\rm v}p_v=j_c w,\qquad
+          \Delta_{\rm v}q'_v=j_c\gamma,\qquad
+          \Delta_{\rm v}b_{0,v}=-j_T\gamma.
+\]
+Indeed reindex triples by $i\mapsto i+j_c$ on the branch.
+Each of the two generators in \eqref{reversebridge:second}
+changes by subtracting $j_c$ times the corresponding first-kernel
+element. On the unpaired axis the identification with the fixed
+Fermat model changes by $\rho^{j_T}$, and $\rho=1-\lambda$
+modulo $\lambda^2$.
+
+On the exchanged components the offsets in the roots of the
+tangent ratios are $j_c,-j_c$. Multiplying the root by $\zeta$
+adds the generator $P_0-P_2$ to the first division. Indeed on the
+division cover the ratio has a cube root by the divisor
+calculation following \eqref{reversebridge:model}. The displacement
+of the root under the deck generator has that orientation by
+evaluation of the boundary at $P_0$ for the generic label.
+It is fixed throughout the family. Thus the change of $k_*$ at
+the fixed place is
+\[
+ \Delta_{\rm v}k_*=-j_T((\gamma+c)+(\gamma-c))
+                  +j_c((M+w)-(M-w))=j_T\gamma-j_c w .
+\]
+These comparisons are up to lower coboundaries. It suffices that
+the points correspond to sufficiently close points on the same
+local curve, since differences near zero have divisions near
+zero. In particular \eqref{reversebridge:equal} still holds.
+
+Changing the root of $z'$ by an exponent $j_0$ relabels the
+three factors defining $S(z')$ and adds $j_0[1+z']$.
+Changing their product root by exponent $l$ contributes
+$-l[z']$ by the weighted sum. The two product offsets for $a_i$
+are both $-j_D$. Hence
+\[
+ \Delta_{\rm v}\tfrac12(S(z_1)-S(z_2))=j_m\gamma-j_Dw.
+\]
+Consequently, on putting $q_v^\flat$ for the local version of
+\eqref{reverselower:flat}, we get
+\begin{equation}\label{reverselower:offsets}
+   \Delta_{\rm v}p_v=(j_x+j_y-j_D)w,\qquad
+   \Delta_{\rm v}q_v^\flat=(j_x+j_y+j_D)w .
+\end{equation}
+
+\subsection{Comparison at the terminal primes}
+
+We first remove the term $i\gamma$ of
+\eqref{reverselower:star} from the \emph{difference} of the two
+values of $\mathcal P$. We do not assume $(\gamma,0)$ admissible.
+For this step alone take the original global $q'$ before
+\eqref{reverselower:flat}. Its change $V$ has differential
+$\tau_-\cup\gamma$. Thus
+\[
+               V\cup\gamma-\tau_-\cup(\gamma^2/2)
+\]
+is a global two-cocycle since $d(\gamma^2/2)=-\gamma\cup\gamma$,
+where the square is pointwise. Subtract its invariants when
+computing the change of
+$\sum_v\cInv_v((q'-q'_v)\cup\gamma)$ over $K$.
+At old places $\tau_-=0$ and the change of $q'_v$ is a multiple
+of $\gamma$, giving zero. At the three split linear outputs in
+either search $\gamma=0$. At $q_r$ we have $c=T=-\gamma$
+in both searches. We can use the same branch lifts up to
+reindexing, so again the change of $q'_v$ is a multiple of
+$\gamma$. Indeed on untwisting the exchanged points reduce to
+the same torsion points in the two searches. The differences
+from these points are uniquely divisible by three in the formal
+group, with divisions descending since they are unique.
+The possible changes in $k_*$ from translating first divisions
+are multiples of the torsion label $T$ since $w=0$ here. They
+are absorbed by the unpaired opposite torsion column $M_0=T$.
+We also have $\gamma=0$ at the $s$ sites. At all remaining
+places the resulting local two-cocycle is unramified with zero
+invariant. This proves the asserted cancellation, also in the
+cup order of \eqref{reverselower:functional} by antisymmetry.
+
+It remains to compare using $r_*,t_*$ in
+\eqref{reverselower:star}. At the split linear primes both are
+zero. At $q_r$ only $t_*$ can matter and the change in $p_v$
+is zero because $w=0$ there. At $q_s$ the two tests are
+unramified. Here $c=\gamma=0$ and the branch reduction is good,
+so choose unramified branch lifts. We record precisely why they
+can be used with the paired lifts and why $q_v^\flat$ is then
+unramified.
+
+Above $q_s$ both paired points reduce after untwisting to the
+origin and are congruent to it modulo $3$ in the local
+Mordell--Weil group by the same formal group argument. Both
+ratios reduce to $-1$. Let $l_1,l_2$ be the offsets of their
+chosen roots from the roots reducing to $-1$. Then the ramified
+part of $k_*$ is $(l_1+l_2)[m]$, since the valuation of the
+twist is that of $m$. This part can be absorbed by $M_0$, and
+any remaining unramified part by the projected opposite branch
+group, keeping $p_v,q'_v$ unramified.
+For the factors defining $S(z_i)$ take first all roots reducing
+to $1$, which gives zero since the root of $z_i$ reduces to zero.
+A prescribed product offset $h_i$ from $1$ contributes
+$-h_i[z_i]$. Since $H_1H_2=a_1/a_2$ also on the chosen roots,
+$l_1+l_2=h_1-h_2$. The ramified part of $q_v^\flat$ is
+\[
+       -(l_1+l_2)[m]-\tfrac12(h_1-h_2)[m]=0 .
+\]
+At every other good place of unramified type, both $z_i$ are
+units and $1+z_i$ has valuation divisible by three.
+Over an unramified extension at most one of the factors
+$1+\zeta^j\sqrt[3]{z_i}$ has positive valuation, necessarily a
+multiple of three. Thus $S(z_i)$ is unramified, including at
+the good primes of the small cube multiplier. This accounts
+also for a place which is an $s$ site only in the other search.
+
+\subsection{The relative ray calculation}
+
+The linear primes at $x,y,D$ split in $L$ by construction. We
+will vary their lifts to $L$ leaving the abelian conditions
+over $k$ unchanged. At finitely many additional auxiliary places
+split in $K,L$, at which all local data are of good unramified
+type, prescribe $\beta_{x,v},\beta_{D,v}\in (L\otimes k_v)^\times$.
+It suffices to take arbitrary powers $0,1,2$ of a uniformizer in
+one component and $1$ in the others. Use $\beta_{y,v}=1$. For
+each $j_0=x,y,D$ choose $\alpha_{j_0}\in L^\times$ with
+\begin{equation}\label{reverselower:norm}
+       \Nm_{L/k}\alpha_{j_0}=(j_0'/j_0)^e,\qquad
+                          e\equiv1\bmod3 .
+\end{equation}
+We require $\alpha_{j_0}$ near $1$ at all old places, with the
+valuations of $\sigma\beta_{j_0,v}/\beta_{j_0,v}$ at the
+auxiliary places, and with divisor elsewhere the $e$-th power
+of a quotient of lifts of the two output primes. We give the
+existence argument below.
+
+For $\tau=[\Nm\alpha]$ and $\alpha_i=\sigma^i\alpha$, take
+cube roots and put on $G_K$
+\[
+     \zeta^{Y_i(g)}=
+     \frac{g(\sqrt[3]{\alpha_{i-w(g)}})}{\sqrt[3]{\alpha_i}},
+             \qquad V_\alpha=\sum_i iY_i.
+\]
+Then $dV_\alpha=-w\cup\tau$ and
+$d(V_\alpha-w\tau)=\tau\cup w$ with pointwise product.
+If $\alpha$ is sufficiently close to $1$ in each component,
+the near-one roots give zero local cochains. For offsets $j_i$
+of the prescribed roots, both cochains then equal
+$w\sum_i j_i$ since
+\[
+             \sum_i i(j_{i-w(g)}-j_i)=w(g)\sum_i j_i .
+\]
+Choose the product root in \eqref{reverselower:norm} to be
+the $e$-th power of the chosen root ratio. At an auxiliary
+place where $w=0$, direct summation gives for $\alpha$ near
+$\sigma\beta_v/\beta_v$
+\[
+                V_\alpha=V_\alpha-w\tau=-[\Nm\beta_v].
+\]
+Only the valuation is needed at such places. Unit terms pair
+to zero with unramified tests.
+
+Use $V_\alpha-w\tau$ for the change of $p$ with
+$\alpha=\alpha_x\alpha_y/\alpha_D$, and $V_\alpha$ for the
+change of $q^\flat$ with $\alpha=\alpha_x\alpha_y\alpha_D$.
+The differentials are exactly the required ones, so these can
+replace the global changes by reciprocity. At the old places
+their values are \eqref{reverselower:offsets}. At both sets of
+split linear sites $r_*,t_*$ vanish. At the $s$ sites and at
+$q_r$ these global changes are unramified by the divisor
+prescription, and the preceding local calculation applies.
+At auxiliary places the local lifts are unramified. We obtain
+the comparison over $k$ by dividing by two:
+\begin{equation}\label{reverselower:change}
+\begin{split}
+ \Delta\mathcal P(r_1,r_2)=
+ -\sum_{v\ {\rm auxiliary}}\cInv_v\big(
+    (t_*+r_*)\cup[\Nm\beta_{x,v}]\\
+                  {}+(r_*-t_*)\cup[\Nm\beta_{D,v}]\big).
+\end{split}
+\end{equation}
+The removal of $i\gamma$ was made before changing the global
+primitive for $q^\flat$. In particular we never had to prescribe
+the conductor of $\gamma$ in a ray class search.
+
+\begin{lemma}\label{reverselower:rays}
+A fixed finite list of choices in \eqref{reverselower:change}
+can be made with a common exceptional input, retaining the
+ordinary abelian and the sign evaluations of the upper construction.
+\end{lemma}
+\begin{proof}
+Treat the $x$ output. In $L$ use a Galois invariant ray modulus
+of sufficient precision at the fixed places, including the
+auxiliary ones. For a virtual quotient $Q'_x/Q_x$ of lifts of
+the new and initial primes prescribe the following ray difference.
+Choose $\beta\in L^\times$ approximating $\beta_{x,v}$ at the
+auxiliary places and $1$ at the other fixed places.
+Use the ray class of $(\sigma\beta/\beta)$ with its factors at
+the prescribed places removed.
+Use just its $3$-primary projection. This element is in the
+image of $\sigma-1$ on the ray group, so is a commutator in
+the extension over $k$. More explicitly, if a compositum with
+ordinary abelian data over $k$ is in use, lift the ray group
+element for $\beta$ to the compositum and take the commutator
+there with a lift of $\sigma$. Its abelian image stays trivial.
+The resulting Galois group over $k$ is a $3$-group. The sign
+data are independent since an elementary abelian $3$-group
+extended by inversion has no nontrivial $3$-group quotient.
+Thus after choosing an initial class over the abelian
+requirements one can multiply by the stated ray difference.
+Only one of the lifts of each output prime need have the
+prescribed class, as allowed by conjugacy.
+
+Take $e=1\bmod3$ annihilating the prime-to-three ray part and
+use the indicated difference raised to $e^{-1}$ in the
+$3$-primary group. This gives $\alpha\in L^\times$ with local
+approximations to $\sigma\beta/\beta$ and outside these places
+divisor $(Q'_x/Q_x)^e$. Consequently $\Nm\alpha$ differs from
+$(x'/x)^e$ by a global unit. Here the two $x$ values have the
+same old valuations, and the approximate local factors of
+$\alpha$ have valuation sums zero.
+
+We must remove that unit while preserving the offsets of the
+cube roots at the old places. Fix $n$ such that $3^{n-1}$ kills
+all the $3$-power roots of unity in each nonarchimedean old
+completion. Choose in advance finitely many good additional places
+detecting global units modulo $3^n$-th powers. Such a choice
+exists by finiteness of this quotient and Chebotarev over
+$k(\bmu_{3^n})$. Indeed restriction of Kummer classes to this
+field is injective, since the cyclotomic Galois group is abelian
+and contains inversion, whose action on the coefficient group
+is minus one. Commuting any cocycle on that group past inversion
+shows twice the cocycle to be a coboundary.
+
+At the detecting places require $\alpha$ near $1$ and both
+$x$ outputs near the same unit. The residual unit is now
+$u_0^{3^n}$. A factor $u_0^{\pm3^{n-1}}$ from $k$ corrects
+$\alpha$ to have exactly the desired norm. It remains close
+to $1$ at the old places after sufficiently precise initial
+congruences. In fact if a local unit has $3^n$-th power tending
+to $1$, by compactness it approaches the finite group of local
+$3^n$-th roots of unity, killed by $3^{n-1}$. At good auxiliary
+places this correction changes no valuation. Multiplication of
+one root by a suitable cube root of unity enforces the product
+root convention in \eqref{reverselower:norm}.
+
+Use the same procedure for $D$ and the trivial ray difference
+for $y$. All additional places used here impose unit conditions
+on $x,y,D,s,F$ and its conjugate, retaining the unramified local
+conditions. We may take large residue fields and fix residues
+off the finitely many excluded directions. In particular none
+of these additions enlarges the fixed space $A_S$. The output
+conditions are now of precisely the form of
+Theorem~\ref{reverseprimes:main}. All fields here are fixed
+before taking the exceptional input. Refine the initial
+congruences to include the abelianization and the required
+precisions. By the common-input assertion of that theorem,
+the finite list of searches can be performed with the same
+exceptional input, using the admissible pool of
+\ref{reverseconic:local}. 
+\end{proof}
+
+\subsection{Variation and simultaneous upper tests}
+
+\begin{proposition}\label{reverselower:variation}
+With the support and probe conditions of Lemma~\ref{reverselower:space}
+and the prime choices of Lemma~\ref{reverselower:rays}, put
+\[
+           \mathcal D_{\rm c}=
+              \mathcal D\cap\langle w,\gamma\rangle^2 .
+\]
+The possible changes of $\mathcal P$ include every functional on
+$\mathcal D/\mathcal D_{\rm c}$.
+
+An upper pairing varied by the central test on two fixed ordinary
+characters independent modulo $w$ can be prescribed simultaneously.
+So can a pairing varied by the central test on $w,\eta$ with
+multiplier $\tau_-$, if $\eta\in A_S$ vanishes at the split
+linear primes and there is no test in $\mathcal D$ with
+\begin{equation}\label{reverselower:extra}
+         r_1\in\langle w,\gamma\rangle,\qquad
+                   r_2-\eta\in\langle w,\gamma\rangle .
+\end{equation}
+Here the central tests are the primitive comparisons of
+\ref{reverseupper:central}.
+\end{proposition}
+\begin{proof}
+Choose sufficiently many good auxiliary places split in $K,L$
+to give a basis of the dual of $A_S/\langle w\rangle$ by
+unramified evaluation. This is possible by Chebotarev since
+restriction to $G_K$ is injective on ordinary characters and
+vanishing on the subgroup fixing $L$ then forces a multiple
+of $w$. Use \eqref{reverselower:star}. The map
+\[
+      (r_1,r_2)\longmapsto(t_*+r_*,r_*-t_*)
+                     \quad\bmod\langle w\rangle^2
+\]
+has kernel exactly $\mathcal D_{\rm c}$ by invertibility of
+two. Equation~\eqref{reverselower:change} therefore gives the
+first assertion. To be precise, one can take the list of
+\emph{all} auxiliary choices before choosing the common exceptional
+input. The quotient and the initial value of $\mathcal P$ need
+not be known in advance.
+
+For two ordinary characters independent modulo $w$, take two
+elements of $\Ker w$ with independent readings on the pair.
+Their commutator can move the central test at $q_x$ without
+changing any of our ray conditions. Indeed the extension used
+for those conditions is abelian over $L$, while the commutator
+read by a primitive of the cup product is the determinant of
+the readings up to sign.
+
+For the second situation take an ordinary primitive $\mathcal E$
+with $d\mathcal E=w\cup\eta$. Its restriction to $G_L$ is a
+character and for $g$ lifting $\sigma$ and $h_0\in G_L$,
+\[
+    \mathcal E(gh_0g^{-1})-\mathcal E(h_0)=-\eta(h_0).
+\]
+Consequently the primitive value at a prime split in $L$ with
+$\eta=0$ there is independent of the chosen lift. Include the
+ramification of this fixed character among the congruence places
+and its conductor in the modulus on $L$. Use reciprocity on
+$L$ with this character and the element $\alpha$ before unit
+correction in Lemma~\ref{reverselower:rays}. The contribution of
+the moving divisors is the difference of primitive values at
+the selected lifts, since $e=1\bmod3$. The old terms vanish by
+the near-one prescription. At an auxiliary place the local
+argument is near $\sigma\beta_v/\beta_v$, giving, by the
+conjugation formula, the local pairing of $\eta$ with
+$[\Nm\beta_v]$ up to a fixed sign. Thus the comparison for
+$\tau_-$ yields, up to a unit,
+\[
+       \sum_{v\ {\rm auxiliary}}\cInv_v\big(
+          \eta\cup([\Nm\beta_{x,v}]-[\Nm\beta_{D,v}])\big).
+\]
+The $y$-difference contributes zero. Comparing with
+\eqref{reverselower:change}, this functional is independent
+of the previous ones exactly under the stated exclusion.
+The commutator for the first situation is also trivial in this
+additional abelian extension over $L$.
+\end{proof}
+
+\begin{theorem}\label{reverselower:main}
+Under the hypotheses of Proposition~\ref{reverseupper:main},
+take the family there giving final groups
+\[
+ \begin{gathered}
+ X=\langle T,c\rangle,\quad
+ Y=\langle\eta_1,\eta_2\rangle\ \text{or}\ \langle\gamma,\eta\rangle,
+ \qquad X_0=\langle M_0\rangle,\quad Y_0=\langle\gamma\rangle,\\
+ X_B=\langle(c,-h),(U,c)\rangle,\qquad
+ Y_B=\langle z\rangle .
+ \end{gathered}
+\]
+Here $\eta=\eta_1$ in case B.
+Assume finiteness of the $3$-primary Tate--Shafarevich groups
+of the elliptic curves and principally polarized abelian surfaces
+used here. Then one of the conic choices gives $X(k)\ne\varnothing$
+for the original surface.
+\end{theorem}
+\begin{proof}
+We recall how the two exclusions apply. For the independent
+case, use two old sites of type $r$ with
+$U=-u=-w\ne0$, $c=T=-\gamma$ ramified and distinct values
+of $h/w$. After subtracting the two known tests an element
+of $\mathcal D_{\rm c}$ has the form $(i\gamma,n w)$.
+The local branch plane has generators $(c,-h),(U,c)$,
+and $W_{0,v}=\langle c\rangle$. Comparing first coordinates
+forces coefficient $-i$ on the first generator and zero on
+the second. The unramified term of the second coordinate now
+gives $nw=ih$ at both places, forcing $n=i=0$.
+In the dependent case the site of \ref{reverseeuler:component}
+has zero first projection and $\gamma\ne0$, forcing $i=0$.
+One type $r$ site then forces $n=0$.
+
+For \eqref{reverselower:extra} use a private type $x$ site
+of $\eta$ with $w=\gamma=u=0$, $U\ne0$, and $c=T=\eta$
+ramified in split notation. The two first entries $c,U$
+of the branch columns are independent. Thus the pure second
+condition is zero, whereas $T$ does not lie on the unpaired
+line of slope $T+U$. This proves the exclusion.
+
+By Lemma~\ref{reverselower:obstruction} and
+Proposition~\ref{reverselower:variation} we may kill
+$\mathcal P$ and simultaneously make the ordinary companion
+pairing nonzero by \ref{reverseupper:central}. To see the
+Kummer consequence, on each pair of finite $3$-primary
+Tate--Shafarevich groups the difference of the dimensions of
+the first and opposite isogeny kernels is even. Indeed the
+cokernel of one is dual to the opposite kernel by adjunction,
+and both groups have square order by their perfect alternating
+pairings. On the companion the ordinary kernel has dimension two,
+by the nondegenerate pairing, while the sign kernel has dimension
+at most one since $T$ is a nonzero torsion boundary. Thus the
+latter kernel is zero. On $E_0$ and $B$ the sign groups are
+torsion Kummer, so the ordinary kernels also vanish. This makes
+$c,\gamma,z$ actual Kummer classes. The last assertion of
+Lemma~\ref{reverselower:obstruction} supplies the simultaneous
+actual lifts. Since $c$ ramifies at $q_x$ it is nonzero.
+Apply Proposition~\ref{reversebridge:target}. All preliminary
+extensions have degree prime to three, so the result descends
+by \href{https://arxiv.org/pdf/2609.15930v3}{Alexeev--Schreieder,
+Theorem 1.2}.
+\end{proof}

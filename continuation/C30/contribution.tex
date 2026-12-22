@@ -1,0 +1,523 @@
+\section{Coincident cubic fields}\label{sec:coincidence}
+
+We give the geometry, descent and lifting formulas for the two cases
+in which the third cubic has the field of one of the first two.
+We start with the orientation \(J\simeq H,\ \delta=1\).
+The last paragraph gives the conventions for reversing the pencil.
+
+\subsection{The isogenies on the line sections}
+
+Use the monic polynomials
+\[
+ \begin{aligned}
+ \frac Hp&=s^3+A_0s+B,&\qquad \frac Gp&=s^3+A_0s+C,\\
+ A_0&=B-C=\frac1p,&\qquad
+ \frac Jp&=s^3+A_0s-\frac{4A_0^3+27BC}{27A_0}.
+ \end{aligned}
+\]
+Assume all three separable, and denote their roots by \(t_i,r_i,u_i\),
+respectively, indexed by \(\mathbf F_3\).  Set
+\[
+ \lambda=\zeta-\zeta^2,\quad
+ \Delta(v)=(v_0-v_1)(v_1-v_2)(v_2-v_0),\qquad
+ \epsilon=\frac{3\lambda A_0\Delta(u)}{\Delta(t)\Delta(r)}.
+\]
+Here \(\zeta\) is a fixed primitive cube root of unity.
+Expansion of the three discriminants gives
+\(\Delta(u)^2=-\Delta(t)^2\Delta(r)^2/(27A_0^2)\), so
+\(\epsilon=\pm1\).
+
+Over the splitting field, use the plane \(E_a\) with
+\(a=H(s)\), \(z_0z_1z_2=aM^3,\ \sum z_i=3M\).
+Use \(O=(0:1:-1)\) as origin.  Translation by \(Q\) shifts the
+triple one step to the right, and negation exchanges entries 1 and 2.
+Use the corresponding conventions \(O',Q'\) on \(E_{1-a}\).
+In the Fourier coordinates \(z_j=M+\zeta^jx+\zeta^{-j}y\), write
+\[
+  \phi(z)=\big((1-a)M^3:x^3:y^3\big).
+\]
+Indeed \(x^3+y^3+(1-a)M^3=3Mxy\), so the image is in
+\(E_{1-a}\). The three cubics have no common zero, and the map fixes
+the chosen origins, has degree three and kills \(Q\).
+Changing \(\zeta\) to \(\zeta^{-1}\) negates the map.
+It therefore gives the isogeny on the stated twists
+\(A=E_a^\delta,\ A'=E_{1-a}^{\chi\delta}\).
+The corresponding Fourier map \(\phi'\) in the opposite direction
+satisfies \(\nu=\widehat\phi=-\phi'\).
+In fact, at the origin take \(x=1,\ y=-1,\ M=0\) and use \(M/x\)
+as parameter. The image has \(M'=Mxy\) and at the origin
+\(x'=(\zeta^2-\zeta)/3\). Thus the derivative in either direction is
+\(3/\lambda=-\lambda\). The composition has derivative \(-3\)
+and equals \([-3]\) in characteristic zero.
+
+\begin{lemma}\label{lem:linesections}
+Define the sections in split coordinates by
+\[
+ (P_i)_j=\frac{3(u_i-t_j)(s-t_j)}{3t_j^2+A_0},\qquad
+ (P'_i)_j=\frac{3(-u_i-r_j)(s-r_j)}{3r_j^2+A_0}.
+\]
+Each coordinate sum is three. The sums of the sections in the respective
+group laws are zero.
+With the above orientations,
+\[
+ \phi P_i=\epsilon(P'_{i+1}-P'_{i-1}),\qquad
+ \nu P'_i=-\epsilon(P_{i+1}-P_{i-1}).
+\]
+\end{lemma}
+
+\begin{proof}
+The coordinate sums follow by quadratic Lagrange interpolation.
+For the products use
+\[
+ \prod_j (u_i-t_j)=\frac{4A_0^3+27B^2}{27A_0},\qquad
+ \prod_j(3t_j^2+A_0)=-\Delta(t)^2.
+\]
+These give \(H(s)\), and reversing the pencil gives \(1-H(s)\).
+Each triple is collinear by linearity in \(u_i\), giving the group sums.
+
+Here is a polynomial verification of the isogeny on these triples
+which determines both the sign and the possible translation by torsion.
+Fix \(i\) and take \(\epsilon=1\) by interchanging the other two
+\(u\)'s if necessary. For the rest of this calculation write
+\(A_0=l,\ u=u_i,\ v=u_{i+1},\ w=u_{i-1},\ q=r_0\), and put
+\[
+ D=3q^2+l,\quad L=3u^2+l,\quad K_0=(s-q)/D,\quad R=r_1-r_2,\quad V=v-w .
+\]
+Then \(v+w=-u,\ vw=u^2+l,\ \Delta(r)=-RD,\ \Delta(u)=-VL\).
+On \(P_i\) use \(M=1\) and put \(d=x^3-y^3,\ m=3xy,\ b=1-a\).
+Let \(a_v,b_v\) be the zeroth coordinate and the difference of
+coordinates 1 and 2 of \(P'_{i+1}\), respectively. The formulas above
+and the coordinate sum weighted by \(r_j\) give
+\[
+ a_v=-3K_0(v+q),\qquad b_v=3(2v-2s+q-qa_v)/R .
+\]
+Use \(w\) for the analogous quantities of \(P'_{i-1}\).
+Taking one third of the coordinate sum, the zeroth entry and the
+difference of entries 1 and 2 as projective coordinates, collinearity
+of \(P'_{i+1},-P'_{i-1},-\phi P_i\) amounts to
+\begin{equation}\label{eq:linecol}
+ (a_v-a_w)d+(b_v+b_w)b-(a_wb_v+a_vb_w)m/3=0.
+\end{equation}
+The first two points are distinct by their zeroth coordinates. Equality
+of the third with either would require \(m\) proportional to
+\((s-r_1)(s-r_2)\). At \(s=r_1\) this would imply \(xy=0\) and
+\(x^3+y^3=3xy\), hence \(x=y=0\). All three coordinates of \(P_i\)
+would then equal one. Comparing
+\(3(u-t)(s-t)=3t^2+l\) at three distinct values of \(t\) gives
+\(u=-s,\ 3us=l\), contradicting \(3r_1^2+l\ne0\).
+
+For the calculation put \(d_t=-4l^3-27B^2,\ d_r=-4l^3-27C^2\) and
+\[
+ \begin{aligned}
+ c_0&=2l(u+s),& c_1&=3us-l,& c_2&=3(u+s),\\
+ N&=\prod_{j=0}^2(c_0+c_1t_j+c_2t_j^2).
+ \end{aligned}
+\]
+Set \(m_0=9l^2(u+s)^2-27B(u+s)(3us-l)-3l(3us-l)^2\).
+Then
+\[
+       m=m_0/d_t,\qquad d\Delta(t)/(3\lambda)=N/d_t,\qquad
+       RVd=d_r N/(lLDd_t).
+\]
+For the first identity interpolate
+\((P_i)_j=1+\alpha t_j+\rho(t_j^2+2l/3)\).
+The weighted sums are
+\[
+ -2l\alpha-3B\rho=-3(u+s),\qquad
+ -3B\alpha+(2l^2/3)\rho=3us-l .
+\]
+Twice \(m\) is the sum of squares of coordinates minus three, hence equals
+\(-3(u+s)\alpha+(3us-l)\rho\).
+For the second identity the Vandermonde product of the coordinates is
+\(-3\lambda d\). Subtracting two coordinates, with remaining index n,
+gives \(3(t_j-t_k)(c_0+c_1t_n+c_2t_n^2)\) divided by their two
+denominators. Thus \(-3\lambda d=27N/\Delta(t)^3\).
+For the last identity use \(V=\Delta(t)RD/(3\lambda lL)\).
+
+For clarity, the remaining polynomial reduction can be performed as
+follows. Put
+\[
+ \begin{aligned}
+ U&=(-2u-4s+2q)D+3q(s-q)(2q-u),\\
+ W&=\big(4(u^2+l)-2qu+(q-2s)(2q-u)\big)D
+                          +6q(s-q)(q^2-qu+u^2+l).
+ \end{aligned}
+\]
+Multiply \eqref{eq:linecol} by \(R/(3K_0)\), substitute
+\(b=-K_0D(s^2+sq+q^2+l)/l\), and clear \(lLDd_t\).
+The expression becomes
+\[
+       -d_r N-U(s^2+sq+q^2+l)LDd_t+Wm_0lL .
+\]
+It is zero by expanding
+\[
+ N=\det\begin{pmatrix}
+ c_0&-Bc_2&-Bc_1\\
+ c_1&c_0-lc_2&-lc_1-Bc_2\\
+ c_2&c_1&c_0-lc_2
+ \end{pmatrix},
+\]
+substituting \(C=B-l\), and reducing the powers by
+\(q^3=-lq-C,\ u^3=-lu+4l^2/27+BC/l\).
+This proves the first formula.
+For the second apply it to the reversed pair \(1-H,-H\) with
+parameter \(-s\). The new monic constants are \(-C,-B\), the root
+lists are \(-r,-t,u\), and the sign is unchanged. Now use
+\(\nu=-\phi'\).
+\end{proof}
+
+\subsection{Descent and a twisted plane}
+
+Suppose \(H,G,J\) are irreducible, \(J\simeq H\) as cubic fields,
+and \(\delta=1\). Then \(g=\chi\) by the discriminant identity.
+Set \(K=\mathbf Q(\zeta,\sqrt h)\), with the square root denoting the
+quadratic sign field of \(H\), and let \(T/K\) be the common cyclic cubic
+splitting field of \(H\) and \(J\). Number \(t_i,u_i\) in equivariant
+correspondence. On their common Galois closure over \(\mathbf Q\)
+let \(\sigma\) advance both indices by one and, in the noncyclic case,
+let \(\tau\) negate both indices. Directly from the coordinate formulas,
+\[
+           \sigma P_i=P_{i+1}-Q,\qquad \tau P_i=-P_{-i}.
+\]
+Indeed reading the new tuple at the next index shifts the coordinates
+one place to the left. Over \(K\) we likewise have
+\[
+   \gamma P'_i=P'_{i+b_H(\gamma)}-b_G(\gamma)Q'
+          \qquad (\gamma\in G_K)
+\]
+for the rotation characters in the chosen numberings.
+
+\begin{proposition}\label{prop:coincidenceplane}
+Allow \(j\in\mathbf F_3\) for \(h=1\) and only \(j=0\) otherwise.
+There is a class \(\beta_j\in H^1(\mathbf Q(s),A)[3]\)
+with \(\phi\beta_j=-\epsilon b_G Q'\) in \(H^1(\mathbf Q(s),A')\),
+where the right side denotes the image of the kernel class.
+One has \(\beta_j=\beta_0+jb_H Q\) when \(h=1\).
+
+For every ordinary cyclic character \(k\) with values in \(\mathbf F_3\),
+the torsor \(\beta_j+kQ\) has a plane cubic pencil on a
+Severi--Brauer surface over \(\mathbf Q\). Over the algebraic closure
+the pencil has nine simple base points. Its \(H\)-members are triangles
+and its \(G\)-members are irreducible nodal cubics, smooth at the base
+points. If at every rational place the torsor has a local point at
+some smooth specialization, the plane splits. Write \(s=S/T_0\) in
+rational coordinates on the split plane, with coprime cubic forms
+\(S,T_0\). Then \(G(S,T_0)\) is irreducible of degree nine.
+If \(k\) ramifies at a prime unramified in the common \(H\) and \(J\) closure,
+\(H(S,T_0)\) is also irreducible of degree nine. For \(k=0\)
+it is the product, up to scalar, of three irreducible cubic forms.
+\end{proposition}
+
+\begin{proof}
+Use the affine Galois action on the split generic fibre defined by
+\[
+  \sigma_*(Z)=\sigma Z+P_0+jQ,\qquad
+  \tau_*(Z)=\tau Z+P_0\quad\text{when present}.
+\]
+The rotation has cube one by the group sum of the \(P_i\), and
+the reflection has square one. In the reflection case \(j=0\)
+and \(\tau_*\sigma_*\tau_*=\sigma_*^{-1}\), the two translations
+being \(-P_2-Q\). The corresponding cocycle gives \(\beta_j\).
+It is killed by three, since its restriction to the reflection
+subgroup is trivial by \(P_0=\tau P_1-P_1\), and that subgroup
+has index three. In the cyclic case use the trivial subgroup instead.
+The formula for changing \(j\) is immediate.
+Over \(K\) the coboundary of \(-\epsilon P'_1\) on a lift of \(\sigma\)
+is \(\epsilon(P'_1-P'_2)+\epsilon b_G Q'\). On \(G_T\) it is
+\(\epsilon b_G Q'\). Lemma~\ref{lem:linesections} proves the image
+formula over \(K\), hence over \(\mathbf Q\) by restriction and
+corestriction. Adding \(k(\gamma)Q\) to the affine translations
+defines the further twist.
+
+Use the split surface
+\[
+ z_0z_1z_2=H(S,M),\qquad M=(z_0+z_1+z_2)/3 .
+\]
+It is smooth by separability of \(H\) and \(G\). Indeed on \(M\ne0\) a
+singularity requires the three pairwise products equal, hence two
+zero entries or three equal entries, together with the vanishing
+derivative in \(s\). On \(M=0\) vanishing of the \(S\)-derivative forces
+\(S=0\), giving smooth coordinate flexes. The pencil has those
+three flexes as base points. Consider the nine sections
+\[
+   A_n=nQ,\qquad B_n=P_0+nQ,\qquad C_n=-P_2+nQ
+                   \qquad(n\in\mathbf F_3).
+\]
+The last six are skew lines. Within each cyclic triple an intersection
+would force three equal coordinates, excluded by the coefficient
+comparison in Lemma~\ref{lem:linesections}. At infinity the three
+coordinates are nonzero and sum to zero. Across the two triples
+the relative permutation is a transposition. Its fixed slot with
+root \(t_i\) forces \(S=t_i M\), since \(u_0\ne u_2\).
+For either other index \(l\) and the remaining index \(m\), comparison at
+\(s=t_i\) then gives
+\[
+ \frac{3(u_0-t_l)}{t_m-t_l}+
+ \frac{3(u_2-t_l)}{t_m-t_l}=3,
+\]
+so \(u_1=t_i\), impossible by the nonzero constant difference of
+the monic cubics. The six lines miss all three flexes at \(S=M=0\).
+
+Contract the six skew lines to a projective plane, using the
+classical blowdown of six disjoint lines on a smooth cubic surface.
+The pencil becomes a pencil of cubics since it was anticanonical.
+The six centres and three flexes give nine distinct base points,
+simple by the intersection number nine. Every smooth member maps
+isomorphically to its plane image. Each triangle at \(s=t_i\)
+maps to a triangle, since its three uncontracted components have
+total plane degree three. The \(G\)-members retain their ordinary nodes
+because the sections avoid them and the contraction takes place
+at smooth points of the members.
+
+Label the components at \(t_i\) by their zero coordinates \(l\).
+The line of component \(l\) contains precisely the base points
+\begin{equation}\label{eq:componenttriple}
+             A_l,\qquad B_{l-i},\qquad C_{l+i}.
+\end{equation}
+In fact \(P_0\) specializes to component \(i\) there, and negation
+reverses the index. The nine triangle lines are distinct since the
+pencil has finite base locus. Under the affine rotation the nine
+sections transform as
+\[
+   A_n\longmapsto B_{n+j},\quad B_n\longmapsto C_{n+j-1},
+   \quad C_n\longmapsto A_{n+j+1}.
+\]
+The affine reflection interchanges \(A_n,B_n\) and fixes \(C_n\).
+Thus the component triples \((i,l)\) are sent to
+\((i+1,l+i+1+j)\) and \((-i,l-i)\), respectively.
+The extra translation by \(k\) adds its value to every subscript \(l\).
+These permutations preserve the hyperplane class of the embedded
+generic cubic, as each triple in \eqref{eq:componenttriple} cuts
+a hyperplane divisor on it. The complete linear series therefore
+extends the descent action to projectivities of the plane. Each
+projectivity is constant in \(s\), since it acts on nine constant points
+containing a projective frame. For example take two points on each
+of two sides of a triangle, avoiding its vertices. This descends
+the plane with its pencil and unchanged parameter.
+
+A smooth fibre point supplies a point of this plane form, so the
+assertion about splitting follows by Brauer--Hasse--Noether.
+The descended pencil has a presentation by two coprime cubic forms
+since the rational map to the parameter line is defined over
+\(\mathbf Q\) and geometrically has that degree.
+The three nodal cubics form one orbit. For \(k=0\) the stabilizer
+of root 0 fixes every component there, giving three line orbits of
+size three. With the indicated ramification, inertia acting trivially
+on the original closure is transitive on the components of each
+fixed triangle. This gives one orbit of all nine lines, proving the
+factorization assertions.
+\end{proof}
+
+\subsection{The local class and its lift}
+
+\begin{lemma}\label{lem:coincidenceold}
+Outside a fixed finite set of rational places the specialization
+of \(\beta_j\) is locally trivial for every finite parameter \(s\)
+on a smooth fibre.
+\end{lemma}
+
+\begin{proof}
+Enlarge the fixed set to contain the primes above \(2,3\),
+the primes of nonintegrality or bad discriminant, and the primes
+where any of the distinct roots used above coincide on reduction.
+It suffices to work over the completions of \(K\) by the degree
+prime to three. At an \(H\)-prime a simple root gives splitting of \(T\)
+over \(K\), so the cocycle is zero. At good reduction, including a
+pole of \(s\), it is unramified and takes values in the abelian scheme.
+Here the pole model is obtained by using \(sM\) in place of \(M\)
+in the two independent coordinates and \(M\). The reduction is the
+smooth cubic \(-z_1z_2(z_1+z_2)=p(sM)^3\).
+The unramified class vanishes by Lang's theorem on the special
+fibre and smooth lifting. More explicitly, descend the smooth
+group by the unramified translation cocycle, obtain a rational
+point of the special fibre by Lang's theorem, and lift it.
+
+At a \(G\)-prime the reduction of \(P_i\) on the nodal plane cubic
+is smooth. Otherwise the three coordinates would all be one,
+contradicting the coefficient comparison of
+Lemma~\ref{lem:linesections} modulo the prime.
+The coordinate flexes are smooth too. These sections therefore
+lie in the identity component of the N\'eron model, including
+when the parameter meets \(G\) to higher order. Indeed after resolving
+the node all these sections remain on the strict transform
+containing the origin. The same unramified argument on the
+connected smooth group gives triviality.
+\end{proof}
+
+\begin{proposition}\label{prop:coincidencelift}
+Over \(K(s)\) the obstruction to lifting \(\beta_j\) through
+\(\nu:A'\to A\) is the cyclic algebra of \(T/K,\sigma\) and
+\[
+                     c_j=\frac{u_1-t_{-j}}{u_0-t_{1-j}}\in K^\times
+\]
+up to inversion. In particular it is constant. If it vanishes there
+is a lift whose restriction to \(T(s)\) is represented by
+\begin{equation}\label{eq:coincidenceradical}
+              \kappa\big(d(s-t_{1-j})\big)Q',\qquad d\in T^\times .
+\end{equation}
+Here \(\kappa\) is the Kummer exponent for \(\zeta\).
+The obstruction vanishes if at each rational place there is
+a smooth specialization where \(\beta_j\) is locally trivial.
+\end{proposition}
+
+\begin{proof}
+Represent the cocycle over \(K\) by its value \(P=P_0+jQ\)
+on \(\sigma\) and zero over \(T\). Put
+\[
+ z_i=\frac{3(u_0-t_{i-j})(s-t_{i-j})}{3t_{i-j}^2+A_0},\qquad
+ m=\frac{z_2}{z_1}=C_j\frac{s-t_{2-j}}{s-t_{1-j}},
+                 \qquad C_j\in T^\times.
+\]
+In the Fourier coordinates \((X:Y:Z)\) of \(E_{1-a}\) one has
+\[
+ X^3+Y^3+aZ^3=3XYZ,\qquad
+ \nu(X:Y:Z)=(aZ^3:Y^3:X^3).
+\]
+Thus \(U=(X:1:1/(z_1X))\), \(X^3=m\), is a preimage of \(P\).
+Multiplying \(X\) by \(\zeta\) adds \(Q'\).
+
+For \(l=0,1,2\) put \(a_l=\sigma^l z_1,\ b_l=\sigma^l z_2,\ m_l=b_l/a_l\).
+Choose \(X_l^3=m_l\). The corresponding preimages
+\(U_l=(X_l:1:1/(a_lX_l))\) sum to a multiple of \(Q'\), since
+the three conjugates of \(P\) sum to zero. Changing any one radical by
+\(\zeta\) adds one to that multiple. Consequently there is exactly
+one cube root \(c\) of \(N_{T/K}C_j\) for which \(\prod X_l=c\)
+gives zero sum. It belongs to \(K\) since Galois permutes the three
+preimage equations compatibly with the sum and their product is
+constant.
+
+For this choice substitute \(X_2=c/(X_0X_1)\) in the collinearity
+determinant of the three \(U_l\). The coefficients of
+\(X_0^2X_1\) and \(X_0X_1^2\) after reducing the cubes give
+\[
+ \frac1{a_2c}+\frac1{b_0}+\frac{c}{m_0 b_1}=0,\qquad
+ \frac1{a_2c}+\frac1{b_1}+\frac{c}{m_1 b_0}=0 .
+\]
+Indeed the determinant vanishes under all independent changes of
+\(X_0,X_1\) by cube roots of unity with \(X_2\) adjusted to keep
+the product fixed. The two monomials give distinct characters of
+these changes. Subtracting gives \(c(a_0-a_1)=b_0-b_1\).
+At \(s=t_{2-j}\) one has \(z_2=\sigma z_1=0\), and substitution
+gives \(c=c_j\).
+
+Choose a lift \(\widetilde\sigma\) to the absolute Galois group of
+\(K(s)\). Lift the three values of the cocycle to
+\(0,U,U+\widetilde\sigma U\) and identify \(Q'\) with \(\zeta\).
+For \(\gamma|_T=\sigma^i,\ \rho|_T=\sigma^l,\ 0\le i,l<3\), put
+\(R_\gamma=\prod_{n=0}^{i-1}\widetilde\sigma^n X\).
+The boundary of this lifted cochain is
+\[
+           \frac{R_\gamma\,\gamma R_\rho}
+           {R_{\gamma\rho}\,c^{\lfloor(i+l)/3\rfloor}} .
+\]
+To verify the formula, concatenate the lists of preimages of
+consecutive conjugates of \(P\). A difference of two preimages
+at the same position is read by the ratio of their radicals.
+Each full block of three contributes its product divided by \(c\),
+by the zero-sum characterization of \(c\). This gives the displayed
+boundary. Passing to the multiplicative Brauer group removes
+the coboundary of the \(R_\gamma\), leaving the inverse cyclic
+factor set for \(c\). The calculation specializes at smooth parameters
+away from the finitely many denominators. Thus a locally trivial
+specialization at every place splits the constant algebra everywhere,
+and hence globally by Brauer--Hasse--Noether.
+
+If the obstruction vanishes, choose \(e\in T^\times\) with
+\(N_{T/K}e=c\). By Hilbert 90 choose d with
+\(\sigma d/d=C_j/e^3\).
+Set \(f=d(s-t_{1-j}),\ x^3=f,\ X=e\widetilde\sigma x/x\), so
+\(X^3=m\). Prescribe the lifted cocycle by
+\[
+   \widetilde Z(\widetilde\sigma)=U,\qquad
+   \widetilde Z(\alpha)=\kappa(f)(\alpha)Q'
+                          \quad(\alpha\in G_{T(s)}).
+\]
+The conjugation relation follows from
+\(\kappa(\sigma f/f)=\kappa(m)\) and
+\(\alpha U-U=\kappa(m)(\alpha)Q'\).
+The cube relation follows from
+\[
+      X\,\widetilde\sigma X\,\widetilde\sigma^2X
+                     =c\,\widetilde\sigma^3 x/x .
+\]
+Indeed the sum of the three preimages is now
+\(\kappa(f)(\widetilde\sigma^3)Q'\).
+These relations give a continuous cocycle with the claimed restriction.
+\end{proof}
+
+\begin{corollary}\label{cor:coincidencescale}
+Suppose \(\beta_j\) is locally trivial on the chosen smooth
+specialization \(s=S/T_0\) over \(\mathbf Q\). Take the preceding
+lift over \(K\) and add the global kernel character \(\kappa(T_0)Q'\),
+so its restriction over \(T\) is
+\begin{equation}\label{eq:coincidencescaled}
+                      \kappa\big(d(S-t_{1-j}T_0)\big)Q' .
+\end{equation}
+At a place \(v\) of \(K\) let \(c_v\in H^1(K_v,A'[\nu])\) represent the
+local lifted class. For \(z\in\operatorname{Sel}_\phi(A/\mathbf Q)\)
+put
+\[
+                 \eta(z)=\sum_{v\text{ of }K}
+                           \operatorname{inv}_v(c_v\cup z_v)
+\]
+using the isogeny pairing. This is independent of all lift choices.
+At an old rational place \(q\), rescaling the local pair
+\((S,T_0)\) by \(\theta\in\mathbf Q_q^\times\) changes the
+contribution over \(q\) by
+\[
+             \pm [K:\mathbf Q]\operatorname{inv}_q
+                         \big(\kappa(\theta)\cup z_q\big),
+\]
+with one fixed sign. The local contributions are constant on
+sufficiently small balls.
+
+Outside a fixed finite set of places containing the constants'
+exceptions, the contribution is zero if the pair is integral
+primitive and \(z\) is unramified there. At an \(H\)-prime the contribution
+is zero regardless of primitivity if the primary condition is zero.
+\end{corollary}
+
+\begin{proof}
+The ambiguity in \(c_v\) belongs to the local \(\nu\)-Kummer image,
+which annihilates the \(\phi\)-Kummer image. Two global lifts differ
+by a global kernel class, so reciprocity gives independence.
+Local rescaling leaves \(s\) unchanged and adds precisely
+\(\kappa(\theta)Q'\) at each place over q. Since \(A'[\nu]\)
+is \(\mu_3\) over \(\mathbf Q\) via \(\zeta\mapsto Q'\), the
+restriction formula for invariants gives the stated factor.
+The local assertion concerns the prescribed pieces of one eventual
+global pair. Global rescaling of a fixed pair leaves the whole sum
+unchanged. For local constancy one can continue a local point on the
+smooth torsor and its lifts through the finite \'{e}tale isogeny
+in small analytic neighborhoods. The same applies to the radicals
+in the cocycle, so the resulting finite kernel classes are unchanged.
+
+At an \(H\)-prime the primary class is zero by the local condition.
+At any remaining new place with primitive integral pair the radical
+in \eqref{eq:coincidencescaled} is a unit. Indeed a zero of
+\(S-t_{1-j}T_0\) on reduction would give an H-root. Since inertia
+lies in \(G_T\), the lift is unramified. At good reduction choose
+an unramified trivialization of the original cocycle as in
+Lemma~\ref{lem:coincidenceold} and lift it through the \'{e}tale
+isogeny over the maximal unramified field.
+At \(G\) use the same argument on the identity component, where
+the original cocycle takes its values. The isogeny \(\nu\)
+there is the period-lattice quotient on split Tate curves and
+is surjective over the maximal unramified field. In both cases
+the correction \(c_v\) can be taken unramified, proving the
+vanishing assertion.
+\end{proof}
+
+\paragraph{Reversing the pencil.}
+For \(J\simeq G,\ \delta=\chi\), apply these results to
+\((1-H,-H)\) with parameter \(-s\).
+Then \(A'\) is the split source and the roles of the two isogenies
+are interchanged up to sign. The first, second and third lists of
+roots become \(-r,-t,u\), the linear coefficient stays \(A_0\),
+and \(K=\mathbf Q(\zeta,\sqrt g)\). The class \(\beta_j\) now
+lies on \(A'\) and maps under \(\nu\) to the class of \(b_H\)
+up to sign. The restriction radical for the lift through \(\phi\)
+in the original homogeneous coordinates becomes
+\(d'(S-r_{1-j}T_0)\) for a constant \(d'\in T^\times\).
+The \(G\)-members are triangles, the \(H\)-members are nodal cubics,
+and the scaling formula pairs the correction with a dual Selmer class.

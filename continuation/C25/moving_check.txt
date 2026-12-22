@@ -1,0 +1,6 @@
+projected annihilator cases 12
+epsilon,delta 1 1 joint rank 4 projected rank 3 free 1
+epsilon,delta 1 -1 joint rank 5 projected rank 2 free 3
+epsilon,delta -1 1 joint rank 7 projected rank 4 free 3
+epsilon,delta -1 -1 joint rank 6 projected rank 3 free 3
+transported lifts 729

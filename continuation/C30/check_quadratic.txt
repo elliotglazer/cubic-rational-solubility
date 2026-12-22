@@ -1,0 +1,2 @@
+Validated 162 unit residue classes c modulo 243.
+Validated all 18 lifts mod 9 of the two F9 roots.

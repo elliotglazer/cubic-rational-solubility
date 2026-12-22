@@ -1,0 +1,2 @@
+Order-two Hermitian subtraction checks over O/9 3840
+Signed degree and index schedules 1400

@@ -1,0 +1,1 @@
+24 simultaneous ordinary sections, max (Y, z, attempts) = (8, 4, 12)

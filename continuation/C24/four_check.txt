@@ -1,0 +1,25 @@
+Wild orbit counts (split weighted by degree) {'split': 2040, 'P': 36, 'B': 6, 'C': 6, 'Q': 1}
+Degree-nine unit norms mod 9 [7, 4, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+B unit representing 3 depths [1]
+B unit representing 9 depths [1, 4]
+P nonunit parameters, theta values [0, 0, 0, 0, 0] [1, 0, 0, 0]
+P unit parameters, generated depths [5, 8, 13]
+P unit parameters, generated depths [5, 8, 11, 13]
+negative r,ct 0 0 P 15 9 24 12 12 inert 0 6 2
+negative r,ct 1 0 P 15 9 22 12 14 inert 0 4 0
+negative r,ct 2 0 P 15 9 21 13 14 inert 0 2 1
+nonunit r,ct 0 0 P 15 9 21 11 16 inert 0 3 0
+nonunit r,ct 1 0 P 15 9 20 12 16 inert 0 1 1
+V8-1 r,ct 0 0 P 15 0 23 7 27 inert 0 1 2
+V8-1 r,ct 0 6 P 15 0 20 10 27 inert 5 0 0
+V8-5 r,ct 0 0 P 15 0 27 3 27 inert 0 5 0
+V8-5 r,ct 0 6 P 15 0 24 6 27 inert 1 0 2
+D2 r,ct 0 0 P 15 9 23 10 15 inert 0 4 0
+D2 r,ct 1 0 P 15 9 22 11 15 inert 0 2 1
+D4 r,ct 0 0 P 15 9 22 11 15 inert 0 3 0
+D4 r,ct 1 0 P 15 9 21 12 15 inert 0 1 1
+D1 r,ct 0 0 P 15 9 21 12 15 inert 0 2 2
+D1 r,ct 1 0 P 15 9 19 12 17 inert 0 0 0
+D1-active r,ct 0 0 P 15 9 18 13 17 inert 0 0 1
+D1-active r,ct 1 0 P 15 9 17 14 17 inert 2 0 0
+17 schedules, all four indices pass.

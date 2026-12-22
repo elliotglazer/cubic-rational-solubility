@@ -1,0 +1,487 @@
+\input{macros.tex}
+\hypersetup{pdftitle={Cubic surfaces, cyclic covers and a pair of Selmer groups},
+pdfsubject={A conditional Hasse principle and the cubic decision problem}}
+\begin{document}
+\thispagestyle{plain}
+{\sffamily\small\color{vermilion} RESEARCH DRAFT\quad / \quad 21 DECEMBER 2026}
+\vspace{4mm}
+
+{\LARGE\bfseries\color{deep} Cubic surfaces, cyclic covers\\[2pt] and a pair of Selmer groups\par}
+\vspace{4mm}
+\noindent
+\emph{A proposed conditional proof. The finiteness input is stated
+separately. The new argument requires independent scrutiny.}
+
+\begin{mainclaim}\label{front:surface}
+Let $k$ be a number field not containing a primitive cube root of unity.
+Let $X/k$ be a smooth cubic surface. Suppose the Galois group on its
+lines contains the index two subgroup $W^+$ of $W=W(E_6)$, the kernel
+of the determinant on the root lattice. Assume finiteness of the
+$3$-primary Tate--Shafarevich groups of principally polarized abelian
+fivefolds over quadratic extensions of $k$. Then
+\[
+                X(\A_k)\ne\varnothing\quad\Longrightarrow\quad X(k)\ne\varnothing.
+\]
+\end{mainclaim}
+
+\noindent
+In particular, under this finiteness hypothesis for $k=\Q$, the Hasse
+principle would hold for all smooth cubic hypersurfaces over $\Q$ of
+dimension at least three. For the decision problem in arbitrary affine
+dimension, adding the corresponding elliptic-curve hypothesis reduces the
+outstanding cases to smooth cubic surfaces with smaller line groups.
+We give the reductions at the end. The theorem above alone does not
+decide every cubic.
+
+\paragraph{The construction.}
+Write $F=0$ for $X$. Consider lines on the smooth threefold
+$F=t z^3$. The Galois class measuring the lack of a rational origin on
+the Albanese torsor of its Fano surface comes from the configuration
+of lines on $X$. This class is independent of $t$ before mapping to the
+Albanese variety.
+We choose $t$ so that the class occupies the only
+available Selmer dimension, with the dual Selmer group zero. The
+Cassels--Tate pairing then forces a rational origin. A theta divisor
+gives a zero-cycle of degree $20$ on the Fano surface. This is where
+the surface case of the Cassels--Swinnerton-Dyer conjecture, due to
+\href{https://arxiv.org/pdf/2609.15930v3}{Alexeev and Schreieder,
+Theorem 1.2}, enters.
+
+\section{The class of the Fano surface}\label{fano:class}
+For any field $K$ of characteristic zero used below, let $G_K$ be its
+absolute Galois group. Write $\chi$ for its mod $3$ cyclotomic character
+with values in $\{\pm 1\}$. We use additive notation for abelian
+varieties and cocycles.
+
+For $t\in K^\times$, let $Y_t\subset\Pj^4$ be the threefold $F=t z^3$,
+let $S_t$ be its Fano surface of lines, and let $J_t=\operatorname{Alb}(S_t)$.
+Write $T_t=\operatorname{Alb}^1(S_t)$ for the Albanese torsor, with
+its canonical map $a:S_t\to T_t$. We will use the following geometric
+facts in characteristic zero, which can be checked over $\C$.
+\begin{enumerate}[label=(\alph*)]
+\item $J_t$ is the five-dimensional intermediate Jacobian of $Y_t$ over
+$\C$, and differences under $a$ are Abel--Jacobi images of differences
+of lines. The map $a$ is an embedding.
+\item The image of $(s,s')\mapsto a(s)-a(s')$ is a theta divisor
+$\Theta$ on $J_t$ with its reduced structure. The cohomology class of
+$a(S_t)$, in any translation to $J_t$, is $\Theta^3/3!$.
+\end{enumerate}
+See \href{https://publications.ias.edu/sites/default/files/intermediatejacobian.pdf}{Clemens--Griffiths, (0.7)--(0.10)}
+and \href{https://arxiv.org/pdf/1304.5588}{Beauville, p.~3}. In particular,
+$\Theta$ itself is defined over $K$ by the difference map and its
+polarization is preserved by automorphisms of $Y_t$.
+
+\begin{lemma}\label{fano:point}
+If $T_t(K)\ne\varnothing$, then $X(K)\ne\varnothing$.
+\end{lemma}
+\begin{proof}
+Use a $K$-point to identify $T_t$ with $J_t$. The self-intersection
+of $a^*\Theta$ on $S_t$ is a zero-cycle class over $K$ of degree
+$\Theta^5/3!=20$. Thus some closed point on $S_t$ has degree prime
+to three. Over its residue field there is a line on $Y_t$. This
+line gives a point of $X$ by intersecting it with $z=0$, or taking
+any point on it if the line is contained in $z=0$. Apply
+Alexeev--Schreieder over $K$.
+\end{proof}
+
+\paragraph{Two isogenies.}
+Fix a primitive cube root $\zeta$ and let $\sigma$ denote the
+automorphism $z\mapsto\zeta z$, also acting on $J_t$. On $J_t$,
+$1+\sigma+\sigma^2=0$. Indeed, the quotient by this finite group is
+$\Pj^3$, so the invariant subspace of $H^3(Y_t,\Q)$ over $\C$ is
+zero. This follows by taking invariants in the pushforward of the
+constant rational sheaf along the finite quotient, whose higher
+direct images vanish. Apply (a) and functoriality, or the
+norm of the graph correspondence. Thus
+\[
+ \lambda=\sigma-\sigma^2,\qquad
+ \lambda^2=[-3],\qquad \lambda^\vee=-\lambda .
+\]
+The last identity uses the principal polarization and $\sigma^\vee
+=\sigma^{-1}$. Since $g\lambda=\chi(g)\lambda$ on homomorphisms,
+we obtain over $K$ a pair of degree $3^5$ isogenies
+\[
+   A_0=J_t \ \xrightarrow{\ \lambda_0\ }\ A_1=J_t^\chi
+        \ \xrightarrow{\ \lambda_1\ }\ A_0 ,
+        \qquad \lambda_0^\vee=-\lambda_1 ,
+\]
+using the same geometric map in both directions and indexing modulo
+two. The superscript is quadratic twist by inversion. The modules
+$M_i=A_i[\lambda_i]$ are Cartier dual under the isogeny pairing,
+$M_1=M_0\otimes\chi$. Further changing $t$ is a cubic twist. Its
+geometric identifications differ by powers of $\sigma$, which acts
+trivially on $\ker\lambda=J_t[1-\sigma]$. Thus the two modules and
+their perfect duality have fixed identifications for all $t$.
+
+\paragraph{The five-dimensional module.}
+Let $D=\Pic X_{\ol K}$, $H=-K_X$, $R=H^\perp\subset D$, and let
+$\Lambda=R^*$ for the intersection form, viewed inside $R_\Q$.
+Orthogonal projection $p$ away from $H$ maps $D$ onto $\Lambda$.
+Indeed, $D$ is unimodular, $R$ primitive, and $H^2=3$. The image
+modulo $R$ is cyclic of order three generated by
+$\ell=p(L)=L-H/3$ for any line $L$. Thus
+\[
+             M=R/3\Lambda
+\]
+has dimension five over $\F_3$ and carries a perfect symmetric
+intersection pairing. In a marking $D=\Z h\oplus\bigoplus_{j=1}^6\Z e_j$,
+the form has diagonal $(1,-1,\ldots,-1)$ and
+$H=3h-\sum e_j$.
+Simple roots for the line group $W$ are
+\[
+       \alpha_i=e_i-e_{i+1}\quad(1\le i\le5),\qquad
+       \alpha_6=h-e_1-e_2-e_3.
+\]
+They form a basis of $R$ and are differences of line classes.
+
+\begin{lemma}\label{fano:residual}
+Suppose the line image contains $W^+$. There is an isomorphism
+$M\simeq M_0$ sending $L-L'$ to $a(L)-a(L')$. Under this
+identification the class
+\[
+             \eta(g)=g\ell-\ell\bmod 3\Lambda
+                 \quad\text{in }H^1(K,M)
+\]
+maps to $[T_t]$ under $M_0\hookrightarrow A_0$, for every $t$.
+\end{lemma}
+
+\begin{proof}
+Send a degree-zero sum of lines of $X$ to the same sum under $a$.
+Linear equivalence on $X$ pushes to rational equivalence of
+one-cycles on $Y_t$, so (a) gives a well-defined homomorphism
+on $R$. Every line here is fixed by $\sigma$, so its differences
+land in $M_0$, killed by three. For any line $L$ on $X$ the inverse
+image of its image by the projection $Y_t\to\Pj^3$ is the triple
+line $3L$. Hence $3L$ is rationally equivalent on $Y_t$ to a plane
+section, as is $H$ on $X$ pushed forward. This kills $3\ell$, so
+the map kills $3\Lambda$. It is equivariant and nonzero by (a).
+
+The reflection $r_i$ in $\alpha_i$ acts by
+$x\mapsto x+(x\cdot\alpha_i)\alpha_i$. Thus $M$ is irreducible for
+$W$. A nonzero submodule contains some $\alpha_i$ by the perfect
+pairing, and then every simple root by connectedness.
+It remains irreducible for $W^+$. A simple $W^+$-submodule and its
+conjugate span $M$, and if distinct their direct sum has even
+dimension. This proves the isomorphism by dimension. Taking $a(L)$
+as the geometric origin gives the asserted torsor cocycle. The
+identifications for different $t$ preserve the branch lines.
+\end{proof}
+
+\section{Two small group calculations}\label{fano:weyl}
+Write $G$ for the joint image of the lines and $\chi$, with $\chi$
+nontrivial. It is one of
+\[
+ W\times\{\pm1\},\qquad
+ \{(s,\det s):s\in W\},\qquad W^+\times\{\pm1\}.
+\]
+Indeed $W$ is generated by conjugate reflections and $W^+$ has no
+nontrivial abelian quotient. To see the latter assertion, the
+commutator subgroup of $W$ equals $W^+$ and is normally generated
+by commutators of adjacent simple reflections. Each such commutator
+has order three and is conjugate to its inverse in $W^+$ by one of
+the two reflections times an orthogonal simple reflection. Such a
+third vertex exists at every edge of the $E_6$ diagram. The same
+holds for all conjugates. In particular $G$ has no quotient of order
+three. The modules $M_0,M_1$ are simple, nontrivial and nonisomorphic,
+as their determinants differ by $\chi$.
+
+\begin{lemma}\label{fano:h1}
+One has $H^1(G,M_0)=\F_3\eta$ of dimension one, and $H^1(G,M_1)=0$.
+\end{lemma}
+\begin{proof}
+For $W$ a cocycle in $M$ sends each $r_i$ to a multiple of $\alpha_i$,
+so the cocycle space has dimension at most six and the coboundary
+space dimension five.
+If $\eta$ were a coboundary, some $b\in R$ would have
+$(\ell-b)\cdot\alpha_i\equiv0\bmod 3$ for every $i$, by the reflection
+formula. This would give $\ell-b\in 3\Lambda\subset R$, impossible.
+
+In $M\otimes\det$ write $v_i$ for the value of a cocycle on $r_i$.
+Then $v_i\perp\alpha_i$ since the action is $-r_i$. For nonadjacent
+vertices the commutation relation gives
+\[
+ (1+r_j)v_i=(1+r_i)v_j,\qquad
+              v_i-v_j\in \langle\alpha_i,\alpha_j\rangle .
+\]
+Thus the affine lines $v_i+\F_3\alpha_i$ meet for nonadjacent
+vertices. Every three simple roots are independent in $M$, since
+the sole relation up to scalar is
+$\alpha_1-\alpha_2+\alpha_4-\alpha_5=0$.
+The lines at $1,3,5$ are concurrent, for otherwise their directions
+would all lie in a plane. The line at $6$ meets those at $1,5$,
+so it passes through the same point. Now use $5,6$ for vertex $2$
+and $1,6$ for vertex $4$. Call the common point $b$. Then
+$v_i=(-r_i-1)b$, since $-2=1$ in $\F_3$ and this operator
+projects to $\alpha_i^\perp$. Thus the twisted cocycle is a
+coboundary.
+
+Restriction and Shapiro's lemma give
+$H^1(W^+,M)\simeq H^1(W,M)\oplus H^1(W,M\otimes\det)$,
+with the first summand restricting injectively by index two.
+For either direct product group the extra central involution
+kills the twisted cohomology and leaves the untwisted computation
+unchanged, by inflation--restriction.
+\end{proof}
+
+\paragraph{Three Frobenius types.}
+For $g\in G$ put $u_i(g)=\dim M_i^g$. We will need the following
+choices, all of order prime to three.
+\begin{enumerate}
+\item For $\chi(g)=-1$ take a product of $m$ orthogonal reflections
+on $M$. Then $u_0=5-m$, $u_1=m$. Four orthogonal roots are
+$e_1-e_2,e_3-e_4,e_5-e_6,2h-\sum e_j$, and their reductions remain
+orthogonal of nonzero norm. In the graph case we can take $m=1,3$,
+giving $u_1-u_0=-3,1$. In the product cases take $m=0,4$, giving
+$-5,3$. In each case nonnegative sums of the two changes give every
+integer.
+\item For $\chi(g)=1$ take a $5$-cycle permuting the first five
+exceptional classes. Then $u_0=u_1=1$. Indeed, the four consecutive
+differences there span a nondegenerate $A_4$ modulo three on which
+the cycle has no invariants, and it fixes the orthogonal complement.
+\end{enumerate}
+
+\section{A starting twist}\label{fano:start}
+For a number field $K$, define the local conditions at a place $v$
+and their Selmer groups by
+\[
+ \begin{split}
+ L_{i,v}(t)&=\im\big(A_{i+1}(K_v)/\lambda_i A_i(K_v)
+                    \longrightarrow H^1(K_v,M_i)\big),\\
+ C_i(t)&=\{x\in H^1(K,M_i):x_v\in L_{i,v}(t)\text{ for all }v\},
+           \qquad s_i(t)=\dim_{\F_3} C_i(t).
+ \end{split}
+\]
+The two local conditions are exact annihilators by local Tate duality
+for dual isogenies, as in \href{https://arxiv.org/pdf/2103.08530}{Morgan--Smith,
+Proposition 6.1}. Away from $3$ at places of good reduction of both
+varieties they are the unramified conditions. Indeed the isogeny is
+finite \'etale on the good models, and Lang's theorem gives surjectivity
+onto the unramified cohomology on reducing. This applies at every
+good place for the pair at $t=1$, of residue characteristic different
+from three, if $\operatorname{ord}_v(t)$ is divisible by three. The
+cubic twist is then unramified.
+
+\paragraph{Prescribing a single auxiliary prime.}
+Fix a finite set $B$ containing the archimedean places and those over
+three, with prescribed local cube classes for a scalar. Take a finite
+ray modulus supported at the finite places of $B$, with exponents
+large enough to force units congruent to one to be local cubes.
+Let $D_B$ be the quotient of its ray class group by cubes. For a
+temporary scalar $c$ matching the prescriptions by approximation,
+put $\mathfrak a=(c)^B$, omitting the primes of $B$. Any prime
+$\mathfrak q\notin B$ in the class of $\mathfrak a$ in $D_B$ gives
+a scalar $b$ with these prescriptions and
+\[
+              (b)^B=\mathfrak q\,\mathfrak b^3
+\]
+for some fractional ideal $\mathfrak b$ outside $B$. In fact write
+$\mathfrak q\mathfrak a^{-1}=\mathfrak b_0^3(e)$ with $e$ congruent
+to one and use $b=ce$. At infinity cubing is surjective. Since $G$
+has no quotient of order three, its extension is disjoint from the
+ray extension of group $D_B$. Chebotarev thus lets us prescribe the
+Frobenius class in $G$ as well. For trivial local prescriptions we
+can take the trivial ray class.
+
+\begin{lemma}\label{fano:first}
+Under the hypotheses on the lines and the ground field of Theorem~A,
+if $X(\A_k)\ne\varnothing$, there is a quadratic field extension $K/k$
+preserving $G$ and a $t\in K^\times$ with $\eta\in C_0(t)$.
+\end{lemma}
+
+\begin{proof}
+Choose finitely many places of $k$ covering infinity, the primes
+above three, all ramification of the joint line and cyclotomic field,
+and all bad reduction for the pair at $t=1$. Write $P$ for a point
+of $X$ over one of these local fields, chosen off the $27$ geometric
+lines. This choice is possible by smoothness and the local implicit
+function theorem. Use the same letter for a vector representing it.
+For the symmetric trilinear polarization $F_3$ of $F$, choose a
+nonzero tangent direction $v$ modulo $P$ satisfying
+\[
+          F_3(P,P,v)=0,\qquad F_3(P,v,v)=0.
+\]
+The second condition is a binary quadratic on the tangent directions,
+so a solution exists over the local field or a quadratic extension.
+We have $F(v)\ne0$, as otherwise the direction gives a line on $X$.
+Thus for $t=F(v)$ there is a line
+$[u:w]\mapsto [uP+wv:w]$ on $Y_t$.
+
+By weak approximation on square classes, take one quadratic
+extension $K/k$ realizing all the required local extensions, split
+where none is needed. Impose ramification at one further odd prime
+unramified in the joint field, so that $G$ is unchanged.
+Let $B$ be the places over the original list. At each place in $B$
+prescribe the resulting cube class of $t$. Choose $t$ globally as in
+the preceding paragraph with the extra prime split completely in the
+joint field over $K$.
+At each prescribed place $S_t$ has a local point, so the
+image of $\eta$ in $H^1(K_v,A_0)$ is zero by
+Lemma~\ref{fano:residual}. This is precisely its local Kummer
+condition. At the extra prime $\eta$ itself is locally zero, and at
+all other primes it is unramified and the local conditions are
+unramified. Inflation and Lemma~\ref{fano:h1} ensure that this global
+class is still nonzero.
+\end{proof}
+
+\section{Controlling both Selmer groups}\label{fano:sel}
+Work over $K$ from Lemma~\ref{fano:first}. Starting from any $t$
+already obtained, include in $B$ the previous exceptional places and
+all primes where the valuation of $t$ is nonzero. We can enlarge
+$B$ freely. Change $t$ to $tb$, where $b$ is a local cube on $B$
+and, away from $B$, has valuation divisible by three except at one
+new prime $\mathfrak q$ where it has valuation one modulo three.
+We use primes with trivial class in $D_B$ throughout. The old and
+new structures coincide away from $\mathfrak q$.
+
+\begin{lemma}\label{fano:switch}
+Let $g\in G$ be the Frobenius at $\mathfrak q$. At that prime
+write $L_i,L_i'$ for the old and new conditions. Then
+\[
+       \dim L_i=u_i(g),\qquad \dim L_i'=u_{i+1}(g),
+       \qquad L_i\cap L_i'=0 .
+\]
+In particular
+\[
+ (s_0-s_1)(tb)-(s_0-s_1)(t)=u_1(g)-u_0(g).
+\]
+If $g$ has order prime to three, the change preserves membership of
+$\eta$ in $C_0$.
+\end{lemma}
+
+\begin{proof}
+Unramified $H^1$ is the space of Frobenius coinvariants, of
+dimension $u_i(g)$. For the new pair the inertia action on the
+geometric $3$-power torsion of each variety is generated by
+$\sigma$ or $\sigma^2$. Indeed the old pair was good, the quadratic
+sign is unramified, and adjoining a cube root of $b$ over the
+maximal unramified extension has degree three. The full
+inertia-fixed $3$-primary torsion after twisting is therefore
+$M_i$. In particular the local rational $3$-primary torsion is
+$M_i^g$, and $\lambda_i$ kills it.
+
+The local points have an open pro-$p$ subgroup for the residue
+characteristic $p\ne3$. Hence in the Kummer quotient, killed by
+three, one may use just rational $3$-primary torsion. Explicitly each
+point has a unique decomposition into a $3$-primary torsion part and
+a part in the maximal prime-to-three subgroup, on which multiplication
+by three is bijective. The latter part is a $\lambda_i$-image by the
+composition formula. This decomposition respects homomorphisms.
+Thus the new Kummer classes are parametrized injectively by
+$M_{i+1}^g$. For a nonzero such point a $\lambda_i$-preimage would
+be killed by three. If the class were unramified one could take this
+preimage inertia-fixed. But all inertia-fixed $3$-torsion is killed
+by $\lambda_i$. This proves transversality.
+
+For clarity, relax the conditions at $\mathfrak q$ only and let
+$U_i$ be the local image of the resulting global group. The spaces
+$U_0,U_1$ are exact annihilators by Poitou--Tate duality for finite
+modules, with the fixed mutually dual conditions elsewhere.
+This is the usual comparison exact sequence, applied with zero
+and full local conditions at $\mathfrak q$. Let $d$ be the local
+$H^1$ dimension. For a condition $L$ on side zero,
+\[
+     \dim(U_0\cap L)-\dim(U_1\cap L^\perp)=\dim U_0+\dim L-d.
+\]
+Add the difference of the two strict Selmer dimensions, which does
+not change, and subtract the old identity from the new. This gives
+the claimed formula. Finally $\eta$ factors through $G$, so its
+restriction at $\mathfrak q$ is zero if the decomposition group
+$\langle g\rangle$ has order prime to three.
+\end{proof}
+
+\begin{proposition}\label{fano:minimum}
+There is a $t$ such that $C_0(t)=\F_3\eta$ and $C_1(t)=0$.
+\end{proposition}
+
+\begin{proof}
+Start with Lemma~\ref{fano:first}. Using the negative-sign choices in
+Section~\ref{fano:weyl} and Lemma~\ref{fano:switch}, reach
+$s_0-s_1=1$ with $\eta\in C_0$. Only finitely many changes are
+needed, and the ray argument permits each one separately.
+
+If $s_1>0$, choose
+\[
+          x\in C_0\setminus\F_3\eta,\qquad 0\ne y\in C_1 .
+\]
+Their restrictions to the kernel $N$ of $G_K\to G$ are nonzero
+homomorphisms by Lemma~\ref{fano:h1} and inflation--restriction.
+The joint image is a $G$-submodule of $M_0\oplus M_1$ surjecting
+onto both simple summands. Because they are nonisomorphic this is
+the full direct sum.
+We may simultaneously prescribe trivial ray action. Indeed $N$
+surjects onto $D_B$ and the image of $N$ in
+$(M_0\oplus M_1)\oplus D_B$ is the whole sum, since $D_B$ is a
+trivial $G$-module and the first two summands have no trivial quotient.
+
+Lift the positive-sign $5$-cycle to $G_K$ and adjust the lift by
+$N$ to obtain trivial ray action and nonzero values of both cocycles
+in the respective Frobenius coinvariant spaces. These requirements
+are unchanged under conjugation, and the cocycles and group maps
+factor through a common finite quotient. Chebotarev therefore gives
+a new prime with this behavior. At it the local images of $C_i$
+are \emph{all} of the old unramified lines $L_i$, since both
+specified localizations are nonzero.
+
+Now make the change of Lemma~\ref{fano:switch} at this prime.
+The relaxed image $U_i$ is orthogonal to the full opposite line
+$L_{i+1}$, so it is contained in $L_i$. Transversality shows that
+the new Selmer group on each side equals the old strict group.
+Both dimensions drop by one and $\eta$ survives. Repeating proves
+the proposition.
+\end{proof}
+
+\section{The last descent}
+\begin{proof}[Proof of Theorem~\ref{front:surface}]
+Take the pair over $K$ of Proposition~\ref{fano:minimum}. Kummer
+theory gives
+\[
+   0\longrightarrow A_{i+1}(K)/\lambda_i A_i(K)
+      \longrightarrow C_i \longrightarrow
+          \Sha(A_i/K)[\lambda_i]\longrightarrow 0.
+\]
+In particular $\Sha(A_1/K)[\lambda_1]=0$. If $3\xi=0$ in
+$\Sha(A_0/K)$, then $\lambda_0\xi$ lies in this zero group. Hence
+\[
+             \Sha(A_0/K)[3]=\Sha(A_0/K)[\lambda_0],
+             \qquad \dim_{\F_3}\Sha(A_0/K)[3]\le1 .
+\]
+The principal polarization and finiteness give a perfect alternating
+Cassels--Tate pairing on the $3$-primary group. Its $3$-torsion has
+even dimension, by the paired elementary divisors of a finite
+symplectic group. In particular it vanishes. This uses no assertion
+that the pairing restricted to the $3$-torsion is itself perfect.
+For the polarization and the quotient by the divisible kernel see
+\href{https://arxiv.org/pdf/math/9911267}{Poonen--Stoll}.
+
+Thus $\eta$ maps to zero in $H^1(K,A_0)$. By
+Lemmas~\ref{fano:residual} and \ref{fano:point} we have $X(K)\ne
+\varnothing$. Apply Alexeev--Schreieder once more, since $[K:k]=2$.
+\end{proof}
+
+\paragraph{Dependence on recent work.}
+The geometric descent uses the surface theorem of Alexeev--Schreieder
+twice. For the finiteness input it would suffice to apply the
+\href{https://github.com/openai/math/tree/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026}{December 2026 preprint on Tate--Shafarevich groups},
+if its stated result holds. We take finiteness as a hypothesis here.
+The proof does not invoke an effective estimate for its order, BSD
+rank equality, $abc$, or Vojta's conjecture.
+
+\paragraph{Where the line group matters.}
+Having a rational point everywhere locally does not suffice for
+arbitrary smooth cubic surfaces. The proof above used the absence
+of cubic characters to prescribe a scalar, the small inflation groups
+to locate the remaining Selmer classes, and irreducibility to
+detect them jointly. Even the ability to change $s_0-s_1$ in both
+directions depends on the image. In particular a general extension
+of the proof to smaller groups cannot just drop the group assumption.
+The appropriate proposed obstruction in that setting is the
+Brauer--Manin obstruction.
+
+\paragraph{Verification status.}
+This research draft was developed by OpenAI agents. Checks within
+that process do not constitute independent verification.
+
+\clearpage
+\input{sections.tex}
+\input{decision.tex}
+\end{document}

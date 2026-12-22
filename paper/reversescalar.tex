@@ -1,0 +1,1398 @@
+\section{The scalar permutation case with a nonzero local cup}
+\label{sec:reversescalar}
+
+We give a further case of the reversed construction. In this section
+$U$ is a cube, written $U=0$ additively. In particular $M_0=M=T+u$.
+When the original axis permutation is cyclic of order three with
+only scalar rotations this is the frame obtained by Fourier
+transformation. Indeed write the Hesse coordinates, with common
+cube scaling, as three cyclic conjugates. The three linear forms
+\[
+                \frac{\sum_i\zeta^{ij}X_i}{1-\delta},
+                    \qquad j=0,1,2
+\]
+give a Hesse frame with parameter
+$-(2+\delta)/(1-\delta)$. This follows by expanding the sum and
+product of the cubes in \eqref{cyclicbridge:hesse}. The new
+permutation is $j\mapsto\chi j$, and the rotation exponents are
+affine functions of $j$, so their sum is zero. The new $w$ is
+nonzero since the cyclic permutation survives over $K$. Here the
+product of scalings can be chosen in $k$, including at a parameter
+for which the new mixed term vanishes.
+
+\subsection{The additional hypotheses}
+
+Assume the Brauer condition and the local construction of
+\ref{reverseconic:local}. Use the finiteness hypothesis of
+Theorem~\ref{reverselower:main}. We specify additional hypotheses
+for this section. The last is a numerical inequality on local
+conditions. It is separate from the existence of the indicated
+places.
+
+\begin{enumerate}
+\item For some finite place away from three,
+$\cInv_v(h\cup w)\ne0$. Use the initial construction at this
+place with its two orientations and the indicated quadratic
+algebras. Take enough copies to have at least two local factors
+with nonzero invariant, denoted $v_1,v_2$.
+\item Use a split place $p_*$ of \ref{reverseeuler:component},
+so $w=u=h=T=c=0$, $\gamma$ is nonzero unramified, and both
+local branch spaces are the entire second axis. Use also the
+nonsplit multiplicative preparation away from three of
+\ref{reverseeuler:main} with $w=u=h=0$ on the added factors.
+\item Write $W=(0,w)$ and put $\varepsilon_W=1$ if $W$ is in
+the ordinary branch condition at all the initial places, zero
+otherwise. In the first case we require an additional split
+place $p_t$ away from three of split multiplicative reduction
+with $Q$ in the identity component. Arrange
+$w=u=h=[2]=[3]=0$ there by the local extension.
+\item For a line $\ell\subset\F_3^2$ choose a generator $e_\ell$.
+Use the scalar sign structure $S_\ell$ with local conditions
+$a e_\ell\in X_{B,v}$ and the ordinary dual structure $S_\ell^*$
+given by scalar local Tate duality. Require
+\begin{equation}\label{reversescalar:index}
+        e^X_\ell:=\dim S_\ell-\dim S_\ell^*\le -24
+\end{equation}
+before the terminal primes, for the second axis if $h,u$ are
+independent and for every line otherwise. This index is computed
+by the scalar Greenberg--Wiles formula. The split switches before
+the last primes will preserve the indices in question.
+\end{enumerate}
+
+\begin{theorem}\label{reversescalar:main}
+Under the preceding hypotheses and with the local degree and ray
+choices detailed below, the surface has a rational point over its initial field.
+\end{theorem}
+
+\subsection{Initial local computations}
+
+At $p_t$ one can take $A=\bar A$ locally of trivial cube class,
+$x=m+1$, $y=m-1$ with $m$ a cube of sufficiently large positive
+valuation. Then $c=T=\gamma=0$ and all five functions
+$x,y,D,s,r$ are cubes. The paired ratios are $m-1$ and its
+inverse, so the two points can be identified as opposites,
+choosing the local scalings as in \ref{reverseconic:local}.
+All elliptic lifts are unramified, and an unramified discrepancy
+is absorbed by the unpaired factor. The branch spaces are both
+the entire first axis. In fact at $c=0$ over the split field,
+the augmentation directions $(2,-1,-1)$ and $(0,1,-1)$ give
+$B=J\times J'$ up to isogeny prime to three, with $\lambda$
+given by $\phi,\nu$ after reordering. The diagonal $R_0$ lies
+in the first direction and the difference takes that direction
+to three times the second up to sign. On the Tate curves $Q$
+generates $\bmu_3$, so $\phi$ is cubing and $\nu$ is induced by
+the identity on multiplicative parameters. This proves the
+assertion. The unpaired first condition there is unramified.
+
+At either $v_i$ the sign splits. The nonzero invariant persists
+since the original local extensions have two-power degree. In the
+split identification the scalar local pairing is alternating
+and nondegenerate of dimension two. Its values satisfy
+\begin{equation}\label{reversescalar:cup}
+ \begin{gathered}
+     c\cup w=0,\quad h\cup w=c\cup\gamma\ne0,\\
+     M\cup\gamma=T\cup c=0,\qquad M\cup c+w\cup\gamma=0.
+ \end{gathered}
+\end{equation}
+Use the two torsion columns $(c,-h),(0,c)$ against $z$ for
+the first line. For the second use the scalar torsion labels
+and subtract the two identities for the paired labels
+$M\pm w$ against $\gamma\pm c$.
+Thus $w$ is a nonzero multiple of $c$, and $M\cup c$ and
+$u\cup c$ are nonzero. The companion and unpaired local
+conditions are different lines, generated by $c$ and $\gamma$
+respectively. The two branch columns are independent, hence
+span the entire local plane on either side. No nonzero pair
+$(a_1u,a_2u)$ lies in this plane. Of the pairs $(a_1w,a_2w)$
+only those with $a_1=0$ do. The plane intersects each scalar
+line other than the second axis in scalar dimension zero and
+the second axis in dimension one. In particular $u\ne0$
+globally.
+
+Here are the degree choices in more detail. The extra split places
+with the constants killed can be inserted in multiples of total
+degree $24$. Use the same total degree at all original places by
+padding with copies of the initial local algebras, keeping the
+degrees prime to three globally as in \ref{reverseconic:local}.
+All additions at which $w=u=U=0$ leave the linear and exceptional
+cubic ray sums unchanged. At the nonsplit multiplicative place
+insert three completions as in \ref{reverseeuler:main} if
+$\varepsilon_W=0$. For $\varepsilon_W=1$ use just one, following
+the first local field of that preparation by a totally ramified
+extension of degree $24$ in place of three fields with multipliers
+$1,1,22$. The unramified sign remains nonsplit. Use $m=\varpi^3$
+in the scalar construction with $\varpi$ a uniformizer, giving
+$c=T=\gamma=0$. The parities of the valuations of $x,y,D,s$
+are $0,0,0,1$ even in residue characteristic two. The total
+degree added is the same for the two choices and $W$ is
+trivial at these new completions.
+By the local index calculation of \ref{reverseeuler:main}, before
+the five terminal primes we have
+\begin{equation}\label{reversescalar:indices}
+ \dim X-\dim Y=\dim X_0-\dim Y_0=-1,\qquad
+ \dim Y_B-\dim X_B=-1+2\varepsilon_W .
+\end{equation}
+Indeed each of these added nonsplit completions with $c=0$
+contributes $-1$ to the ordinary-minus-sign branch index and
+zero to the scalar indices. All the new elementary assignments
+below are split places of type $x,y$ with $u=w=0$, or of type
+$s$. At the former the branch condition is the span of the
+columns $(c,-h),(0,c)$ with $c$ ramified. The second scalar
+axis condition has dimension one there. If $h$ is dependent
+on $u$, then $h=0$ there and every scalar line has this
+dimension. At a site of type $s$ the branch condition does
+not change. This proves the persistence of
+\eqref{reversescalar:index}. The choice of local degrees
+is understood to satisfy that inequality after all padding,
+including the effects at three. The inequality is not inferred
+from the single place $p_t$.
+
+\subsection{Probes}
+
+Use the reciprocity functional
+\[
+       L(\xi)=\sum_{v\ {\rm old}}\cInv_v(\gamma\cup\xi)
+\]
+for global sign classes unramified away from the current old
+places. When the last five primes are used, evaluation at $q_r$
+is $L(\xi)$ up to a common nonzero scalar since only there
+can $\gamma$ have new ramification. We use the sign and ordinary
+prescriptions of \ref{reverseupper:probes}.
+
+Choose $\theta$ equal to $c$ at $v_1$ and zero elsewhere in the
+initial set. Realize it by approximation with one additional
+supporting split prime, at which we use type $s$ with $T=\theta$.
+Then $\theta\in X$, $\theta\notin X_0$, and
+$L(\theta)\ne0$. Choose another sign probe $n$ ramified at
+$p_*$ and zero at all other preceding places, with just one
+new split supporting prime $p_n$. Ask for
+$w=u=\theta=0$ there. The abelian ray restriction from $w$
+is compatible since $w=0$ at $p_*$. The sign requirements
+are independent of the abelian cubic rays. Use type $x$
+with $T=c=n$. Thus $(0,n)\in X_B$ even if $h\ne0$ at $p_n$,
+and $L(n)\ne0$ since $\gamma$ is nonzero unramified at $p_*$.
+
+For $\varepsilon_W=1$ construct an ordinary probe $r_t$ ramified
+at $p_t$, zero at all other preceding sites and ramified at
+one further split prime. We recall the ordinary prescription.
+Pair the desired local data at the old sites with the sign
+characters unramified away from them. Choose the Frobenius
+at the new site so that a fixed nonzero valuation there cancels
+the resulting functional. Poitou--Tate with the full local
+conditions prescribed at the old sites and only the valuation
+at the new one supplies the ordinary character. These restrictions
+on sign characters coexist with the vanishing of any preceding
+ordinary probes by the two different involution eigenspaces.
+Consequently we may require
+$u=h=[2]=[3]=n=\theta=w=0$ at the new site, since each
+indicated sign class was zero at $p_t$. Use type $x$ there
+with $T=c=r_t$. Take $y,b$ units of trivial cube class by the
+residue choice of \ref{reverseupper:probes}. Then $y,D,s,r$
+have trivial cube class and $[x]=T$. Thus the evaluations of
+$r_t$ on all five terminal primes vanish by reciprocity,
+as all five functions are cubes at $p_t$ and $r_t$ pairs
+trivially with itself. Keep it zero at later auxiliary supports.
+We have
+\begin{equation}\label{reversescalar:toric}
+      (r_t,0)\in Y_B,\qquad r_t\notin Y,Y_0,\qquad
+                         (0,r_t)\notin\mathcal D .
+\end{equation}
+The first claim uses the full first axis at $p_t$ and $(c,0)$
+at the fresh prime, and the exclusions follow at $p_t$.
+
+Choose an ordinary probe $\psi_0$ equal to $\gamma$ at $v_2$
+and zero at the other preceding places. Use the same prescription
+with one further split prime, zero on preceding ordinary probes
+and on $\theta$ since $\theta$ was zero at $v_2$. Use type
+$s$ with $M=\psi_0$ at that prime. Thus $\psi_0\in Y_0$ and
+$\psi_0\notin Y$ by $v_2$. Neither component of a lone $\psi_0$
+is possible in the branch condition at its fresh site.
+Its evaluation row on the final primes has distinct entries at
+$q_s,q_D$. Indeed the ratio $s/D$ has class $M-c$, pairing
+nontrivially with $\gamma$ at $v_2$ and trivially with
+$\psi_0$ at its new ramified place since $c=0$ there.
+Use reciprocity.
+
+For each of two ordinary companion probes $\eta_1,\eta_2$
+take a pair of fresh split type $s$ places with $w=0$ and
+$u\ne0$. Split the preceding sign probes and ordinary characters,
+requiring identical evaluations at the pair on all sign classes
+unramified outside the preceding set. The sign conditions are
+compatible since $u\ne0$ and the other sign probes have private
+ramification. Use opposite nonzero valuations, giving an ordinary
+character zero at the preceding places by the prescription above.
+Use $T=\eta_i$ on this pair in split notation. Then
+$\eta_i\in Y$ and $\eta_i\notin Y_0$ by the different slopes.
+Neither component can use this probe alone in $Y_B$ since the
+branch condition at these places is unramified. Each probe has
+zero row on the last primes. Indeed use $x=1$ so $y,D,r$ have
+classes $0,[2],2u$ and $s$ is determined by $T$. The paired
+contributions cancel by the equal sign evaluations and the
+opposite inertia coordinates.
+
+Finally use the common three-dimensional probes $P,\Delta$
+of \ref{reverseupper:probes} at fresh sites splitting all
+preceding classes and constants. Their ordinary evaluation rows,
+in the order $x,y,D,s,r$ and up to scaling, are
+\[
+             (1,0,0,0,-1),\qquad (0,1,0,0,-1),\qquad
+             (0,1,1,1,0).
+\]
+Thus $P\subseteq Y,Y_0$ and $P^2\subseteq Y_B$, with the
+corresponding inclusions for $\Delta$ on the sign side.
+
+\subsection{Cutting the branch groups}
+
+Protect the spaces
+\[
+ H_X=\langle\Delta,\theta,n,u\rangle,\qquad
+ H_Y=\langle P,\psi_0,\eta_1,\eta_2,w,r_t\rangle ,
+\]
+omitting $r_t$ if $\varepsilon_W=0$, by requiring their
+evaluations zero at each new split branch site. Their
+dimensions are at most six and eight. Throughout this stage
+\begin{equation}\label{reversescalar:protected}
+\begin{aligned}
+ X_B\cap H_X^2&=\Delta^2+\langle(0,n)\rangle,\\
+ Y_B\cap H_Y^2&=P^2+
+ \begin{cases}
+  0 & \varepsilon_W=0,\\
+  \langle W,(r_t,0)\rangle & \varepsilon_W=1.
+ \end{cases}
+\end{aligned}
+\end{equation}
+Indeed first subtract the common probes. Ramification at the
+private type $s$ sites excludes $\theta,\psi_0,\eta_1,\eta_2$.
+Then \eqref{reversescalar:cup} excludes $u$ and the first $w$
+coordinate. The places $p_*$ and $p_t$ exclude respectively
+the first $n$ and second $r_t$ coordinates. The original
+test for $W$ persists. The displayed classes are preserved by
+the chosen zero evaluations. The target dimensions in
+\eqref{reversescalar:protected} are therefore $7$ and
+$6+2\varepsilon_W$.
+
+We must cut classes whose evaluations may range in just one
+line. We give details because even cutting all the homogeneous
+scalar groups $S_\ell$ alone would leave possible translates
+of these groups. Use the lines of \eqref{reversescalar:index}.
+At a type $x$ place splitting $H_X,H_Y$, the branch slope from
+valuations to unit coordinates is
+\begin{equation}\label{reversescalar:slope}
+            \frac1i\left(a_0 I+
+               \begin{pmatrix}0&0\\-h&0\end{pmatrix}\right),
+      \qquad  i=\pm1,\quad a_0\in\F_3 ,
+\end{equation}
+where $h$ in the matrix denotes its unramified value.
+This follows from the columns by taking $c$ of valuation $i$
+and unit coordinate $a_0$. This matrix preserves every line
+under consideration.
+
+Let $X[\ell]\subset X_B$ be the subspace of pairs whose projection
+along $\ell$ lies in $H_X$, and write the remaining coordinate in
+direction $e_\ell$ as $a$, after fixing a complement. Take any
+projection in $H_X$ locally allowable everywhere. Pair an admissible
+local choice of $a$ with each member of $S_\ell^*$ and sum the
+invariants. This gives a well-defined functional on $S_\ell^*$
+because the difference of two choices belongs to the homogeneous
+scalar condition, and at almost all places one takes unramified
+choices. It depends linearly on the projection. Let $D_\ell$
+be the simultaneous kernel of these functionals for all such
+projections, including those without a global lift. Then
+\[
+       \dim D_\ell\ge -e^X_\ell-\dim H_X\ge18 .
+\]
+
+At a new type $x$ site splitting the protected spaces the local
+projection is zero and admitted by both the old and new
+conditions. Thus any global pair satisfying the new conditions
+and having projection in $H_X$ gives a projection allowable for
+the old conditions everywhere. The sum away from that site
+of the pairings of $a$ with each element of $D_\ell$ is zero,
+since at that site one could originally choose $a=0$.
+If $D_\ell$ has nonzero evaluation there, reciprocity therefore
+prevents any new valuation of $a$. Transversality of the graph
+to the unramified plane shows that the new $X[\ell]$ is
+precisely the old subspace with evaluation zero.
+
+As long as some $X[\ell]$ exceeds the sign target of
+\eqref{reversescalar:protected}, take a sign evaluation
+vanishing on $H_X$ and detecting an excess. Take an ordinary
+evaluation vanishing on $H_Y$ and nonzero on every $D_\ell$.
+Even after quotienting by $H_Y$ the latter spaces have
+dimension at least ten, so the at most four prohibited subspaces
+have total relative size at most $4\cdot3^{-10}$. Chebotarev
+realizes both functionals. Apply \eqref{reversescalar:slope}.
+This strictly cuts the selected scalar problem without growing
+any of the others. Continue to reach the target for every
+$X[\ell]$. Temporary changes in the dimensions of the full
+branch groups are immaterial.
+
+Suppose next the sign branch group still exceeds target, so
+the ordinary one does too by \eqref{reversescalar:indices}.
+Take an ordinary evaluation zero on $H_Y$ but nonzero on $Y_B$
+and on every $D_\ell$. The latter exclusions still permit the
+extra forbidden set of relative size at most $1/3$. On the sign
+side require zero on $H_X$ and nonzero image of $X_B$. If
+both evaluation images are lines, we want either that the
+ordinary line is not the annihilator of the sign line or
+that the slope does not preserve the ordinary line.
+
+When $h$ is dependent on $u$, avoid the annihilator line of the
+chosen ordinary line on the sign side. This is possible since
+otherwise every pair in $X_B$ would project along that line
+into $H_X$, contrary to the completed scalar cut. If $h$ is
+independent and the ordinary line is the second axis, use the
+same argument with this axis, which is its own annihilator. If
+the ordinary line is different, require also that the evaluation
+of $h$ be nonzero. This is possible by private ramification
+of the other sign probes and the independence of $h,u$, since
+two proper linear subspaces cannot cover the choices. Now the
+nilpotent part of \eqref{reversescalar:slope} does not preserve
+the ordinary line. For full ordinary image only a nonzero sign
+image is required.
+
+Indeed changing the ordinary plane loses the dimension of the
+ordinary evaluation and gains at most two minus the dimension
+of the sign evaluation, by reciprocity. If both are lines, the
+only possible new valuations are multiples of a generator of
+the annihilator of the sign image. For that valuation the
+relaxed unit, if possible at all, is determined modulo the
+ordinary line. Varying $a_0$ avoids that coset if the generator
+is off the ordinary line. Otherwise the two signs of $i$ give
+different images modulo the line by noninvariance. Thus strict
+decrease is possible. The $D_\ell$ conditions ensure that no
+scalar cut is undone. This reaches precisely the two targets
+of \eqref{reversescalar:protected}.
+
+\subsection{Final ranks}
+
+Use type $s$ sites for the elliptic cuts. Require zero
+evaluations on $P,\psi_0,\eta_1,\eta_2,r_t$ and
+$\Delta,\theta$ with the same omission as before. The targets
+before the terminal primes are
+\[
+       X=\Delta+\langle\theta\rangle,\quad
+       Y=P+\langle\eta_1,\eta_2\rangle,\quad
+       X_0=\Delta,\quad Y_0=P+\langle\psi_0\rangle.
+\]
+For the companion, a protected $\psi_0$ is excluded by $v_2$.
+For the unpaired group $\theta$ is excluded by $v_1$ and
+each $\eta_i$ by the different local slope at its private
+places. The extra $r_t$, when used, is excluded from either
+ordinary scalar group by ramification at $p_t$. Thus as long
+as one pair is oversized we can choose nonzero evaluations
+on both sides of each oversized pair, avoiding at most two
+proper subspaces on each side. The resulting scalar switches
+strictly decrease these dimensions. For a pair at target,
+both evaluations are zero, so at most one unit slope of $T$
+can allow a new valuation. Avoid this slope. The branch
+conditions and $L$ on all probes are unchanged.
+
+Use the terminal choices of \ref{reverseupper:end}, with
+independent evaluations on $\Delta$ at $q_x,q_y,q_D$ and
+zero evaluations on $u,w$ at the four split primes. The
+prescribed sign evaluations are possible since $\Delta$ has
+its private supports. The sign ranks on the three structures
+$B,0$ and the companion are $7,3,4$ respectively. For $B$,
+$n$ has nonzero evaluation at $q_r$ by $L(n)\ne0$ and
+for the companion $\theta$ has nonzero evaluation there.
+Every $\delta_i$ vanishes at $q_r$ by the unpaired condition.
+The ordinary ranks are $6,4,3$ respectively, using the rows
+of $P$ and $\psi_0$. There are eight slots for either side of
+the branch groups at the split places and no change at $q_s$.
+On each scalar pair the five primes give four sign and five
+ordinary old slots since $q_s$ is inert. Subtracting each rank
+and adding at most the unused opposite slots gives, in the
+notation of \ref{reverseupper:end},
+\begin{equation}\label{reversescalar:ranks}
+\begin{aligned}
+  X_f&=\langle T,c\rangle, & Y_f&=\langle\eta_1,\eta_2\rangle,\\
+  X_{0,f}&=\langle M\rangle, &Y_{0,f}&=\langle\gamma\rangle,\\
+  X_{B,f}&=\langle(c,-h),(0,c)\rangle,
+       &Y_{B,f}&=
+       \begin{cases}
+         \langle z\rangle & \varepsilon_W=0,\\
+         \langle z,W,(r_t,0)\rangle & \varepsilon_W=1 .
+       \end{cases}
+\end{aligned}
+\end{equation}
+Indeed the displayed global classes attain the bounds, using
+the ramification of $\gamma$ at $q_r$ and the private
+ramification of $r_t$ when present. The two companion probes
+are independent on $\Ker w$ by their private supports. The
+central prescription of \ref{reverseupper:central} for
+$\eta_1,\eta_2$ applies, as the old scalar data are unchanged
+and both probes vanish at the terminal primes. No vanishing
+of $u$ at the private sites is needed in this case.
+
+\subsection{A fixed term in the lower pairing}
+
+We first prove that if $W$ is a test in
+\eqref{reverselower:test}, then
+\begin{equation}\label{reversescalar:fixed}
+                              \mathcal P(W)=0.
+\end{equation}
+We use only its admissibility as a test, which is weaker than
+membership in the ordinary branch Selmer group.
+Work over $K$. By $dp=c\cup w$ the expression
+\[
+                           p\cup w-c\cup(w^2/2)
+\]
+is a global two-cocycle, with pointwise square. Subtract its
+invariants using the reversed cup order in
+\eqref{reverselower:functional}. The remaining calculation is
+the sum over the places of $K$ of
+\begin{equation}\label{reversescalar:local}
+                   \cInv_v\big(p_v\cup w-c\cup(w^2/2)\big)
+\end{equation}
+for the actual local lifts. At places with $w=0$ this vanishes.
+At an additional site of type $s$ one can use unramified
+branch lifts with $c=\gamma=0$, modifying $p_v$ by a multiple
+of $w$ if necessary. In fact the paired ratios both reduce to
+$-1$ and the two paired points are divisible by three as in
+Section~\ref{sec:reverselower}. Independent translations of
+their first divisions affect $k_*$ by a combination of
+$M,w$, absorbed by the unpaired column $M$ and reindexing.
+Thus \eqref{reversescalar:local} is zero there. At every
+remaining good place outside the initial data use unramified
+choices.
+
+On the original local data of \ref{reverseconic:local}, use
+both orientations. The section triple in one orientation can
+be reversed by $i\mapsto-i$ for the other. The lift in
+$C^\vee$ reverses in the same way. The quadratic expression
+for $\alpha_{g,i}$ preceding \eqref{reversebridge:p} shows
+$p_v\mapsto-p_v$, and $c\mapsto-c$. Thus the two values
+cancel. More explicitly, take the trace from the quadratic
+algebra introducing the square root of $m^2$ first. It
+multiplies each invariant by two independently of splitting.
+The comparison is now between the orientations in the same
+algebra. For a field factor fixed by the orientation
+involution use invariance of the local invariant under its
+automorphism. The binary orientation is compared with the
+embedding of $K$ fixed, by the independent tensor with $K$
+in the initial construction. Relabelling to keep the chosen
+roots changes $p_v$ by a multiple of $w$, which has zero cup
+with $w$. Translations of the pair use this same freedom and
+the unpaired column $M$, since $U=0$. The conclusion is
+unchanged by sufficiently close approximation because all the
+division conditions are locally constant. This proves
+\eqref{reversescalar:fixed}.
+
+\subsection{An additional ordinary branch pairing}
+
+We finish the proof of Theorem~\ref{reversescalar:main}.
+Subtracting multiples of $z,(0,\gamma)$ from an element of
+$\mathcal D_{\rm c}$ leaves $(i\gamma,n' w)$. At $p_*$ the
+first projection is zero and $\gamma\ne0$, forcing $i=0$.
+Thus the remaining possible test is a multiple of $W$.
+By Lemma~\ref{reverselower:obstruction} and
+\eqref{reversescalar:fixed} the entire fixed subspace is
+annihilated, even before proving a global Kummer assertion on
+the branch. Proposition~\ref{reverselower:variation} applies.
+
+When $\varepsilon_W=1$ we impose also
+\begin{equation}\label{reversescalar:moving}
+                    \CT_B(W,(r_t,0))\ne0 .
+\end{equation}
+The cup $w\cup r_t$ has zero class since at each place
+ramifying either character the other vanishes, and elsewhere
+both are unramified. For global vanishing restrict to $K$
+and use the Brauer invariant theorem. Choose a fixed primitive
+$\mathcal E$ of this cup.
+For a fixed cochain lift of $W$ the differential in the second
+coordinate changes by $\tau_-\cup w$ and there is no change
+in the first, by the columns of Lemma~\ref{reversebridge:columns}.
+The dual test $(r_t,0)$ pairs with that second coordinate.
+Thus in the cochain definition of the pairing one can change
+the primitive by $-\tau_-\cup\mathcal E$ up to a fixed unit.
+The local lift terms give no change. At the two supports of
+$r_t$ we have $w=0$, and $r_t$ vanishes at all other old
+places. At additional good congruence places the cochains are
+unramified. At the split terminal primes both inputs vanish.
+At $q_s$ the branch data and the change in $c$ are unramified.
+Consequently the variation is a unit times the central test
+on $w,r_t$ with multiplier $\tau_-$, exactly the second
+calculation of Proposition~\ref{reverselower:variation}.
+Condition \eqref{reverselower:extra} is impossible with
+$\eta=r_t$ by $p_t$. Indeed $w,\gamma$ vanish there and
+the second coordinate with first coordinate zero must be
+unramified by \eqref{reversescalar:toric}.
+
+We can now prescribe simultaneously vanishing of $\mathcal P$,
+nondegeneracy of the ordinary companion pairing and, when
+needed, \eqref{reversescalar:moving}. The companion and
+unpaired Kummer conclusions follow as in
+Theorem~\ref{reverselower:main}. On the branch the primary
+radical is exactly $\langle z\rangle$ by
+\eqref{reversescalar:ranks}, Lemma~\ref{reverselower:obstruction}
+and the additional nonzero pairing when used. The opposite
+group consists entirely of torsion Kummer. The primary kernel
+on the Tate--Shafarevich group has even dimension by the same
+square-order argument. Its dimension is at most one when
+$\varepsilon_W=0$ and between two and three otherwise. Thus
+the Kummer subspace of the primary group has dimension one,
+and, lying in the radical, must be $\langle z\rangle$.
+The simultaneous second divisions are now actual by
+Lemma~\ref{reverselower:obstruction}. Apply
+Proposition~\ref{reversebridge:target}, then descend through
+the extensions of degree prime to three by
+\href{https://arxiv.org/pdf/2609.15930v3}{Alexeev--Schreieder,
+Theorem 1.2}. \hfill$\square$
+
+
+\subsection{A criterion on the original field}
+
+The following gives a class in which the numerical condition in
+Theorem~\ref{reversescalar:main} can be arranged, and allows
+further nonsplit and split local choices. In this subsection the
+places are initially those of the original number field $k$.
+Set $\delta=d/\sqrt[3]U$ using the cube root in $k$ and put
+\[
+   t=\frac{27}{\delta^3-1},\quad
+   s_v=\min(6,\max(0,v(t)))\ \ (v\mid3),\quad v(3)=1.
+\]
+Let $\mathcal T_{\rm tor}$ be the set of places away from three
+where $J$ is potentially multiplicative with $Q$ in the identity
+component over a splitting field. Put $d_v^+=[k_v(\zeta):k_v]$.
+
+\begin{corollary}\label{reversescalar:criterion}
+Assume $U=0$ as a cube class, $w\ne0$, the Brauer and finiteness
+hypotheses above, and $h\cup w$ nonzero at a finite place
+away from three. The dependent case $h\in\langle u\rangle$
+already gives a rational point.
+
+In the independent case suppose that the place for
+Lemma~\ref{reverseeuler:component} is available, and one of
+the schedules of Proposition~\ref{reverseeuler:main} applies,
+using a single real place in case \textup{(iii)}. Suppose
+\begin{equation}\label{reversescalar:criterionvalue}
+ \sum_{v\mid3}[k_v:\Q_3]\left(\tfrac12-\tfrac{s_v}{6}\right)
+            <\sum_{v\in\mathcal T_{\rm tor}} \frac1{d_v^+}.
+\end{equation}
+Then $X(k)\ne\varnothing$.
+\end{corollary}
+\begin{proof}
+At a place of \eqref{reversescalar:cup} write $w=i c$ with
+$i=\pm1$. Then $M=i\gamma$ by the two equations on $M$ there,
+and $T$ is a multiple of $c$. Hence
+\[
+                u\cup w=\gamma\cup c=-h\cup w\ne0.
+\]
+Dependence forces $u=-h$. By the sign computed in
+Section~\ref{sec:reversebridge}, this means
+$[u]=[d^3-U]=[\delta^3-1]$. Taking $x_1=x_2=0$ supplies the
+point. We may therefore use only the second axis in
+\eqref{reversescalar:index}.
+
+Here are the local terms for this axis. On split fields with $c=0$
+the pure first and second conditions are $A_\phi$ and $A_\nu$,
+the respective Kummer images for $\phi,\nu$. They are mutual
+annihilators in the scalar local pairing. At a place over three
+of absolute degree $n$, put the model in good or split
+multiplicative reduction after a fixed finite extension.
+For good reduction
+\[
+                  \dim A_\phi=1+n s_v/6.
+\]
+Indeed in a splitting field use
+$Z=m_{00},\,Y=\zeta m_{01},\,X=(1-\delta^3)^{1/3}X_0$
+with $m_{ij}$ the actual linear forms of
+Section~\ref{cyclicbridge:frame}. Then $Z+Y+\zeta^2 m_{02}
+=3\delta X_0$ and $m_{00}m_{01}m_{02}=(\delta^3-1)X_0^3$.
+The affine equation at $Z=1$ is
+\[
+   Y^2+aXY+Y=X^3,\qquad
+   a=-3\delta/(1-\delta^3)^{1/3},\qquad a^3-27=t ,
+\]
+with $Q=(0,0)$. In the quotient replace the right hand side by
+$X^3-5aX-a^3-7$. To check this directly put $V=Y+(aX+1)/2$
+and use the map
+\[
+           X'=X+a/X+1/X^2,\qquad
+           V'=(1-a/X^2-2/X^3)V
+\]
+in the completed-square coordinates. Substitution gives the
+stated equation with unchanged invariant differential. The poles
+of $X'$ are $O,Q,-Q$, giving the kernel. The discriminants of
+these two models are $t,t^3$. The two $j$-invariants are
+\[
+          \frac{(t+27)(t+3)^3}{t},\qquad
+          \frac{(t+27)(t+243)^3}{t^3}.
+\]
+Thus the potentially good range is $0\le v(t)\le6$. There the
+differential multiplier on good models has valuation $v(t)/6$
+in the stated absolute normalization by the discriminant ratio.
+This proves the local dimension formula by the isogeny ratio.
+When $v(t)<0$ the two $j$-valuations are $3v(t),v(t)$
+respectively. Hence the target Tate parameter has one third
+the valuation of the source, $Q$ is a component point and
+$A_\phi=0$. When $v(t)>6$ the target has triple the valuation,
+$Q$ is toric and $A_\nu=0$.
+
+Choose a growing preliminary degree $N$ as follows. Retain a
+fixed number of copies of the original data, including two
+factors at a nonzero cup place, the optional component
+completion and the nonsplit choices below. Fill the remaining
+degrees at each place above three by one split completion of
+large degree containing the fixed extensions just used, with
+constants killed and $T=c=\gamma=0$. Trivial scalar data are
+used as in \eqref{reverseconic:scalar}. At other old finite
+places, except those in $\mathcal T_{\rm tor}$, one split
+completion with the constants killed suffices for the padding.
+Such requirements on degrees cause no divisibility restriction
+on $N$ itself. First arrange fixed data as in
+\ref{reverseeuler:main}. Increase the degree by a multiple of
+all the extension degrees for the extra completions, leaving
+earlier choices fixed. All extra degrees can thus be realized,
+and the global extensions stay of degree prime to three with
+the required disjointness by the polynomial approximation
+argument. Additional good places used for unit congruences only
+have zero local contribution away from three.
+
+At $v\in\mathcal T_{\rm tor}$ fill instead by many identical
+copies of the field $k_v(\zeta)$, in multiples of three.
+Indeed the torus splits over this field since the rational
+point $Q$ belongs to the order-three toric subgroup.
+We do not have to kill $u,h,w$ in these copies. Take $m$ small
+of a chosen cube class with $x=m+1,y=m-1$. The ratios both
+approach $-1$, hence $c=\gamma=0$, $M=[m]$. The branch
+condition is the full first axis, so contains $z$ and permits
+arbitrary adjustment of $p$. The unpaired and companion labels
+are zero as Kummer classes, and lower compatibility follows
+even with the fixed paired points. If $w\ne0$ locally, take
+$M$ ramified on a line different from $w$. In this case
+$W=(0,w)$ is excluded even from $\mathcal D$ by that place,
+since the scalar condition is the line of $M$. Thus no new
+place with $w\ne0$ enters the cancellation in
+\eqref{reversescalar:local} when it is needed. The repeated
+copies leave all cubic ray sums unchanged.
+
+Write $e_2^X$ for the second-axis index. On the large split
+completions at three its local contribution is
+$\dim A_\nu-1$, with $\dim A_\nu=n+2-\dim A_\phi$.
+The complex places contribute $-1$ each and the number of
+real places is fixed. Each toric copy above a place away from
+three contributes $-1$. All other terms, including the global
+term, are bounded independently of $N$. Consequently
+\[
+ e_2^X=N\left(
+ \sum_{v\mid3}[k_v:\Q_3]\left(\tfrac12-\tfrac{s_v}{6}\right)
+                 -\sum_{v\in\mathcal T_{\rm tor}}\frac1{d_v^+}
+                    \right)+O(1).
+\]
+This gives \eqref{reversescalar:index} on the only line needed.
+
+We detail two modifications to the proof of
+Theorem~\ref{reversescalar:main}. First, we need total local
+contributions $(0,0,3)$ in \eqref{reverseeuler:terms} when
+$W$ fails a branch condition, and $(0,0,1)$ otherwise.
+This distinction can be made before fixing the extra nonsplit
+completions, where $w$ is killed. The former total is given in
+Proposition~\ref{reverseeuler:main}. For the latter make the
+following changes to its three schedules.
+
+\begin{enumerate}
+\item In the multiplicative case retain just the third of
+the three nonsplit completions. Above three with odd absolute
+ramification it contributes $(-f,-f,1)$ and we add $f$ good
+inert places of contribution $(1,1,0)$. Away from three or
+above three with even absolute ramification, one already has
+$(0,0,1)$.
+\item In the tame order-four case use one of each row of
+\eqref{reverseeuler:table} with $I=0$ in the second. For
+$\epsilon_*=1$ take both signs negative, obtaining
+$(-f,-f,1-2f)$ and add $f$ good inert places of contribution
+$(1,1,2)$. For $\epsilon_*=-1$ take the first sign negative
+and the second positive, giving $(0,0,1)$.
+\item In the last case take exactly one real completion and
+$(f_*-1)/2$ good inert places of contribution $(1,1,0)$.
+\end{enumerate}
+The parity of the total degree at each place and the
+divisibility needed for padding are preserved. The quadratic
+rays are adjusted as in \ref{reverseeuler:main}.
+
+Second, when $W$ is admitted in the ordinary branch space
+we need $p_t$ in order to make the auxiliary test $(r_t,0)$.
+If $\mathcal T_{\rm tor}$ is nonempty take one further
+fixed split completion there as above with the constants,
+$[2]$ and $[3]$ killed. Otherwise the strict inequality
+forces $s_v>3$ at some $v$ over three. Use its large split
+completion $F$ for $p_t$. Arrange again $[2]=[3]=0$ and
+use $A=\bar A$ of trivial class and $m$ a sufficiently
+small cube. The five functions are cubes. The two paired
+points may again be taken opposite, so the branch and
+unpaired lifts may be zero.
+
+On $H=H^1(F,\F_3)$ with its alternating local pairing we
+have $W_{B,p_t}=A_\phi\oplus A_\nu$,
+$A_\nu=A_\phi^\perp$ and
+$\dim A_\phi>\dim A_\nu$. Write $W_0$ for the ordinary
+unpaired space, equal here to the ordinary companion space
+and isotropic. Then
+\[
+                   A_\phi\not\subset A_\nu+W_0 .
+\]
+Indeed otherwise choose linearly $y(x)\in A_\nu$ with
+$x+y(x)\in W_0$ for all $x\in A_\phi$. The form on
+$A_\phi$ would be minus the pullback of the form on
+$A_\nu$. This is impossible since their ranks are their
+respective dimensions less the common number
+$\dim(A_\phi\cap A_\nu)$.
+Choose $r_t$ locally in $A_\phi$ outside $A_\nu+W_0$ and
+outside the unramified line. The union of two proper
+subspaces does not exhaust $A_\phi$. The same global
+prescription as before gives the probe, using the triviality
+of the old sign probes at this place. This local choice puts
+$(r_t,0)$ in the branch space, excludes $r_t$ from both
+scalar spaces, and excludes $(0,r_t)$ even from
+\eqref{reverselower:test}. In particular it still excludes
+\eqref{reverselower:extra} for $\eta=r_t$ since $\gamma=w=0$
+here. These are exactly the uses of the earlier toric choice.
+Thus the proof of Theorem~\ref{reversescalar:main} applies
+with both modifications.
+\end{proof}
+
+\begin{corollary}\label{reversescalar:weak}
+Let $k=\Q$ in the first paragraph of
+Corollary~\ref{reversescalar:criterion}. If $v_3(t)\ge3$,
+then $X(\Q)$ is nonempty.
+\end{corollary}
+\begin{proof}
+Reduce to the case $h,u$ independent as there. Write
+$\delta=a/b$ in lowest terms with $b>0$. Then $3\nmid a^3-b^3$.
+Furthermore $a^3-b^3$ is not a unit, since consecutive integer
+cubes differ by one only at zero, and $\delta=0$ gives $h=0$.
+Any prime dividing $a^3-b^3$ supplies the component place of
+Lemma~\ref{reverseeuler:component}. If $v_3(t)>3$, the strict
+inequality of Corollary~\ref{reversescalar:criterion} holds.
+This leaves $v_3(t)=3$.
+
+Use the same proof with the following replacements. For padding at
+three use many copies of Lemma~\ref{reverseweak:local}. That lemma
+applies here since the split local extension in its proof kills
+$h$ and $U$ even when $h$ is nonzero globally. Explicitly,
+in the first step take the preliminary odd-degree local extension
+containing $\sqrt[3]{d^3-U}$ and scale there. The assertion that
+the scaled coefficient is a unit at three uses just $v_3(t)=3$.
+At all other places keep the earlier data except for padding by
+one split completion of the full increment degree. Since each
+copy gives a strict negative contribution for the second-axis
+scalar index relative to the half-degree at three,
+\eqref{reversescalar:index} follows. The specific number of
+copies can be increased by common multiples as in
+Section~\ref{sec:reverseweak}.
+
+For $\varepsilon_W=1$ we specify the analogue of
+\eqref{reversescalar:toric}. At one weak copy take
+$(a_1,a_2)\in W_B$ with $a_1\notin W_0$, possible since
+$\operatorname{pr}_1W_B=L_2^\perp$ has dimension $>N$ in
+the notation of Lemma~\ref{reverseweak:local}. At an identical
+copy take its negative. At two copies with $c$ negated, take
+$\pm(a_1,-a_2)$ by reversal of the indices, as in the proof
+of Theorem~\ref{reverseweak:main}. We have $w=\gamma=0$ at
+all four copies.
+
+Choose the ordinary probe $r_1$ with these first coordinates,
+zero elsewhere in the old set and supported additionally at one
+split prime with $u=h=w=[2]=[3]=\theta=n=0$. The prescription
+is possible as before, since the indicated sign classes vanish
+at the four copies. Choose a second ordinary probe $r_2$ with
+the prescribed second coordinates, zero at all preceding places
+other than these four, using two new split primes with opposite
+nonzero valuations. Require $r_1=u=w=[2]=[3]=\theta=n=0$
+at these primes but $h\ne0$ with the same evaluation at both.
+Indeed the required difference of the two sign evaluations
+vanishes on all displayed sign classes and on $h$, and the
+common evaluation is free. In applying independence here, note
+that $[2]$ and $[3]$ need not be independent of $h$.
+If $h\in\langle u,[2],[3]\rangle$, use instead the two
+primes with $u=w=\theta=n=r_1=0$ and $h\ne0$, requiring only
+equal evaluations of $[2],[3]$ across the pair.
+
+Use type $x$ with $T=c$ equal to the ramifying coordinate
+at each new support. Then $(r_1,r_2)$ is a branch class by
+the columns. As before, arrange $y,b$ of trivial local class
+at all three places, writing here $A=a+bj$ as in the conic
+construction. At the two supports of $r_2$ it suffices that
+$[2],[3]$ agree on the chosen components: $[r]=[3]$ there
+and $[x]-c=[4]-[3]$, hence the two contributions to the
+five ordinary evaluation sums cancel by opposite valuation.
+The four weak-copy contributions cancel in identical pairs.
+Both probes vanish on all five terminal primes, and we keep
+both zero during the further auxiliary changes.
+
+At the branch cuts replace $r_t$ by $r_1,r_2$ in $H_Y$.
+Its dimension bound increases to nine, which leaves the
+avoidance estimates valid with $3^{-9}$ in place of $3^{-10}$.
+The extra vectors of the ordinary target are $W,(r_1,r_2)$.
+Indeed the private primes of $r_2$ exclude it from the first
+coordinate by $h\ne0$. Subtract a multiple of $(r_1,r_2)$.
+The remaining combination $(i r_1,j' r_1)$ must have
+$(i a_1,\pm j'a_1)\in W_B$ on the first weak copy, forcing
+$i=j'=0$ since both pure lines are contained in $W_0$.
+For the two scalar reductions protect only $r_1$ in addition
+to the usual probes. It is inadmissible in both ordinary
+scalar groups by $a_1\notin W_0$, since the two scalar
+conditions agree on that copy. Any change to the evaluation
+row of $r_2$ thereupon occurs only at the $s$ column,
+irrelevant to the branch. Indeed at a new type $s$ place
+$x,y,D,r$ are units and $r_2$ is unramified.
+
+The terminal ranks consequently hold with $(r_t,0)$
+replaced by $(r_1,r_2)$. For the extra pairing
+\eqref{reversescalar:moving} the changing cochain has only
+a second coordinate, so it pairs just against $r_1$.
+Here $w$ vanishes at the initial supports of both probes and
+all the later changes where $r_2$ need not vanish are
+unramified for the branch. Finally $(0,a_1)$ fails the local
+test \eqref{reverselower:test} since $L_2+W_0=W_0$ at the
+weak copy. Thus \eqref{reverselower:extra} remains impossible
+for $\eta=r_1$. This proves the corollary.
+\end{proof}
+
+\subsection{The other quotient of the branch curve}
+
+For the next case it helps to compare the two quotients of $J$
+before testing whether a locally trivial class comes from a point.
+The branch $B$ of Section~\ref{sec:reversebridge} continues to
+supply the local conditions for the graph. We use a different
+principally polarized surface to prove that the resulting class
+vanishes.
+
+\begin{corollary}\label{reversescalar:other}
+Keep the hypotheses in the first paragraph of
+Corollary~\ref{reversescalar:criterion}, with $k=\Q$, and
+write $\delta=a/b$ in lowest terms with $b>0$.
+Suppose $v_3(t)\le0$ and that some prime $q\mid b$ is
+$-1\bmod3$ with $w_q\ne0$. Then $X(\Q)\ne\varnothing$.
+\end{corollary}
+\begin{proof}
+We use the reduction to independent $h,u$ proved above.
+Note that $a\equiv b\bmod9$ and $3\nmid b$, so
+$v_3(a^2+ab+b^2)=1$. This number $a^2+ab+b^2$ is
+greater than three by $4(a^2+ab+b^2)=(a-b)^2+3(a+b)^2$.
+Consequently it has a prime factor $p\ne3$, necessarily
+$1\bmod3$ since $a/b$ has order three in $\F_p^\times$.
+
+\paragraph{The auxiliary isogeny.}
+Since $U=0$ additively, $R$ has character $\chi$.
+Use
+\[
+    \psi:J\to F_R=J/\langle R\rangle,\quad
+    \xi:F_R\to J,\quad \xi\psi=3,\quad P_0=\psi Q.
+\]
+Let $\wt R\in F_R[3]$ map to $R$ and define
+$h_R$ by $\chi_g g\wt R=\wt R+(h_R)_g P_0$.
+As in Section~\ref{sec:reversebridge}, use the variety
+\[
+   D_R=\big((\operatorname{Res}^1_{L_c/k} F_R)/
+                   \Delta\langle P_0\rangle\big)^\chi .
+\]
+Here and below $k$ denotes the working number field after
+preliminary extension. The variety has the principal polarization
+of that construction. There is a degree-three map
+\[
+   a_R:D_R\longrightarrow C^\chi\simeq C^\vee
+\]
+given by $\xi$ followed by the inverse of the difference from
+triples modulo constants. Its kernel is the ordinary line
+generated by $(iP_0)_i$. On $D_R$ the difference $\lambda$
+has first kernel generated by $\Delta\wt R,(iP_0)_i$, both
+ordinary. The opposite boundaries, in that order, are
+\[
+                   (c,-h_R),\qquad (0,c).
+\]
+These are Lemma~\ref{reversebridge:columns} applied to
+$J^\chi$ with first and second torsion directions $R,Q$.
+In particular the pairing is crosswise.
+
+Let $X_R,Y_R$ be the sign and ordinary first Selmer groups of
+$D_R$, meaning those for $\lambda^\chi$ and $\lambda$ respectively.
+Use four scalar Selmer structures on the corresponding characters.
+At each place put
+\[
+ \begin{aligned}
+  X_2&=\{t:(0,t)\in X_R\},& X_1&=\operatorname{pr}_1 X_R,\\
+  Y_2&=\{t:(0,t)\in Y_R\},& Y_1&=\operatorname{pr}_1 Y_R,
+ \end{aligned}
+\]
+where the right sides use the local Kummer spaces. Use the same
+letters for the global scalar groups \emph{defined by these local
+spaces}. Local duality gives the pairs $(X_2,Y_1),(X_1,Y_2)$.
+Also $X_1$ is the Selmer group for the dual isogeny
+$\widehat a_R:C\to D_R$. Indeed the composite of the entrywise
+$\xi:D_R^\chi\to C$ with $\widehat a_R$ is up to sign
+$\lambda^\chi$. This follows by dualizing the difference (its
+transpose is its negative) and using the entrywise formula
+\eqref{reversebridge:maps}, equivalently by checking on the
+rational Tate modules, where $\xi\psi=3$ and the square of
+the difference is $-3$.
+The first kernel maps onto $\Delta R$ by its first projection,
+proving the assertion by functoriality of the local boundaries.
+In particular $c$ is the boundary of a rational point for
+$\widehat a_R$.
+
+\paragraph{Local degrees and exact indices.}
+At a split place with $c=0$ the spaces $X_1,Y_1$ are the
+Kummer space of $\psi$, and $X_2,Y_2$ that of $\xi$.
+One sees this on the two augmentation directions used in
+\eqref{reverseeuler:branch}. At $q$ the toric subgroup is
+$\langle Q\rangle$ and $R$ is a component point, by the
+discriminant computation in Corollary~\ref{reversescalar:criterion}
+or the three coordinate components of the reduction of the
+Hesse cubic at $\delta=\infty$. At $p$ both $Q$ and $R$
+are component points. To check the latter assertion, use the
+three lines of the Hesse cubic at a primitive cubic root for
+$\delta$. In the factorization
+$\prod_i(x_0+\zeta^i x_1+\zeta^{2i}\delta x_2)$
+the points $(0:1:-1),(0:1:-\zeta),(1:0:-1)$
+meet smooth points on the lines with indices $-j,-j-1,j$
+respectively, for $\delta=\zeta^j$ locally on the special
+fibre. Here $j\ne0$, so both latter indices differ from the
+first. Alternatively the
+Fourier change taking the coordinate cycle to a diagonal
+translation gives the new parameter
+\[
+                   \delta_R=\frac{\delta+2}{\delta-1}.
+\]
+It sends $\langle R\rangle$ to the new first direction, since
+the coordinate cycle sends $O$ to $Q_{10}$ or $Q_{20}$.
+Both $\delta$ and $\delta_R$ are integral at $p$ with cubes
+congruent to one. Thus the two quotients there have Tate
+parameters of one third the original valuation by the two
+$j$-invariants computed above. This argument also applies at
+$q$ to $\delta_R$. In particular at split $q,p$ with $c=0$ the
+second space is full and the first zero.
+
+At three $v_3(\delta_R)=1-v_3(\delta-1)\le-1$, whence
+$v_3(27/(\delta_R^3-1))\ge6$.
+Use a split completion of large degree, with $c=0$,
+the constants killed and good or split multiplicative reduction.
+The pure second dimension there is at most one by the same
+calculation: it is one in the good case and zero in the toric
+case.
+
+Take the initial algebra of \ref{reverseconic:local}, with
+the two oriented copies at the nonzero cup place as above and
+with split completions at the original places. Add the three
+nonsplit completions at $q$ from the first schedule of
+Proposition~\ref{reverseeuler:main}, with $c=T=M=0$ and the
+constants killed. The two second spaces there have dimension
+one each, since over the quadratic splitting extension they are
+full. To descend, use restriction and norm on each isogeny and
+divide by two. Include no real places. Add one fixed split
+completion at $p$ with the data of Lemma~\ref{reverseeuler:component}.
+At $q$ take also three copies of the quadratic completion
+containing $\zeta$, in which $w$ stays nonzero. Use the small
+$m$ choice of Corollary~\ref{reversescalar:criterion} at a
+toric place, with $c=\gamma=0$ and $M$ ramified on a line
+different from $w$. In particular $w$ fails the $Y_1$ condition,
+and $(0,w)$ fails \eqref{reverselower:test}. The three copies
+cancel in the cubic rays.
+
+We can arrange, before and after the terminal primes,
+\begin{equation}\label{reversescalar:opposite}
+       \dim X_2-\dim Y_1=1,\qquad
+       \dim Y_2-\dim X_1=0 .
+\end{equation}
+Here are the degree details. Write $N=[k:\Q]$, even.
+The scalar index formula gives the two differences as $2+J_*$
+and $1+J_*$, where
+\[
+            J_*=-N/2+
+               \sum_{\substack{v\ {\rm finite}\\\chi_v=1}}
+                               (\dim X_{2,v}-1).
+\]
+Indeed the global terms are $-1,1$, and the three nonsplit
+places just used contribute $3,0$. At any other nonsplit
+finite place the local contribution vanishes. In this last
+assertion the new inert terminal prime is of type $s$; it
+changes only the scalar elliptic conditions. At fresh split
+places ramifying $c$ the pure second condition has dimension
+one by the two torsion columns and local dimension two.
+All other good unramified terms away from three are zero.
+
+Use $N$ in the progression of \ref{reverseeuler:main}, with
+the fixed additions taken in multiples of the required degrees.
+More precisely, the three nonsplit degrees at $q$ may be made
+divisible by an arbitrarily high power of three by odd cubic
+steps. The fixed extra data at $p$ can be repeated a fixed
+multiple of three times. At $q$ use \emph{all} the remaining
+degree in copies of the quadratic completion with the small
+$m$ data, in triples including the first three. Their number
+is $N/2+O(1)$ and each contributes $1$ to the finite sum.
+At three use the single large completion above for the increase in
+the degree. Its contribution is bounded. At $p$ use as many
+copies as desired of a fixed extension killing the constants
+(including $w$), with $c=T=\gamma=0$. The degree of that
+extension can be taken a power of three. Between one and the
+maximal number of copies every count is possible: combine any
+number of the copies into a single further field extension
+of that multiple degree. Each resulting field contributes
+$1$. At the other old finite places use bounded counts as before.
+These split additions with trivial constants make no cubic
+ray contribution.
+
+To place the required count at $p$ strictly within its range,
+at $q$ combine a sufficiently large \emph{fixed} number of
+triples into one extension of the same total degree containing
+$\zeta$ and killing the constants, leaving at least one of
+the original triples unchanged. If necessary take the number
+of triples to be a multiple of the fixed killing degree.
+This reduces the value at the lower end by an arbitrarily
+large bounded amount. The upper end tends to infinity.
+We may therefore set $J_*=-1$ exactly. The approximation,
+disjointness and quadratic-ray corrections are unchanged
+from Proposition~\ref{reverseeuler:main}; all additional
+small good places can use unramified branch data.
+
+\paragraph{The scalar cuts.}
+The ordinary character $w$ belongs to $Y_2$ at every place.
+In fact take a local actual lift $\alpha_v$ of the graph
+as in Section~\ref{sec:reversebridge}. The difference sends
+its triple modulo constants to
+\[
+           (-i w-p_v)Q+\gamma R
+\]
+in $C^\chi$. The entrywise map induced by $\psi$ from there to
+$D_R$ takes this to $-w(iP_0)_i$. A coboundary goes to a
+coboundary, which proves the assertion. As already observed,
+$w$ does not belong to $Y_1$.
+
+Use the scalar probes $P,\Delta,\theta,\psi_0,\eta_1,\eta_2$
+of the proof of Theorem~\ref{reversescalar:main}, changing
+the private supporting place of $\theta$ to type $x$, with
+$w=u=0$ and $T=c=\theta$. This prime exists: the ordinary
+condition from $w$ is compatible with the local sign prescription
+at $v_1$ by $c\cup w=0$, and the sign conditions are independent
+of the cubic rays. Impose all the preceding support conventions
+for subsequent probes. The new $\theta$ is in both $X_1$ and
+$X_2$ at every old place, as the first projection and the pure
+second axis both contain $c$. At $v_1$ each is just the
+line of $c$, by the two independent torsion columns for
+$D_R$, so $u$ is excluded from both. The common three sign
+and ordinary probes work for these structures as well. At
+their private primes they use the line of $c$ and elsewhere
+the prescribed zeros. A type $s$ support for an ordinary
+probe excludes it from both scalar branch structures by
+ramification.
+
+Before the five terminal primes the four desired dimensions and
+spaces are
+\[
+             X_2=X_1=\Delta+\langle\theta\rangle,\qquad
+             Y_2=P+\langle w\rangle,\qquad Y_1=P.
+\]
+These are exactly the intersections with the protected spans
+$\langle\Delta,\theta,u\rangle$ and
+$\langle P,w,\eta_1,\eta_2,\psi_0\rangle$ by the exclusions
+above. In each pair the difference of the target dimensions
+is the actual difference by \eqref{reversescalar:opposite}.
+Use type $x$ prime changes with zero evaluations on the
+protected spans. At such a place all four local conditions
+change from the unramified line to the line of $c$. Choose
+nonzero evaluations on both members of each oversized pair.
+There are at most two proper subspaces to avoid on either
+side. This cuts each oversized pair by one, since the opposite
+evaluation rules out a new valuation by reciprocity. For a pair
+at target both evaluations are zero. In the relaxed Selmer
+space, a prescribed valuation one then determines at most one
+unit coordinate, so at most one slope can enlarge that pair.
+The three slopes suffice. Iterate to the indicated targets.
+
+Apply the type $s$ cuts for the elliptic pairs exactly as before,
+protecting the same elliptic probes. The four branch structures
+are unchanged. Use the same terminal choices. Each branch
+scalar structure has four changing local slots, all split.
+The ranks are four on $X_2,X_1$, by the independence on
+$\Delta$ and $L(\theta)\ne0$, and three on $Y_2,Y_1$, by the
+rows of $P$ and the zero evaluations of $w$. As in
+\eqref{reversescalar:ranks}, the old kernel of evaluation and
+the unused opposite slots bound the new dimension. Therefore
+after the changes
+\[
+             X_2=X_1=\langle c\rangle,\qquad
+             Y_2=\langle w\rangle,\quad Y_1=0 .
+\]
+The inclusions giving equality have already been established.
+Thus $X_R$ consists exactly of its two torsion boundaries,
+and $Y_R$ has dimension one.
+
+The elliptic ranks and the companion pairing are as in
+\eqref{reversescalar:ranks}. We may impose $\mathcal P=0$
+simultaneously: Lemma~\ref{reverselower:space} needs just the
+common sign probes for the original $B$ and $E_0$,
+and the constant tests are settled by the same argument as
+for \eqref{reversescalar:moving}, now without the extra pairing.
+In detail, after subtraction of $z,(0,\gamma)$ the possible
+tests are $(i\gamma,n'w)$; the component place forces $i=0$
+and the split quadratic completion at $q$ forces $n'=0$.
+We obtain a global cocycle $\alpha$ as in
+Section~\ref{sec:reversebridge} by using the simultaneous
+second coordinate $p$. It is locally trivial in $C^\vee$:
+indeed a local second Kummer cocycle on $B^\chi$ maps to it
+by the map following \eqref{reversebridge:cochains}.
+The scalar and exchanged elliptic conditions, including the
+actual second coordinate $b_0=-p-k_*-wc$, follow as in
+Theorem~\ref{reversescalar:main}.
+
+\paragraph{Vanishing on the auxiliary surface.}
+The stated finiteness applies also to the auxiliary surfaces,
+since $D_R,D_R^\chi$ are isogenous to the two twists
+of $B$ by the displayed isogenies. The square-order argument
+of Theorem~\ref{reverselower:main} gives triviality of the
+first kernels on both Tate--Shafarevich groups: on the sign
+side the kernel is zero, and on the ordinary side its dimension
+is at most one and even. Since the composite of the isogenies
+is multiplication by $-3$, both $3$-primary groups vanish.
+
+Finally the kernel of $\widehat a_R$ on the Tate--Shafarevich
+group of $C$ is zero since $X_1=\langle c\rangle$ consists
+of actual boundaries. This is the isogeny Selmer exact sequence,
+using the first-projection identification at the start of this
+proof. Since the target has trivial $3$-primary group, the
+$3$-primary group of $C$ is trivial too. The same is true of
+$C^\vee$ by the perfect dual pairing under finiteness (again
+$C$ and $C^\vee$ are isogenous to the surfaces already used).
+Thus $\alpha$ is an actual coboundary on $C^\vee$.
+Taking its image under $\pi$ gives the required first branch
+coboundary with exactly this lift $p$. We may now apply
+Proposition~\ref{reversebridge:target} and descend as before.
+\end{proof}
+
+\subsection{Testing a lift on the other quotient}
+
+\begin{corollary}\label{reversescalar:denominator}
+In Corollary~\ref{reversescalar:criterion} take $k=\Q$,
+and retain the hypotheses of its first paragraph.
+If $\delta\notin\Z$, the surface has a rational point.
+\end{corollary}
+\begin{proof}
+Use the reductions of
+Corollaries~\ref{reversescalar:criterion},
+\ref{reversescalar:weak} and \ref{reversescalar:other}.
+More explicitly, write $\delta=a/b$ as above. We may assume
+$h,u$ independent, $v_3(t)\le0$, and $b$ a power of a single prime
+$q\equiv-1\bmod3$ with $w_q=0$. Indeed every denominator prime
+away from three is toric for $Q$, so a split one or two nonsplit
+ones give strict inequality in
+\eqref{reversescalar:criterionvalue} when $v_3(t)\le0$.
+The only remaining valuation between $0$ and $3$ is $1$,
+and at that valuation even one nonsplit denominator prime
+gives strict inequality. A denominator divisible by three already
+gives $v_3(t)>3$. Thus the remaining case has
+$a\equiv b\bmod9$, and we have the prime
+$p\mid a^2+ab+b^2$ away from three as above.
+
+Use the surface $D_R$ and the four scalar structures of the
+preceding proof. We denote the original branch isogeny
+$a:B\to C$ by $a_Q$ in the rest of this proof to avoid confusion
+with the numerator. Our calculations with $D_R$ will use the
+identities
+\begin{equation}\label{reversescalar:transfer}
+ \widehat a_R a_Q(e_1)=\pm(iP_0)_i,\qquad
+                   a_R(iP_0)_i=0 .
+\end{equation}
+Indeed $a_Q(e_1)=\Delta Q$, whose inverse difference is
+$(-iQ)_i$ modulo constants. Apply the dual formula
+\eqref{reversebridge:maps} for the $R$ quotient, with common
+term zero. Transposing the inverse difference accounts for
+the possible minus sign.
+
+\paragraph{Local preparation.}
+At $p$ keep the fixed component place with $\gamma\ne0$,
+as in the preceding proof. Add a fixed split completion $p_t$
+above $q$ with $u=h=h_R=[2]=[3]=0$. Use the data of
+\eqref{reversescalar:toric} there. Thus $c=T=M=\gamma=0$.
+On $B$ the local condition is the full first axis, and on
+$D_R$ it is the full second axis. This uses the fact that $R$
+is a component point and $Q$ toric. Keep all original
+degree-eight places with the two orientations.
+
+We distinguish whether $w$ belongs to $Y_1$ at all these
+places. At extra places where $w$ is killed it certainly does.
+At good places with $c$ unramified the unramified classes
+belong to both scalar structures. At new ramification of $c$
+we continue to require $w=0$.
+If $w$ fails a condition use the three nonsplit places above $q$
+of Corollary~\ref{reversescalar:other} and exactly its two
+indices. Otherwise use only its third nonsplit place. In the
+latter case our desired indices are
+\begin{equation}\label{reversescalar:twoindices}
+        \dim X_2-\dim Y_1=0,\qquad \dim Y_2-\dim X_1=1 .
+\end{equation}
+In either case take even total degree and no real places, and
+both elliptic indices before the terminal primes are $-1$.
+
+Here the same $J_*$ calculation gives $J_*,1+J_*$ for the two
+indices when there is one nonsplit place. We can tune $J_*$
+to $0$ or to $-1$ as needed. At $q$ use copies of the quadratic
+completion, with $A$ scalar of class $u$ and $m$ a sufficiently
+small cube, so $c=\gamma=M=0,\ T=-u$. There is no additional
+ray from $w$. These are allowable local data, including the
+bottom coordinates: the paired ratios both tend to $-1$
+and the paired points are divisible by three for $m$
+sufficiently small, so take the zero second classes after
+local choices. Use approximation with $b$-coordinate of $A$
+nonzero as usual. Each such copy contributes $1$ to the finite
+sum defining $J_*$. As in the preceding proof, use boundedly
+many larger factors instead of sufficiently many of these
+copies, to leave the lower end strictly below the target.
+Over $p$ vary the number of split factors on which the
+constants are killed to reach exactly the target. The
+remaining degree and local choices are unchanged.
+
+\paragraph{Scalar groups.}
+When $w$ fails a $Y_1$ condition use exactly the cuts of
+Corollary~\ref{reversescalar:other} and obtain its four final
+groups. The constant term $\mathcal P(0,w)$, if the pair
+is a test, is still zero by
+\eqref{reversescalar:fixed}, since all the extra places just
+used have $w=0$. Thus the conclusion follows as there.
+
+Suppose now $w\in Y_1$ locally everywhere. In addition to
+the probes of the preceding proof use $r_t$ as in
+\eqref{reversescalar:toric}, taking the private type $x$
+support of $r_t$ to split $h_R$ as well. This is permitted
+by its vanishing at $p_t$. Keep that probe zero at subsequent
+auxiliary supports and split its private prime in all subsequent
+probes, in the sense of the zero local restrictions in the proof
+of Theorem~\ref{reversescalar:main}. Then
+\[
+        r_t\in Y_2,\quad r_t\notin Y_1,\quad
+             (r_t,0)\in Y_B,\quad (0,r_t)\notin\mathcal D .
+\]
+The first condition uses the full second axis at $p_t$ and
+the second torsion column at the type $x$ support. The second
+is witnessed by $p_t$, as are the exclusions from the two
+elliptic groups.
+
+The targets before the terminal primes are
+\[
+ \begin{aligned}
+ X_2=X_1&=\Delta+\langle\theta\rangle,\\
+ Y_2&=P+\langle w,r_t\rangle,\qquad Y_1=P+\langle w\rangle.
+ \end{aligned}
+\]
+The dimensions give \eqref{reversescalar:twoindices}.
+The scalar reductions of the preceding proof apply with the
+one enlarged ordinary protected space: each target is again
+exactly the intersection with its protected space, by the
+exclusion at $p_t$ and the previous private ramification
+tests. Use the same elliptic reductions with the further
+vanishing on $r_t$, as in Theorem~\ref{reversescalar:main}.
+
+The extra ordinary rows are zero on the terminal primes
+and the sign evaluations again have rank four. This gives
+\[
+ X_1=X_2=\langle c\rangle,\qquad
+ Y_1=\langle w\rangle,\qquad Y_2=\langle w,r_t\rangle.
+\]
+Consequently $X_R$ is just its two torsion columns. There is
+a global lift $y_w=(w,t_w)\in Y_R$ of $w$. In fact take local
+second entries completing $w$. The differences allowed are
+the local $Y_2$ spaces. Poitou--Tate tests the prescription
+just against $X_1=\langle c\rangle$, and the torsion column
+$(c,-h_R)$ identifies this test, up to sign, with the sum of
+the invariants of $h_R\cup w$, zero by reciprocity. We have proved
+\[
+ Y_R=\langle W_R,H_t,y_w\rangle,\qquad
+              W_R=(0,w),\quad H_t=(0,r_t).
+\]
+
+\paragraph{Varying the primary pairing.}
+We can impose, in addition to all the lower tests and the
+ordinary companion pairing,
+\begin{equation}\label{reversescalar:transferpair}
+                    \CT_{D_R}(y_w,H_t)\ne0 .
+\end{equation}
+We include details to handle the choice of the second component
+of $y_w$. Use a cochain lift of $y_w$ through the second
+division on $D_R$ and pair against $H_t$. By the antidiagonal
+pairing this tests only its first lower component. The differential
+needed there is $-c\cup w$, independent of $t_w$. We can take the
+same primitive of this cup for all choices at fixed $c$, as it is
+globally exact by the branch condition in
+\eqref{reversebridge:cochains}. One may use arbitrary cochain
+lifts on the untested second component.
+
+At both supports of $r_t$ the first lower component of an
+actual local second lift may be taken zero. Indeed $w=0$.
+At $p_t$ write this component as $d$. The image of the local
+lift under the entrywise $\xi:D_R^\chi\to C$ is the diagonal
+class $dR+t_w Q$, by the same coordinate calculation as
+\eqref{reversebridge:second}. It is a coboundary. Projection
+to an entry is defined since $c=0$ there. On the split Tate
+curve the image under the three-boundary is in the toric line:
+take any cube root of a multiplicative representative of the
+point. As $R$ is a component point and $Q$ toric, this forces
+$d=0$. At the private type $x$ support we have $t_w$ proportional
+to $c$ and $h_R=0$ locally. The second torsion column makes
+$(0,c)$ an actual first class there, while $\Delta(c Q)$ in
+$C$ is itself a coboundary by the triple of multiples $i Q$.
+Equivalently, use the factorization of the isogeny: any first
+lower component $d$ has $\Delta(dR)$ trivial in $C$ after
+subtracting $\Delta(t_w Q)$. This means $d$ is in the local
+$X_1$, the boundary for $\widehat a_R$. An opposite local
+Kummer change therefore removes it.
+At all other old places with nonzero $r_t$ and outside these
+supports we may use unramified data. In particular this applies
+at any good site of type $s$ used in the elliptic reductions
+since its branch is unramified.
+
+Thus the change of \eqref{reversescalar:transferpair}
+is the same, up to a fixed unit, as that of
+\eqref{reversescalar:moving}. More explicitly, the two
+calculations test a lower cochain of differential $-c\cup w$
+against $r_t$. All actual local terms at the two supports can
+be taken zero, the test is zero at the terminal primes, and
+elsewhere the local calculations agree modulo unramified
+terms or the test is zero. The ambiguity from changing a
+global primitive is zero by reciprocity. The exclusion
+\eqref{reverselower:extra} is unchanged, by $p_t$ and
+\eqref{reversescalar:toric}. This proves the simultaneous
+prescription by Proposition~\ref{reverselower:variation},
+using \eqref{reversescalar:fixed} for the possible remaining
+constant test. For independence of the choice of lift, note also that
+$\CT_{D_R}(W_R,H_t)=0$: the tested component for $W_R$ has
+zero differential and the local calculation just given is
+unchanged. In particular the choice of $t_w$ makes no
+difference.
+
+\paragraph{Recovering the graph.}
+Use $\mathcal P=0$ to obtain $\alpha$ as in the previous
+proof, locally trivial in $C^\vee$, with image $z$ in $B$.
+This image is orthogonal to $(r_t,0)$ for the Cassels--Tate
+pairing on $B$, since $(r_t,0)$ is a lower test and we have
+simultaneous locally Kummer second divisions. As before the
+remaining elliptic conclusions, including the actual second
+coordinate $b_0$, follow from the imposed pairings.
+
+Since $X_1=\langle c\rangle$ consists of actual boundaries,
+$\widehat a_R$ is injective on the three-primary
+Tate--Shafarevich group of $C$. By adjunction $\alpha$ lifts
+under $a_R$ to a class $A$ on the three-primary
+Tate--Shafarevich group of $D_R$.
+
+We verify that this last group is the plane generated by
+$y_w,H_t$. The opposite first kernel on Tate--Shafarevich
+is zero. Thus every element of order three on $D_R$ is killed
+by $\lambda$, since its image under $\lambda$ is killed by
+$\lambda^\chi$. The first kernel has even dimension by the
+square-order argument, at most three by $Y_R$, and at least
+two by \eqref{reversescalar:transferpair}. Its pairing is
+perfect by that same nonzero entry. No element of order nine
+can therefore exist: its triple would be nonzero and annihilate
+every element of order three. This proves the plane assertion.
+Finally by \eqref{reversescalar:transfer} and adjunction,
+\[
+ \CT_{D_R}(A,H_t)
+        =\pm\CT_{B}(\pi a_R A,(r_t,0))
+        =\pm\CT_B(z,(r_t,0))=0.
+\]
+Consequently $A$ is a multiple of $H_t$, which $a_R$ kills.
+So $\alpha=0$ as a class on $C^\vee$. This is the required
+actual coboundary, with the specified lower coordinate. Apply
+Proposition~\ref{reversebridge:target} and descend.
+\end{proof}

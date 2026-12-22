@@ -1,0 +1,7 @@
+partial designs by triple count [(0, 1), (3, 4), (6, 6), (9, 12), (12, 9)]
+full designs satisfying the two-label condition 1
+prime 7 both orientations, 12 triples, cubic rank 10
+prime 13 both orientations, 12 triples, cubic rank 10
+prime 19 both orientations, 12 triples, cubic rank 10
+prime 31 both orientations, 12 triples, cubic rank 10
+prime 37 both orientations, 12 triples, cubic rank 10

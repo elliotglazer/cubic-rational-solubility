@@ -1,0 +1,50 @@
+Branch profiles and search bounds 2978 448 (8, 8, 6, 4)
+Branch profiles and search bounds 2978 448 (8, 8, 6, 4)
+all nonzero test spaces 1931 vectors 66
+reducible spans 207 discriminant trials 539 rank-two 1185
+odd degree histogram [(11, 58), (12, 23), (14, 3), (17, 12), (18, 63), (20, 30), (24, 6), (26, 38), (30, 4), (32, 77), (36, 29), (38, 26), (40, 44), (42, 2), (44, 3), (48, 16), (50, 13), (54, 26), (56, 18), (57, 4), (58, 6), (60, 22), (61, 4), (62, 12)]
+left after e=1 forces h positive 940 vectors 44 k [(6, 4), (7, 9), (8, 14), (9, 32), (10, 47), (11, 46), (12, 77), (13, 113), (14, 100), (15, 149), (16, 197), (17, 152)]
+all checks passed
+exact pencil norm verified
+Branch profiles and search bounds 2978 448 (8, 8, 6, 4)
+small (6, 0, 1, 2, 1, 0, 0, 1, 2, 2, 1) (0, 1, -1, 0) 6 [[2, 1000000007, 1, 0], [2, 2, 0, 1]]
+small (7, 1, 2, 0, 1, 1, 0, 1, 2, 2, 1) (0, 1, -1, 0) 10 [[2, 1000000007, 0, 1, 0, 0], [2, 2, 0, 0, 0, 1]]
+small (7, 0, 3, 1, 0, 1, 1, 0, 2, 1, 2) (1, 1, -1, -1) 8 [[750000007, 1000000008, 884618612, 1, 0], [0, 0, 115381398, 0, 1]]
+small (7, 0, 3, 1, 0, 1, 1, 1, 1, 2, 1) (1, 1, -1, 0) 8 [[1000000008, 1000000008, 0, 1, 0], [0, 0, 1, 0, 1]]
+small (7, 0, 3, 1, 0, 1, 1, 0, 1, 2, 1) (1, 1, 0, -1) 8 [[1000000008, 1000000008, 115381397, 1, 0], [0, 0, 115381398, 0, 1]]
+Counter({'large': 852, 'odd': 60, 'fixed': 28}) remaining k [(6, 1), (7, 4), (8, 14), (9, 26), (10, 35), (11, 45), (12, 66), (13, 92), (14, 95), (15, 143), (16, 179), (17, 152)]
+odds Counter({11: 24, 54: 9, 12: 6, 17: 6, 38: 5, 40: 4, 50: 2, 30: 2, 42: 1, 20: 1})
+remaining k>=8 847 vectors 44
+parameter 1 odd-part lower bound 12
+parameter -1 odd-part lower bound 14
+chart None quotient degree 433 common degree 433
+chart 2 quotient degree 433 common degree 0
+at 2 odd part degree 12
+chart None degree 546 infty 14 orders [32, 0, 0]
+chart 2 degree 547 infty 13 orders [28, 0, 0]
+rho (1, 0) reduced principal gcd one after saturation
+chart None degree 545 infty 15 orders [32, 0, 0]
+chart 2 degree 547 infty 13 orders [28, 0, 0]
+rho (0, 1) reduced principal gcd one after saturation
+degree eight cases Counter({'Bplane': 6, 'Cpair': 2, 'Aplane': 2, 'Apair': 2, 'Bpair': 2})
+A 31 3 [(1, 1, 1, 0), (0, 1, 0, 10), (0, 0, 1, 10)]
+four simple-root pairs, derivative unit, parameter 1
+s 1 special orders [0, 0, 0] simple away 6
+s -1 special orders [6, 0, 0] simple away 6
+s 0 special orders [0, 12, 0] simple away 4
+B 31 1 [(1, 0, 0, 0)]
+four simple-root pairs, derivative unit, parameter 0
+s 1 tangent [20, 20, 14, 27, 6, 25, 18] simple 6
+s -1 tangent [20, 11, 14, 4, 6, 6, 18] simple 6
+C 31 1 [(1, 0, 0, 0)]
+four simple-root pairs, derivative unit, parameter 0
+s 1 tangent [1, 1, 10, 6, 22, 9, 4] simple 6
+s -1 tangent [1, 6, 19, 25, 23, 17, 4] simple 6
+pair A 97 [(1, 0)]
+integral multiplier 3
+sign 1 tangent [36, 96, 29, 20, 94, 46, 53, 10, 78, 65, 31] simple off origin 8
+sign -1 tangent [36, 23, 26, 46, 10, 4, 96, 14, 31, 78, 33] simple off origin 8
+pair B 97 []
+pair C 97 []
+k=8 tests passed
+checked branch profiles through k=8
