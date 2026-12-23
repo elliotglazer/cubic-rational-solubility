@@ -4,6 +4,24 @@
 
 **Start with [the 12-page reduction](output/pdf/cubic-cyclic-covers-draft-B.pdf)** and [the open cases](OPEN.md). The [587-page working compilation](output/pdf/cubic-solubility-working-2026-12-22.pdf) contains the longest argument and the subsequent case analyses. Use the [source and notebook index](INDEX.md) to find individual calculations.
 
+## Cubic surface cases
+
+**23 December 2026.** Green indicates a draft argument for the stated case. The proofs still need independent verification. The [full case ledger](continuation/C30/result.md) lists the assumptions for each case.
+
+The numbers describe the [decomposition of the abelian fivefold](paper/partition.tex) associated with the cubic surface. The first number gives the dimension of the factor containing the distinguished one-dimensional tangent eigenspace. This distinguishes $3+2$ from $2+3$. The last row covers all geometrically cyclic surfaces.
+
+| Case | Status |
+| --- | --- |
+| **5** — irreducible | 🟢 Conditional proof drafted |
+| **4+1** | 🟢 Conditional proof drafted |
+| **3+2** — distinct, separately preserved elliptic factors | 🟢 Conditional proof drafted |
+| **3+2** — exchanged or repeated factors | 🔴 Partially resolved |
+| **2+3** | 🟡 Many subcases resolved conditionally |
+| **1+4** — noncyclic | 🟢 Geometric argument drafted |
+| **Geometrically cyclic surfaces** | 🔴 Partially resolved |
+
+See the [remaining obstacles](continuation/README.md#cubic-surface-cases) and the [conditional result for surfaces with symmetry](continuation/README.md#conditional-coverage-for-surfaces-with-symmetry).
+
 ## The idea
 
 For a smooth cubic surface $X$ given by $F(x)=0$, vary the cubic threefold $F(x)=t z^3$. The surface of lines on that threefold has an Albanese torsor. If that torsor has a rational point, the proposed argument gives a zero-cycle of degree 20 on the surface of lines. At least one closed point then has degree prime to three. Its line meets $X$, and the argument invokes [Alexeev and Schreieder](https://arxiv.org/pdf/2609.15930v3) to descend solubility. See [the geometric argument](paper/mastergeo.tex).

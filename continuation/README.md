@@ -8,19 +8,7 @@ The target is an algorithm for the existence of a rational zero of **one arbitra
 
 ## Cubic surface cases
 
-**23 December 2026.** The [full case ledger](C30/result.md) records the hypotheses for each argument. Green means we have a draft covering the stated case. The arithmetic arguments still need independent verification.
-
-The [decomposition](../paper/partition.tex) splits the associated abelian fivefold into two factors. The first number gives the dimension of the factor containing the distinguished one-dimensional tangent eigenspace. This is why $3+2$ and $2+3$ are different cases. Read geometrically cyclic surfaces in the last row.
-
-| Case | Status |
-| --- | --- |
-| **5** — irreducible | 🟢 Conditional proof drafted |
-| **4+1** | 🟢 Conditional proof drafted |
-| **3+2** — distinct, separately preserved elliptic factors | 🟢 Conditional proof drafted |
-| **3+2** — exchanged or repeated factors | 🔴 Partially resolved |
-| **2+3** | 🟡 Many subcases resolved conditionally |
-| **1+4** — noncyclic | 🟢 Geometric argument drafted |
-| **Geometrically cyclic surfaces** | 🔴 Partially resolved |
+See the [case chart](../README.md#cubic-surface-cases) for a summary and the [full case ledger](C30/result.md) for the assumptions behind each argument.
 
 Three obstacles remain.
 
