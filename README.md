@@ -4,6 +4,20 @@
 
 **Start with [the 12-page reduction](output/pdf/cubic-cyclic-covers-draft-B.pdf)** and [the open cases](OPEN.md). The [587-page working compilation](output/pdf/cubic-solubility-working-2026-12-22.pdf) contains the longest argument and the subsequent case analyses. Use the [source and notebook index](INDEX.md) to find individual calculations.
 
+## Help solve the open cases
+
+Can you find **one rational point**, check **one proof step**, or prove a result for **one family** of cubic surfaces? Choose any of the three independent problems below. The linked issues give the equations, previous attempts and ways to check a result.
+
+| Research problem | Where to start |
+| --- | --- |
+| [#1 · Find a point on one of seven cubic surfaces](https://github.com/elliotglazer/cubic-rational-solubility/issues/1) | Pick a row of [coefficients](continuation/box/forms.txt) and find four integers, at least one nonzero, that give zero. The issue includes a Python verifier. |
+| [#2 · Test for an element of order 27](https://github.com/elliotglazer/cubic-rational-solubility/issues/2) | Does the Tate–Shafarevich group of the [rank-one example](notes/alderliefste-mixed-example.md) have such an element? An independent check of the rank calculation would also help. |
+| [#3 · Decide a family of cyclic cubic surfaces](https://github.com/elliotglazer/cubic-rational-solubility/issues/3) | Find a point for $r=79$, check the local argument, or give a method for all primes $r\equiv 2\pmod{7}$ without assuming simultaneous prime values. |
+
+**How to contribute.** Comment on the relevant issue with your parameter or lemma. Include your assumptions, a proof or reproducible calculation, and the name you would like credited. Independent checks, partial results and explanations of why a method fails are welcome.
+
+A second reader should check each result before it enters the [case ledger](continuation/C30/result.md) with credit and any remaining assumptions. A point settles one example. The chart below changes only when a result covers the stated case.
+
 ## Cubic surface cases
 
 **23 December 2026.** Green indicates a draft argument for the stated case. The proofs still need independent verification. The [full case ledger](continuation/C30/result.md) lists the assumptions for each case.
