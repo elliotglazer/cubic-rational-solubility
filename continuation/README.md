@@ -6,6 +6,30 @@ Start with [the problem](../README.md), [open cases](../OPEN.md) and [source ind
 
 The target is an algorithm for the existence of a rational zero of **one arbitrary polynomial of total degree at most three over the rationals**, in any finite number of variables. The general problem remains open here. The papers and these notes are provisional. In particular a packet construction must put all its conclusions on the same twist. Local solvability, finite descent data or failure to find a point cannot by themselves give the decision.
 
+## Cubic surface cases
+
+**23 December 2026.** The [full case ledger](C30/result.md) records the hypotheses for each argument. Green means we have a draft covering the stated case. The arithmetic arguments still need independent verification.
+
+The [decomposition](../paper/partition.tex) splits the associated abelian fivefold into two factors. The first number gives the dimension of the factor containing the distinguished one-dimensional tangent eigenspace. This is why $3+2$ and $2+3$ are different cases. Read geometrically cyclic surfaces in the last row.
+
+| Case | Status |
+| --- | --- |
+| **5** — irreducible | 🟢 Conditional proof drafted |
+| **4+1** | 🟢 Conditional proof drafted |
+| **3+2** — distinct, separately preserved elliptic factors | 🟢 Conditional proof drafted |
+| **3+2** — exchanged or repeated factors | 🔴 Partially resolved |
+| **2+3** | 🟡 Many subcases resolved conditionally |
+| **1+4** — noncyclic | 🟢 Geometric argument drafted |
+| **Geometrically cyclic surfaces** | 🔴 Partially resolved |
+
+Three obstacles remain.
+
+1. **Repeated and exchanged factors.** The required classes must come from rational points on the same twist. The [rank-one example](../notes/alderliefste-mixed-example.md) shows why the first pairing tests in §102 can miss this obstruction.
+2. **Exceptional low-degree configurations.** The [level-nine cases](C30/result.md#4-minority-surface) and some local conditions at 3 still need arithmetic arguments.
+3. **Cyclic surfaces.** The available constructions leave some [dependent-character cases](C30/result.md#5-geometrically-cyclic) open.
+
+A [separate conditional argument](#conditional-coverage-for-surfaces-with-symmetry) covers smooth geometrically noncyclic cubic surfaces over $\mathbf Q$ with a nontrivial geometric automorphism. It assumes finiteness of the 3-primary Tate–Shafarevich groups of elliptic curves over $\mathbf Q$ and a restricted form of Schinzel’s hypothesis on simultaneous prime values.
+
 ## 22 December 2026 · The two-dimensional radical in §102
 
 **The first pairing tests can pass while both requested additive classes fail.** The [rank-one example](../notes/alderliefste-mixed-example.md) realizes the ambiguity in the earlier [C14](C14/scalar-audit.md) and [C15](C15/scalar-audit.md) audits. At $D=1783\cdot31^2$ both first Selmer groups have dimension two and both forms vanish. Torsion and one rational point exhaust the multiplicative side. A certified rank of one leaves zero rational additive dimensions. This verifies a failure in the scalar inference at [lines 1053–1059](../paper/aone.tex#L1053-L1059). The example makes no claim about insolubility of a cubic surface.
