@@ -2,6 +2,8 @@
 
 22 December 2026 · [Executable certificate](alderliefste-mixed-check.py) · [First pairings](alderliefste-first-pairings.md) · [Ordered case](alderliefste-ordered-a.md)
 
+**Follow-up, 26 December 2026.** A [higher descent](xu/README.md) now computes the exact exponent as nine and gives an algebraic rank proof. The original first-pairing argument follows.
+
 ## Result
 
 The [C14](../continuation/C14/scalar-audit.md) and [C15](../continuation/C15/scalar-audit.md) audits found an abstract countermodel to the inference in [§102, lines 1053–1059](../paper/aone.tex#L1053-L1059). Here is an actual pair of elliptic curves over $\mathbf Q$ with the problematic first data. Set

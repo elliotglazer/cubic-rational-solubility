@@ -4,6 +4,10 @@
 
 The section titles and notebook headings below come from the research files. They retain the language of their authors, including tentative claims.
 
+## Later results
+
+* [Reciprocal cubic twists and the order-27 question](notes/xu/README.md) · 26 December 2026 · [Nine-page proof](output/pdf/xu-descent.pdf) · [Arithmetic verifier](notes/xu/verify_xu.py) · [Conditional analytic check](notes/xu/order-27.md)
+
 ## Working compilation
 
 * [snapshot.tex](paper/snapshot.tex)

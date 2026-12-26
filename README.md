@@ -4,6 +4,8 @@
 
 **Start with [the 12-page reduction](output/pdf/cubic-cyclic-covers-draft-B.pdf)** and [the open cases](OPEN.md). The [587-page working compilation](output/pdf/cubic-solubility-working-2026-12-22.pdf) contains the longest argument and the subsequent case analyses. Use the [source and notebook index](INDEX.md) to find individual calculations.
 
+**26 December 2026.** The [reciprocal-twist proof](output/pdf/xu-descent.pdf) answers the order-27 question in the negative. It also gives a family in which at least one of two twists has rank at most one. Finding one twist that works on every factor remains open.
+
 ## Help solve the open cases
 
 Can you find **one rational point**, check **one proof step**, or prove a result for **one family** of cubic surfaces? Choose any of the three independent problems below. The linked issues give the equations, previous attempts and ways to check a result.
@@ -11,7 +13,7 @@ Can you find **one rational point**, check **one proof step**, or prove a result
 | Research problem | Where to start |
 | --- | --- |
 | [#1 · Find a point on one of seven cubic surfaces](https://github.com/elliotglazer/cubic-rational-solubility/issues/1) | Pick a row of [coefficients](continuation/box/forms.txt) and find four integers, at least one nonzero, that give zero. The issue includes a Python verifier. |
-| [#2 · Test for an element of order 27](https://github.com/elliotglazer/cubic-rational-solubility/issues/2) | Does the Tate–Shafarevich group of the [rank-one example](notes/alderliefste-mixed-example.md) have such an element? An independent check of the rank calculation would also help. |
+| [#2 · Check the order-27 calculation](https://github.com/elliotglazer/cubic-rational-solubility/issues/2) | The [new draft](notes/xu/README.md) gives $(\mathbb Z/9\mathbb Z)^2$ for the $3$-primary group of the [rank-one example](notes/alderliefste-mixed-example.md). Can you verify the fourth descent and the prime-density calculation independently? |
 | [#3 · Decide a family of cyclic cubic surfaces](https://github.com/elliotglazer/cubic-rational-solubility/issues/3) | Find a point for $r=79$, check the local argument, or give a method for all primes $r\equiv 2\pmod{7}$ without assuming simultaneous prime values. |
 
 **How to contribute.** Comment on the relevant issue with your parameter or lemma. Include your assumptions, a proof or reproducible calculation, and the name you would like credited. Independent checks, partial results and explanations of why a method fails are welcome.
